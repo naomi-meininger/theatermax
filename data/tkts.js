@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-28T21:40:32.134Z",
+ "checkedAt": "2026-11-28T21:55:35.657Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 03:34 PM",
+   "updated": "Saturday, 28 November 2026 04:47 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -155,15 +155,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 79,
-     "hi": 112,
-     "time": "8:00 PM"
-    },
-    {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
@@ -269,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 03:34 PM",
+   "updated": "Saturday, 28 November 2026 04:47 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -467,7 +458,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 03:34 PM",
+   "updated": "Saturday, 28 November 2026 04:47 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -701,7 +692,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 03:34 PM",
+   "updated": "Saturday, 28 November 2026 04:47 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
