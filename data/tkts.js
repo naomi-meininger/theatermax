@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-28T23:10:50.903Z",
+ "checkedAt": "2026-11-28T23:25:54.184Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 05:57 PM",
+   "updated": "Saturday, 28 November 2026 06:13 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -45,15 +45,6 @@ window.TM_TKTS = {
      "lo": 89,
      "hi": 125,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 20,
-     "lo": 130,
-     "hi": 138,
-     "time": "8:00 PM"
     },
     {
      "title": "Downstate",
@@ -260,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 05:57 PM",
+   "updated": "Saturday, 28 November 2026 06:13 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -404,7 +395,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 05:57 PM",
+   "updated": "Saturday, 28 November 2026 06:13 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -647,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 05:57 PM",
+   "updated": "Saturday, 28 November 2026 06:13 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
