@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-28T21:55:35.657Z",
+ "checkedAt": "2026-11-28T22:25:41.725Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 04:47 PM",
+   "updated": "Saturday, 28 November 2026 05:07 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -137,15 +137,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 50,
-     "lo": 138,
-     "hi": 163,
-     "time": "5:00 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -260,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 04:47 PM",
+   "updated": "Saturday, 28 November 2026 05:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -269,25 +260,7 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 33,
      "hi": 69,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 33,
-     "hi": 69,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "5:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -308,15 +281,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
-    },
-    {
      "title": "Going Bacharach",
      "url": "https://www.tdf.org/shows/23016/going-bacharach",
      "tdfId": "23016",
@@ -324,15 +288,6 @@ window.TM_TKTS = {
      "lo": 42,
      "hi": 87,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 76,
-     "time": "5:00 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
@@ -360,15 +315,6 @@ window.TM_TKTS = {
      "lo": 43,
      "hi": 43,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Our Sinatra, a Musical Celebration",
-     "url": "https://www.tdf.org/shows/23469/our-sinatra-a-musical-celebration",
-     "tdfId": "23469",
-     "pct": 50,
-     "lo": 57,
-     "hi": 87,
-     "time": "5:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -440,15 +386,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 59,
      "hi": 59,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
      "time": "8:30 PM"
     }
    ],
@@ -458,8 +395,17 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 04:47 PM",
+   "updated": "Saturday, 28 November 2026 05:07 PM",
    "shows": [
+    {
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 40,
+     "lo": 135,
+     "hi": 86,
+     "time": "3:00 PM"
+    },
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
@@ -692,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 04:47 PM",
+   "updated": "Saturday, 28 November 2026 05:07 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
