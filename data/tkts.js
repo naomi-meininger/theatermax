@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-29T00:30:24.588Z",
+ "checkedAt": "2026-11-29T01:00:31.583Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:26 PM",
+   "updated": "Saturday, 28 November 2026 07:47 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -44,15 +44,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 108,
      "hi": 130,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "MJ The Musical",
-     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
-     "tdfId": "18033",
-     "pct": 30,
-     "lo": 164,
-     "hi": 192,
      "time": "8:00 PM"
     },
     {
@@ -92,15 +83,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 61,
-     "hi": 101,
-     "time": "8:00 PM"
-    },
-    {
      "title": "Two Strangers Carry a Cake Across NY",
      "url": "https://www.tdf.org/shows/22756/two-strangers-carry-a-cake-across-ny",
      "tdfId": "22756",
@@ -125,7 +107,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:26 PM",
+   "updated": "Saturday, 28 November 2026 07:47 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -153,15 +135,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Going Bacharach",
-     "url": "https://www.tdf.org/shows/23016/going-bacharach",
-     "tdfId": "23016",
-     "pct": 50,
-     "lo": 42,
-     "hi": 87,
-     "time": "8:00 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
@@ -224,7 +197,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:26 PM",
+   "updated": "Saturday, 28 November 2026 07:47 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -467,7 +440,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:26 PM",
+   "updated": "Saturday, 28 November 2026 07:47 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
