@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-29T01:15:35.623Z",
+ "checkedAt": "2026-11-29T01:30:39.514Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Saturday, 28 November 2026 08:01 PM",
+   "updated": "Saturday, 28 November 2026 08:17 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -203,7 +203,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Saturday, 28 November 2026 08:01 PM",
+   "updated": "Saturday, 28 November 2026 08:17 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
