@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-29T00:11:02.381Z",
+ "checkedAt": "2026-11-29T00:30:24.588Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:01 PM",
+   "updated": "Saturday, 28 November 2026 07:26 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -18,33 +18,6 @@ window.TM_TKTS = {
      "lo": 86,
      "hi": 135,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "pct": 20,
-     "lo": 81,
-     "hi": 81,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 50,
-     "lo": 69,
-     "hi": 86,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 89,
-     "hi": 125,
-     "time": "7:30 PM"
     },
     {
      "title": "Downstate",
@@ -65,24 +38,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 151,
-     "hi": 186,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 81,
-     "hi": 91,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
@@ -101,15 +56,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 50,
-     "lo": 107,
-     "hi": 115,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Much Ado About Nothing",
      "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
      "tdfId": "23297",
@@ -117,33 +63,6 @@ window.TM_TKTS = {
      "lo": 106,
      "hi": 106,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
-     "lo": 64,
-     "hi": 130,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 40,
-     "lo": 135,
-     "hi": 177,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 106,
-     "hi": 119,
-     "time": "7:30 PM"
     },
     {
      "title": "Six",
@@ -162,15 +81,6 @@ window.TM_TKTS = {
      "lo": 80,
      "hi": 164,
      "time": "8:00 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 81,
-     "hi": 124,
-     "time": "7:30 PM"
     },
     {
      "title": "The Outsiders",
@@ -215,7 +125,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:01 PM",
+   "updated": "Saturday, 28 November 2026 07:26 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -272,15 +182,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Midnight",
-     "url": "https://www.tdf.org/shows/23360/midnight",
-     "tdfId": "23360",
-     "pct": 50,
-     "lo": 43,
-     "hi": 43,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -290,15 +191,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "6:30 PM"
-    },
-    {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
@@ -306,15 +198,6 @@ window.TM_TKTS = {
      "lo": 67,
      "hi": 67,
      "time": "9:30 PM"
-    },
-    {
-     "title": "The Hope Theory",
-     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
-     "tdfId": "23478",
-     "pct": 50,
-     "lo": 101,
-     "hi": 101,
-     "time": "7:30 PM"
     },
     {
      "title": "The Play That Goes Wrong",
@@ -341,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:01 PM",
+   "updated": "Saturday, 28 November 2026 07:26 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -584,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 28 November 2026 07:01 PM",
+   "updated": "Saturday, 28 November 2026 07:26 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
