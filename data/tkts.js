@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-29T21:40:25.909Z",
+ "checkedAt": "2026-11-29T23:25:43.904Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 29 November 2026 03:43 PM",
+   "updated": "Sunday, 29 November 2026 06:18 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -36,15 +36,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
-     "lo": 67,
-     "hi": 67,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-11-29"
@@ -53,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 29 November 2026 03:43 PM",
+   "updated": "Sunday, 29 November 2026 06:18 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
