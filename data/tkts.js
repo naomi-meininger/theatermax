@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-11-29T23:25:43.904Z",
+ "checkedAt": "2026-11-29T23:40:48.139Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 29 November 2026 06:18 PM",
+   "updated": "Sunday, 29 November 2026 06:27 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -18,15 +18,6 @@ window.TM_TKTS = {
      "lo": 38,
      "hi": 83,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Midnight",
-     "url": "https://www.tdf.org/shows/23360/midnight",
-     "tdfId": "23360",
-     "pct": 50,
-     "lo": 59,
-     "hi": 69,
-     "time": "7:30 PM"
     },
     {
      "title": "Perfect Crime",
@@ -44,7 +35,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 29 November 2026 06:18 PM",
+   "updated": "Sunday, 29 November 2026 06:27 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
