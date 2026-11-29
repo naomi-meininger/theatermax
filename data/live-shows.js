@@ -2,41 +2,32 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-11-28T18:17:07.812Z",
-  "lastAttemptAt": "2026-11-28T18:17:07.812Z",
+  "updatedAt": "2026-11-29T18:44:36.504Z",
+  "lastAttemptAt": "2026-11-29T18:44:36.504Z",
   "count": 91,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-11-28T18:17:07.812Z",
-      "lastAttemptAt": "2026-11-28T18:17:07.812Z",
+      "updatedAt": "2026-11-29T18:44:36.504Z",
+      "lastAttemptAt": "2026-11-29T18:44:36.504Z",
       "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-11-28T18:17:07.812Z",
-      "lastAttemptAt": "2026-11-28T18:17:07.812Z",
+      "updatedAt": "2026-11-29T18:44:36.504Z",
+      "lastAttemptAt": "2026-11-29T18:44:36.504Z",
       "count": 25
     }
   },
   "shows": [
     {
-      "slug": "harry-potter-and-cursed-child-broadway",
-      "title": "Harry Potter and the Cursed Child",
-      "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
-      "fromPrice": 74.24,
-      "ratingCount": 935,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "wicked",
-      "title": "Wicked",
-      "url": "https://www.broadway.com/shows/wicked/",
-      "fromPrice": 88.32,
-      "ratingCount": 811,
+      "slug": "galileo",
+      "title": "Galileo",
+      "url": "https://www.broadway.com/shows/galileo/",
+      "fromPrice": 50.18,
+      "ratingCount": 10,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -50,6 +41,15 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
+      "slug": "harry-potter-and-cursed-child-broadway",
+      "title": "Harry Potter and the Cursed Child",
+      "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
+      "fromPrice": 74.24,
+      "ratingCount": 935,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
       "slug": "the-outsiders",
       "title": "The Outsiders",
       "url": "https://www.broadway.com/shows/the-outsiders/",
@@ -59,11 +59,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "galileo",
-      "title": "Galileo",
-      "url": "https://www.broadway.com/shows/galileo/",
-      "fromPrice": 50.18,
-      "ratingCount": 10,
+      "slug": "wicked",
+      "title": "Wicked",
+      "url": "https://www.broadway.com/shows/wicked/",
+      "fromPrice": 88.32,
+      "ratingCount": 811,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -128,7 +128,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 131,
       "scene": "off",
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-29"
     },
     {
       "slug": "wanted",
@@ -269,7 +269,7 @@ window.TM_LIVE = {
       "slug": "much-ado-about-nothing",
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
-      "fromPrice": 126.72,
+      "fromPrice": 112.64,
       "ratingCount": 38,
       "scene": "broadway",
       "firstSeen": null
@@ -278,7 +278,7 @@ window.TM_LIVE = {
       "slug": "other-desert-cities",
       "title": "Other Desert Cities",
       "url": "https://www.broadway.com/shows/other-desert-cities/",
-      "fromPrice": 234.49,
+      "fromPrice": 248.36,
       "ratingCount": 95,
       "scene": "broadway",
       "firstSeen": null
@@ -350,7 +350,7 @@ window.TM_LIVE = {
       "slug": "a-few-good-men",
       "title": "A Few Good Men",
       "url": "https://www.broadway.com/shows/a-few-good-men/",
-      "fromPrice": 248.36,
+      "fromPrice": 276.11,
       "ratingCount": 32,
       "scene": "broadway",
       "firstSeen": null
@@ -458,7 +458,7 @@ window.TM_LIVE = {
       "slug": "two-strangers-carry-a-cake-across-new-york",
       "title": "Two Strangers (Carry a Cake Across New York)",
       "url": "https://www.broadway.com/shows/two-strangers-carry-a-cake-across-new-york/",
-      "fromPrice": 96.84,
+      "fromPrice": 287.21,
       "ratingCount": 330,
       "scene": "broadway",
       "firstSeen": null
@@ -626,20 +626,29 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "jamie-allans-amaze",
-      "title": "Amaze Magic",
-      "url": "https://www.broadway.com/shows/jamie-allans-amaze/",
-      "fromPrice": 65.36,
-      "ratingCount": 126,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
       "slug": "play-goes-wrong-beginning-february-11-2019",
       "title": "The Play That Goes Wrong",
       "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
       "fromPrice": 101.18,
       "ratingCount": 372,
+      "scene": "off",
+      "firstSeen": null
+    },
+    {
+      "slug": "the-heart",
+      "title": "The Heart",
+      "url": "https://www.broadway.com/shows/the-heart/",
+      "fromPrice": 180.38,
+      "ratingCount": 12,
+      "scene": "off",
+      "firstSeen": null
+    },
+    {
+      "slug": "jamie-allans-amaze",
+      "title": "Amaze Magic",
+      "url": "https://www.broadway.com/shows/jamie-allans-amaze/",
+      "fromPrice": 65.36,
+      "ratingCount": 126,
       "scene": "off",
       "firstSeen": null
     },
@@ -653,19 +662,10 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "the-heart",
-      "title": "The Heart",
-      "url": "https://www.broadway.com/shows/the-heart/",
-      "fromPrice": 90.19,
-      "ratingCount": 12,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
       "slug": "imitation-of-life",
       "title": "Imitation of Life",
       "url": "https://www.broadway.com/shows/imitation-of-life/",
-      "fromPrice": 95.74,
+      "fromPrice": 102.68,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
@@ -674,7 +674,7 @@ window.TM_LIVE = {
       "slug": "midnight",
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
-      "fromPrice": 65.37,
+      "fromPrice": 100.09,
       "ratingCount": 32,
       "scene": "off",
       "firstSeen": null
