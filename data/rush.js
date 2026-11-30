@@ -2,9 +2,9 @@
 window.TM_RUSH = {
  "source": "https://bwayrush.com/",
  "status": "ok",
- "weekOf": "11/23/26",
- "updatedAt": "2026-11-23T22:14:23.498Z",
- "lastAttemptAt": "2026-11-23T22:14:23.498Z",
+ "weekOf": "11/30/26",
+ "updatedAt": "2026-11-30T23:36:52.524Z",
+ "lastAttemptAt": "2026-11-30T23:36:52.524Z",
  "shows": {
   "860": {
    "title": "860",
@@ -833,28 +833,6 @@ window.TM_RUSH = {
     }
    ]
   },
-  "two-strangers-carry-a-cake-across-new-york": {
-   "title": "Two Strangers (Carry a Cake Across New York)",
-   "theater": "Longacre Theatre",
-   "deals": [
-    {
-     "label": "$42 in-person",
-     "url": "https://twostrangersmusical.com/tickets#three-ways",
-     "type": "rush",
-     "channel": "In-person",
-     "platform": "Show website",
-     "price": 42
-    },
-    {
-     "label": "$48 digital",
-     "url": "https://my.socialtoaster.com/st/lottery_select/?key=BROADWAY&source=iframe",
-     "type": "lottery",
-     "channel": "Digital",
-     "platform": "Telecharge",
-     "price": 48
-    }
-   ]
-  },
   "wanted": {
    "title": "Wanted",
    "theater": "James Earl Jones Theatre",
@@ -1089,6 +1067,11 @@ window.TM_RUSH = {
   "damn-yankees": {
    "title": "Damn Yankees",
    "theater": "Marquis Theatre",
+   "deals": []
+  },
+  "the-comedy-about-spies": {
+   "title": "The Comedy about Spies",
+   "theater": "Music Box Theatre",
    "deals": []
   },
   "lost-lear": {
