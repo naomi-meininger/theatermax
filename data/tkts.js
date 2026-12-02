@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T15:30:31.065Z",
+ "checkedAt": "2026-12-02T15:45:35.200Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:41 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -62,6 +62,15 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 109,
      "hi": 123,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Harry Potter and the Cursed Child",
+     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
+     "tdfId": "16274",
+     "pct": 40,
+     "lo": 98,
+     "hi": 109,
      "time": "7:00 PM"
     },
     {
@@ -269,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:41 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -317,6 +326,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 48,
+     "hi": 76,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Little Shop of Horrors",
      "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
      "tdfId": "7596",
@@ -332,6 +350,33 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 53,
      "hi": 53,
+     "time": "7:30 PM"
+    },
+    {
+     "title": "That Tap Dance Show",
+     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
+     "tdfId": "23635",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Hope Theory",
+     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
+     "tdfId": "23478",
+     "pct": 50,
+     "lo": 86,
+     "hi": 86,
+     "time": "2:30 PM"
+    },
+    {
+     "title": "The Hope Theory",
+     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
+     "tdfId": "23478",
+     "pct": 50,
+     "lo": 86,
+     "hi": 86,
      "time": "7:30 PM"
     },
     {
@@ -360,6 +405,15 @@ window.TM_TKTS = {
      "lo": 37,
      "hi": 37,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-02"
@@ -368,7 +422,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:41 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -413,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:41 AM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -467,7 +521,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:40 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -521,6 +575,15 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 109,
      "hi": 123,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Harry Potter and the Cursed Child",
+     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
+     "tdfId": "16274",
+     "pct": 40,
+     "lo": 98,
+     "hi": 109,
      "time": "7:00 PM"
     },
     {
@@ -728,7 +791,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:40 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -827,7 +890,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:40 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -872,7 +935,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:27 AM",
+   "updated": "Wednesday, 02 December 2026 10:40 AM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -962,7 +1025,7 @@ window.TM_TKTS = {
   "16274": {
    "title": "Harry Potter and the Cursed Child",
    "tdfId": "16274",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "17222": {
    "title": "The Play That Goes Wrong",
@@ -1092,7 +1155,7 @@ window.TM_TKTS = {
   "23194": {
    "title": "Heated Rivalry: The Unauthorized Musical Parody",
    "tdfId": "23194",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "23204": {
    "title": "Inter Alia",
@@ -1147,7 +1210,7 @@ window.TM_TKTS = {
   "23478": {
    "title": "The Hope Theory",
    "tdfId": "23478",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "23494": {
    "title": "Here There Are Blueberries",
@@ -1187,7 +1250,7 @@ window.TM_TKTS = {
   "23594": {
    "title": "Traitorz: The Unauthorized Musical Parody",
    "tdfId": "23594",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "23607": {
    "title": "Leave a Message After…THE BEEP",
@@ -1202,7 +1265,7 @@ window.TM_TKTS = {
   "23635": {
    "title": "That Tap Dance Show",
    "tdfId": "23635",
-   "last": "2026-11-29"
+   "last": "2026-12-02"
   }
  }
 };
