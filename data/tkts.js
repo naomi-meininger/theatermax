@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T19:46:37.611Z",
+ "checkedAt": "2026-12-02T20:46:48.270Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:38 PM",
+   "updated": "Wednesday, 02 December 2026 03:34 PM",
    "shows": [
     {
      "title": "Buena Vista Social Club",
@@ -128,15 +128,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 67,
-     "hi": 92,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Great Gatsby",
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
@@ -179,7 +170,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:38 PM",
+   "updated": "Wednesday, 02 December 2026 03:34 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -305,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:38 PM",
+   "updated": "Wednesday, 02 December 2026 03:34 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -350,7 +341,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:38 PM",
+   "updated": "Wednesday, 02 December 2026 03:34 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -404,7 +395,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:36 PM",
+   "updated": "Wednesday, 02 December 2026 03:33 PM",
    "shows": [
     {
      "title": "Buena Vista Social Club",
@@ -524,15 +515,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 67,
-     "hi": 92,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Great Gatsby",
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
@@ -575,7 +557,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:36 PM",
+   "updated": "Wednesday, 02 December 2026 03:33 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -665,7 +647,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:36 PM",
+   "updated": "Wednesday, 02 December 2026 03:33 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -710,7 +692,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 02:36 PM",
+   "updated": "Wednesday, 02 December 2026 03:33 PM",
    "shows": [
     {
      "title": "Amaze Magic",
