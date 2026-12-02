@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T18:31:16.124Z",
+ "checkedAt": "2026-12-02T18:46:20.204Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:18 PM",
+   "updated": "Wednesday, 02 December 2026 01:39 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -278,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:18 PM",
+   "updated": "Wednesday, 02 December 2026 01:39 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -297,15 +297,6 @@ window.TM_TKTS = {
      "lo": 34,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 43,
-     "hi": 98,
-     "time": "2:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -422,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:18 PM",
+   "updated": "Wednesday, 02 December 2026 01:39 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -467,7 +458,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:18 PM",
+   "updated": "Wednesday, 02 December 2026 01:39 PM",
    "shows": [
     {
      "title": "Amaze Magic",
