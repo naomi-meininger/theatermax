@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T16:15:44.186Z",
+ "checkedAt": "2026-12-02T17:15:58.097Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:55 AM",
+   "updated": "Wednesday, 02 December 2026 11:57 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -72,6 +72,15 @@ window.TM_TKTS = {
      "lo": 98,
      "hi": 109,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 91,
+     "hi": 111,
+     "time": "2:00 PM"
     },
     {
      "title": "Its A Wonderful Life: A Live Radio Play",
@@ -140,9 +149,9 @@ window.TM_TKTS = {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
-     "pct": 40,
-     "lo": 108,
-     "hi": 141,
+     "pct": 50,
+     "lo": 92,
+     "hi": 120,
      "time": "2:00 PM"
     },
     {
@@ -278,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:55 AM",
+   "updated": "Wednesday, 02 December 2026 11:57 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -422,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:55 AM",
+   "updated": "Wednesday, 02 December 2026 11:57 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -467,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:55 AM",
+   "updated": "Wednesday, 02 December 2026 11:57 AM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -521,7 +530,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:54 AM",
+   "updated": "Wednesday, 02 December 2026 11:56 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -585,6 +594,15 @@ window.TM_TKTS = {
      "lo": 98,
      "hi": 109,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 91,
+     "hi": 111,
+     "time": "2:00 PM"
     },
     {
      "title": "Its A Wonderful Life: A Live Radio Play",
@@ -653,9 +671,9 @@ window.TM_TKTS = {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
-     "pct": 40,
-     "lo": 108,
-     "hi": 141,
+     "pct": 50,
+     "lo": 92,
+     "hi": 120,
      "time": "2:00 PM"
     },
     {
@@ -791,7 +809,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:54 AM",
+   "updated": "Wednesday, 02 December 2026 11:56 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -890,7 +908,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:54 AM",
+   "updated": "Wednesday, 02 December 2026 11:56 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -935,7 +953,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 10:54 AM",
+   "updated": "Wednesday, 02 December 2026 11:56 AM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -1215,7 +1233,7 @@ window.TM_TKTS = {
   "23494": {
    "title": "Here There Are Blueberries",
    "tdfId": "23494",
-   "last": "2026-11-29"
+   "last": "2026-12-02"
   },
   "23521": {
    "title": "Downstate",
