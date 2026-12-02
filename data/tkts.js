@@ -2,32 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T18:46:20.204Z",
+ "checkedAt": "2026-12-02T19:16:26.973Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:39 PM",
+   "updated": "Wednesday, 02 December 2026 02:01 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 50,
-     "lo": 74,
-     "hi": 114,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 125,
-     "hi": 125,
-     "time": "2:00 PM"
-    },
     {
      "title": "Buena Vista Social Club",
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
@@ -36,15 +18,6 @@ window.TM_TKTS = {
      "lo": 62,
      "hi": 101,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 53,
-     "hi": 91,
-     "time": "2:00 PM"
     },
     {
      "title": "Galileo",
@@ -74,15 +47,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 91,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
-    {
      "title": "Its A Wonderful Life: A Live Radio Play",
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
@@ -90,15 +54,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 91,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 98,
-     "hi": 150,
-     "time": "2:00 PM"
     },
     {
      "title": "MJ The Musical",
@@ -116,34 +71,7 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 102,
      "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Much Ado About Nothing",
-     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
-     "tdfId": "23297",
-     "pct": 50,
-     "lo": 61,
-     "hi": 91,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 50,
-     "lo": 92,
-     "hi": 120,
-     "time": "2:00 PM"
     },
     {
      "title": "Paranormal Activity",
@@ -153,15 +81,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 88,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 50,
-     "lo": 76,
-     "hi": 101,
-     "time": "2:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -204,15 +123,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23326/the-fantasticks",
      "tdfId": "23326",
      "pct": 50,
-     "lo": 52,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
      "lo": 67,
      "hi": 92,
      "time": "7:00 PM"
@@ -236,15 +146,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 87,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
-    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -252,15 +153,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 101,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 73,
-     "hi": 92,
-     "time": "2:00 PM"
     },
     {
      "title": "Wanted",
@@ -278,7 +170,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:39 PM",
+   "updated": "Wednesday, 02 December 2026 02:01 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -359,15 +251,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 86,
      "hi": 86,
-     "time": "2:30 PM"
-    },
-    {
-     "title": "The Hope Theory",
-     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
-     "tdfId": "23478",
-     "pct": 50,
-     "lo": 86,
-     "hi": 86,
      "time": "7:30 PM"
     },
     {
@@ -378,15 +261,6 @@ window.TM_TKTS = {
      "lo": 40,
      "hi": 71,
      "time": "7:00 PM"
-    },
-    {
-     "title": "The Visitors",
-     "url": "https://www.tdf.org/shows/23327/the-visitors",
-     "tdfId": "23327",
-     "pct": 50,
-     "lo": 37,
-     "hi": 37,
-     "time": "2:00 PM"
     },
     {
      "title": "The Visitors",
@@ -413,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:39 PM",
+   "updated": "Wednesday, 02 December 2026 02:01 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -458,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 01:39 PM",
+   "updated": "Wednesday, 02 December 2026 02:01 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -512,26 +386,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 12:13 PM",
+   "updated": "Wednesday, 02 December 2026 01:59 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 50,
-     "lo": 74,
-     "hi": 114,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 125,
-     "hi": 125,
-     "time": "2:00 PM"
-    },
     {
      "title": "Buena Vista Social Club",
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
@@ -540,15 +396,6 @@ window.TM_TKTS = {
      "lo": 62,
      "hi": 101,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 53,
-     "hi": 91,
-     "time": "2:00 PM"
     },
     {
      "title": "Galileo",
@@ -578,15 +425,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 91,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
-    {
      "title": "Its A Wonderful Life: A Live Radio Play",
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
@@ -594,24 +432,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 91,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 98,
-     "hi": 150,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "MJ The Musical",
-     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
-     "tdfId": "18033",
-     "pct": 30,
-     "lo": 146,
-     "hi": 199,
-     "time": "1:00 PM"
     },
     {
      "title": "MJ The Musical",
@@ -629,34 +449,7 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 102,
      "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Much Ado About Nothing",
-     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
-     "tdfId": "23297",
-     "pct": 50,
-     "lo": 61,
-     "hi": 91,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 50,
-     "lo": 92,
-     "hi": 120,
-     "time": "2:00 PM"
     },
     {
      "title": "Paranormal Activity",
@@ -666,15 +459,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 88,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 50,
-     "lo": 76,
-     "hi": 101,
-     "time": "2:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -717,15 +501,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23326/the-fantasticks",
      "tdfId": "23326",
      "pct": 50,
-     "lo": 52,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
      "lo": 67,
      "hi": 92,
      "time": "7:00 PM"
@@ -749,15 +524,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 87,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
-    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -765,15 +531,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 101,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 73,
-     "hi": 92,
-     "time": "2:00 PM"
     },
     {
      "title": "Wanted",
@@ -791,7 +548,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 12:13 PM",
+   "updated": "Wednesday, 02 December 2026 01:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -810,15 +567,6 @@ window.TM_TKTS = {
      "lo": 34,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 43,
-     "hi": 98,
-     "time": "2:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -872,15 +620,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 37,
      "hi": 37,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Visitors",
-     "url": "https://www.tdf.org/shows/23327/the-visitors",
-     "tdfId": "23327",
-     "pct": 50,
-     "lo": 37,
-     "hi": 37,
      "time": "7:00 PM"
     }
    ],
@@ -890,7 +629,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 12:13 PM",
+   "updated": "Wednesday, 02 December 2026 01:59 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -935,7 +674,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 12:13 PM",
+   "updated": "Wednesday, 02 December 2026 01:59 PM",
    "shows": [
     {
      "title": "Amaze Magic",
