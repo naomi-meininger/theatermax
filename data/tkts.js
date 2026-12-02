@@ -2,12 +2,12 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T16:00:40.269Z",
+ "checkedAt": "2026-12-02T16:15:44.186Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
@@ -277,7 +277,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "off",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
@@ -421,7 +421,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
@@ -466,7 +466,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-off",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
@@ -520,7 +520,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
@@ -790,7 +790,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
@@ -889,7 +889,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
@@ -934,7 +934,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "closed",
+   "status": "open",
    "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
