@@ -1081,8 +1081,9 @@
     $("#filters").innerHTML = filtersHtml();
     const f = state.f;
     const typeWord = f.type === "all" ? "Shows" : f.type === "Other" ? "Other shows" : FILTERS.type.find((x) => x[0] === f.type)[1];
-    const whenWord = { all: "", playing: " now playing", previews: " in previews", upcoming: " coming soon", closing: " closing soon", opening: " opening this week" }[f.status];
-    const whereWord = { all: "", broadway: " on Broadway", off: " off-Broadway", arts: " · opera & ballet" }[f.scene];
+    const whenWord = { all: "", playing: " now playing", previews: " in previews", upcoming: " coming soon", closing: " closing soon", opening: " opening this week", new: " recently announced", longrun: " running 5+ years", anniv: " in an anniversary year" }[f.status]
+      ?? ` · ${(FILTERS.status.find((x) => x[0] === f.status) || [, ""])[1].replace(/^\P{L}+/u, "").toLowerCase()}`;
+    const whereWord = { all: "", broadway: " on Broadway", off: " off-Broadway", arts: " · opera & ballet" }[f.scene] ?? "";
     $("#grid-title").textContent = typeWord + whenWord + whereWord;
     $("#count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}`;
     const grid = $("#grid");
