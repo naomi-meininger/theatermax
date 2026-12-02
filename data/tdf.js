@@ -2,7 +2,7 @@
 window.TM_TDF = {
   "status": "ok",
   "source": "https://www.tdf.org/on-stage/show-finder/",
-  "updatedAt": "2026-11-24T20:57:08.465Z",
+  "updatedAt": "2026-12-02T08:15:59.785Z",
   "ids": {
     "860": "/shows/23349/860/",
     "lost-lear": "/shows/23651/lost-lear/",
@@ -34,7 +34,9 @@ window.TM_TDF = {
     "juliet": "/shows/19001/juliet/",
     "the-conversation": "/shows/23344/the-conversation/",
     "birthright": "/shows/23210/birthright/",
-    "all-my-sons": "/shows/23655/all-my-sons/"
+    "all-my-sons": "/shows/23655/all-my-sons/",
+    "the-comedy-about-spies": "/shows/23675/the-comedy-about-spies/",
+    "travesty": "/shows/23681/travesty/"
   },
   "shows": {
     "860": {
@@ -50,6 +52,19 @@ window.TM_TDF = {
       "tkts": "Occasionally",
       "fullPrice": "$99.00 - $321.00"
     },
+    "the-comedy-about-spies": {
+      "url": "https://www.tdf.org/shows/23675/the-comedy-about-spies/",
+      "title": "The Comedy About Spies",
+      "venue": "Music Box Theatre",
+      "previews": "2027-03-27",
+      "opening": "2027-04-15",
+      "closing": "2027-07-25",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$79.00 - $319.00"
+    },
     "small-mouth-sounds-broadway": {
       "url": "https://www.tdf.org/shows/23522/small-mouth-sounds/",
       "title": "Small Mouth Sounds",
@@ -60,21 +75,21 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$176.00 - $599.00"
     },
-    "a-few-good-men": {
-      "url": "https://www.tdf.org/shows/23368/a-few-good-men/",
-      "title": "A Few Good Men",
-      "venue": "Vivian Beaumont Theater",
-      "previews": "2026-10-08",
-      "opening": "2026-10-29",
-      "closing": "2027-01-10",
+    "downstate": {
+      "url": "https://www.tdf.org/shows/23521/downstate/",
+      "title": "Downstate",
+      "venue": "Booth Theatre",
+      "previews": "2026-10-22",
+      "opening": "2026-11-15",
+      "closing": "2027-02-14",
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Rarely",
-      "fullPrice": "$58.00 - $301.00"
+      "tkts": "Frequently",
+      "fullPrice": "$71.00 - $199.00"
     },
     "here-there-are-blueberries": {
       "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries/",
@@ -99,86 +114,8 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Frequently",
+      "tkts": "Occasionally",
       "fullPrice": "$59.00 - $524.00"
-    },
-    "downstate": {
-      "url": "https://www.tdf.org/shows/23521/downstate/",
-      "title": "Downstate",
-      "venue": "Booth Theatre",
-      "previews": "2026-10-22",
-      "opening": "2026-11-15",
-      "closing": "2027-02-14",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$71.00 - $199.00"
-    },
-    "gloria": {
-      "url": "https://www.tdf.org/shows/23329/gloria/",
-      "title": "Gloria",
-      "venue": "Hayes Theater",
-      "previews": "2027-03-17",
-      "opening": "2027-04-05",
-      "closing": "2027-06-13",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "N/a",
-      "fullPrice": "$59.00 - $262.00"
-    },
-    "birthright": {
-      "url": "https://www.tdf.org/shows/23210/birthright/",
-      "title": "Birthright",
-      "venue": "Hudson Theatre",
-      "previews": "2027-02-23",
-      "opening": "2027-03-15",
-      "closing": "2027-07-11",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "N/a",
-      "fullPrice": "$73.92 - $312.48"
-    },
-    "awake-and-sing": {
-      "url": "https://www.tdf.org/shows/23442/awake-and-sing/",
-      "title": "Awake and Sing!",
-      "venue": "Samuel J. Friedman Theatre",
-      "previews": "2026-12-15",
-      "opening": "2027-01-07",
-      "closing": "2027-02-07",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "N/a",
-      "fullPrice": "$84.00 - $321.00"
-    },
-    "the-amish-project": {
-      "url": "https://www.tdf.org/shows/23614/the-amish-project/",
-      "title": "The Amish Project",
-      "venue": "Broadhurst Theatre",
-      "previews": null,
-      "opening": "2027-02-10",
-      "closing": "2027-05-02",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "N/a",
-      "fullPrice": "$69.00 - $299.00"
-    },
-    "all-my-sons": {
-      "url": "https://www.tdf.org/shows/23655/all-my-sons/",
-      "title": "All My Sons",
-      "venue": "August Wilson Theatre",
-      "previews": "2027-03-30",
-      "opening": "2027-04-13",
-      "closing": "2027-06-27",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "N/a",
-      "fullPrice": "$84.00 - $614.88"
     },
     "blue-man-group-a-new-holiday-surprise": {
       "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise/",
@@ -216,8 +153,86 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$159.00 - $749.00"
+    },
+    "the-amish-project": {
+      "url": "https://www.tdf.org/shows/23614/the-amish-project/",
+      "title": "The Amish Project",
+      "venue": "Broadhurst Theatre",
+      "previews": null,
+      "opening": "2027-02-10",
+      "closing": "2027-05-02",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$69.00 - $299.00"
+    },
+    "gloria": {
+      "url": "https://www.tdf.org/shows/23329/gloria/",
+      "title": "Gloria",
+      "venue": "Hayes Theater",
+      "previews": "2027-03-17",
+      "opening": "2027-04-05",
+      "closing": "2027-06-13",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$59.00 - $262.00"
+    },
+    "a-few-good-men": {
+      "url": "https://www.tdf.org/shows/23368/a-few-good-men/",
+      "title": "A Few Good Men",
+      "venue": "Vivian Beaumont Theater",
+      "previews": "2026-10-08",
+      "opening": "2026-10-29",
+      "closing": "2027-01-10",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Rarely",
+      "fullPrice": "$58.00 - $301.00"
+    },
+    "birthright": {
+      "url": "https://www.tdf.org/shows/23210/birthright/",
+      "title": "Birthright",
+      "venue": "Hudson Theatre",
+      "previews": "2027-02-23",
+      "opening": "2027-03-15",
+      "closing": "2027-07-11",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$73.92 - $312.48"
+    },
+    "awake-and-sing": {
+      "url": "https://www.tdf.org/shows/23442/awake-and-sing/",
+      "title": "Awake and Sing!",
+      "venue": "Samuel J. Friedman Theatre",
+      "previews": "2026-12-15",
+      "opening": "2027-01-07",
+      "closing": "2027-02-07",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$84.00 - $321.00"
+    },
+    "all-my-sons": {
+      "url": "https://www.tdf.org/shows/23655/all-my-sons/",
+      "title": "All My Sons",
+      "venue": "August Wilson Theatre",
+      "previews": "2027-03-30",
+      "opening": "2027-04-13",
+      "closing": "2027-06-27",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$84.00 - $614.88"
     },
     "its-a-wonderful-life": {
       "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play/",
@@ -255,7 +270,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$74.00 - $447.00"
     },
     "dolly": {
@@ -268,7 +283,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$66.08 - $368.48"
     },
     "dirty-dancing": {
@@ -281,7 +296,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$79.00 - $299.00"
     },
     "damn-yankees": {
@@ -294,7 +309,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$89.75 - $398.50"
     },
     "chicago": {
@@ -336,6 +351,19 @@ window.TM_TDF = {
       "tkts": "Frequently",
       "fullPrice": "$65.75 - $299.77"
     },
+    "travesty": {
+      "url": "https://www.tdf.org/shows/23681/travesty/",
+      "title": "Travesty",
+      "venue": "Daryl Roth Theatre",
+      "previews": "2027-02-23",
+      "opening": "2027-02-28",
+      "closing": "2027-03-21",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$41.00 - $216.00"
+    },
     "the-sound-of-music": {
       "url": "https://www.tdf.org/shows/23369/the-sound-of-music/",
       "title": "The Sound of Music",
@@ -346,7 +374,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$58.00 - $321.00"
     },
     "juliet": {
@@ -372,7 +400,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$79.00 - $399.00"
     },
     "inter-alia": {
@@ -385,7 +413,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Frequently",
       "fullPrice": "$84.00 - $361.00"
     },
     "singfeld-a-musical-about-nothing": {
@@ -411,7 +439,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "N/a",
+      "tkts": "Never",
       "fullPrice": "$109.00 - $269.00"
     }
   }
