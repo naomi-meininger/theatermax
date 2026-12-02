@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T17:15:58.097Z",
+ "checkedAt": "2026-12-02T17:31:01.958Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:57 AM",
+   "updated": "Wednesday, 02 December 2026 12:15 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -41,9 +41,9 @@ window.TM_TKTS = {
      "title": "Galileo",
      "url": "https://www.tdf.org/shows/23112/galileo",
      "tdfId": "23112",
-     "pct": 40,
-     "lo": 83,
-     "hi": 107,
+     "pct": 50,
+     "lo": 53,
+     "hi": 91,
      "time": "2:00 PM"
     },
     {
@@ -287,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:57 AM",
+   "updated": "Wednesday, 02 December 2026 12:15 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -431,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:57 AM",
+   "updated": "Wednesday, 02 December 2026 12:15 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -476,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:57 AM",
+   "updated": "Wednesday, 02 December 2026 12:15 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -530,7 +530,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:56 AM",
+   "updated": "Wednesday, 02 December 2026 12:13 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -563,9 +563,9 @@ window.TM_TKTS = {
      "title": "Galileo",
      "url": "https://www.tdf.org/shows/23112/galileo",
      "tdfId": "23112",
-     "pct": 40,
-     "lo": 83,
-     "hi": 107,
+     "pct": 50,
+     "lo": 53,
+     "hi": 91,
      "time": "2:00 PM"
     },
     {
@@ -809,7 +809,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:56 AM",
+   "updated": "Wednesday, 02 December 2026 12:13 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -908,7 +908,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:56 AM",
+   "updated": "Wednesday, 02 December 2026 12:13 PM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -953,7 +953,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 11:56 AM",
+   "updated": "Wednesday, 02 December 2026 12:13 PM",
    "shows": [
     {
      "title": "Amaze Magic",
