@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T15:45:35.200Z",
+ "checkedAt": "2026-12-02T16:00:40.269Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:41 AM",
+   "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -59,9 +59,9 @@ window.TM_TKTS = {
      "title": "Hadestown",
      "url": "https://www.tdf.org/shows/17230/hadestown",
      "tdfId": "17230",
-     "pct": 30,
-     "lo": 109,
-     "hi": 123,
+     "pct": 40,
+     "lo": 83,
+     "hi": 107,
      "time": "7:00 PM"
     },
     {
@@ -278,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:41 AM",
+   "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -422,7 +422,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:41 AM",
+   "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -467,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:41 AM",
+   "updated": "Wednesday, 02 December 2026 10:55 AM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -521,7 +521,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:40 AM",
+   "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -572,9 +572,9 @@ window.TM_TKTS = {
      "title": "Hadestown",
      "url": "https://www.tdf.org/shows/17230/hadestown",
      "tdfId": "17230",
-     "pct": 30,
-     "lo": 109,
-     "hi": 123,
+     "pct": 40,
+     "lo": 83,
+     "hi": 107,
      "time": "7:00 PM"
     },
     {
@@ -791,7 +791,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:40 AM",
+   "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -890,7 +890,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:40 AM",
+   "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
      "title": "Inter Alia",
@@ -935,7 +935,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Wednesday, 02 December 2026 10:40 AM",
+   "updated": "Wednesday, 02 December 2026 10:54 AM",
    "shows": [
     {
      "title": "Amaze Magic",
