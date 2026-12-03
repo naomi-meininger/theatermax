@@ -2,29 +2,74 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-02T20:46:48.270Z",
+ "checkedAt": "2026-12-03T16:29:56.359Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:34 PM",
+   "updated": "Thursday, 03 December 2026 11:00 AM",
    "shows": [
+    {
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 50,
+     "lo": 74,
+     "hi": 114,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Aladdin",
+     "url": "https://www.tdf.org/shows/12819/aladdin",
+     "tdfId": "12819",
+     "pct": 50,
+     "lo": 84,
+     "hi": 84,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Blue Man Group: A New Holiday Surprise",
+     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
+     "tdfId": "23551",
+     "pct": 50,
+     "lo": 69,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
     {
      "title": "Buena Vista Social Club",
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
      "tdfId": "19730",
      "pct": 40,
-     "lo": 62,
-     "hi": 101,
-     "time": "7:30 PM"
+     "lo": 107,
+     "hi": 107,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Chicago",
+     "url": "https://www.tdf.org/shows/1581/chicago",
+     "tdfId": "1581",
+     "pct": 30,
+     "lo": 81,
+     "hi": 115,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Downstate",
+     "url": "https://www.tdf.org/shows/23521/downstate",
+     "tdfId": "23521",
+     "pct": 50,
+     "lo": 102,
+     "hi": 102,
+     "time": "7:00 PM"
     },
     {
      "title": "Galileo",
      "url": "https://www.tdf.org/shows/23112/galileo",
      "tdfId": "23112",
      "pct": 50,
-     "lo": 76,
+     "lo": 56,
      "hi": 96,
      "time": "8:00 PM"
     },
@@ -32,9 +77,9 @@ window.TM_TKTS = {
      "title": "Hadestown",
      "url": "https://www.tdf.org/shows/17230/hadestown",
      "tdfId": "17230",
-     "pct": 40,
-     "lo": 83,
-     "hi": 107,
+     "pct": 30,
+     "lo": 123,
+     "hi": 151,
      "time": "7:00 PM"
     },
     {
@@ -42,8 +87,35 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
      "tdfId": "16274",
      "pct": 40,
-     "lo": 98,
-     "hi": 109,
+     "lo": 109,
+     "hi": 135,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 81,
+     "hi": 81,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Inter Alia",
+     "url": "https://www.tdf.org/shows/23204/inter-alia",
+     "tdfId": "23204",
+     "pct": 50,
+     "lo": 66,
+     "hi": 91,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "Inter Alia",
+     "url": "https://www.tdf.org/shows/23204/inter-alia",
+     "tdfId": "23204",
+     "pct": 50,
+     "lo": 91,
+     "hi": 91,
      "time": "7:00 PM"
     },
     {
@@ -51,17 +123,26 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
      "pct": 50,
-     "lo": 61,
+     "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Just In Time",
+     "url": "https://www.tdf.org/shows/22112/just-in-time",
+     "tdfId": "22112",
+     "pct": 50,
+     "lo": 108,
+     "hi": 150,
+     "time": "1:00 PM"
     },
     {
      "title": "MJ The Musical",
      "url": "https://www.tdf.org/shows/18033/mj-the-musical",
      "tdfId": "18033",
      "pct": 30,
-     "lo": 132,
-     "hi": 199,
+     "lo": 138,
+     "hi": 192,
      "time": "7:00 PM"
     },
     {
@@ -78,9 +159,27 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
      "tdfId": "23297",
      "pct": 50,
-     "lo": 51,
+     "lo": 66,
      "hi": 91,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Now You See Me Live",
+     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
+     "tdfId": "23523",
+     "pct": 40,
+     "lo": 49,
+     "hi": 130,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Operation Mincemeat",
+     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
+     "tdfId": "22082",
+     "pct": 30,
+     "lo": 90,
+     "hi": 163,
+     "time": "7:00 PM"
     },
     {
      "title": "Paranormal Activity",
@@ -88,7 +187,7 @@ window.TM_TKTS = {
      "tdfId": "23295",
      "pct": 40,
      "lo": 61,
-     "hi": 88,
+     "hi": 106,
      "time": "7:00 PM"
     },
     {
@@ -98,7 +197,7 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 101,
      "hi": 101,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
     },
     {
      "title": "Six",
@@ -124,7 +223,16 @@ window.TM_TKTS = {
      "tdfId": "8843",
      "pct": 30,
      "lo": 87,
-     "hi": 130,
+     "hi": 157,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Fantasticks",
+     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
+     "tdfId": "23326",
+     "pct": 50,
+     "lo": 67,
+     "hi": 117,
      "time": "7:00 PM"
     },
     {
@@ -132,9 +240,18 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
      "pct": 50,
+     "lo": 85,
+     "hi": 110,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 50,
      "lo": 70,
-     "hi": 100,
-     "time": "7:00 PM"
+     "hi": 110,
+     "time": "8:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -143,6 +260,24 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 71,
      "hi": 96,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 87,
+     "hi": 116,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 73,
+     "hi": 116,
      "time": "7:00 PM"
     },
     {
@@ -161,25 +296,43 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 68,
      "hi": 92,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
     }
    ],
-   "day": "2026-12-02"
+   "day": "2026-12-03"
   },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:34 PM",
+   "updated": "Thursday, 03 December 2026 11:00 AM",
    "shows": [
+    {
+     "title": "A Ghost in Your Ear",
+     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
+     "tdfId": "23452",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
      "tdfId": "23586",
      "pct": 40,
-     "lo": 39,
+     "lo": 51,
      "hi": 75,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Amaze Magic",
+     "url": "https://www.tdf.org/shows/22653/amaze-magic",
+     "tdfId": "22653",
+     "pct": 50,
+     "lo": 102,
+     "hi": 102,
+     "time": "2:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -195,8 +348,17 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 43,
-     "hi": 83,
+     "lo": 63,
+     "hi": 98,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 63,
+     "hi": 108,
      "time": "5:00 PM"
     },
     {
@@ -204,8 +366,8 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 38,
-     "hi": 83,
+     "lo": 53,
+     "hi": 123,
      "time": "8:00 PM"
     },
     {
@@ -218,12 +380,12 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Little Shop of Horrors",
-     "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
-     "tdfId": "7596",
-     "pct": 50,
-     "lo": 69,
-     "hi": 69,
+     "title": "Maybe Next Time",
+     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
+     "tdfId": "23629",
+     "pct": 30,
+     "lo": 31,
+     "hi": 31,
      "time": "7:00 PM"
     },
     {
@@ -231,15 +393,24 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23360/midnight",
      "tdfId": "23360",
      "pct": 50,
-     "lo": 53,
-     "hi": 53,
+     "lo": 58,
+     "hi": 58,
      "time": "7:30 PM"
+    },
+    {
+     "title": "Perfect Crime",
+     "url": "https://www.tdf.org/shows/1681/perfect-crime",
+     "tdfId": "1681",
+     "pct": 30,
+     "lo": 49,
+     "hi": 57,
+     "time": "8:00 PM"
     },
     {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
-     "pct": 50,
+     "pct": 30,
      "lo": 56,
      "hi": 70,
      "time": "7:00 PM"
@@ -269,15 +440,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 40,
      "hi": 71,
-     "time": "7:00 PM"
+     "time": "2:00 PM"
     },
     {
-     "title": "The Visitors",
-     "url": "https://www.tdf.org/shows/23327/the-visitors",
-     "tdfId": "23327",
+     "title": "The Play That Goes Wrong",
+     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
+     "tdfId": "17222",
      "pct": 50,
-     "lo": 37,
-     "hi": 37,
+     "lo": 40,
+     "hi": 75,
      "time": "7:00 PM"
     },
     {
@@ -290,14 +461,140 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     }
    ],
-   "day": "2026-12-02"
+   "day": "2026-12-03"
   },
   {
    "booth": "times-square",
-   "kind": "tomorrow-broadway",
+   "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:34 PM",
+   "updated": "Thursday, 03 December 2026 11:00 AM",
    "shows": [
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 63,
+     "hi": 158,
+     "time": "10:00 AM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 158,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 183,
+     "time": "4:00 PM"
+    }
+   ],
+   "day": "2026-12-03"
+  },
+  {
+   "booth": "lincoln-center",
+   "kind": "broadway",
+   "status": "open",
+   "updated": "Thursday, 03 December 2026 10:52 AM",
+   "shows": [
+    {
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 50,
+     "lo": 74,
+     "hi": 114,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Aladdin",
+     "url": "https://www.tdf.org/shows/12819/aladdin",
+     "tdfId": "12819",
+     "pct": 50,
+     "lo": 84,
+     "hi": 84,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Blue Man Group: A New Holiday Surprise",
+     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
+     "tdfId": "23551",
+     "pct": 50,
+     "lo": 69,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Buena Vista Social Club",
+     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
+     "tdfId": "19730",
+     "pct": 40,
+     "lo": 107,
+     "hi": 107,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Chicago",
+     "url": "https://www.tdf.org/shows/1581/chicago",
+     "tdfId": "1581",
+     "pct": 30,
+     "lo": 81,
+     "hi": 115,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Downstate",
+     "url": "https://www.tdf.org/shows/23521/downstate",
+     "tdfId": "23521",
+     "pct": 50,
+     "lo": 102,
+     "hi": 102,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Galileo",
+     "url": "https://www.tdf.org/shows/23112/galileo",
+     "tdfId": "23112",
+     "pct": 50,
+     "lo": 56,
+     "hi": 96,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "Hadestown",
+     "url": "https://www.tdf.org/shows/17230/hadestown",
+     "tdfId": "17230",
+     "pct": 30,
+     "lo": 123,
+     "hi": 151,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Harry Potter and the Cursed Child",
+     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
+     "tdfId": "16274",
+     "pct": 40,
+     "lo": 109,
+     "hi": 135,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 81,
+     "hi": 81,
+     "time": "7:00 PM"
+    },
     {
      "title": "Inter Alia",
      "url": "https://www.tdf.org/shows/23204/inter-alia",
@@ -308,129 +605,12 @@ window.TM_TKTS = {
      "time": "1:00 PM"
     },
     {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
+     "title": "Inter Alia",
+     "url": "https://www.tdf.org/shows/23204/inter-alia",
+     "tdfId": "23204",
      "pct": 50,
-     "lo": 88,
-     "hi": 150,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 85,
-     "hi": 110,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 102,
-     "hi": 111,
-     "time": "1:00 PM"
-    }
-   ],
-   "day": "2026-12-02"
-  },
-  {
-   "booth": "times-square",
-   "kind": "tomorrow-off",
-   "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:34 PM",
-   "shows": [
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 53,
-     "hi": 98,
-     "time": "11:00 AM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 108,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 133,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 71,
-     "hi": 71,
-     "time": "2:00 PM"
-    }
-   ],
-   "day": "2026-12-02"
-  },
-  {
-   "booth": "lincoln-center",
-   "kind": "broadway",
-   "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:33 PM",
-   "shows": [
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 62,
-     "hi": 101,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 76,
-     "hi": 96,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 40,
-     "lo": 83,
-     "hi": 107,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Harry Potter and the Cursed Child",
-     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
-     "tdfId": "16274",
-     "pct": 40,
-     "lo": 98,
-     "hi": 109,
+     "lo": 91,
+     "hi": 91,
      "time": "7:00 PM"
     },
     {
@@ -438,17 +618,26 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
      "pct": 50,
-     "lo": 61,
+     "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Just In Time",
+     "url": "https://www.tdf.org/shows/22112/just-in-time",
+     "tdfId": "22112",
+     "pct": 50,
+     "lo": 108,
+     "hi": 150,
+     "time": "1:00 PM"
     },
     {
      "title": "MJ The Musical",
      "url": "https://www.tdf.org/shows/18033/mj-the-musical",
      "tdfId": "18033",
      "pct": 30,
-     "lo": 132,
-     "hi": 199,
+     "lo": 138,
+     "hi": 192,
      "time": "7:00 PM"
     },
     {
@@ -465,9 +654,27 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
      "tdfId": "23297",
      "pct": 50,
-     "lo": 51,
+     "lo": 66,
      "hi": 91,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Now You See Me Live",
+     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
+     "tdfId": "23523",
+     "pct": 40,
+     "lo": 49,
+     "hi": 130,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Operation Mincemeat",
+     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
+     "tdfId": "22082",
+     "pct": 30,
+     "lo": 90,
+     "hi": 163,
+     "time": "7:00 PM"
     },
     {
      "title": "Paranormal Activity",
@@ -475,7 +682,7 @@ window.TM_TKTS = {
      "tdfId": "23295",
      "pct": 40,
      "lo": 61,
-     "hi": 88,
+     "hi": 106,
      "time": "7:00 PM"
     },
     {
@@ -485,7 +692,7 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 101,
      "hi": 101,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
     },
     {
      "title": "Six",
@@ -511,7 +718,16 @@ window.TM_TKTS = {
      "tdfId": "8843",
      "pct": 30,
      "lo": 87,
-     "hi": 130,
+     "hi": 157,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Fantasticks",
+     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
+     "tdfId": "23326",
+     "pct": 50,
+     "lo": 67,
+     "hi": 117,
      "time": "7:00 PM"
     },
     {
@@ -519,9 +735,18 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
      "pct": 50,
+     "lo": 85,
+     "hi": 110,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 50,
      "lo": 70,
-     "hi": 100,
-     "time": "7:00 PM"
+     "hi": 110,
+     "time": "8:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -530,6 +755,24 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 71,
      "hi": 96,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 87,
+     "hi": 116,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 73,
+     "hi": 116,
      "time": "7:00 PM"
     },
     {
@@ -548,25 +791,43 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 68,
      "hi": 92,
-     "time": "7:30 PM"
+     "time": "7:00 PM"
     }
    ],
-   "day": "2026-12-02"
+   "day": "2026-12-03"
   },
   {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:33 PM",
+   "updated": "Thursday, 03 December 2026 10:52 AM",
    "shows": [
+    {
+     "title": "A Ghost in Your Ear",
+     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
+     "tdfId": "23452",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
      "tdfId": "23586",
      "pct": 40,
-     "lo": 39,
+     "lo": 51,
      "hi": 75,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Amaze Magic",
+     "url": "https://www.tdf.org/shows/22653/amaze-magic",
+     "tdfId": "22653",
+     "pct": 50,
+     "lo": 102,
+     "hi": 102,
+     "time": "2:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -582,8 +843,17 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 43,
-     "hi": 83,
+     "lo": 63,
+     "hi": 98,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 63,
+     "hi": 108,
      "time": "5:00 PM"
     },
     {
@@ -591,33 +861,33 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 38,
-     "hi": 83,
+     "lo": 53,
+     "hi": 123,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Little Shop of Horrors",
-     "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
-     "tdfId": "7596",
-     "pct": 50,
-     "lo": 69,
-     "hi": 69,
-     "time": "7:00 PM"
     },
     {
      "title": "Midnight",
      "url": "https://www.tdf.org/shows/23360/midnight",
      "tdfId": "23360",
      "pct": 50,
-     "lo": 53,
-     "hi": 53,
+     "lo": 58,
+     "hi": 58,
      "time": "7:30 PM"
+    },
+    {
+     "title": "Perfect Crime",
+     "url": "https://www.tdf.org/shows/1681/perfect-crime",
+     "tdfId": "1681",
+     "pct": 30,
+     "lo": 49,
+     "hi": 57,
+     "time": "8:00 PM"
     },
     {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
-     "pct": 50,
+     "pct": 30,
      "lo": 56,
      "hi": 70,
      "time": "7:00 PM"
@@ -629,130 +899,67 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 40,
      "hi": 71,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Visitors",
-     "url": "https://www.tdf.org/shows/23327/the-visitors",
-     "tdfId": "23327",
-     "pct": 50,
-     "lo": 37,
-     "hi": 37,
-     "time": "7:00 PM"
-    }
-   ],
-   "day": "2026-12-02"
-  },
-  {
-   "booth": "lincoln-center",
-   "kind": "tomorrow-broadway",
-   "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:33 PM",
-   "shows": [
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 66,
-     "hi": 91,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 88,
-     "hi": 150,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 85,
-     "hi": 110,
      "time": "2:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 102,
-     "hi": 111,
-     "time": "1:00 PM"
-    }
-   ],
-   "day": "2026-12-02"
-  },
-  {
-   "booth": "lincoln-center",
-   "kind": "tomorrow-off",
-   "status": "open",
-   "updated": "Wednesday, 02 December 2026 03:33 PM",
-   "shows": [
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 53,
-     "hi": 98,
-     "time": "11:00 AM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 108,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 133,
-     "time": "5:00 PM"
     },
     {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
      "pct": 50,
-     "lo": 71,
-     "hi": 71,
-     "time": "2:00 PM"
+     "lo": 40,
+     "hi": 75,
+     "time": "7:00 PM"
     }
    ],
-   "day": "2026-12-02"
+   "day": "2026-12-03"
+  },
+  {
+   "booth": "lincoln-center",
+   "kind": "tomorrow-off",
+   "status": "open",
+   "updated": "Thursday, 03 December 2026 10:52 AM",
+   "shows": [
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 63,
+     "hi": 158,
+     "time": "10:00 AM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 158,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 183,
+     "time": "4:00 PM"
+    }
+   ],
+   "day": "2026-12-03"
   }
  ],
  "recent": {
   "1581": {
    "title": "Chicago",
    "tdfId": "1581",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "1681": {
    "title": "Perfect Crime",
    "tdfId": "1681",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "4427": {
    "title": "Gazillion Bubble Show",
@@ -767,42 +974,42 @@ window.TM_TKTS = {
   "8843": {
    "title": "The Book of Mormon",
    "tdfId": "8843",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "10181": {
    "title": "Christmas Spectacular w/ the Radio City Rockettes",
    "tdfId": "10181",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "12819": {
    "title": "Aladdin",
    "tdfId": "12819",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "16274": {
    "title": "Harry Potter and the Cursed Child",
    "tdfId": "16274",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "17222": {
    "title": "The Play That Goes Wrong",
    "tdfId": "17222",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "17230": {
    "title": "Hadestown",
    "tdfId": "17230",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "17685": {
    "title": "Six",
    "tdfId": "17685",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "18033": {
    "title": "MJ The Musical",
    "tdfId": "18033",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "18504": {
    "title": "Friends! The Musical Parody",
@@ -812,7 +1019,7 @@ window.TM_TKTS = {
   "19001": {
    "title": "& Juliet",
    "tdfId": "19001",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "19478": {
    "title": "Singfeld! A Musical About Nothing!",
@@ -822,12 +1029,12 @@ window.TM_TKTS = {
   "19730": {
    "title": "Buena Vista Social Club",
    "tdfId": "19730",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "19937": {
    "title": "The Outsiders",
    "tdfId": "19937",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "21082": {
    "title": "Monday Night Magic",
@@ -842,37 +1049,37 @@ window.TM_TKTS = {
   "21385": {
    "title": "The Great Gatsby",
    "tdfId": "21385",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "21710": {
    "title": "Maybe Happy Ending",
    "tdfId": "21710",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "21916": {
    "title": "Stranger Things: The First Shadow",
    "tdfId": "21916",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22082": {
    "title": "Operation Mincemeat",
    "tdfId": "22082",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22112": {
    "title": "Just In Time",
    "tdfId": "22112",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22653": {
    "title": "Amaze Magic",
    "tdfId": "22653",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22731": {
    "title": "Slam Frank",
    "tdfId": "22731",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22756": {
    "title": "Two Strangers Carry a Cake Across NY",
@@ -882,17 +1089,17 @@ window.TM_TKTS = {
   "22904": {
    "title": "Schmigadoon!",
    "tdfId": "22904",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22915": {
    "title": "The Rocky Horror Show",
    "tdfId": "22915",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "22920": {
    "title": "The Lost Boys",
    "tdfId": "22920",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23016": {
    "title": "Going Bacharach",
@@ -902,37 +1109,37 @@ window.TM_TKTS = {
   "23112": {
    "title": "Galileo",
    "tdfId": "23112",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23169": {
    "title": "Wanted",
    "tdfId": "23169",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23194": {
    "title": "Heated Rivalry: The Unauthorized Musical Parody",
    "tdfId": "23194",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23204": {
    "title": "Inter Alia",
    "tdfId": "23204",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23295": {
    "title": "Paranormal Activity",
    "tdfId": "23295",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23297": {
    "title": "Much Ado About Nothing",
    "tdfId": "23297",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23326": {
    "title": "The Fantasticks",
    "tdfId": "23326",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23327": {
    "title": "The Visitors",
@@ -942,7 +1149,7 @@ window.TM_TKTS = {
   "23360": {
    "title": "Midnight",
    "tdfId": "23360",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23394": {
    "title": "The Imaginary Invalid",
@@ -957,7 +1164,7 @@ window.TM_TKTS = {
   "23452": {
    "title": "A Ghost in Your Ear",
    "tdfId": "23452",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "23469": {
    "title": "Our Sinatra, a Musical Celebration",
@@ -967,32 +1174,32 @@ window.TM_TKTS = {
   "23478": {
    "title": "The Hope Theory",
    "tdfId": "23478",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23494": {
    "title": "Here There Are Blueberries",
    "tdfId": "23494",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23521": {
    "title": "Downstate",
    "tdfId": "23521",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "23523": {
    "title": "Now You See Me Live",
    "tdfId": "23523",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "23551": {
    "title": "Blue Man Group: A New Holiday Surprise",
    "tdfId": "23551",
-   "last": "2026-12-01"
+   "last": "2026-12-03"
   },
   "23562": {
    "title": "Its A Wonderful Life: A Live Radio Play",
    "tdfId": "23562",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23582": {
    "title": "Drunk Christmas Carol",
@@ -1002,12 +1209,12 @@ window.TM_TKTS = {
   "23586": {
    "title": "A Kidman Carol",
    "tdfId": "23586",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23594": {
    "title": "Traitorz: The Unauthorized Musical Parody",
    "tdfId": "23594",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "23607": {
    "title": "Leave a Message After…THE BEEP",
@@ -1019,10 +1226,15 @@ window.TM_TKTS = {
    "tdfId": "23628",
    "last": "2026-11-20"
   },
+  "23629": {
+   "title": "Maybe Next Time",
+   "tdfId": "23629",
+   "last": "2026-12-03"
+  },
   "23635": {
    "title": "That Tap Dance Show",
    "tdfId": "23635",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   }
  }
 };
