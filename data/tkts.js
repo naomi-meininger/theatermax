@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T16:29:56.359Z",
+ "checkedAt": "2026-12-03T16:45:01.787Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:00 AM",
+   "updated": "Thursday, 03 December 2026 11:39 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -305,8 +305,17 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:00 AM",
+   "updated": "Thursday, 03 December 2026 11:39 AM",
    "shows": [
+    {
+     "title": "A Christmas Carol The Musical 2026",
+     "url": null,
+     "tdfId": null,
+     "pct": 50,
+     "lo": 36,
+     "hi": 41,
+     "time": "7:00 PM"
+    },
     {
      "title": "A Ghost in Your Ear",
      "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
@@ -467,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:00 AM",
+   "updated": "Thursday, 03 December 2026 11:39 AM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -1234,6 +1243,11 @@ window.TM_TKTS = {
   "23635": {
    "title": "That Tap Dance Show",
    "tdfId": "23635",
+   "last": "2026-12-03"
+  },
+  "A Christmas Carol The Musical 2026": {
+   "title": "A Christmas Carol The Musical 2026",
+   "tdfId": null,
    "last": "2026-12-03"
   }
  }
