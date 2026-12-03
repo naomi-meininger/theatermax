@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T17:15:12.373Z",
+ "checkedAt": "2026-12-03T18:15:28.267Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:59 AM",
+   "updated": "Thursday, 03 December 2026 01:00 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -105,15 +105,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23204/inter-alia",
      "tdfId": "23204",
      "pct": 50,
-     "lo": 66,
-     "hi": 91,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
      "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
@@ -126,15 +117,6 @@ window.TM_TKTS = {
      "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 108,
-     "hi": 150,
-     "time": "1:00 PM"
     },
     {
      "title": "Just In Time",
@@ -276,15 +258,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
      "pct": 50,
-     "lo": 87,
-     "hi": 116,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
      "lo": 73,
      "hi": 116,
      "time": "7:00 PM"
@@ -314,12 +287,12 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:59 AM",
+   "updated": "Thursday, 03 December 2026 01:00 PM",
    "shows": [
     {
-     "title": "A Christmas Carol The Musical 2026",
-     "url": null,
-     "tdfId": null,
+     "title": "A Christmas Carol the Musical",
+     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
+     "tdfId": "18528",
      "pct": 50,
      "lo": 36,
      "hi": 41,
@@ -494,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:59 AM",
+   "updated": "Thursday, 03 December 2026 01:00 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -1069,6 +1042,11 @@ window.TM_TKTS = {
    "title": "Friends! The Musical Parody",
    "tdfId": "18504",
    "last": "2026-12-01"
+  },
+  "18528": {
+   "title": "A Christmas Carol the Musical",
+   "tdfId": "18528",
+   "last": "2026-12-03"
   },
   "19001": {
    "title": "& Juliet",
