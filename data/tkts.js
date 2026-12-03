@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T23:06:27.543Z",
+ "checkedAt": "2026-12-03T23:51:37.489Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 05:48 PM",
+   "updated": "Thursday, 03 December 2026 06:45 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -80,24 +80,6 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 123,
      "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Harry Potter and the Cursed Child",
-     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
-     "tdfId": "16274",
-     "pct": 40,
-     "lo": 109,
-     "hi": 135,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 81,
-     "hi": 81,
      "time": "7:00 PM"
     },
     {
@@ -278,26 +260,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 05:48 PM",
+   "updated": "Thursday, 03 December 2026 06:45 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 41,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "A Ghost in Your Ear",
-     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
-     "tdfId": "23452",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -324,15 +288,6 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 123,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 76,
-     "time": "7:00 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -371,24 +326,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
-     "lo": 56,
-     "hi": 70,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Hope Theory",
      "url": "https://www.tdf.org/shows/23478/the-hope-theory",
      "tdfId": "23478",
@@ -405,15 +342,6 @@ window.TM_TKTS = {
      "lo": 40,
      "hi": 75,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-03"
@@ -422,7 +350,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 05:48 PM",
+   "updated": "Thursday, 03 December 2026 06:45 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
