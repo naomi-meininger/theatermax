@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T21:36:06.961Z",
+ "checkedAt": "2026-12-03T21:51:11.072Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:25 PM",
+   "updated": "Thursday, 03 December 2026 04:46 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -23,9 +23,9 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 84,
-     "hi": 84,
+     "pct": 30,
+     "lo": 81,
+     "hi": 113,
      "time": "7:00 PM"
     },
     {
@@ -269,15 +269,15 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:25 PM",
+   "updated": "Thursday, 03 December 2026 04:46 PM",
    "shows": [
     {
-     "title": "A Ghost in Your Ear",
-     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
-     "tdfId": "23452",
+     "title": "A Christmas Carol the Musical",
+     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
+     "tdfId": "18528",
      "pct": 50,
-     "lo": 38,
-     "hi": 38,
+     "lo": 36,
+     "hi": 41,
      "time": "7:00 PM"
     },
     {
@@ -285,8 +285,8 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
      "tdfId": "23452",
      "pct": 50,
-     "lo": 36,
-     "hi": 41,
+     "lo": 38,
+     "hi": 38,
      "time": "7:00 PM"
     },
     {
@@ -312,27 +312,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 63,
-     "hi": 108,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
      "lo": 53,
      "hi": 123,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 76,
-     "time": "7:00 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
@@ -431,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:25 PM",
+   "updated": "Thursday, 03 December 2026 04:46 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -467,7 +449,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:58 PM",
+   "updated": "Thursday, 03 December 2026 04:45 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -482,9 +464,9 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 84,
-     "hi": 84,
+     "pct": 30,
+     "lo": 81,
+     "hi": 113,
      "time": "7:00 PM"
     },
     {
@@ -602,15 +584,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 102,
      "hi": 102,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Much Ado About Nothing",
-     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
-     "tdfId": "23297",
-     "pct": 50,
-     "lo": 66,
-     "hi": 91,
      "time": "7:00 PM"
     },
     {
@@ -737,7 +710,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:58 PM",
+   "updated": "Thursday, 03 December 2026 04:45 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
@@ -771,27 +744,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 63,
-     "hi": 108,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
      "lo": 53,
      "hi": 123,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 76,
-     "time": "7:00 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -854,7 +809,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:58 PM",
+   "updated": "Thursday, 03 December 2026 04:45 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
