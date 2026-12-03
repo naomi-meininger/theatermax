@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T21:51:11.072Z",
+ "checkedAt": "2026-12-03T22:06:15.958Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:46 PM",
+   "updated": "Thursday, 03 December 2026 04:54 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -146,6 +146,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Much Ado About Nothing",
+     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
+     "tdfId": "23297",
+     "pct": 50,
+     "lo": 71,
+     "hi": 111,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Now You See Me Live",
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
@@ -269,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:46 PM",
+   "updated": "Thursday, 03 December 2026 04:54 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -413,7 +422,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 04:46 PM",
+   "updated": "Thursday, 03 December 2026 04:54 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
