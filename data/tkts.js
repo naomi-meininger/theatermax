@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T18:15:28.267Z",
+ "checkedAt": "2026-12-03T19:15:44.091Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:00 PM",
+   "updated": "Thursday, 03 December 2026 01:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -231,15 +231,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
      "pct": 50,
-     "lo": 85,
-     "hi": 110,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
      "lo": 70,
      "hi": 110,
      "time": "8:00 PM"
@@ -287,17 +278,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:00 PM",
+   "updated": "Thursday, 03 December 2026 01:59 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 41,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Ghost in Your Ear",
      "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
@@ -305,6 +287,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 38,
      "hi": 38,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "A Ghost in Your Ear",
+     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
+     "tdfId": "23452",
+     "pct": 50,
+     "lo": 36,
+     "hi": 41,
      "time": "7:00 PM"
     },
     {
@@ -321,27 +312,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/22653/amaze-magic",
      "tdfId": "22653",
      "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
      "lo": 34,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 98,
-     "time": "2:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -360,6 +333,15 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 123,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 48,
+     "hi": 76,
+     "time": "7:00 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
@@ -439,15 +421,6 @@ window.TM_TKTS = {
      "tdfId": "17222",
      "pct": 50,
      "lo": 40,
-     "hi": 71,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 40,
      "hi": 75,
      "time": "7:00 PM"
     },
@@ -467,7 +440,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 01:00 PM",
+   "updated": "Thursday, 03 December 2026 01:59 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -503,7 +476,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:58 AM",
+   "updated": "Thursday, 03 December 2026 01:58 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -600,15 +573,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23204/inter-alia",
      "tdfId": "23204",
      "pct": 50,
-     "lo": 66,
-     "hi": 91,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
      "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
@@ -621,15 +585,6 @@ window.TM_TKTS = {
      "lo": 91,
      "hi": 91,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 108,
-     "hi": 150,
-     "time": "1:00 PM"
     },
     {
      "title": "Just In Time",
@@ -744,15 +699,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
      "pct": 50,
-     "lo": 85,
-     "hi": 110,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
      "lo": 70,
      "hi": 110,
      "time": "8:00 PM"
@@ -765,15 +711,6 @@ window.TM_TKTS = {
      "lo": 71,
      "hi": 96,
      "time": "7:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 87,
-     "hi": 116,
-     "time": "1:00 PM"
     },
     {
      "title": "The Outsiders",
@@ -809,7 +746,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:58 AM",
+   "updated": "Thursday, 03 December 2026 01:58 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
@@ -834,27 +771,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/22653/amaze-magic",
      "tdfId": "22653",
      "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
      "lo": 34,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 98,
-     "time": "2:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -873,6 +792,15 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 123,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 48,
+     "hi": 76,
+     "time": "7:00 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -925,15 +853,6 @@ window.TM_TKTS = {
      "tdfId": "17222",
      "pct": 50,
      "lo": 40,
-     "hi": 71,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 40,
      "hi": 75,
      "time": "7:00 PM"
     }
@@ -944,7 +863,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:58 AM",
+   "updated": "Thursday, 03 December 2026 01:58 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
