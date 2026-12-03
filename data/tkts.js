@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-03T16:45:01.787Z",
+ "checkedAt": "2026-12-03T17:00:06.530Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:39 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -135,6 +135,15 @@ window.TM_TKTS = {
      "lo": 108,
      "hi": 150,
      "time": "1:00 PM"
+    },
+    {
+     "title": "Just In Time",
+     "url": "https://www.tdf.org/shows/22112/just-in-time",
+     "tdfId": "22112",
+     "pct": 50,
+     "lo": 103,
+     "hi": 150,
+     "time": "7:00 PM"
     },
     {
      "title": "MJ The Musical",
@@ -305,17 +314,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:39 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
-    {
-     "title": "A Christmas Carol The Musical 2026",
-     "url": null,
-     "tdfId": null,
-     "pct": 50,
-     "lo": 36,
-     "hi": 41,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Ghost in Your Ear",
      "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
@@ -380,12 +380,12 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 76,
+     "title": "Little Shop of Horrors",
+     "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
+     "tdfId": "7596",
+     "pct": 50,
+     "lo": 69,
+     "hi": 69,
      "time": "7:00 PM"
     },
     {
@@ -425,24 +425,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Hope Theory",
-     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
-     "tdfId": "23478",
-     "pct": 50,
-     "lo": 86,
-     "hi": 86,
-     "time": "7:30 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -459,15 +441,6 @@ window.TM_TKTS = {
      "lo": 40,
      "hi": 75,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-03"
@@ -476,7 +449,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 11:39 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -512,7 +485,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 10:52 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -639,6 +612,15 @@ window.TM_TKTS = {
      "lo": 108,
      "hi": 150,
      "time": "1:00 PM"
+    },
+    {
+     "title": "Just In Time",
+     "url": "https://www.tdf.org/shows/22112/just-in-time",
+     "tdfId": "22112",
+     "pct": 50,
+     "lo": 103,
+     "hi": 150,
+     "time": "7:00 PM"
     },
     {
      "title": "MJ The Musical",
@@ -809,7 +791,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 10:52 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
@@ -875,6 +857,24 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "Little Shop of Horrors",
+     "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
+     "tdfId": "7596",
+     "pct": 50,
+     "lo": 69,
+     "hi": 69,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Maybe Next Time",
+     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
+     "tdfId": "23629",
+     "pct": 30,
+     "lo": 31,
+     "hi": 31,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Midnight",
      "url": "https://www.tdf.org/shows/23360/midnight",
      "tdfId": "23360",
@@ -926,7 +926,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 03 December 2026 10:52 AM",
+   "updated": "Thursday, 03 December 2026 11:58 AM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -978,7 +978,7 @@ window.TM_TKTS = {
   "7596": {
    "title": "Little Shop of Horrors",
    "tdfId": "7596",
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "8843": {
    "title": "The Book of Mormon",
