@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-04T23:27:27.273Z",
+ "checkedAt": "2026-12-04T23:57:32.754Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:08 PM",
+   "updated": "Friday, 04 December 2026 06:40 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -54,6 +54,15 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 101,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Hadestown",
+     "url": "https://www.tdf.org/shows/17230/hadestown",
+     "tdfId": "17230",
+     "pct": 30,
+     "lo": 151,
+     "hi": 151,
+     "time": "7:00 PM"
     },
     {
      "title": "Here There Are Blueberries",
@@ -215,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:08 PM",
+   "updated": "Friday, 04 December 2026 06:40 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -368,7 +377,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:08 PM",
+   "updated": "Friday, 04 December 2026 06:40 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -593,7 +602,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:08 PM",
+   "updated": "Friday, 04 December 2026 06:40 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
