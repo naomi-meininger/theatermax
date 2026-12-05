@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T00:27:40.520Z",
+ "checkedAt": "2026-12-05T00:42:44.053Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 07:18 PM",
+   "updated": "Friday, 04 December 2026 07:25 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 98,
-     "hi": 147,
-     "time": "8:00 PM"
-    },
     {
      "title": "Chicago",
      "url": "https://www.tdf.org/shows/1581/chicago",
@@ -45,15 +36,6 @@ window.TM_TKTS = {
      "lo": 150,
      "hi": 150,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 97,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-04"
@@ -62,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 07:18 PM",
+   "updated": "Friday, 04 December 2026 07:25 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -99,24 +81,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
-     "lo": 70,
-     "hi": 70,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-04"
@@ -125,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 07:18 PM",
+   "updated": "Friday, 04 December 2026 07:25 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -350,7 +314,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 07:18 PM",
+   "updated": "Friday, 04 December 2026 07:25 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
