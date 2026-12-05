@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T22:51:30.910Z",
+ "checkedAt": "2026-12-05T23:06:34.563Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:40 PM",
+   "updated": "Saturday, 05 December 2026 05:55 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -80,7 +80,7 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 107,
      "hi": 107,
-     "time": "8:00 PM"
+     "time": "7:00 PM"
     },
     {
      "title": "Much Ado About Nothing",
@@ -215,7 +215,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:40 PM",
+   "updated": "Saturday, 05 December 2026 05:55 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -323,7 +323,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:40 PM",
+   "updated": "Saturday, 05 December 2026 05:55 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -441,6 +441,15 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "2:00 PM"
+    },
+    {
+     "title": "Much Ado About Nothing",
+     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
+     "tdfId": "23297",
+     "pct": 50,
+     "lo": 76,
+     "hi": 96,
+     "time": "3:00 PM"
     },
     {
      "title": "Now You See Me Live",
@@ -575,7 +584,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:40 PM",
+   "updated": "Saturday, 05 December 2026 05:55 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -682,7 +691,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 05 December 2026 05:24 PM",
    "shows": [
     {
@@ -889,7 +898,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 05 December 2026 05:24 PM",
    "shows": [
     {
@@ -961,7 +970,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 05 December 2026 05:24 PM",
    "shows": [
     {
@@ -1213,7 +1222,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 05 December 2026 05:24 PM",
    "shows": [
     {
