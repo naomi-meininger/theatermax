@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T22:06:18.556Z",
+ "checkedAt": "2026-12-05T22:21:22.645Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -233,17 +233,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 57,
-     "hi": 81,
-     "time": "5:00 PM"
-    },
     {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
@@ -314,7 +305,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -566,7 +557,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -674,7 +665,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -899,17 +890,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 57,
-     "hi": 81,
-     "time": "5:00 PM"
-    },
     {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
@@ -980,7 +962,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -1232,7 +1214,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 05:00 PM",
+   "updated": "Saturday, 05 December 2026 05:12 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
