@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T21:51:14.218Z",
+ "checkedAt": "2026-12-05T22:06:18.556Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 04:30 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -233,17 +233,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 04:30 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 61,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -261,24 +252,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 97,
-     "time": "8:30 PM"
-    },
-    {
-     "title": "Maybe Next Time",
-     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
-     "tdfId": "23629",
-     "pct": 30,
-     "lo": 24,
-     "hi": 43,
-     "time": "7:00 PM"
     },
     {
      "title": "Midnight",
@@ -317,15 +290,6 @@ window.TM_TKTS = {
      "time": "9:00 PM"
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -342,15 +306,6 @@ window.TM_TKTS = {
      "lo": 37,
      "hi": 37,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 58,
-     "hi": 58,
-     "time": "8:30 PM"
     }
    ],
    "day": "2026-12-05"
@@ -359,7 +314,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 04:30 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -506,6 +461,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "Paranormal Activity",
+     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
+     "tdfId": "23295",
+     "pct": 40,
+     "lo": 79,
+     "hi": 106,
+     "time": "2:00 PM"
+    },
+    {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
@@ -602,7 +566,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 04:30 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -710,7 +674,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 03:51 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -935,7 +899,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 03:51 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -954,15 +918,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
     },
     {
      "title": "Midnight",
@@ -1025,7 +980,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 03:51 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -1172,6 +1127,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "Paranormal Activity",
+     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
+     "tdfId": "23295",
+     "pct": 40,
+     "lo": 79,
+     "hi": 106,
+     "time": "2:00 PM"
+    },
+    {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
@@ -1268,7 +1232,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 03:51 PM",
+   "updated": "Saturday, 05 December 2026 05:00 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
