@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T23:21:38.435Z",
+ "checkedAt": "2026-12-05T23:36:42.073Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:15 PM",
+   "updated": "Saturday, 05 December 2026 06:18 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -56,15 +56,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 169,
-     "hi": 186,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
@@ -108,15 +99,6 @@ window.TM_TKTS = {
      "lo": 191,
      "hi": 191,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 79,
-     "hi": 79,
-     "time": "8:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -215,7 +197,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:15 PM",
+   "updated": "Saturday, 05 December 2026 06:18 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -332,7 +314,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:15 PM",
+   "updated": "Saturday, 05 December 2026 06:18 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -593,7 +575,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:15 PM",
+   "updated": "Saturday, 05 December 2026 06:18 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
