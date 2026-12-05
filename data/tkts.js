@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T00:12:36.704Z",
+ "checkedAt": "2026-12-05T00:27:40.520Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:58 PM",
+   "updated": "Friday, 04 December 2026 07:18 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -17,6 +17,15 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 98,
      "hi": 147,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "Chicago",
+     "url": "https://www.tdf.org/shows/1581/chicago",
+     "tdfId": "1581",
+     "pct": 20,
+     "lo": 98,
+     "hi": 178,
      "time": "8:00 PM"
     },
     {
@@ -53,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:58 PM",
+   "updated": "Friday, 04 December 2026 07:18 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -101,15 +110,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "The Hope Theory",
-     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
-     "tdfId": "23478",
-     "pct": 50,
-     "lo": 101,
-     "hi": 101,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Traitorz: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
      "tdfId": "23594",
@@ -125,7 +125,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:58 PM",
+   "updated": "Friday, 04 December 2026 07:18 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -350,7 +350,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 04 December 2026 06:58 PM",
+   "updated": "Friday, 04 December 2026 07:18 PM",
    "shows": [
     {
      "title": "A Ghost in Your Ear",
