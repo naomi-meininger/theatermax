@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T21:46:53.074Z",
+ "checkedAt": "2026-12-06T22:01:57.790Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 03:30 PM",
+   "updated": "Sunday, 06 December 2026 04:49 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -59,9 +59,9 @@ window.TM_TKTS = {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
-     "pct": 30,
-     "lo": 104,
-     "hi": 163,
+     "pct": 50,
+     "lo": 78,
+     "hi": 120,
      "time": "7:30 PM"
     },
     {
@@ -125,17 +125,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 03:30 PM",
+   "updated": "Sunday, 06 December 2026 04:49 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 69,
-     "hi": 81,
-     "time": "5:00 PM"
-    },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
@@ -197,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 03:30 PM",
+   "updated": "Sunday, 06 December 2026 04:49 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
