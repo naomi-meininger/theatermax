@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T22:47:11.555Z",
+ "checkedAt": "2026-12-06T23:02:15.296Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:39 PM",
+   "updated": "Sunday, 06 December 2026 05:58 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 97,
-     "hi": 135,
-     "time": "6:30 PM"
-    },
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
@@ -125,7 +116,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:39 PM",
+   "updated": "Sunday, 06 December 2026 05:58 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -188,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:39 PM",
+   "updated": "Sunday, 06 December 2026 05:58 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
