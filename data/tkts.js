@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T22:32:06.237Z",
+ "checkedAt": "2026-12-06T22:47:11.555Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:21 PM",
+   "updated": "Sunday, 06 December 2026 05:39 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -125,7 +125,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:21 PM",
+   "updated": "Sunday, 06 December 2026 05:39 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -144,6 +144,15 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 108,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Midnight",
+     "url": "https://www.tdf.org/shows/23360/midnight",
+     "tdfId": "23360",
+     "pct": 50,
+     "lo": 35,
+     "hi": 48,
+     "time": "7:30 PM"
     },
     {
      "title": "Perfect Crime",
@@ -179,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 05:21 PM",
+   "updated": "Sunday, 06 December 2026 05:39 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -674,7 +683,7 @@ window.TM_TKTS = {
   "23360": {
    "title": "Midnight",
    "tdfId": "23360",
-   "last": "2026-12-05"
+   "last": "2026-12-06"
   },
   "23394": {
    "title": "The Imaginary Invalid",
