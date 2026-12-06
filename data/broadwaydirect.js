@@ -3,10 +3,10 @@
 // cheapest listed seat per section, per performance, next two weeks. Booking link = publicUrl.
 window.TM_BD = {
  "status": "ok",
- "updatedAt": "2026-12-06T01:53:54.575Z",
+ "updatedAt": "2026-12-06T18:52:24.746Z",
  "window": {
-  "from": "2026-12-05",
-  "to": "2026-12-18"
+  "from": "2026-12-06",
+  "to": "2026-12-19"
  },
  "series": {
   "233946": {
@@ -231,57 +231,9 @@ window.TM_BD = {
    "name": "860",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-05 8:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149604?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 3:00 PM": {
-     "low": 553,
-     "seats": 1,
-     "secs": {
-      "orch": 553
-     },
-     "raw": {
-      "ORCHC": 553
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149607?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 84.75,
-     "seats": 15,
-     "secs": {
-      "mezz": 168,
-      "orch": 178,
-      "rmezz": 84.75
-     },
-     "raw": {
-      "FMEZC": 208,
-      "FMEZO": 168,
-      "ORCHO": 178,
-      "RMEZZ": 84.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149588?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-09 2:00 PM": {
-     "low": 100.75,
-     "seats": 25,
-     "secs": {
-      "orch": 178,
-      "rmezz": 100.75
-     },
-     "raw": {
-      "ORCHC": 553,
-      "ORCHO": 178,
-      "RMEZZ": 100.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149591?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-09 7:00 PM": {
-     "low": 84.75,
-     "seats": 34,
+     "seats": 3,
      "secs": {
       "mezz": 208,
       "orch": 553,
@@ -289,9 +241,36 @@ window.TM_BD = {
      },
      "raw": {
       "FMEZC": 208,
-      "ORCHC": 553,
       "ORCHO": 553,
       "RMEZZ": 84.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149588?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-09 2:00 PM": {
+     "low": 500.5,
+     "seats": 9,
+     "secs": {
+      "orch": 500.5
+     },
+     "raw": {
+      "ORCHC": 500.5,
+      "ORCHO": 553
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149591?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-09 7:00 PM": {
+     "low": 95.75,
+     "seats": 23,
+     "secs": {
+      "mezz": 208,
+      "orch": 400.5,
+      "rmezz": 95.75
+     },
+     "raw": {
+      "FMEZC": 208,
+      "ORCHC": 553,
+      "ORCHO": 400.5,
+      "RMEZZ": 95.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149593?trafficSource=agentic&trafficChannel=api"
     },
@@ -308,7 +287,7 @@ window.TM_BD = {
     },
     "2026-12-11 8:00 PM": {
      "low": 120.75,
-     "seats": 110,
+     "seats": 106,
      "secs": {
       "rmezz": 120.75
      },
@@ -330,13 +309,12 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 120.75,
-     "seats": 17,
+     "seats": 9,
      "secs": {
       "mezz": 168,
       "rmezz": 120.75
      },
      "raw": {
-      "FMEZC": 228,
       "FMEZO": 168,
       "RMEZZ": 120.75
      },
@@ -371,7 +349,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 84.75,
-     "seats": 102,
+     "seats": 92,
      "secs": {
       "mezz": 500.5,
       "orch": 500.5,
@@ -386,12 +364,14 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 84.75,
-     "seats": 40,
+     "seats": 62,
      "secs": {
+      "mezz": 156.5,
       "orch": 500.5,
       "rmezz": 84.75
      },
      "raw": {
+      "FMEZO": 156.5,
       "ORCHO": 500.5,
       "RMEZZ": 84.75
      },
@@ -399,7 +379,7 @@ window.TM_BD = {
     },
     "2026-12-18 8:00 PM": {
      "low": 120.75,
-     "seats": 307,
+     "seats": 300,
      "secs": {
       "mezz": 168,
       "orch": 178,
@@ -413,6 +393,36 @@ window.TM_BD = {
       "RMEZZ": 120.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149600?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 120.75,
+     "seats": 37,
+     "secs": {
+      "orch": 500.5,
+      "rmezz": 120.75
+     },
+     "raw": {
+      "ORCHO": 500.5,
+      "RMEZZ": 120.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149603?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 120.75,
+     "seats": 279,
+     "secs": {
+      "mezz": 168,
+      "orch": 136.5,
+      "rmezz": 120.75
+     },
+     "raw": {
+      "FMEZC": 228,
+      "FMEZO": 168,
+      "ORCHC": 268,
+      "ORCHO": 136.5,
+      "RMEZZ": 120.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/860860/860-2149606?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -421,51 +431,28 @@ window.TM_BD = {
    "name": "The Lost Boys",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843567?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 59.75,
-     "seats": 378,
-     "secs": {
-      "balc": 59.75,
-      "mezz": 110.75,
-      "orch": 69.75,
-      "rmezz": 79.75
-     },
-     "raw": {
-      "BALC BX L": 59.75,
-      "BALC BX R": 59.75,
-      "BALC C": 69.75,
-      "BALC L": 59.75,
-      "BALC R": 59.75,
-      "MEZZ C": 110.75,
-      "MEZZ L": 110.75,
-      "MEZZ R": 110.75,
-      "ORCH L": 69.75,
-      "ORCH R": 69.75,
-      "RMEZ C": 79.75,
-      "RMEZ L": 79.75,
-      "RMEZ R": 79.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843567/the-lost-boys-2122150?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:30 PM": {
      "low": 59.75,
-     "seats": 571,
+     "seats": 372,
      "secs": {
       "balc": 59.75,
-      "mezz": 69.75,
+      "mezz": 78.2,
       "orch": 69.75,
       "rmezz": 69.75
      },
      "raw": {
-      "BALC C": 69.75,
+      "BALC BX L": 59.75,
+      "BALC BX R": 59.75,
+      "BALC C": 59.75,
       "BALC L": 59.75,
       "BALC R": 59.75,
+      "MEZZ BX L": 110.75,
+      "MEZZ BX R": 110.75,
       "MEZZ C": 175,
-      "MEZZ L": 69.75,
-      "MEZZ R": 69.75,
+      "MEZZ L": 107.35,
+      "MEZZ R": 78.2,
       "ORCH L": 69.75,
       "ORCH R": 69.75,
-      "RMEZ C": 69.75,
       "RMEZ L": 69.75,
       "RMEZ R": 69.75
      },
@@ -473,7 +460,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 59.75,
-     "seats": 797,
+     "seats": 779,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -497,7 +484,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 69.75,
-     "seats": 574,
+     "seats": 565,
      "secs": {
       "mezz": 69.75,
       "orch": 69.75,
@@ -517,7 +504,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 59.75,
-     "seats": 609,
+     "seats": 608,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -541,7 +528,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 59.75,
-     "seats": 748,
+     "seats": 731,
      "secs": {
       "balc": 59.75,
       "mezz": 110.75,
@@ -564,7 +551,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 59.75,
-     "seats": 327,
+     "seats": 311,
      "secs": {
       "balc": 59.75,
       "mezz": 89.75,
@@ -578,7 +565,7 @@ window.TM_BD = {
       "MEZZ C": 153,
       "MEZZ L": 89.75,
       "MEZZ R": 153,
-      "ORCH L": 69.75,
+      "ORCH L": 175,
       "ORCH R": 69.75,
       "RMEZ C": 89.75,
       "RMEZ L": 89.75,
@@ -588,7 +575,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 59.75,
-     "seats": 531,
+     "seats": 516,
      "secs": {
       "balc": 59.75,
       "mezz": 133,
@@ -612,7 +599,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 59.75,
-     "seats": 615,
+     "seats": 603,
      "secs": {
       "balc": 59.75,
       "mezz": 89.75,
@@ -636,7 +623,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:30 PM": {
      "low": 59.75,
-     "seats": 797,
+     "seats": 790,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -660,7 +647,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 59.75,
-     "seats": 914,
+     "seats": 899,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -684,7 +671,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 59.75,
-     "seats": 217,
+     "seats": 221,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -708,7 +695,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 59.75,
-     "seats": 996,
+     "seats": 990,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -732,7 +719,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 59.75,
-     "seats": 815,
+     "seats": 811,
      "secs": {
       "balc": 59.75,
       "mezz": 69.75,
@@ -756,7 +743,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 59.75,
-     "seats": 838,
+     "seats": 833,
      "secs": {
       "balc": 59.75,
       "mezz": 110.75,
@@ -777,6 +764,54 @@ window.TM_BD = {
       "RMEZ R": 89.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843567/the-lost-boys-2122054?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 59.75,
+     "seats": 470,
+     "secs": {
+      "balc": 59.75,
+      "mezz": 153,
+      "orch": 69.75,
+      "rmezz": 89.75
+     },
+     "raw": {
+      "BALC C": 69.75,
+      "BALC L": 59.75,
+      "BALC R": 59.75,
+      "MEZZ C": 195,
+      "MEZZ L": 153,
+      "MEZZ R": 153,
+      "ORCH L": 89.75,
+      "ORCH R": 69.75,
+      "RMEZ C": 89.75,
+      "RMEZ L": 89.75,
+      "RMEZ R": 89.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843567/the-lost-boys-2122088?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 59.75,
+     "seats": 525,
+     "secs": {
+      "balc": 59.75,
+      "mezz": 153,
+      "orch": 69.75,
+      "rmezz": 89.75
+     },
+     "raw": {
+      "BALC C": 59.75,
+      "BALC L": 59.75,
+      "BALC R": 59.75,
+      "MEZZ C": 153,
+      "MEZZ L": 153,
+      "MEZZ R": 153,
+      "ORCH L": 69.75,
+      "ORCH R": 69.75,
+      "RMEZ C": 89.75,
+      "RMEZ L": 89.75,
+      "RMEZ R": 89.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843567/the-lost-boys-2122120?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -785,26 +820,9 @@ window.TM_BD = {
    "name": "Stranger Things: The First Shadow",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 99.5,
-     "seats": 531,
-     "secs": {
-      "mezz": 99.5,
-      "orch": 99.5
-     },
-     "raw": {
-      "MEZZC": 145,
-      "MEZZL": 99.5,
-      "MEZZR": 99.5,
-      "ORCHC": 129.28,
-      "ORCHL": 99.5,
-      "ORCHR": 99.5
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264/stranger-things-the-first-shadow-2044532?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:00 PM": {
      "low": 99.5,
-     "seats": 1088,
+     "seats": 798,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -821,7 +839,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 69,
-     "seats": 854,
+     "seats": 832,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -838,7 +856,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 69,
-     "seats": 1009,
+     "seats": 994,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -855,7 +873,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 69,
-     "seats": 703,
+     "seats": 718,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -865,14 +883,14 @@ window.TM_BD = {
       "MEZZL": 69,
       "MEZZR": 69,
       "ORCHC": 82.51,
-      "ORCHL": 82.51,
+      "ORCHL": 99,
       "ORCHR": 69
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264/stranger-things-the-first-shadow-2044455?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:00 PM": {
      "low": 99.5,
-     "seats": 919,
+     "seats": 906,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -889,7 +907,7 @@ window.TM_BD = {
     },
     "2026-12-12 1:00 PM": {
      "low": 99.5,
-     "seats": 448,
+     "seats": 426,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -906,7 +924,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 99.5,
-     "seats": 888,
+     "seats": 867,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -923,7 +941,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 99.5,
-     "seats": 736,
+     "seats": 702,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -940,7 +958,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:00 PM": {
      "low": 99.5,
-     "seats": 1062,
+     "seats": 1045,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -957,7 +975,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 69,
-     "seats": 709,
+     "seats": 686,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -974,7 +992,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 69,
-     "seats": 779,
+     "seats": 764,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -991,7 +1009,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 69,
-     "seats": 505,
+     "seats": 482,
      "secs": {
       "mezz": 69,
       "orch": 69
@@ -1008,7 +1026,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 99.5,
-     "seats": 910,
+     "seats": 895,
      "secs": {
       "mezz": 99.5,
       "orch": 99.5
@@ -1022,6 +1040,40 @@ window.TM_BD = {
       "ORCHR": 99.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264/stranger-things-the-first-shadow-2044472?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 1:00 PM": {
+     "low": 99.5,
+     "seats": 667,
+     "secs": {
+      "mezz": 99.5,
+      "orch": 99.5
+     },
+     "raw": {
+      "MEZZC": 145,
+      "MEZZL": 99.5,
+      "MEZZR": 145,
+      "ORCHC": 145,
+      "ORCHL": 145,
+      "ORCHR": 99.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264/stranger-things-the-first-shadow-2044489?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 99.5,
+     "seats": 699,
+     "secs": {
+      "mezz": 99.5,
+      "orch": 99.5
+     },
+     "raw": {
+      "MEZZC": 145,
+      "MEZZL": 145,
+      "MEZZR": 99.5,
+      "ORCHC": 145,
+      "ORCHL": 145,
+      "ORCHR": 99.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/787264/stranger-things-the-first-shadow-2044506?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -1036,26 +1088,9 @@ window.TM_BD = {
    "name": "Aladdin - The Musical",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/527646?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 99.25,
-     "seats": 253,
-     "secs": {
-      "balc": 99.25,
-      "box": 101.25,
-      "mezz": 111.25,
-      "orch": 111.25
-     },
-     "raw": {
-      "BALC": 99.25,
-      "BOX 12": 101.25,
-      "MEZZ": 111.25,
-      "ORCH": 111.25
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/527646/aladdin-2121815?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 6:30 PM": {
      "low": 88.25,
-     "seats": 616,
+     "seats": 334,
      "secs": {
       "balc": 88.25,
       "mezz": 121.25,
@@ -1070,7 +1105,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 94.25,
-     "seats": 563,
+     "seats": 545,
      "secs": {
       "balc": 94.25,
       "mezz": 111.25,
@@ -1085,7 +1120,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 88.25,
-     "seats": 692,
+     "seats": 656,
      "secs": {
       "balc": 88.25,
       "box": 99.25,
@@ -1103,7 +1138,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 83.25,
-     "seats": 663,
+     "seats": 679,
      "secs": {
       "balc": 83.25,
       "box": 101.25,
@@ -1122,7 +1157,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 83.25,
-     "seats": 678,
+     "seats": 657,
      "secs": {
       "balc": 83.25,
       "mezz": 129.5,
@@ -1137,7 +1172,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 195.5,
-     "seats": 111,
+     "seats": 100,
      "secs": {
       "balc": 195.5,
       "mezz": 250.5,
@@ -1152,7 +1187,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 111.25,
-     "seats": 794,
+     "seats": 777,
      "secs": {
       "balc": 111.25,
       "mezz": 121.25,
@@ -1167,7 +1202,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 111.25,
-     "seats": 786,
+     "seats": 769,
      "secs": {
       "balc": 111.25,
       "box": 111.25,
@@ -1184,7 +1219,7 @@ window.TM_BD = {
     },
     "2026-12-13 6:30 PM": {
      "low": 94.25,
-     "seats": 952,
+     "seats": 938,
      "secs": {
       "balc": 94.25,
       "box": 94.25,
@@ -1204,7 +1239,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 94.25,
-     "seats": 603,
+     "seats": 589,
      "secs": {
       "balc": 107.25,
       "box": 107.25,
@@ -1221,7 +1256,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 88.25,
-     "seats": 664,
+     "seats": 650,
      "secs": {
       "balc": 107.25,
       "box": 107.25,
@@ -1240,7 +1275,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 83.25,
-     "seats": 485,
+     "seats": 474,
      "secs": {
       "balc": 101.25,
       "box": 101.25,
@@ -1259,7 +1294,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 107.25,
-     "seats": 929,
+     "seats": 931,
      "secs": {
       "balc": 107.25,
       "box": 107.25,
@@ -1274,6 +1309,41 @@ window.TM_BD = {
       "ORCH": 143.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/527646/aladdin-2121827?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 133.5,
+     "seats": 526,
+     "secs": {
+      "balc": 133.5,
+      "box": 133.5,
+      "mezz": 143.5,
+      "orch": 143.5
+     },
+     "raw": {
+      "BALC": 133.5,
+      "BOX 11": 133.5,
+      "BOX 12": 133.5,
+      "MEZZ": 143.5,
+      "ORCH": 143.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/527646/aladdin-2121829?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 111.25,
+     "seats": 871,
+     "secs": {
+      "balc": 111.25,
+      "box": 111.25,
+      "mezz": 143.5,
+      "orch": 143.5
+     },
+     "raw": {
+      "BALC": 111.25,
+      "BOX 9": 111.25,
+      "MEZZ": 143.5,
+      "ORCH": 143.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/527646/aladdin-2121828?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -1288,48 +1358,16 @@ window.TM_BD = {
    "name": "Chicago",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 100.75,
-     "seats": 78,
-     "secs": {
-      "mezz": 153,
-      "orch": 100.75,
-      "rmezz": 121.25
-     },
-     "raw": {
-      "FMEZZ": 153,
-      "FMEZZC": 163,
-      "FMEZZO": 153,
-      "ORCHC": 163,
-      "ORCHO": 100.75,
-      "RMEZZC": 121.25,
-      "RMEZZO": 121.25
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893/chicago-2089938?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:00 PM": {
-     "low": 90.25,
-     "seats": 246,
-     "secs": {
-      "mezz": 100.75,
-      "orch": 120.75,
-      "rmezz": 90.25
-     },
-     "raw": {
-      "FMEZZ": 100.75,
-      "FMEZZC": 133,
-      "FMEZZO": 153,
-      "ORCHC": 163,
-      "ORCHO": 120.75,
-      "RMEZZ": 90.25,
-      "RMEZZC": 101.25,
-      "RMEZZO": 90.25
-     },
+     "low": null,
+     "seats": 0,
+     "secs": {},
+     "raw": {},
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893/chicago-2089941?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-07 7:00 PM": {
      "low": 90.25,
-     "seats": 322,
+     "seats": 297,
      "secs": {
       "mezz": 100.75,
       "orch": 120.75,
@@ -1339,7 +1377,7 @@ window.TM_BD = {
       "FMEZZ": 100.75,
       "FMEZZC": 133,
       "FMEZZO": 153,
-      "ORCHC": 133,
+      "ORCHC": 163,
       "ORCHO": 120.75,
       "RMEZZ": 90.25,
       "RMEZZC": 101.25,
@@ -1349,7 +1387,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 80.25,
-     "seats": 430,
+     "seats": 417,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1369,7 +1407,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 90.25,
-     "seats": 386,
+     "seats": 381,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1389,7 +1427,7 @@ window.TM_BD = {
     },
     "2026-12-11 8:00 PM": {
      "low": 80.25,
-     "seats": 320,
+     "seats": 311,
      "secs": {
       "mezz": 100.75,
       "orch": 110.75,
@@ -1408,7 +1446,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:30 PM": {
      "low": 80.25,
-     "seats": 85,
+     "seats": 76,
      "secs": {
       "mezz": 133,
       "orch": 100.75,
@@ -1428,7 +1466,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 90.25,
-     "seats": 241,
+     "seats": 233,
      "secs": {
       "mezz": 100.75,
       "orch": 110.75,
@@ -1448,7 +1486,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 80.25,
-     "seats": 449,
+     "seats": 444,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1468,7 +1506,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:00 PM": {
      "low": 90.25,
-     "seats": 481,
+     "seats": 467,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1488,7 +1526,7 @@ window.TM_BD = {
     },
     "2026-12-14 7:00 PM": {
      "low": 80.25,
-     "seats": 316,
+     "seats": 312,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1508,7 +1546,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 90.25,
-     "seats": 311,
+     "seats": 307,
      "secs": {
       "mezz": 100.75,
       "orch": 120.75,
@@ -1528,7 +1566,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 90.25,
-     "seats": 311,
+     "seats": 309,
      "secs": {
       "mezz": 100.75,
       "orch": 100.75,
@@ -1548,7 +1586,7 @@ window.TM_BD = {
     },
     "2026-12-18 8:00 PM": {
      "low": 80.25,
-     "seats": 221,
+     "seats": 214,
      "secs": {
       "mezz": 100.75,
       "orch": 110.75,
@@ -1565,6 +1603,46 @@ window.TM_BD = {
       "RMEZZO": 90.25
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893/chicago-2089931?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:30 PM": {
+     "low": 80.25,
+     "seats": 115,
+     "secs": {
+      "mezz": 133,
+      "orch": 153,
+      "rmezz": 80.25
+     },
+     "raw": {
+      "FMEZZ": 153,
+      "FMEZZC": 133,
+      "FMEZZO": 153,
+      "ORCHC": 153,
+      "ORCHO": 153,
+      "RMEZZ": 80.25,
+      "RMEZZC": 121.25,
+      "RMEZZO": 90.25
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893/chicago-2089934?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 80.25,
+     "seats": 127,
+     "secs": {
+      "mezz": 100.75,
+      "orch": 110.75,
+      "rmezz": 80.25
+     },
+     "raw": {
+      "FMEZZ": 100.75,
+      "FMEZZC": 133,
+      "FMEZZO": 100.75,
+      "ORCHC": 175,
+      "ORCHO": 110.75,
+      "RMEZZ": 80.25,
+      "RMEZZC": 101.25,
+      "RMEZZO": 90.25
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/357893/chicago-2089937?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -1573,25 +1651,9 @@ window.TM_BD = {
    "name": "Buena Vista Social Club",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/283628?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 59.75,
-     "seats": 100,
-     "secs": {
-      "mezz": 143,
-      "orch": 59.75
-     },
-     "raw": {
-      "MEZZC": 195,
-      "MEZZO": 143,
-      "ORCHC": 175,
-      "ORCHO": 110.75,
-      "ORCHPV": 59.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/283628/buena-vista-social-club-2097466?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 59.75,
-     "seats": 322,
+     "seats": 312,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1608,7 +1670,7 @@ window.TM_BD = {
     },
     "2026-12-09 2:00 PM": {
      "low": 59.75,
-     "seats": 196,
+     "seats": 189,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1625,7 +1687,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:30 PM": {
      "low": 59.75,
-     "seats": 414,
+     "seats": 394,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1642,7 +1704,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 59.75,
-     "seats": 445,
+     "seats": 416,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1659,7 +1721,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 59.75,
-     "seats": 233,
+     "seats": 221,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1676,7 +1738,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 69.75,
-     "seats": 212,
+     "seats": 202,
      "secs": {
       "mezz": 69.75,
       "orch": 89.75
@@ -1693,7 +1755,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 59.75,
-     "seats": 314,
+     "seats": 300,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1710,7 +1772,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 59.75,
-     "seats": 208,
+     "seats": 195,
      "secs": {
       "mezz": 59.75,
       "orch": 69.75
@@ -1727,7 +1789,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 59.75,
-     "seats": 282,
+     "seats": 276,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1744,7 +1806,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 59.75,
-     "seats": 203,
+     "seats": 200,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1761,7 +1823,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 59.75,
-     "seats": 343,
+     "seats": 332,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1778,7 +1840,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 59.75,
-     "seats": 502,
+     "seats": 495,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -1795,7 +1857,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 89.75,
-     "seats": 615,
+     "seats": 612,
      "secs": {
       "mezz": 89.75,
       "orch": 110.75
@@ -1809,6 +1871,40 @@ window.TM_BD = {
       "ORCHPV": 110.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/283628/buena-vista-social-club-2097459?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 89.75,
+     "seats": 535,
+     "secs": {
+      "mezz": 89.75,
+      "orch": 110.75
+     },
+     "raw": {
+      "MEZZC": 163,
+      "MEZZO": 95.75,
+      "MEZZPV": 89.75,
+      "ORCHC": 205,
+      "ORCHO": 163,
+      "ORCHPV": 110.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/283628/buena-vista-social-club-2097462?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 89.75,
+     "seats": 514,
+     "secs": {
+      "mezz": 89.75,
+      "orch": 110.75
+     },
+     "raw": {
+      "MEZZC": 163,
+      "MEZZO": 185,
+      "MEZZPV": 89.75,
+      "ORCHC": 205,
+      "ORCHO": 143,
+      "ORCHPV": 110.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/283628/buena-vista-social-club-2097465?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -1817,56 +1913,9 @@ window.TM_BD = {
    "name": "The Outsiders",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 95.75,
-     "seats": 137,
-     "secs": {
-      "mezz": 107.75,
-      "orch": 95.75
-     },
-     "raw": {
-      "MEZZ": 107.75,
-      "MEZZC": 241,
-      "MEZZO": 114.25,
-      "ORCHC": 168,
-      "ORCHO": 95.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048337?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
-     "low": 95.75,
-     "seats": 276,
-     "secs": {
-      "mezz": 95.75,
-      "orch": 95.75
-     },
-     "raw": {
-      "MEZZ": 95.75,
-      "MEZZC": 231,
-      "MEZZO": 114.25,
-      "ORCHC": 198,
-      "ORCHO": 95.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048317?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-09 2:00 PM": {
      "low": 86.75,
-     "seats": 160,
-     "secs": {
-      "mezz": 86.75,
-      "orch": 126.5
-     },
-     "raw": {
-      "MEZZ": 86.75,
-      "MEZZO": 114.25,
-      "ORCHC": 168,
-      "ORCHO": 126.5
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048320?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-10 1:00 PM": {
-     "low": 86.75,
-     "seats": 162,
+     "seats": 203,
      "secs": {
       "mezz": 86.75,
       "orch": 126.5
@@ -1874,15 +1923,46 @@ window.TM_BD = {
      "raw": {
       "MEZZ": 86.75,
       "MEZZC": 221,
-      "MEZZO": 221,
+      "MEZZO": 114.25,
       "ORCHC": 198,
       "ORCHO": 126.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048317?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-09 2:00 PM": {
+     "low": 86.75,
+     "seats": 133,
+     "secs": {
+      "mezz": 86.75,
+      "orch": 107.75
+     },
+     "raw": {
+      "MEZZ": 86.75,
+      "MEZZO": 114.25,
+      "ORCHC": 168,
+      "ORCHO": 107.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048320?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-10 1:00 PM": {
+     "low": 86.75,
+     "seats": 145,
+     "secs": {
+      "mezz": 86.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "MEZZ": 86.75,
+      "MEZZC": 221,
+      "MEZZO": 221,
+      "ORCHC": 168,
+      "ORCHO": 95.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048323?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 7:00 PM": {
      "low": 86.75,
-     "seats": 202,
+     "seats": 208,
      "secs": {
       "mezz": 86.75,
       "orch": 95.75
@@ -1898,7 +1978,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 86.75,
-     "seats": 302,
+     "seats": 295,
      "secs": {
       "mezz": 86.75,
       "orch": 114.25
@@ -1906,7 +1986,7 @@ window.TM_BD = {
      "raw": {
       "MEZZ": 86.75,
       "MEZZC": 221,
-      "MEZZO": 95.75,
+      "MEZZO": 114.25,
       "ORCHC": 198,
       "ORCHO": 114.25
      },
@@ -1914,7 +1994,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 95.75,
-     "seats": 208,
+     "seats": 200,
      "secs": {
       "mezz": 107.75,
       "orch": 95.75
@@ -1930,7 +2010,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 95.75,
-     "seats": 261,
+     "seats": 233,
      "secs": {
       "mezz": 97.75,
       "orch": 95.75
@@ -1946,7 +2026,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 97.75,
-     "seats": 292,
+     "seats": 275,
      "secs": {
       "mezz": 97.75,
       "orch": 136.5
@@ -1962,7 +2042,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 95.75,
-     "seats": 248,
+     "seats": 252,
      "secs": {
       "mezz": 105.75,
       "orch": 95.75
@@ -1992,7 +2072,7 @@ window.TM_BD = {
     },
     "2026-12-17 1:00 PM": {
      "low": 86.75,
-     "seats": 107,
+     "seats": 103,
      "secs": {
       "mezz": 86.75,
       "orch": 126.5
@@ -2008,7 +2088,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 95.75,
-     "seats": 209,
+     "seats": 204,
      "secs": {
       "mezz": 95.75,
       "orch": 126.5
@@ -2024,7 +2104,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 95.75,
-     "seats": 259,
+     "seats": 255,
      "secs": {
       "mezz": 95.75,
       "orch": 126.5
@@ -2037,6 +2117,38 @@ window.TM_BD = {
       "ORCHO": 126.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048330?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 156.5,
+     "seats": 98,
+     "secs": {
+      "mezz": 178,
+      "orch": 156.5
+     },
+     "raw": {
+      "MEZZ": 178,
+      "MEZZC": 271,
+      "MEZZO": 201,
+      "ORCHC": 271,
+      "ORCHO": 156.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048333?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 136.5,
+     "seats": 55,
+     "secs": {
+      "mezz": 136.5,
+      "orch": 211
+     },
+     "raw": {
+      "MEZZ": 136.5,
+      "MEZZC": 271,
+      "MEZZO": 201,
+      "ORCHC": 271,
+      "ORCHO": 211
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843688/the-outsiders-2048336?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -2045,38 +2157,23 @@ window.TM_BD = {
    "name": "Inter Alia",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 84.75,
-     "seats": 42,
-     "secs": {
-      "mezz": 84.75,
-      "orch": 143
-     },
-     "raw": {
-      "MEZZC": 120.75,
-      "MEZZO": 84.75,
-      "ORCHC": 175,
-      "ORCHO": 143
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372/inter-alia-2109141?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 6:00 PM": {
-     "low": 84.75,
-     "seats": 92,
+     "low": 64.75,
+     "seats": 69,
      "secs": {
-      "mezz": 84.75,
-      "orch": 153
+      "mezz": 64.75,
+      "orch": 95.75
      },
      "raw": {
       "MEZZC": 84.75,
-      "MEZZO": 84.75,
-      "ORCHO": 153
+      "MEZZO": 64.75,
+      "ORCHO": 95.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372/inter-alia-2105952?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:00 PM": {
      "low": 84.75,
-     "seats": 162,
+     "seats": 160,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2091,7 +2188,7 @@ window.TM_BD = {
     },
     "2026-12-10 1:00 PM": {
      "low": 60.75,
-     "seats": 314,
+     "seats": 365,
      "secs": {
       "mezz": 60.75,
       "orch": 153
@@ -2106,7 +2203,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 84.75,
-     "seats": 234,
+     "seats": 246,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2121,7 +2218,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 84.75,
-     "seats": 243,
+     "seats": 237,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2136,7 +2233,7 @@ window.TM_BD = {
     },
     "2026-12-12 1:00 PM": {
      "low": 84.75,
-     "seats": 303,
+     "seats": 296,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2151,7 +2248,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 84.75,
-     "seats": 271,
+     "seats": 264,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2166,7 +2263,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 84.75,
-     "seats": 255,
+     "seats": 249,
      "secs": {
       "mezz": 84.75,
       "orch": 153
@@ -2181,7 +2278,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 64.75,
-     "seats": 253,
+     "seats": 243,
      "secs": {
       "mezz": 64.75,
       "orch": 153
@@ -2196,7 +2293,7 @@ window.TM_BD = {
     },
     "2026-12-16 1:00 PM": {
      "low": 64.75,
-     "seats": 366,
+     "seats": 359,
      "secs": {
       "mezz": 64.75,
       "orch": 95.75
@@ -2211,7 +2308,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 64.75,
-     "seats": 374,
+     "seats": 372,
      "secs": {
       "mezz": 64.75,
       "orch": 95.75
@@ -2226,7 +2323,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 64.75,
-     "seats": 426,
+     "seats": 416,
      "secs": {
       "mezz": 64.75,
       "orch": 153
@@ -2241,7 +2338,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 64.75,
-     "seats": 416,
+     "seats": 412,
      "secs": {
       "mezz": 64.75,
       "orch": 153
@@ -2253,6 +2350,36 @@ window.TM_BD = {
       "ORCHO": 153
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372/inter-alia-2105964?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 1:00 PM": {
+     "low": 64.75,
+     "seats": 357,
+     "secs": {
+      "mezz": 64.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "MEZZC": 84.75,
+      "MEZZO": 64.75,
+      "ORCHC": 195,
+      "ORCHO": 95.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372/inter-alia-2105965?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 64.75,
+     "seats": 424,
+     "secs": {
+      "mezz": 64.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "MEZZC": 84.75,
+      "MEZZO": 64.75,
+      "ORCHC": 195,
+      "ORCHO": 95.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/468372/inter-alia-2105966?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -2267,36 +2394,9 @@ window.TM_BD = {
    "name": "Maybe Happy Ending",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-05 7:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234/maybe-happy-ending-2154529?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 2:00 PM": {
-     "low": 60.75,
-     "seats": 196,
-     "secs": {
-      "balc": 60.75,
-      "mezz": 95.75,
-      "orch": 95.75
-     },
-     "raw": {
-      "BALCC": 95.75,
-      "BALCO": 74.75,
-      "BALCPV": 60.75,
-      "MEZZC": 178,
-      "MEZZO": 95.75,
-      "ORCHC": 288,
-      "ORCHO": 95.75,
-      "ORCHPV": 95.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234/maybe-happy-ending-2154530?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 56.75,
-     "seats": 423,
+     "seats": 419,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2305,7 +2405,7 @@ window.TM_BD = {
      "raw": {
       "BALCC": 95.75,
       "BALCO": 56.75,
-      "BALCO.": 74.75,
+      "BALCO.": 105.75,
       "BALCPV": 60.75,
       "MEZZC": 126.5,
       "MEZZO": 84.75,
@@ -2325,7 +2425,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 56.75,
-     "seats": 560,
+     "seats": 548,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2347,7 +2447,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 56.75,
-     "seats": 483,
+     "seats": 474,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2369,7 +2469,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 56.75,
-     "seats": 336,
+     "seats": 325,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2390,7 +2490,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 60.75,
-     "seats": 243,
+     "seats": 235,
      "secs": {
       "balc": 60.75,
       "mezz": 64.75,
@@ -2412,7 +2512,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 60.75,
-     "seats": 320,
+     "seats": 313,
      "secs": {
       "balc": 60.75,
       "mezz": 64.75,
@@ -2433,7 +2533,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 60.75,
-     "seats": 316,
+     "seats": 308,
      "secs": {
       "balc": 60.75,
       "mezz": 64.75,
@@ -2476,7 +2576,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 56.75,
-     "seats": 480,
+     "seats": 475,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2497,7 +2597,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 56.75,
-     "seats": 599,
+     "seats": 596,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2519,7 +2619,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 56.75,
-     "seats": 550,
+     "seats": 548,
      "secs": {
       "balc": 56.75,
       "mezz": 64.75,
@@ -2541,7 +2641,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 60.75,
-     "seats": 435,
+     "seats": 431,
      "secs": {
       "balc": 60.75,
       "mezz": 64.75,
@@ -2560,6 +2660,50 @@ window.TM_BD = {
       "ORCHPV": 95.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234/maybe-happy-ending-2154540?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 60.75,
+     "seats": 324,
+     "secs": {
+      "balc": 60.75,
+      "mezz": 64.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "BALCC": 105.75,
+      "BALCO": 64.75,
+      "BALCO.": 114.25,
+      "BALCPV": 60.75,
+      "MEZZC": 146.5,
+      "MEZZO": 105.75,
+      "MEZZPV": 64.75,
+      "ORCHC": 208,
+      "ORCHO": 156.5,
+      "ORCHPV": 95.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234/maybe-happy-ending-2154542?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 60.75,
+     "seats": 380,
+     "secs": {
+      "balc": 60.75,
+      "mezz": 64.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "BALCC": 105.75,
+      "BALCO": 64.75,
+      "BALCO.": 114.25,
+      "BALCPV": 60.75,
+      "MEZZC": 84.75,
+      "MEZZO": 105.75,
+      "MEZZPV": 64.75,
+      "ORCHC": 156.5,
+      "ORCHO": 95.75,
+      "ORCHPV": 95.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/629234/maybe-happy-ending-2154544?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -2568,39 +2712,23 @@ window.TM_BD = {
    "name": "It's A Wonderful Life",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 100.75,
-     "seats": 370,
-     "secs": {
-      "mezz": 120.75,
-      "orch": 100.75
-     },
-     "raw": {
-      "MEZZC": 133,
-      "MEZZO": 120.75,
-      "ORCHC": 195,
-      "ORCHO": 100.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296/its-a-wonderful-life-2303083?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 6:30 PM": {
      "low": 70.75,
-     "seats": 366,
+     "seats": 117,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
      },
      "raw": {
-      "MEZZC": 70.75,
       "MEZZO": 70.75,
-      "ORCHC": 133,
+      "ORCHC": 153,
       "ORCHO": 70.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296/its-a-wonderful-life-2303084?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-08 7:00 PM": {
      "low": 70.75,
-     "seats": 361,
+     "seats": 350,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2615,7 +2743,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 70.75,
-     "seats": 323,
+     "seats": 308,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2630,7 +2758,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 70.75,
-     "seats": 447,
+     "seats": 438,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2645,7 +2773,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 69.75,
-     "seats": 299,
+     "seats": 315,
      "secs": {
       "mezz": 69.75,
       "orch": 83.25
@@ -2660,7 +2788,7 @@ window.TM_BD = {
     },
     "2026-12-12 1:00 PM": {
      "low": 133,
-     "seats": 210,
+     "seats": 193,
      "secs": {
       "mezz": 133,
       "orch": 143
@@ -2675,7 +2803,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 69.75,
-     "seats": 277,
+     "seats": 259,
      "secs": {
       "mezz": 69.75,
       "orch": 83.25
@@ -2690,7 +2818,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 83.25,
-     "seats": 177,
+     "seats": 161,
      "secs": {
       "mezz": 83.25,
       "orch": 83.25
@@ -2705,7 +2833,7 @@ window.TM_BD = {
     },
     "2026-12-13 6:30 PM": {
      "low": 70.75,
-     "seats": 413,
+     "seats": 388,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2720,7 +2848,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 70.75,
-     "seats": 404,
+     "seats": 393,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2735,7 +2863,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 70.75,
-     "seats": 519,
+     "seats": 508,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2750,7 +2878,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 70.75,
-     "seats": 412,
+     "seats": 406,
      "secs": {
       "mezz": 70.75,
       "orch": 70.75
@@ -2765,7 +2893,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 69.75,
-     "seats": 566,
+     "seats": 558,
      "secs": {
       "mezz": 69.75,
       "orch": 83.25
@@ -2777,6 +2905,36 @@ window.TM_BD = {
       "ORCHO": 83.25
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296/its-a-wonderful-life-2303092?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 1:00 PM": {
+     "low": 100.75,
+     "seats": 463,
+     "secs": {
+      "mezz": 100.75,
+      "orch": 100.75
+     },
+     "raw": {
+      "MEZZC": 175,
+      "MEZZO": 100.75,
+      "ORCHC": 215,
+      "ORCHO": 100.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296/its-a-wonderful-life-2303094?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 69.75,
+     "seats": 577,
+     "secs": {
+      "mezz": 69.75,
+      "orch": 83.25
+     },
+     "raw": {
+      "MEZZC": 110.75,
+      "MEZZO": 69.75,
+      "ORCHC": 110.75,
+      "ORCHO": 83.25
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/487296/its-a-wonderful-life-2303096?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -2791,50 +2949,16 @@ window.TM_BD = {
    "name": "Wanted",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-05 8:00 PM": {
+    "2026-12-08 7:00 PM": {
      "low": null,
      "seats": 0,
      "secs": {},
      "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151835?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 3:00 PM": {
-     "low": 64.75,
-     "seats": 138,
-     "secs": {
-      "balc": 64.75,
-      "mezz": 95.75,
-      "orch": 114.25
-     },
-     "raw": {
-      "BALC": 64.75,
-      "MEZZC": 188,
-      "MEZZO": 95.75,
-      "ORCHC": 156.5,
-      "ORCHO": 114.25
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151838?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-08 7:00 PM": {
-     "low": 60.75,
-     "seats": 546,
-     "secs": {
-      "balc": 60.75,
-      "mezz": 84.75,
-      "orch": 95.75
-     },
-     "raw": {
-      "BALC": 60.75,
-      "MEZZC": 84.75,
-      "MEZZO": 84.75,
-      "ORCHC": 136.5,
-      "ORCHO": 95.75
-     },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151818?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 2:00 PM": {
      "low": 60.75,
-     "seats": 252,
+     "seats": 245,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2851,7 +2975,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:30 PM": {
      "low": 60.75,
-     "seats": 525,
+     "seats": 520,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2868,7 +2992,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 60.75,
-     "seats": 454,
+     "seats": 447,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2884,15 +3008,25 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151827?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:30 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
+     "low": 60.75,
+     "seats": 264,
+     "secs": {
+      "balc": 60.75,
+      "mezz": 84.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "BALC": 60.75,
+      "MEZZC": 84.75,
+      "MEZZO": 84.75,
+      "ORCHC": 146.5,
+      "ORCHO": 95.75
+     },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151830?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 2:00 PM": {
      "low": 64.75,
-     "seats": 90,
+     "seats": 79,
      "secs": {
       "balc": 64.75,
       "mezz": 188,
@@ -2908,7 +3042,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 64.75,
-     "seats": 431,
+     "seats": 419,
      "secs": {
       "balc": 64.75,
       "mezz": 95.75,
@@ -2925,7 +3059,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 64.75,
-     "seats": 115,
+     "seats": 93,
      "secs": {
       "balc": 64.75,
       "mezz": 136.5,
@@ -2934,14 +3068,14 @@ window.TM_BD = {
      "raw": {
       "BALC": 64.75,
       "MEZZC": 136.5,
-      "ORCHC": 224,
+      "ORCHC": 274,
       "ORCHO": 136.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151839?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-15 7:00 PM": {
      "low": 60.75,
-     "seats": 437,
+     "seats": 433,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2958,7 +3092,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 60.75,
-     "seats": 244,
+     "seats": 241,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2975,7 +3109,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 60.75,
-     "seats": 590,
+     "seats": 582,
      "secs": {
       "balc": 60.75,
       "mezz": 84.75,
@@ -2991,15 +3125,25 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151825?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-17 7:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
+     "low": 60.75,
+     "seats": 514,
+     "secs": {
+      "balc": 60.75,
+      "mezz": 84.75,
+      "orch": 95.75
+     },
+     "raw": {
+      "BALC": 60.75,
+      "MEZZC": 136.5,
+      "MEZZO": 84.75,
+      "ORCHC": 146.5,
+      "ORCHO": 95.75
+     },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151828?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-18 7:30 PM": {
      "low": 64.75,
-     "seats": 489,
+     "seats": 484,
      "secs": {
       "balc": 64.75,
       "mezz": 95.75,
@@ -3013,6 +3157,40 @@ window.TM_BD = {
       "ORCHO": 126.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151831?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 64.75,
+     "seats": 246,
+     "secs": {
+      "balc": 64.75,
+      "mezz": 95.75,
+      "orch": 126.5
+     },
+     "raw": {
+      "BALC": 64.75,
+      "MEZZC": 198,
+      "MEZZO": 95.75,
+      "ORCHC": 156.5,
+      "ORCHO": 126.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151834?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 64.75,
+     "seats": 623,
+     "secs": {
+      "balc": 64.75,
+      "mezz": 95.75,
+      "orch": 126.5
+     },
+     "raw": {
+      "BALC": 64.75,
+      "MEZZC": 95.75,
+      "MEZZO": 95.75,
+      "ORCHC": 156.5,
+      "ORCHO": 126.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/926833/wanted-2151837?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -3023,7 +3201,7 @@ window.TM_BD = {
    "perfs": {
     "2026-12-08 7:00 PM": {
      "low": 59.75,
-     "seats": 404,
+     "seats": 385,
      "secs": {
       "balc": 59.75,
       "mezz": 66.75,
@@ -3057,7 +3235,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 59.75,
-     "seats": 493,
+     "seats": 433,
      "secs": {
       "balc": 59.75,
       "mezz": 66.75,
@@ -3067,14 +3245,14 @@ window.TM_BD = {
       "BALC": 59.75,
       "MEZZC": 69.75,
       "MEZZO": 66.75,
-      "ORCHC": 102.75,
+      "ORCHC": 116.75,
       "ORCHO": 100.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127877?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 7:00 PM": {
      "low": 59.75,
-     "seats": 278,
+     "seats": 272,
      "secs": {
       "balc": 59.75,
       "mezz": 66.75,
@@ -3090,25 +3268,15 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127899?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:00 PM": {
-     "low": 59.75,
-     "seats": 235,
-     "secs": {
-      "balc": 59.75,
-      "mezz": 73.75,
-      "orch": 110.75
-     },
-     "raw": {
-      "BALC": 59.75,
-      "MEZZC": 89.75,
-      "MEZZO": 73.75,
-      "ORCHC": 153,
-      "ORCHO": 110.75
-     },
+     "low": null,
+     "seats": 0,
+     "secs": {},
+     "raw": {},
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127932?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 2:00 PM": {
      "low": 59.75,
-     "seats": 211,
+     "seats": 205,
      "secs": {
       "balc": 59.75,
       "mezz": 73.75,
@@ -3124,15 +3292,25 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127961?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 8:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
+     "low": 59.75,
+     "seats": 495,
+     "secs": {
+      "balc": 59.75,
+      "mezz": 73.75,
+      "orch": 80.75
+     },
+     "raw": {
+      "BALC": 59.75,
+      "MEZZC": 89.75,
+      "MEZZO": 73.75,
+      "ORCHC": 109.75,
+      "ORCHO": 80.75
+     },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127987?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-13 3:00 PM": {
      "low": 59.75,
-     "seats": 282,
+     "seats": 271,
      "secs": {
       "balc": 59.75,
       "mezz": 73.75,
@@ -3149,7 +3327,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 46.75,
-     "seats": 792,
+     "seats": 789,
      "secs": {
       "balc": 46.75,
       "mezz": 59.75,
@@ -3166,7 +3344,7 @@ window.TM_BD = {
     },
     "2026-12-16 1:00 PM": {
      "low": 59.75,
-     "seats": 67,
+     "seats": 62,
      "secs": {
       "balc": 59.75,
       "mezz": 89.75,
@@ -3183,7 +3361,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 59.75,
-     "seats": 444,
+     "seats": 435,
      "secs": {
       "balc": 59.75,
       "mezz": 66.75,
@@ -3200,7 +3378,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 59.75,
-     "seats": 605,
+     "seats": 602,
      "secs": {
       "balc": 59.75,
       "mezz": 66.75,
@@ -3217,7 +3395,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 59.75,
-     "seats": 695,
+     "seats": 689,
      "secs": {
       "balc": 59.75,
       "mezz": 73.75,
@@ -3231,6 +3409,40 @@ window.TM_BD = {
       "ORCHO": 80.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127933?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 59.75,
+     "seats": 530,
+     "secs": {
+      "balc": 59.75,
+      "mezz": 73.75,
+      "orch": 80.75
+     },
+     "raw": {
+      "BALC": 59.75,
+      "MEZZC": 89.75,
+      "MEZZO": 73.75,
+      "ORCHC": 153,
+      "ORCHO": 80.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127962?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 59.75,
+     "seats": 671,
+     "secs": {
+      "balc": 59.75,
+      "mezz": 73.75,
+      "orch": 80.75
+     },
+     "raw": {
+      "BALC": 59.75,
+      "MEZZC": 89.75,
+      "MEZZO": 73.75,
+      "ORCHC": 153,
+      "ORCHO": 80.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/425453/galileo-2127988?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -3239,50 +3451,26 @@ window.TM_BD = {
    "name": "The Great Gatsby",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-05 8:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092575?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 3:00 PM": {
-     "low": 89.75,
-     "seats": 120,
-     "secs": {
-      "mezz": 141.5,
-      "orch": 100.75,
-      "rmezz": 89.75
-     },
-     "raw": {
-      "FMEZC": 141.5,
-      "FMEZO": 141.5,
-      "ORCHC": 119.25,
-      "ORCHO": 100.75,
-      "RMEZZ": 89.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092578?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-07 7:00 PM": {
      "low": 89.75,
-     "seats": 243,
+     "seats": 169,
      "secs": {
       "mezz": 141.5,
-      "orch": 100.75,
+      "orch": 119.25,
       "rmezz": 89.75
      },
      "raw": {
       "FMEZC": 193.5,
       "FMEZO": 141.5,
       "ORCHC": 183.5,
-      "ORCHO": 100.75,
+      "ORCHO": 119.25,
       "RMEZZ": 89.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092558?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:00 PM": {
      "low": 58.75,
-     "seats": 328,
+     "seats": 272,
      "secs": {
       "mezz": 131.5,
       "orch": 100.75,
@@ -3299,24 +3487,24 @@ window.TM_BD = {
     },
     "2026-12-10 2:00 PM": {
      "low": 88.75,
-     "seats": 231,
+     "seats": 209,
      "secs": {
       "mezz": 131.5,
       "orch": 88.75,
-      "rmezz": 110.75
+      "rmezz": 131.5
      },
      "raw": {
       "FMEZC": 131.5,
       "FMEZO": 131.5,
       "ORCHC": 173.5,
       "ORCHO": 88.75,
-      "RMEZZ": 110.75
+      "RMEZZ": 131.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092564?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 8:00 PM": {
      "low": 88.75,
-     "seats": 364,
+     "seats": 346,
      "secs": {
       "mezz": 131.5,
       "orch": 88.75,
@@ -3333,7 +3521,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 173.5,
-     "seats": 233,
+     "seats": 228,
      "secs": {
       "mezz": 278,
       "orch": 173.5,
@@ -3350,7 +3538,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 173.5,
-     "seats": 386,
+     "seats": 374,
      "secs": {
       "mezz": 193.5,
       "orch": 173.5,
@@ -3367,7 +3555,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 141.5,
-     "seats": 343,
+     "seats": 335,
      "secs": {
       "mezz": 193.5,
       "orch": 173.5,
@@ -3384,7 +3572,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 119.25,
-     "seats": 288,
+     "seats": 296,
      "secs": {
       "mezz": 193.5,
       "orch": 173.5,
@@ -3401,7 +3589,7 @@ window.TM_BD = {
     },
     "2026-12-14 7:00 PM": {
      "low": 141.5,
-     "seats": 293,
+     "seats": 288,
      "secs": {
       "mezz": 193.5,
       "orch": 173.5,
@@ -3418,7 +3606,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 100.75,
-     "seats": 325,
+     "seats": 305,
      "secs": {
       "mezz": 131.5,
       "orch": 100.75,
@@ -3435,7 +3623,7 @@ window.TM_BD = {
     },
     "2026-12-17 2:00 PM": {
      "low": 110.75,
-     "seats": 245,
+     "seats": 243,
      "secs": {
       "mezz": 227,
       "orch": 193.5,
@@ -3452,7 +3640,7 @@ window.TM_BD = {
     },
     "2026-12-17 8:00 PM": {
      "low": 100.75,
-     "seats": 463,
+     "seats": 439,
      "secs": {
       "mezz": 131.5,
       "orch": 100.75,
@@ -3469,7 +3657,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 100.75,
-     "seats": 429,
+     "seats": 417,
      "secs": {
       "mezz": 131.5,
       "orch": 100.75,
@@ -3478,11 +3666,45 @@ window.TM_BD = {
      "raw": {
       "FMEZC": 161.5,
       "FMEZO": 131.5,
-      "ORCHC": 131.5,
+      "ORCHC": 173.5,
       "ORCHO": 100.75,
       "RMEZZ": 141.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092571?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 141.5,
+     "seats": 332,
+     "secs": {
+      "mezz": 193.5,
+      "orch": 173.5,
+      "rmezz": 141.5
+     },
+     "raw": {
+      "FMEZC": 247,
+      "FMEZO": 193.5,
+      "ORCHC": 227,
+      "ORCHO": 173.5,
+      "RMEZZ": 141.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092574?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 110.75,
+     "seats": 305,
+     "secs": {
+      "mezz": 193.5,
+      "orch": 173.5,
+      "rmezz": 110.75
+     },
+     "raw": {
+      "FMEZC": 247,
+      "FMEZO": 193.5,
+      "ORCHC": 247,
+      "ORCHO": 173.5,
+      "RMEZZ": 110.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/843473/the-great-gatsby-2092577?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -3491,30 +3713,15 @@ window.TM_BD = {
    "name": "Downstate",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 52.75,
-     "seats": 291,
-     "secs": {
-      "mezz": 52.75,
-      "orch": 74.75
-     },
-     "raw": {
-      "MEZZC": 74.75,
-      "MEZZO": 52.75,
-      "ORCHC": 126.5,
-      "ORCHO": 74.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678/downstate-2275629?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 6:30 PM": {
      "low": 52.75,
-     "seats": 398,
+     "seats": 303,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
      },
      "raw": {
-      "MEZZC": 52.75,
+      "MEZZC": 126.5,
       "MEZZO": 52.75,
       "ORCHC": 126.5,
       "ORCHO": 74.75
@@ -3523,7 +3730,7 @@ window.TM_BD = {
     },
     "2026-12-07 7:00 PM": {
      "low": 74.75,
-     "seats": 321,
+     "seats": 316,
      "secs": {
       "mezz": 74.75,
       "orch": 74.75
@@ -3538,7 +3745,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 52.75,
-     "seats": 365,
+     "seats": 358,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
@@ -3553,7 +3760,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 74.75,
-     "seats": 311,
+     "seats": 305,
      "secs": {
       "mezz": 74.75,
       "orch": 74.75
@@ -3568,7 +3775,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 52.75,
-     "seats": 366,
+     "seats": 365,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
@@ -3583,7 +3790,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 52.75,
-     "seats": 374,
+     "seats": 372,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
@@ -3598,7 +3805,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 52.75,
-     "seats": 441,
+     "seats": 440,
      "secs": {
       "mezz": 52.75,
       "orch": 52.75
@@ -3613,7 +3820,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 52.75,
-     "seats": 415,
+     "seats": 411,
      "secs": {
       "mezz": 52.75,
       "orch": 52.75
@@ -3628,22 +3835,22 @@ window.TM_BD = {
     },
     "2026-12-13 6:30 PM": {
      "low": 52.75,
-     "seats": 451,
+     "seats": 445,
      "secs": {
       "mezz": 52.75,
-      "orch": 52.75
+      "orch": 74.75
      },
      "raw": {
       "MEZZC": 74.75,
       "MEZZO": 52.75,
       "ORCHC": 126.5,
-      "ORCHO": 52.75
+      "ORCHO": 74.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678/downstate-2275633?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-14 7:00 PM": {
      "low": 52.75,
-     "seats": 381,
+     "seats": 377,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
@@ -3658,7 +3865,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 52.75,
-     "seats": 360,
+     "seats": 357,
      "secs": {
       "mezz": 52.75,
       "orch": 74.75
@@ -3673,7 +3880,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 52.75,
-     "seats": 358,
+     "seats": 351,
      "secs": {
       "mezz": 52.75,
       "orch": 52.75
@@ -3688,7 +3895,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 52.75,
-     "seats": 456,
+     "seats": 446,
      "secs": {
       "mezz": 52.75,
       "orch": 52.75
@@ -3700,6 +3907,36 @@ window.TM_BD = {
       "ORCHO": 52.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678/downstate-2275622?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 52.75,
+     "seats": 392,
+     "secs": {
+      "mezz": 52.75,
+      "orch": 74.75
+     },
+     "raw": {
+      "MEZZC": 52.75,
+      "MEZZO": 52.75,
+      "ORCHC": 126.5,
+      "ORCHO": 74.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678/downstate-2275625?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 52.75,
+     "seats": 473,
+     "secs": {
+      "mezz": 52.75,
+      "orch": 52.75
+     },
+     "raw": {
+      "MEZZC": 52.75,
+      "MEZZO": 52.75,
+      "ORCHC": 126.5,
+      "ORCHO": 52.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/369678/downstate-2275628?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -3714,84 +3951,69 @@ window.TM_BD = {
    "name": "Much Ado About Nothing",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 95.75,
-     "seats": 28,
-     "secs": {
-      "mezz": 143,
-      "orch": 95.75
-     },
-     "raw": {
-      "MEZZC": 143,
-      "MEZZO": 185,
-      "ORCHC": 185,
-      "ORCHO": 95.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116371?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
-     "low": 143,
-     "seats": 182,
+     "low": 134,
+     "seats": 164,
      "secs": {
       "mezz": 143,
-      "orch": 163
+      "orch": 134
      },
      "raw": {
       "MEZZC": 143,
-      "MEZZO": 185,
-      "ORCHC": 163,
-      "ORCHO": 163
+      "MEZZO": 150,
+      "ORCHC": 150,
+      "ORCHO": 134
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116372?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 2:00 PM": {
-     "low": 133,
-     "seats": 157,
+     "low": 126,
+     "seats": 147,
      "secs": {
-      "mezz": 153,
-      "orch": 133
+      "mezz": 142,
+      "orch": 126
      },
      "raw": {
       "MEZZC": 153,
-      "MEZZO": 175,
-      "ORCHC": 175,
-      "ORCHO": 133
+      "MEZZO": 142,
+      "ORCHC": 142,
+      "ORCHO": 126
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116374?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:30 PM": {
-     "low": 110.75,
-     "seats": 201,
+     "low": 107.75,
+     "seats": 153,
      "secs": {
-      "mezz": 110.75,
-      "orch": 110.75
+      "mezz": 134,
+      "orch": 107.75
      },
      "raw": {
-      "MEZZC": 133,
-      "MEZZO": 110.75,
-      "ORCHC": 133,
-      "ORCHO": 110.75
+      "MEZZC": 168,
+      "MEZZO": 134,
+      "ORCHC": 107.75,
+      "ORCHO": 107.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116376?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 7:00 PM": {
      "low": 205,
-     "seats": 241,
+     "seats": 236,
      "secs": {
       "mezz": 205,
-      "orch": 205
+      "orch": 208
      },
      "raw": {
       "MEZZC": 250,
       "MEZZO": 205,
-      "ORCHC": 260,
-      "ORCHO": 205
+      "ORCHC": 208,
+      "ORCHO": 208
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116378?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:00 PM": {
      "low": 175,
-     "seats": 166,
+     "seats": 162,
      "secs": {
       "mezz": 175,
       "orch": 205
@@ -3805,15 +4027,23 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116380?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 2:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
+     "low": 185,
+     "seats": 188,
+     "secs": {
+      "mezz": 230,
+      "orch": 185
+     },
+     "raw": {
+      "MEZZC": 270,
+      "MEZZO": 230,
+      "ORCHC": 270,
+      "ORCHO": 185
+     },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116382?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 8:00 PM": {
      "low": 185,
-     "seats": 167,
+     "seats": 163,
      "secs": {
       "mezz": 195,
       "orch": 185
@@ -3827,15 +4057,15 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116384?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-13 2:00 PM": {
-     "low": 120.75,
-     "seats": 285,
+     "low": 133,
+     "seats": 277,
      "secs": {
-      "mezz": 120.75,
+      "mezz": 163,
       "orch": 133
      },
      "raw": {
       "MEZZC": 205,
-      "MEZZO": 120.75,
+      "MEZZO": 163,
       "ORCHC": 195,
       "ORCHO": 133
      },
@@ -3843,7 +4073,7 @@ window.TM_BD = {
     },
     "2026-12-15 8:00 PM": {
      "low": 175,
-     "seats": 211,
+     "seats": 210,
      "secs": {
       "mezz": 175,
       "orch": 185
@@ -3858,7 +4088,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 133,
-     "seats": 244,
+     "seats": 239,
      "secs": {
       "mezz": 133,
       "orch": 133
@@ -3873,7 +4103,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 153,
-     "seats": 251,
+     "seats": 238,
      "secs": {
       "mezz": 153,
       "orch": 153
@@ -3888,7 +4118,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 163,
-     "seats": 306,
+     "seats": 296,
      "secs": {
       "mezz": 175,
       "orch": 163
@@ -3903,7 +4133,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 153,
-     "seats": 458,
+     "seats": 452,
      "secs": {
       "mezz": 153,
       "orch": 163
@@ -3915,6 +4145,36 @@ window.TM_BD = {
       "ORCHO": 163
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116381?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 153,
+     "seats": 443,
+     "secs": {
+      "mezz": 153,
+      "orch": 163
+     },
+     "raw": {
+      "MEZZC": 195,
+      "MEZZO": 153,
+      "ORCHC": 215,
+      "ORCHO": 163
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116383?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 153,
+     "seats": 347,
+     "secs": {
+      "mezz": 153,
+      "orch": 163
+     },
+     "raw": {
+      "MEZZC": 195,
+      "MEZZO": 153,
+      "ORCHC": 215,
+      "ORCHO": 163
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/682423/much-ado-about-nothing-2116385?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -3929,26 +4189,9 @@ window.TM_BD = {
    "name": "Operation Mincemeat",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/673728?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 70.75,
-     "seats": 196,
-     "secs": {
-      "mezz": 146.5,
-      "orch": 105.75,
-      "rmezz": 70.75
-     },
-     "raw": {
-      "FMEZZ": 146.5,
-      "ORCHC": 146.5,
-      "ORCHO": 105.75,
-      "RMEZPV": 70.75,
-      "RMEZZ": 84.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/673728/operation-mincemeat-2048542?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:30 PM": {
      "low": 70.75,
-     "seats": 302,
+     "seats": 224,
      "secs": {
       "mezz": 126.5,
       "orch": 105.75,
@@ -3965,7 +4208,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 60.75,
-     "seats": 229,
+     "seats": 211,
      "secs": {
       "mezz": 136.5,
       "orch": 74.75,
@@ -3982,13 +4225,13 @@ window.TM_BD = {
     },
     "2026-12-09 2:00 PM": {
      "low": 60.75,
-     "seats": 73,
+     "seats": 64,
      "secs": {
       "orch": 95.75,
       "rmezz": 60.75
      },
      "raw": {
-      "ORCHC": 126.5,
+      "ORCHC": 178,
       "ORCHO": 95.75,
       "RMEZPV": 60.75,
       "RMEZZ": 126.5
@@ -3997,7 +4240,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 60.75,
-     "seats": 121,
+     "seats": 137,
      "secs": {
       "mezz": 136.5,
       "orch": 74.75,
@@ -4005,7 +4248,7 @@ window.TM_BD = {
      },
      "raw": {
       "FMEZZ": 136.5,
-      "ORCHC": 136.5,
+      "ORCHC": 114.25,
       "ORCHO": 74.75,
       "RMEZPV": 60.75,
       "RMEZZ": 95.75
@@ -4014,7 +4257,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:30 PM": {
      "low": 60.75,
-     "seats": 61,
+     "seats": 54,
      "secs": {
       "mezz": 136.5,
       "orch": 95.75,
@@ -4031,7 +4274,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 70.75,
-     "seats": 90,
+     "seats": 85,
      "secs": {
       "mezz": 208,
       "orch": 105.75,
@@ -4047,7 +4290,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 91.75,
-     "seats": 187,
+     "seats": 176,
      "secs": {
       "mezz": 168.5,
       "orch": 128,
@@ -4064,7 +4307,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 70.75,
-     "seats": 239,
+     "seats": 237,
      "secs": {
       "mezz": 146.5,
       "orch": 105.75,
@@ -4081,7 +4324,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:30 PM": {
      "low": 70.75,
-     "seats": 384,
+     "seats": 376,
      "secs": {
       "mezz": 146.5,
       "orch": 105.75,
@@ -4098,7 +4341,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 60.75,
-     "seats": 241,
+     "seats": 231,
      "secs": {
       "mezz": 136.5,
       "orch": 74.75,
@@ -4115,7 +4358,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 60.75,
-     "seats": 145,
+     "seats": 143,
      "secs": {
       "mezz": 136.5,
       "orch": 95.75,
@@ -4132,7 +4375,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 60.75,
-     "seats": 227,
+     "seats": 219,
      "secs": {
       "mezz": 136.5,
       "orch": 74.75,
@@ -4149,7 +4392,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:30 PM": {
      "low": 60.75,
-     "seats": 184,
+     "seats": 177,
      "secs": {
       "mezz": 136.5,
       "orch": 95.75,
@@ -4163,6 +4406,40 @@ window.TM_BD = {
       "RMEZZ": 60.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/673728/operation-mincemeat-2048535?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 60.75,
+     "seats": 171,
+     "secs": {
+      "mezz": 136.5,
+      "orch": 95.75,
+      "rmezz": 60.75
+     },
+     "raw": {
+      "FMEZZ": 136.5,
+      "ORCHC": 136.5,
+      "ORCHO": 95.75,
+      "RMEZPV": 60.75,
+      "RMEZZ": 74.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/673728/operation-mincemeat-2048538?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 60.75,
+     "seats": 273,
+     "secs": {
+      "mezz": 136.5,
+      "orch": 95.75,
+      "rmezz": 60.75
+     },
+     "raw": {
+      "FMEZZ": 136.5,
+      "ORCHC": 136.5,
+      "ORCHO": 95.75,
+      "RMEZPV": 60.75,
+      "RMEZZ": 74.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/673728/operation-mincemeat-2048541?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -4171,35 +4448,21 @@ window.TM_BD = {
    "name": "Oh, Mary!",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 188,
-     "seats": 51,
-     "secs": {
-      "orch": 188
-     },
-     "raw": {
-      "ORCHC": 244,
-      "ORCHO": 188
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033262?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 6:30 PM": {
-     "low": 146.5,
-     "seats": 27,
+     "low": 234,
+     "seats": 22,
      "secs": {
-      "mezz": 146.5,
-      "orch": 198
+      "orch": 234
      },
      "raw": {
-      "MEZZO": 146.5,
-      "ORCHC": 244,
-      "ORCHO": 198
+      "ORCHC": 274,
+      "ORCHO": 234
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033265?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-08 7:30 PM": {
      "low": 84.75,
-     "seats": 156,
+     "seats": 143,
      "secs": {
       "balc": 84.75,
       "mezz": 136.5,
@@ -4208,16 +4471,16 @@ window.TM_BD = {
      "raw": {
       "BALC": 115.75,
       "BALCPV": 84.75,
-      "MEZZC": 146.5,
+      "MEZZC": 178.5,
       "MEZZO": 136.5,
-      "ORCHC": 198,
+      "ORCHC": 244,
       "ORCHO": 188
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033245?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:30 PM": {
      "low": 178.5,
-     "seats": 83,
+     "seats": 77,
      "secs": {
       "mezz": 178.5,
       "orch": 198
@@ -4231,20 +4494,23 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033248?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 7:30 PM": {
-     "low": 274,
-     "seats": 53,
+     "low": 178.5,
+     "seats": 72,
      "secs": {
-      "orch": 274
+      "mezz": 178.5,
+      "orch": 234
      },
      "raw": {
+      "MEZZC": 178.5,
+      "MEZZO": 178.5,
       "ORCHC": 274,
-      "ORCHO": 274
+      "ORCHO": 234
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033251?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:30 PM": {
      "low": 115.75,
-     "seats": 18,
+     "seats": 15,
      "secs": {
       "balc": 115.75,
       "orch": 274
@@ -4258,7 +4524,7 @@ window.TM_BD = {
     },
     "2026-12-12 5:00 PM": {
      "low": 225,
-     "seats": 29,
+     "seats": 27,
      "secs": {
       "orch": 225
      },
@@ -4270,7 +4536,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:30 PM": {
      "low": 168.5,
-     "seats": 41,
+     "seats": 39,
      "secs": {
       "mezz": 168.5,
       "orch": 225
@@ -4284,7 +4550,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 115.75,
-     "seats": 55,
+     "seats": 46,
      "secs": {
       "balc": 115.75,
       "mezz": 244,
@@ -4300,7 +4566,7 @@ window.TM_BD = {
     },
     "2026-12-13 6:30 PM": {
      "low": 115.75,
-     "seats": 70,
+     "seats": 61,
      "secs": {
       "balc": 115.75,
       "mezz": 187,
@@ -4318,7 +4584,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:30 PM": {
      "low": 115.75,
-     "seats": 116,
+     "seats": 109,
      "secs": {
       "balc": 115.75,
       "mezz": 178.5,
@@ -4336,7 +4602,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 115.75,
-     "seats": 154,
+     "seats": 151,
      "secs": {
       "balc": 115.75,
       "mezz": 115.75,
@@ -4356,7 +4622,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:30 PM": {
      "low": 115.75,
-     "seats": 163,
+     "seats": 161,
      "secs": {
       "balc": 115.75,
       "mezz": 115.75,
@@ -4376,7 +4642,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:30 PM": {
      "low": 115.75,
-     "seats": 119,
+     "seats": 117,
      "secs": {
       "balc": 115.75,
       "mezz": 187,
@@ -4391,6 +4657,42 @@ window.TM_BD = {
       "ORCHO": 225
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033255?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 5:00 PM": {
+     "low": 115.75,
+     "seats": 76,
+     "secs": {
+      "balc": 115.75,
+      "mezz": 115.75,
+      "orch": 225
+     },
+     "raw": {
+      "BALC": 115.75,
+      "MEZZC": 500.5,
+      "MEZZO": 187,
+      "MEZZPV": 115.75,
+      "ORCHC": 440.5,
+      "ORCHO": 225
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033258?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:30 PM": {
+     "low": 115.75,
+     "seats": 137,
+     "secs": {
+      "balc": 115.75,
+      "mezz": 115.75,
+      "orch": 225
+     },
+     "raw": {
+      "BALCPV": 115.75,
+      "MEZZC": 244,
+      "MEZZO": 274,
+      "MEZZPV": 115.75,
+      "ORCHC": 440.5,
+      "ORCHO": 225
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/646279/oh-mary-2033261?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -4399,29 +4701,15 @@ window.TM_BD = {
    "name": "Here There Are Blueberries",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 153,
-     "seats": 12,
-     "secs": {
-      "orch": 153
-     },
-     "raw": {
-      "ORCHC": 320,
-      "ORCHO": 153
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2247998?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-07 7:00 PM": {
      "low": 59.75,
-     "seats": 44,
+     "seats": 43,
      "secs": {
-      "mezz": 175,
       "orch": 133,
       "rmezz": 59.75
      },
      "raw": {
-      "FMEZZ": 175,
-      "ORCHC": 372.5,
+      "ORCHC": 215,
       "ORCHO": 133,
       "RMEZZ": 59.75
      },
@@ -4429,7 +4717,7 @@ window.TM_BD = {
     },
     "2026-12-09 2:00 PM": {
      "low": 195,
-     "seats": 33,
+     "seats": 26,
      "secs": {
       "mezz": 195,
       "orch": 246
@@ -4443,7 +4731,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 69.75,
-     "seats": 45,
+     "seats": 34,
      "secs": {
       "mezz": 175,
       "orch": 175,
@@ -4474,24 +4762,22 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2248007?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:00 PM": {
-     "low": 59.75,
-     "seats": 36,
+     "low": 89.75,
+     "seats": 35,
      "secs": {
       "mezz": 89.75,
-      "orch": 133,
-      "rmezz": 59.75
+      "orch": 133
      },
      "raw": {
       "FMEZZ": 89.75,
-      "ORCHC": 246,
-      "ORCHO": 133,
-      "RMEZZ": 59.75
+      "ORCHC": 175,
+      "ORCHO": 133
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2247987?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 2:00 PM": {
      "low": 175,
-     "seats": 46,
+     "seats": 39,
      "secs": {
       "mezz": 175,
       "orch": 175
@@ -4505,7 +4791,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 69.75,
-     "seats": 89,
+     "seats": 75,
      "secs": {
       "mezz": 110.75,
       "orch": 110.75,
@@ -4521,7 +4807,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 89.75,
-     "seats": 10,
+     "seats": 8,
      "secs": {
       "mezz": 195,
       "orch": 246,
@@ -4537,7 +4823,7 @@ window.TM_BD = {
     },
     "2026-12-14 7:00 PM": {
      "low": 175,
-     "seats": 17,
+     "seats": 14,
      "secs": {
       "mezz": 175,
       "orch": 175
@@ -4584,7 +4870,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 50.75,
-     "seats": 197,
+     "seats": 189,
      "secs": {
       "mezz": 89.75,
       "orch": 89.75,
@@ -4597,6 +4883,38 @@ window.TM_BD = {
       "RMEZZ": 50.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2247988?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 69.75,
+     "seats": 65,
+     "secs": {
+      "mezz": 133,
+      "orch": 153,
+      "rmezz": 69.75
+     },
+     "raw": {
+      "FMEZZ": 133,
+      "ORCHC": 296,
+      "ORCHO": 153,
+      "RMEZZ": 69.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2247992?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 59.75,
+     "seats": 141,
+     "secs": {
+      "mezz": 89.75,
+      "orch": 89.75,
+      "rmezz": 59.75
+     },
+     "raw": {
+      "FMEZZ": 89.75,
+      "ORCHC": 153,
+      "ORCHO": 89.75,
+      "RMEZZ": 59.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/437384/here-there-are-blueberries-2247996?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -4611,40 +4929,25 @@ window.TM_BD = {
    "name": "Just In Time",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 126.5,
-     "seats": 44,
-     "secs": {
-      "stage": 278,
-      "orch": 126.5
-     },
-     "raw": {
-      "FLOOR": 278,
-      "ORCH": 126.5,
-      "ORCH.": 126.5,
-      "TABLE": 298
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210296?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
-     "low": 84.75,
-     "seats": 86,
+     "low": 95.75,
+     "seats": 52,
      "secs": {
       "stage": 208,
-      "orch": 84.75
+      "orch": 95.75
      },
      "raw": {
       "BANQTE": 208,
       "FLOOR": 278,
-      "ORCH": 84.75,
+      "ORCH": 208,
       "ORCH.": 95.75,
-      "TABLE": 298
+      "TABLE": 248
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210276?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 2:00 PM": {
      "low": 95.75,
-     "seats": 136,
+     "seats": 138,
      "secs": {
       "stage": 188,
       "orch": 95.75
@@ -4659,40 +4962,40 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210279?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 1:00 PM": {
-     "low": 84.75,
-     "seats": 161,
+     "low": 64.75,
+     "seats": 199,
      "secs": {
       "stage": 188,
-      "orch": 84.75
+      "orch": 64.75
      },
      "raw": {
-      "BANQTE": 400.5,
+      "BANQTE": 278,
       "FLOOR": 188,
-      "ORCH": 84.75,
-      "ORCH.": 95.75,
+      "ORCH": 64.75,
+      "ORCH.": 74.75,
       "TABLE": 400.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210282?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 7:00 PM": {
-     "low": 74.75,
-     "seats": 166,
+     "low": 64.75,
+     "seats": 193,
      "secs": {
       "stage": 188,
-      "orch": 74.75
+      "orch": 64.75
      },
      "raw": {
-      "BANQTE": 400.5,
+      "BANQTE": 278,
       "FLOOR": 188,
-      "ORCH": 74.75,
-      "ORCH.": 95.75,
-      "TABLE": 500.5
+      "ORCH": 64.75,
+      "ORCH.": 74.75,
+      "TABLE": 400.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210285?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 8:00 PM": {
      "low": 74.75,
-     "seats": 107,
+     "seats": 105,
      "secs": {
       "stage": 188,
       "orch": 74.75
@@ -4708,7 +5011,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 64.75,
-     "seats": 112,
+     "seats": 109,
      "secs": {
       "stage": 188,
       "orch": 64.75
@@ -4723,7 +5026,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 64.75,
-     "seats": 171,
+     "seats": 166,
      "secs": {
       "stage": 188,
       "orch": 64.75
@@ -4739,7 +5042,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 95.75,
-     "seats": 104,
+     "seats": 159,
      "secs": {
       "stage": 188,
       "orch": 95.75
@@ -4747,15 +5050,15 @@ window.TM_BD = {
      "raw": {
       "BANQTE": 400.5,
       "FLOOR": 188,
-      "ORCH": 146.5,
+      "ORCH": 95.75,
       "ORCH.": 95.75,
-      "TABLE": 603
+      "TABLE": 500.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210297?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-15 7:00 PM": {
      "low": 74.75,
-     "seats": 154,
+     "seats": 148,
      "secs": {
       "stage": 208,
       "orch": 74.75
@@ -4770,7 +5073,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 74.75,
-     "seats": 186,
+     "seats": 184,
      "secs": {
       "stage": 188,
       "orch": 74.75
@@ -4786,7 +5089,7 @@ window.TM_BD = {
     },
     "2026-12-17 1:00 PM": {
      "low": 74.75,
-     "seats": 281,
+     "seats": 276,
      "secs": {
       "stage": 188,
       "orch": 74.75
@@ -4818,7 +5121,7 @@ window.TM_BD = {
     },
     "2026-12-18 8:00 PM": {
      "low": 64.75,
-     "seats": 175,
+     "seats": 169,
      "secs": {
       "stage": 188,
       "orch": 64.75
@@ -4831,6 +5134,38 @@ window.TM_BD = {
       "TABLE": 400.5
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210289?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 95.75,
+     "seats": 137,
+     "secs": {
+      "stage": 188,
+      "orch": 95.75
+     },
+     "raw": {
+      "BANQTE": 400.5,
+      "FLOOR": 188,
+      "ORCH": 126.5,
+      "ORCH.": 95.75,
+      "TABLE": 400.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210292?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 74.75,
+     "seats": 184,
+     "secs": {
+      "stage": 188,
+      "orch": 74.75
+     },
+     "raw": {
+      "BANQTE": 450.5,
+      "FLOOR": 188,
+      "ORCH": 74.75,
+      "ORCH.": 74.75,
+      "TABLE": 500.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/587846/just-in-time-2210295?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -4839,20 +5174,9 @@ window.TM_BD = {
    "name": "A Few Good Men",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 215,
-     "seats": 1,
-     "secs": {
-      "box": 215
-     },
-     "raw": {
-      "LOGEC": 215
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181473?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 215,
-     "seats": 31,
+     "seats": 43,
      "secs": {
       "box": 215,
       "orch": 215
@@ -4866,7 +5190,7 @@ window.TM_BD = {
     },
     "2026-12-09 2:00 PM": {
      "low": 215,
-     "seats": 62,
+     "seats": 56,
      "secs": {
       "box": 215,
       "orch": 215
@@ -4880,7 +5204,7 @@ window.TM_BD = {
     },
     "2026-12-09 8:00 PM": {
      "low": 195,
-     "seats": 82,
+     "seats": 76,
      "secs": {
       "box": 215,
       "orch": 195
@@ -4894,51 +5218,56 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 215,
-     "seats": 17,
+     "seats": 25,
      "secs": {
-      "box": 320,
+      "box": 215,
       "orch": 215
      },
      "raw": {
-      "LOGEC": 320,
-      "ORCHC": 422.5,
+      "LOGEC": 215,
+      "ORCHC": 320,
       "ORCHO": 215
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181438?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-11 7:00 PM": {
      "low": 215,
-     "seats": 2,
-     "secs": {
-      "orch": 215
-     },
-     "raw": {
-      "ORCHC": 215
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181447?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-12 2:00 PM": {
-     "low": 320,
-     "seats": 2,
-     "secs": {
-      "box": 320
-     },
-     "raw": {
-      "LOGEC": 320
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181456?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-12 8:00 PM": {
-     "low": 215,
-     "seats": 24,
+     "seats": 23,
      "secs": {
       "box": 320,
       "orch": 215
      },
      "raw": {
       "LOGEC": 320,
+      "ORCHC": 215,
+      "ORCHO": 320
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181447?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-12 2:00 PM": {
+     "low": 320,
+     "seats": 3,
+     "secs": {
+      "box": 320,
+      "orch": 422.5
+     },
+     "raw": {
+      "LOGEC": 320,
+      "ORCHC": 422.5
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181456?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-12 8:00 PM": {
+     "low": 320,
+     "seats": 16,
+     "secs": {
+      "box": 320,
+      "orch": 320
+     },
+     "raw": {
+      "LOGEC": 320,
       "ORCHC": 422.5,
-      "ORCHO": 215
+      "ORCHO": 320
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181465?trafficSource=agentic&trafficChannel=api"
     },
@@ -4957,7 +5286,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 215,
-     "seats": 36,
+     "seats": 30,
      "secs": {
       "box": 215,
       "orch": 215
@@ -4971,7 +5300,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 215,
-     "seats": 60,
+     "seats": 56,
      "secs": {
       "box": 215,
       "orch": 215
@@ -5023,6 +5352,34 @@ window.TM_BD = {
       "ORCHO": 215
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181448?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 320,
+     "seats": 15,
+     "secs": {
+      "box": 320,
+      "orch": 320
+     },
+     "raw": {
+      "LOGEC": 320,
+      "ORCHC": 320,
+      "ORCHO": 320
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181457?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 215,
+     "seats": 16,
+     "secs": {
+      "box": 320,
+      "orch": 215
+     },
+     "raw": {
+      "LOGEC": 320,
+      "ORCHC": 215,
+      "ORCHO": 320
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/233946/a-few-good-men-2181466?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -5043,53 +5400,9 @@ window.TM_BD = {
    "name": "Blue Man Group - A New Holiday Surprise",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 11:00 AM": {
-     "low": 59,
-     "seats": 674,
-     "secs": {
-      "mezz": 59,
-      "orch": 59,
-      "rmezz": 59
-     },
-     "raw": {
-      "FMEZZC": 145,
-      "FMEZZL": 145,
-      "FMEZZR": 145,
-      "MMEZZL": 59,
-      "MMEZZR": 59,
-      "ORCHC": 59,
-      "ORCHL": 59,
-      "ORCHR": 59,
-      "RMEZZL": 59,
-      "RMEZZR": 59
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274943?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 3:00 PM": {
-     "low": 59,
-     "seats": 608,
-     "secs": {
-      "mezz": 59,
-      "orch": 59,
-      "rmezz": 59
-     },
-     "raw": {
-      "FMEZZC": 145,
-      "FMEZZL": 145,
-      "FMEZZR": 145,
-      "MMEZZL": 59,
-      "MMEZZR": 59,
-      "ORCHC": 59,
-      "ORCHL": 59,
-      "ORCHR": 59,
-      "RMEZZL": 59,
-      "RMEZZR": 59
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274947?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 59,
-     "seats": 1216,
+     "seats": 1204,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5111,7 +5424,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 59,
-     "seats": 1187,
+     "seats": 1175,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5133,7 +5446,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 59,
-     "seats": 1089,
+     "seats": 1085,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5155,7 +5468,7 @@ window.TM_BD = {
     },
     "2026-12-12 11:00 AM": {
      "low": 59,
-     "seats": 790,
+     "seats": 768,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5177,7 +5490,7 @@ window.TM_BD = {
     },
     "2026-12-12 3:00 PM": {
      "low": 59,
-     "seats": 570,
+     "seats": 492,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5199,7 +5512,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 59,
-     "seats": 1059,
+     "seats": 1032,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5221,7 +5534,7 @@ window.TM_BD = {
     },
     "2026-12-13 11:00 AM": {
      "low": 59,
-     "seats": 861,
+     "seats": 842,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5243,7 +5556,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 59,
-     "seats": 878,
+     "seats": 867,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5265,7 +5578,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 59,
-     "seats": 1121,
+     "seats": 1116,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5287,7 +5600,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 59,
-     "seats": 1158,
+     "seats": 1154,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5309,7 +5622,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 59,
-     "seats": 1085,
+     "seats": 1076,
      "secs": {
       "mezz": 59,
       "orch": 59,
@@ -5328,6 +5641,72 @@ window.TM_BD = {
       "RMEZZR": 59
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274911?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 11:00 AM": {
+     "low": 59,
+     "seats": 841,
+     "secs": {
+      "mezz": 59,
+      "orch": 59,
+      "rmezz": 59
+     },
+     "raw": {
+      "FMEZZC": 145,
+      "FMEZZL": 145,
+      "FMEZZR": 145,
+      "MMEZZL": 59,
+      "MMEZZR": 59,
+      "ORCHC": 59,
+      "ORCHL": 59,
+      "ORCHR": 59,
+      "RMEZZL": 59,
+      "RMEZZR": 59
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274923?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 3:00 PM": {
+     "low": 59,
+     "seats": 804,
+     "secs": {
+      "mezz": 59,
+      "orch": 59,
+      "rmezz": 59
+     },
+     "raw": {
+      "FMEZZC": 145,
+      "FMEZZL": 145,
+      "FMEZZR": 145,
+      "MMEZZL": 59,
+      "MMEZZR": 59,
+      "ORCHC": 59,
+      "ORCHL": 59,
+      "ORCHR": 59,
+      "RMEZZL": 59,
+      "RMEZZR": 59
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274930?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 59,
+     "seats": 980,
+     "secs": {
+      "mezz": 59,
+      "orch": 59,
+      "rmezz": 59
+     },
+     "raw": {
+      "FMEZZC": 129,
+      "FMEZZL": 129,
+      "FMEZZR": 129,
+      "MMEZZL": 59,
+      "MMEZZR": 59,
+      "ORCHC": 59,
+      "ORCHL": 59,
+      "ORCHR": 59,
+      "RMEZZL": 59,
+      "RMEZZR": 59
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/258362/blue-man-group-a-new-holiday-surprise-2274937?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -5336,24 +5715,9 @@ window.TM_BD = {
    "name": "Schmigadoon!",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/724644?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 66.75,
-     "seats": 40,
-     "secs": {
-      "mezz": 76.75,
-      "orch": 66.75
-     },
-     "raw": {
-      "MEZZ": 76.75,
-      "ORCH C": 143,
-      "ORCH L": 97.75,
-      "ORCH R": 66.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/724644/schmigadoon-2105846?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 59.75,
-     "seats": 574,
+     "seats": 432,
      "secs": {
       "mezz": 59.75,
       "orch": 84.15
@@ -5368,7 +5732,7 @@ window.TM_BD = {
     },
     "2026-12-09 2:00 PM": {
      "low": 76.75,
-     "seats": 233,
+     "seats": 228,
      "secs": {
       "mezz": 76.75,
       "orch": 143
@@ -5383,7 +5747,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:30 PM": {
      "low": 59.75,
-     "seats": 550,
+     "seats": 431,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -5398,7 +5762,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 59.75,
-     "seats": 599,
+     "seats": 506,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -5413,7 +5777,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 63.51,
-     "seats": 389,
+     "seats": 378,
      "secs": {
       "mezz": 63.51,
       "orch": 63.51
@@ -5428,7 +5792,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 86.75,
-     "seats": 241,
+     "seats": 236,
      "secs": {
       "mezz": 86.75,
       "orch": 86.75
@@ -5458,7 +5822,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 72.91,
-     "seats": 381,
+     "seats": 367,
      "secs": {
       "mezz": 72.91,
       "orch": 72.91
@@ -5473,7 +5837,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 59.75,
-     "seats": 656,
+     "seats": 642,
      "secs": {
       "mezz": 59.75,
       "orch": 84.15
@@ -5488,7 +5852,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 85.13,
-     "seats": 464,
+     "seats": 453,
      "secs": {
       "mezz": 85.13,
       "orch": 85.13
@@ -5503,7 +5867,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:30 PM": {
      "low": 59.75,
-     "seats": 695,
+     "seats": 685,
      "secs": {
       "mezz": 59.75,
       "orch": 84.15
@@ -5518,7 +5882,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 63.51,
-     "seats": 658,
+     "seats": 649,
      "secs": {
       "mezz": 63.51,
       "orch": 63.51
@@ -5533,7 +5897,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 63.51,
-     "seats": 601,
+     "seats": 596,
      "secs": {
       "mezz": 63.51,
       "orch": 63.51
@@ -5545,6 +5909,36 @@ window.TM_BD = {
       "ORCH R": 63.51
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/724644/schmigadoon-2105794?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 89.75,
+     "seats": 473,
+     "secs": {
+      "mezz": 89.75,
+      "orch": 143
+     },
+     "raw": {
+      "MEZZ": 89.75,
+      "ORCH C": 195,
+      "ORCH L": 143,
+      "ORCH R": 143
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/724644/schmigadoon-2105812?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 63.51,
+     "seats": 562,
+     "secs": {
+      "mezz": 63.51,
+      "orch": 63.51
+     },
+     "raw": {
+      "MEZZ": 63.51,
+      "ORCH C": 130.3,
+      "ORCH L": 84.15,
+      "ORCH R": 63.51
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/724644/schmigadoon-2105829?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -5553,22 +5947,9 @@ window.TM_BD = {
    "name": "MJ",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/658436?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": 279,
-     "seats": 24,
-     "secs": {
-      "mezz": 350,
-      "orch": 279
-     },
-     "raw": {
-      "FMEZZ": 350,
-      "ORCH": 279
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/658436/mj-1917050?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": 239,
-     "seats": 218,
+     "seats": 200,
      "secs": {
       "mezz": 239,
       "orch": 259
@@ -5582,7 +5963,7 @@ window.TM_BD = {
     },
     "2026-12-09 1:00 PM": {
      "low": 239,
-     "seats": 298,
+     "seats": 296,
      "secs": {
       "mezz": 239,
       "orch": 279
@@ -5596,7 +5977,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 199,
-     "seats": 241,
+     "seats": 238,
      "secs": {
       "mezz": 199,
       "orch": 259
@@ -5610,7 +5991,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 199,
-     "seats": 265,
+     "seats": 263,
      "secs": {
       "mezz": 199,
       "orch": 199
@@ -5638,7 +6019,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 199,
-     "seats": 47,
+     "seats": 50,
      "secs": {
       "mezz": 199,
       "orch": 259
@@ -5652,7 +6033,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 199,
-     "seats": 97,
+     "seats": 95,
      "secs": {
       "mezz": 199,
       "orch": 259
@@ -5666,7 +6047,7 @@ window.TM_BD = {
     },
     "2026-12-13 3:00 PM": {
      "low": 199,
-     "seats": 119,
+     "seats": 105,
      "secs": {
       "mezz": 199,
       "orch": 259
@@ -5680,7 +6061,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 199,
-     "seats": 350,
+     "seats": 344,
      "secs": {
       "mezz": 199,
       "orch": 199
@@ -5694,7 +6075,7 @@ window.TM_BD = {
     },
     "2026-12-16 1:00 PM": {
      "low": 199,
-     "seats": 200,
+     "seats": 198,
      "secs": {
       "mezz": 199,
       "orch": 259
@@ -5708,7 +6089,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 149,
-     "seats": 500,
+     "seats": 485,
      "secs": {
       "mezz": 149,
       "orch": 149
@@ -5722,7 +6103,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 199,
-     "seats": 247,
+     "seats": 241,
      "secs": {
       "mezz": 199,
       "orch": 199
@@ -5747,6 +6128,34 @@ window.TM_BD = {
       "ORCH": 259
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/658436/mj-1916961?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 239,
+     "seats": 37,
+     "secs": {
+      "mezz": 239,
+      "orch": 259
+     },
+     "raw": {
+      "FMEZZ": 279,
+      "MEZZ": 239,
+      "ORCH": 259
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/658436/mj-1916994?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 239,
+     "seats": 24,
+     "secs": {
+      "mezz": 239,
+      "orch": 259
+     },
+     "raw": {
+      "FMEZZ": 279,
+      "MEZZ": 239,
+      "ORCH": 259
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/658436/mj-1917022?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -5755,51 +6164,37 @@ window.TM_BD = {
    "name": "SIX",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 120.75,
-     "seats": 87,
-     "secs": {
-      "mezz": 120.75,
-      "orch": 153
-     },
-     "raw": {
-      "FMEZZ": 215,
-      "MEZZ": 120.75,
-      "ORCH": 153
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211768?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:00 PM": {
-     "low": 79.75,
-     "seats": 271,
+     "low": 89.75,
+     "seats": 172,
      "secs": {
       "mezz": 89.75,
-      "orch": 79.75
+      "orch": 139
      },
      "raw": {
       "FMEZZ": 139,
       "MEZZ": 89.75,
-      "ORCH": 79.75
+      "ORCH": 139
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211771?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-07 7:00 PM": {
      "low": 79.75,
-     "seats": 471,
+     "seats": 451,
      "secs": {
-      "mezz": 79.75,
+      "mezz": 89.75,
       "orch": 79.75
      },
      "raw": {
       "FMEZZ": 163,
-      "MEZZ": 79.75,
+      "MEZZ": 89.75,
       "ORCH": 79.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211751?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:00 PM": {
      "low": 79.75,
-     "seats": 300,
+     "seats": 296,
      "secs": {
       "mezz": 99,
       "orch": 79.75
@@ -5813,7 +6208,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 79.75,
-     "seats": 516,
+     "seats": 508,
      "secs": {
       "mezz": 79.75,
       "orch": 79.75
@@ -5827,7 +6222,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 79.75,
-     "seats": 183,
+     "seats": 179,
      "secs": {
       "mezz": 89.75,
       "orch": 79.75
@@ -5841,7 +6236,7 @@ window.TM_BD = {
     },
     "2026-12-12 3:00 PM": {
      "low": 100.75,
-     "seats": 62,
+     "seats": 60,
      "secs": {
       "mezz": 100.75,
       "orch": 153
@@ -5855,7 +6250,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 89.75,
-     "seats": 327,
+     "seats": 319,
      "secs": {
       "mezz": 110.75,
       "orch": 89.75
@@ -5869,7 +6264,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 110.75,
-     "seats": 163,
+     "seats": 145,
      "secs": {
       "mezz": 110.75,
       "orch": 143
@@ -5883,7 +6278,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:00 PM": {
      "low": 79.75,
-     "seats": 507,
+     "seats": 503,
      "secs": {
       "mezz": 89.75,
       "orch": 79.75
@@ -5897,7 +6292,7 @@ window.TM_BD = {
     },
     "2026-12-14 7:00 PM": {
      "low": 79.75,
-     "seats": 518,
+     "seats": 502,
      "secs": {
       "mezz": 79.75,
       "orch": 99
@@ -5911,7 +6306,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 79.75,
-     "seats": 409,
+     "seats": 405,
      "secs": {
       "mezz": 79.75,
       "orch": 89
@@ -5925,7 +6320,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 79.75,
-     "seats": 493,
+     "seats": 491,
      "secs": {
       "mezz": 79.75,
       "orch": 133
@@ -5939,7 +6334,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 89.75,
-     "seats": 221,
+     "seats": 200,
      "secs": {
       "mezz": 89.75,
       "orch": 99
@@ -5950,6 +6345,34 @@ window.TM_BD = {
       "ORCH": 99
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211761?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 3:00 PM": {
+     "low": 100.75,
+     "seats": 103,
+     "secs": {
+      "mezz": 100.75,
+      "orch": 100.75
+     },
+     "raw": {
+      "FMEZZ": 215,
+      "MEZZ": 100.75,
+      "ORCH": 100.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211764?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 89.75,
+     "seats": 267,
+     "secs": {
+      "mezz": 89.75,
+      "orch": 143
+     },
+     "raw": {
+      "FMEZZ": 175,
+      "MEZZ": 89.75,
+      "ORCH": 143
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/719897/six-new-york-ny-2211767?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -5964,22 +6387,9 @@ window.TM_BD = {
    "name": "The Lion King",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/546654?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 149,
-     "seats": 264,
-     "secs": {
-      "mezz": 149,
-      "orch": 181
-     },
-     "raw": {
-      "MEZZ": 149,
-      "ORCH": 181
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/546654/the-lion-king-new-york-ny-2110159?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 6:30 PM": {
      "low": 153,
-     "seats": 263,
+     "seats": 194,
      "secs": {
       "mezz": 153,
       "orch": 163
@@ -5992,7 +6402,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 153,
-     "seats": 428,
+     "seats": 406,
      "secs": {
       "mezz": 153,
       "orch": 175
@@ -6005,7 +6415,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 149,
-     "seats": 330,
+     "seats": 324,
      "secs": {
       "mezz": 149,
       "orch": 171
@@ -6018,7 +6428,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 143,
-     "seats": 373,
+     "seats": 350,
      "secs": {
       "mezz": 143,
       "orch": 159
@@ -6031,7 +6441,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 149,
-     "seats": 379,
+     "seats": 373,
      "secs": {
       "mezz": 149,
       "orch": 171
@@ -6057,7 +6467,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:30 PM": {
      "low": 149,
-     "seats": 586,
+     "seats": 569,
      "secs": {
       "mezz": 149,
       "orch": 171
@@ -6070,7 +6480,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 143,
-     "seats": 671,
+     "seats": 654,
      "secs": {
       "mezz": 143,
       "orch": 173
@@ -6083,7 +6493,7 @@ window.TM_BD = {
     },
     "2026-12-13 6:30 PM": {
      "low": 143,
-     "seats": 805,
+     "seats": 764,
      "secs": {
       "mezz": 143,
       "orch": 153
@@ -6096,7 +6506,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 149,
-     "seats": 660,
+     "seats": 637,
      "secs": {
       "mezz": 149,
       "orch": 181
@@ -6109,7 +6519,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 153,
-     "seats": 557,
+     "seats": 541,
      "secs": {
       "mezz": 153,
       "orch": 163
@@ -6122,7 +6532,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 149,
-     "seats": 479,
+     "seats": 472,
      "secs": {
       "mezz": 149,
       "orch": 181
@@ -6135,7 +6545,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 185,
-     "seats": 526,
+     "seats": 512,
      "secs": {
       "mezz": 185,
       "orch": 201
@@ -6145,6 +6555,32 @@ window.TM_BD = {
       "ORCH": 201
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/546654/the-lion-king-new-york-ny-2110081?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 185,
+     "seats": 536,
+     "secs": {
+      "mezz": 185,
+      "orch": 240
+     },
+     "raw": {
+      "MEZZ": 185,
+      "ORCH": 240
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/546654/the-lion-king-new-york-ny-2110113?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:30 PM": {
+     "low": 185,
+     "seats": 579,
+     "secs": {
+      "mezz": 185,
+      "orch": 236
+     },
+     "raw": {
+      "MEZZ": 185,
+      "ORCH": 236
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/546654/the-lion-king-new-york-ny-2110122?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -6153,42 +6589,23 @@ window.TM_BD = {
    "name": "Hamilton",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 1:00 PM": {
-     "low": 320,
-     "seats": 36,
-     "secs": {
-      "box": 320,
-      "mezz": 320,
-      "orch": 320
-     },
-     "raw": {
-      "BOX B": 320,
-      "BOX C": 320,
-      "BOX G": 320,
-      "FMEZZ": 320,
-      "ORCH": 320
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1734424?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:00 PM": {
-     "low": 230,
-     "seats": 18,
+     "low": 250,
+     "seats": 8,
      "secs": {
       "box": 250,
-      "mezz": 320,
-      "orch": 230
+      "orch": 575
      },
      "raw": {
       "BOX E": 250,
       "BOX G": 250,
-      "FMEZZ": 320,
-      "ORCH": 230
+      "ORCH": 575
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1734446?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-08 7:00 PM": {
      "low": 215,
-     "seats": 115,
+     "seats": 86,
      "secs": {
       "box": 270,
       "orch": 270,
@@ -6198,8 +6615,6 @@ window.TM_BD = {
       "BOX A": 270,
       "BOX E": 270,
       "BOX F": 270,
-      "BOX G": 270,
-      "BOX H": 270,
       "ORCH": 270,
       "RMEZZ": 215
      },
@@ -6228,7 +6643,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 250,
-     "seats": 130,
+     "seats": 114,
      "secs": {
       "box": 270,
       "mezz": 250,
@@ -6247,7 +6662,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 270,
-     "seats": 30,
+     "seats": 36,
      "secs": {
       "box": 270,
       "mezz": 575,
@@ -6279,7 +6694,7 @@ window.TM_BD = {
     },
     "2026-12-12 1:00 PM": {
      "low": 320,
-     "seats": 22,
+     "seats": 21,
      "secs": {
       "box": 320,
       "mezz": 422.5,
@@ -6294,7 +6709,7 @@ window.TM_BD = {
     },
     "2026-12-12 7:00 PM": {
      "low": 320,
-     "seats": 27,
+     "seats": 25,
      "secs": {
       "box": 320,
       "mezz": 422.5,
@@ -6311,7 +6726,7 @@ window.TM_BD = {
     },
     "2026-12-13 1:00 PM": {
      "low": 320,
-     "seats": 53,
+     "seats": 47,
      "secs": {
       "box": 320,
       "mezz": 422.5,
@@ -6327,27 +6742,25 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1734425?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-15 7:00 PM": {
-     "low": 230,
-     "seats": 21,
+     "low": 300,
+     "seats": 20,
      "secs": {
       "box": 300,
       "mezz": 300,
-      "orch": 300,
-      "rmezz": 230
+      "orch": 300
      },
      "raw": {
       "BOX A": 300,
       "BOX B": 300,
       "BOX G": 300,
       "FMEZZ": 300,
-      "ORCH": 300,
-      "RMEZZ": 230
+      "ORCH": 300
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1742621?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-16 7:00 PM": {
      "low": 300,
-     "seats": 36,
+     "seats": 31,
      "secs": {
       "box": 300,
       "mezz": 300,
@@ -6365,7 +6778,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 250,
-     "seats": 50,
+     "seats": 46,
      "secs": {
       "box": 300,
       "mezz": 300,
@@ -6402,6 +6815,41 @@ window.TM_BD = {
       "RMEZZ": 270
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1734538?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 1:00 PM": {
+     "low": 270,
+     "seats": 41,
+     "secs": {
+      "mezz": 320,
+      "orch": 320,
+      "rmezz": 270
+     },
+     "raw": {
+      "FMEZZ": 320,
+      "ORCH": 320,
+      "RMEZZ": 270
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1737717?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 7:00 PM": {
+     "low": 320,
+     "seats": 38,
+     "secs": {
+      "box": 320,
+      "mezz": 320,
+      "orch": 320,
+      "rmezz": 320
+     },
+     "raw": {
+      "BOX A": 320,
+      "BOX B": 320,
+      "BOX G": 320,
+      "BOX H": 320,
+      "FMEZZ": 320,
+      "ORCH": 320,
+      "RMEZZ": 320
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/426458/hamilton-ny-1738692?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -6410,26 +6858,9 @@ window.TM_BD = {
    "name": "Wicked",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/942533?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 2:00 PM": {
-     "low": 97.75,
-     "seats": 302,
-     "secs": {
-      "mezz": 97.75,
-      "orch": 97.75,
-      "rmezz": 97.75
-     },
-     "raw": {
-      "FMEZZ": 129,
-      "MMEZZ": 97.75,
-      "ORCH": 149,
-      "ORCHST": 97.75,
-      "RMEZZ": 97.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/942533/wicked-ny-1845847?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-06 7:00 PM": {
      "low": 97.75,
-     "seats": 365,
+     "seats": 223,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6437,8 +6868,8 @@ window.TM_BD = {
      },
      "raw": {
       "FMEZZ": 97.75,
-      "MMEZZ": 97.75,
-      "ORCH": 149,
+      "MMEZZ": 110.75,
+      "ORCH": 110.75,
       "ORCHST": 97.75,
       "RMEZZ": 97.75
      },
@@ -6446,7 +6877,7 @@ window.TM_BD = {
     },
     "2026-12-08 7:00 PM": {
      "low": 97.75,
-     "seats": 439,
+     "seats": 432,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6463,7 +6894,7 @@ window.TM_BD = {
     },
     "2026-12-09 7:00 PM": {
      "low": 97.75,
-     "seats": 616,
+     "seats": 617,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6480,7 +6911,7 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 97.75,
-     "seats": 473,
+     "seats": 470,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6497,7 +6928,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 97.75,
-     "seats": 451,
+     "seats": 433,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6514,7 +6945,7 @@ window.TM_BD = {
     },
     "2026-12-12 2:00 PM": {
      "low": 97.75,
-     "seats": 240,
+     "seats": 259,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6523,7 +6954,7 @@ window.TM_BD = {
      "raw": {
       "FMEZZ": 97.75,
       "MMEZZ": 139,
-      "ORCH": 181,
+      "ORCH": 110.75,
       "ORCHST": 97.75,
       "RMEZZ": 139
      },
@@ -6531,7 +6962,7 @@ window.TM_BD = {
     },
     "2026-12-12 8:00 PM": {
      "low": 110.75,
-     "seats": 371,
+     "seats": 361,
      "secs": {
       "mezz": 110.75,
       "orch": 110.75,
@@ -6548,7 +6979,7 @@ window.TM_BD = {
     },
     "2026-12-13 2:00 PM": {
      "low": 97.75,
-     "seats": 535,
+     "seats": 516,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6565,7 +6996,7 @@ window.TM_BD = {
     },
     "2026-12-13 7:00 PM": {
      "low": 97.75,
-     "seats": 468,
+     "seats": 448,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6582,7 +7013,7 @@ window.TM_BD = {
     },
     "2026-12-15 7:00 PM": {
      "low": 97.75,
-     "seats": 279,
+     "seats": 276,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6599,7 +7030,7 @@ window.TM_BD = {
     },
     "2026-12-16 2:00 PM": {
      "low": 110.75,
-     "seats": 397,
+     "seats": 387,
      "secs": {
       "mezz": 110.75,
       "orch": 129,
@@ -6615,7 +7046,7 @@ window.TM_BD = {
     },
     "2026-12-16 7:00 PM": {
      "low": 97.75,
-     "seats": 467,
+     "seats": 457,
      "secs": {
       "mezz": 97.75,
       "orch": 97.75,
@@ -6632,7 +7063,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 129,
-     "seats": 356,
+     "seats": 336,
      "secs": {
       "mezz": 129,
       "orch": 139,
@@ -6646,6 +7077,40 @@ window.TM_BD = {
       "RMEZZ": 129
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/942533/wicked-ny-1845702?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": 129,
+     "seats": 476,
+     "secs": {
+      "mezz": 129,
+      "orch": 129,
+      "rmezz": 129
+     },
+     "raw": {
+      "FMEZZ": 129,
+      "MMEZZ": 149,
+      "ORCH": 181,
+      "ORCHST": 129,
+      "RMEZZ": 129
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/942533/wicked-ny-1845730?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 110.75,
+     "seats": 510,
+     "secs": {
+      "mezz": 110.75,
+      "orch": 110.75,
+      "rmezz": 129
+     },
+     "raw": {
+      "FMEZZ": 110.75,
+      "MMEZZ": 139,
+      "ORCH": 171,
+      "ORCHST": 110.75,
+      "RMEZZ": 129
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/942533/wicked-ny-1845758?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -6654,33 +7119,9 @@ window.TM_BD = {
    "name": "A Kidman Carol",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-05 8:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335513?trafficSource=agentic&trafficChannel=api"
-    },
-    "2026-12-06 5:00 PM": {
-     "low": 69.75,
-     "seats": 172,
-     "secs": {
-      "mezz": 69.75,
-      "orch": 69.75
-     },
-     "raw": {
-      "MEZZF": 133,
-      "MEZZL": 69.75,
-      "MEZZR": 69.75,
-      "ORCHC": 69.75,
-      "ORCHL": 69.75,
-      "ORCHR": 89.75
-     },
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335514?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-07 7:00 PM": {
      "low": 59.75,
-     "seats": 131,
+     "seats": 106,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -6688,9 +7129,8 @@ window.TM_BD = {
      "raw": {
       "MEZZF": 120.75,
       "MEZZL": 59.75,
-      "MEZZR": 100.75,
+      "MEZZR": 59.75,
       "ORCHC": 59.75,
-      "ORCHL": 79.75,
       "ORCHR": 79.75
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335515?trafficSource=agentic&trafficChannel=api"
@@ -6713,16 +7153,16 @@ window.TM_BD = {
     },
     "2026-12-10 7:00 PM": {
      "low": 59.75,
-     "seats": 126,
+     "seats": 150,
      "secs": {
       "mezz": 59.75,
-      "orch": 79.75
+      "orch": 59.75
      },
      "raw": {
       "MEZZF": 120.75,
       "MEZZL": 59.75,
       "MEZZR": 100.75,
-      "ORCHC": 100.75,
+      "ORCHC": 59.75,
       "ORCHL": 79.75,
       "ORCHR": 79.75
      },
@@ -6730,7 +7170,7 @@ window.TM_BD = {
     },
     "2026-12-11 7:00 PM": {
      "low": 69.75,
-     "seats": 225,
+     "seats": 222,
      "secs": {
       "mezz": 69.75,
       "orch": 69.75
@@ -6747,7 +7187,7 @@ window.TM_BD = {
     },
     "2026-12-11 9:30 PM": {
      "low": 31.74,
-     "seats": 253,
+     "seats": 233,
      "secs": {
       "mezz": 31.74,
       "orch": 31.74
@@ -6763,25 +7203,15 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335519?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 5:00 PM": {
-     "low": 69.75,
-     "seats": 213,
-     "secs": {
-      "mezz": 69.75,
-      "orch": 69.75
-     },
-     "raw": {
-      "MEZZF": 133,
-      "MEZZL": 69.75,
-      "MEZZR": 69.75,
-      "ORCHC": 69.75,
-      "ORCHL": 69.75,
-      "ORCHR": 69.75
-     },
+     "low": null,
+     "seats": 0,
+     "secs": {},
+     "raw": {},
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335520?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-12 8:00 PM": {
      "low": 69.75,
-     "seats": 212,
+     "seats": 210,
      "secs": {
       "mezz": 69.75,
       "orch": 69.75
@@ -6798,7 +7228,7 @@ window.TM_BD = {
     },
     "2026-12-13 5:00 PM": {
      "low": 69.75,
-     "seats": 213,
+     "seats": 211,
      "secs": {
       "mezz": 69.75,
       "orch": 69.75
@@ -6832,7 +7262,7 @@ window.TM_BD = {
     },
     "2026-12-16 5:00 PM": {
      "low": 59.75,
-     "seats": 294,
+     "seats": 292,
      "secs": {
       "mezz": 59.75,
       "orch": 59.75
@@ -6866,7 +7296,7 @@ window.TM_BD = {
     },
     "2026-12-17 7:00 PM": {
      "low": 59.75,
-     "seats": 205,
+     "seats": 204,
      "secs": {
       "mezz": 59.75,
       "orch": 79.75
@@ -6883,7 +7313,7 @@ window.TM_BD = {
     },
     "2026-12-18 7:00 PM": {
      "low": 69.75,
-     "seats": 238,
+     "seats": 237,
      "secs": {
       "mezz": 69.75,
       "orch": 69.75
@@ -6899,7 +7329,7 @@ window.TM_BD = {
     },
     "2026-12-18 9:30 PM": {
      "low": 31.74,
-     "seats": 266,
+     "seats": 245,
      "secs": {
       "mezz": 31.74,
       "orch": 31.74
@@ -6913,6 +7343,40 @@ window.TM_BD = {
       "ORCHR": 31.74
      },
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335528?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 5:00 PM": {
+     "low": 69.75,
+     "seats": 251,
+     "secs": {
+      "mezz": 69.75,
+      "orch": 69.75
+     },
+     "raw": {
+      "MEZZF": 133,
+      "MEZZL": 69.75,
+      "MEZZR": 69.75,
+      "ORCHC": 110.75,
+      "ORCHL": 69.75,
+      "ORCHR": 69.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335529?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 69.75,
+     "seats": 287,
+     "secs": {
+      "mezz": 69.75,
+      "orch": 69.75
+     },
+     "raw": {
+      "MEZZF": 133,
+      "MEZZL": 69.75,
+      "MEZZR": 69.75,
+      "ORCHC": 110.75,
+      "ORCHL": 69.75,
+      "ORCHR": 89.75
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/254362/a-kidman-carol-2335530?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -6921,13 +7385,6 @@ window.TM_BD = {
    "name": "August Wilson's Seven Guitars",
    "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364?trafficSource=agentic&trafficChannel=api",
    "perfs": {
-    "2026-12-06 3:00 PM": {
-     "low": null,
-     "seats": 0,
-     "secs": {},
-     "raw": {},
-     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222938?trafficSource=agentic&trafficChannel=api"
-    },
     "2026-12-08 7:00 PM": {
      "low": null,
      "seats": 0,
@@ -6943,14 +7400,10 @@ window.TM_BD = {
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222940?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-09 7:00 PM": {
-     "low": 215,
-     "seats": 12,
-     "secs": {
-      "orch": 215
-     },
-     "raw": {
-      "ORCH10": 215
-     },
+     "low": null,
+     "seats": 0,
+     "secs": {},
+     "raw": {},
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222941?trafficSource=agentic&trafficChannel=api"
     },
     "2026-12-10 12:00 PM": {
@@ -7022,6 +7475,24 @@ window.TM_BD = {
      "secs": {},
      "raw": {},
      "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222951?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 2:00 PM": {
+     "low": null,
+     "seats": 0,
+     "secs": {},
+     "raw": {},
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222952?trafficSource=agentic&trafficChannel=api"
+    },
+    "2026-12-19 8:00 PM": {
+     "low": 163,
+     "seats": 2,
+     "secs": {
+      "orch": 163
+     },
+     "raw": {
+      "ORCH10": 163
+     },
+     "url": "https://tickets.broadwaydirect.com/shop/tickets/series/738364/august-wilsons-seven-guitars-2222953?trafficSource=agentic&trafficChannel=api"
     }
    }
   },
@@ -7032,5 +7503,5 @@ window.TM_BD = {
    "perfs": {}
   }
  },
- "calls": 452
+ "calls": 477
 };
