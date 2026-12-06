@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T22:01:57.790Z",
+ "checkedAt": "2026-12-06T22:17:01.853Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 04:49 PM",
+   "updated": "Sunday, 06 December 2026 05:07 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -125,7 +125,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 04:49 PM",
+   "updated": "Sunday, 06 December 2026 05:07 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -144,15 +144,6 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 108,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 48,
-     "hi": 97,
-     "time": "5:30 PM"
     },
     {
      "title": "Perfect Crime",
@@ -188,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 04:49 PM",
+   "updated": "Sunday, 06 December 2026 05:07 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
