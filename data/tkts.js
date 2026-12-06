@@ -2,41 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T00:06:48.203Z",
+ "checkedAt": "2026-12-06T00:36:54.778Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 07:02 PM",
+   "updated": "Saturday, 05 December 2026 07:34 PM",
    "shows": [
-    {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "pct": 20,
-     "lo": 115,
-     "hi": 131,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 50,
-     "lo": 69,
-     "hi": 69,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 113,
-     "hi": 137,
-     "time": "7:30 PM"
-    },
     {
      "title": "Downstate",
      "url": "https://www.tdf.org/shows/23521/downstate",
@@ -74,33 +47,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
-     "lo": 52,
-     "hi": 148,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 191,
-     "hi": 191,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 50,
-     "lo": 91,
-     "hi": 199,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Six",
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
@@ -117,15 +63,6 @@ window.TM_TKTS = {
      "lo": 90,
      "hi": 124,
      "time": "8:00 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 91,
-     "hi": 124,
-     "time": "7:30 PM"
     },
     {
      "title": "The Outsiders",
@@ -161,7 +98,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 07:02 PM",
+   "updated": "Saturday, 05 December 2026 07:34 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -189,15 +126,6 @@ window.TM_TKTS = {
      "lo": 48,
      "hi": 97,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Midnight",
-     "url": "https://www.tdf.org/shows/23360/midnight",
-     "tdfId": "23360",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "7:30 PM"
     },
     {
      "title": "Perfect Crime",
@@ -242,7 +170,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 07:02 PM",
+   "updated": "Saturday, 05 December 2026 07:34 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -503,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 07:02 PM",
+   "updated": "Saturday, 05 December 2026 07:34 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
