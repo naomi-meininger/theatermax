@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T23:17:19.471Z",
+ "checkedAt": "2026-12-06T23:32:23.147Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:16 PM",
+   "updated": "Sunday, 06 December 2026 06:29 PM",
    "shows": [
-    {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "pct": 30,
-     "lo": 78,
-     "hi": 109,
-     "time": "6:30 PM"
-    },
     {
      "title": "Chicago",
      "url": "https://www.tdf.org/shows/1581/chicago",
@@ -36,15 +27,6 @@ window.TM_TKTS = {
      "lo": 109,
      "hi": 137,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 91,
-     "hi": 91,
-     "time": "6:30 PM"
     },
     {
      "title": "Operation Mincemeat",
@@ -116,7 +98,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:16 PM",
+   "updated": "Sunday, 06 December 2026 06:29 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -126,15 +108,6 @@ window.TM_TKTS = {
      "lo": 38,
      "hi": 83,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 53,
-     "hi": 108,
-     "time": "7:00 PM"
     },
     {
      "title": "Midnight",
@@ -153,15 +126,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 20,
-     "lo": 70,
-     "hi": 70,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-06"
@@ -170,7 +134,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:16 PM",
+   "updated": "Sunday, 06 December 2026 06:29 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
