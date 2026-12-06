@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-05T23:36:42.073Z",
+ "checkedAt": "2026-12-06T00:06:48.203Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:18 PM",
+   "updated": "Saturday, 05 December 2026 07:02 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -65,15 +65,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 50,
-     "lo": 107,
-     "hi": 107,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Much Ado About Nothing",
      "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
      "tdfId": "23297",
@@ -117,33 +108,6 @@ window.TM_TKTS = {
      "lo": 96,
      "hi": 116,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 77,
-     "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
-     "lo": 130,
-     "hi": 148,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 52,
-     "hi": 117,
-     "time": "7:00 PM"
     },
     {
      "title": "The Great Gatsby",
@@ -197,17 +161,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:18 PM",
+   "updated": "Saturday, 05 December 2026 07:02 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 61,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -236,15 +191,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Maybe Next Time",
-     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
-     "tdfId": "23629",
-     "pct": 30,
-     "lo": 24,
-     "hi": 43,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Midnight",
      "url": "https://www.tdf.org/shows/23360/midnight",
      "tdfId": "23360",
@@ -263,15 +209,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 47,
-     "hi": 59,
-     "time": "6:30 PM"
-    },
-    {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
@@ -279,15 +216,6 @@ window.TM_TKTS = {
      "lo": 70,
      "hi": 70,
      "time": "9:00 PM"
-    },
-    {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
     },
     {
      "title": "The Play That Goes Wrong",
@@ -314,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:18 PM",
+   "updated": "Saturday, 05 December 2026 07:02 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -575,7 +503,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 05 December 2026 06:18 PM",
+   "updated": "Saturday, 05 December 2026 07:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
