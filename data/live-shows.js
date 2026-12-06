@@ -2,50 +2,32 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-05T18:49:21.205Z",
-  "lastAttemptAt": "2026-12-05T18:49:21.205Z",
+  "updatedAt": "2026-12-06T18:45:43.064Z",
+  "lastAttemptAt": "2026-12-06T18:45:43.064Z",
   "count": 90,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-05T18:49:21.205Z",
-      "lastAttemptAt": "2026-12-05T18:49:21.205Z",
+      "updatedAt": "2026-12-06T18:45:43.064Z",
+      "lastAttemptAt": "2026-12-06T18:45:43.064Z",
       "count": 66
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-05T18:49:21.205Z",
-      "lastAttemptAt": "2026-12-05T18:49:21.205Z",
+      "updatedAt": "2026-12-06T18:45:43.064Z",
+      "lastAttemptAt": "2026-12-06T18:45:43.064Z",
       "count": 25
     }
   },
   "shows": [
-    {
-      "slug": "the-lion-king",
-      "title": "The Lion King",
-      "url": "https://www.broadway.com/shows/the-lion-king/",
-      "fromPrice": 126.72,
-      "ratingCount": 683,
-      "scene": "broadway",
-      "firstSeen": null
-    },
     {
       "slug": "hadestown",
       "title": "Hadestown",
       "url": "https://www.broadway.com/shows/hadestown/",
       "fromPrice": 62.72,
       "ratingCount": 677,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "the-lost-boys-a-new-musical",
-      "title": "The Lost Boys, A New Musical",
-      "url": "https://www.broadway.com/shows/the-lost-boys-a-new-musical/",
-      "fromPrice": 59.67,
-      "ratingCount": 406,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -59,11 +41,29 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
+      "slug": "the-lion-king",
+      "title": "The Lion King",
+      "url": "https://www.broadway.com/shows/the-lion-king/",
+      "fromPrice": 126.72,
+      "ratingCount": 683,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
       "slug": "the-great-gatsby",
       "title": "The Great Gatsby",
       "url": "https://www.broadway.com/shows/the-great-gatsby/",
       "fromPrice": 61.03,
       "ratingCount": 1060,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "the-lost-boys-a-new-musical",
+      "title": "The Lost Boys, A New Musical",
+      "url": "https://www.broadway.com/shows/the-lost-boys-a-new-musical/",
+      "fromPrice": 59.67,
+      "ratingCount": 406,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -92,7 +92,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 133,
       "scene": "off",
-      "firstSeen": "2026-12-05"
+      "firstSeen": "2026-12-06"
     },
     {
       "slug": "aladdin-broadway",
@@ -161,7 +161,7 @@ window.TM_LIVE = {
       "slug": "buena-vista-social-club",
       "title": "Buena Vista Social Club",
       "url": "https://www.broadway.com/shows/buena-vista-social-club/",
-      "fromPrice": 67.99,
+      "fromPrice": 80.56,
       "ratingCount": 1206,
       "scene": "broadway",
       "firstSeen": null
@@ -278,7 +278,7 @@ window.TM_LIVE = {
       "slug": "much-ado-about-nothing",
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
-      "fromPrice": 126.72,
+      "fromPrice": 122.88,
       "ratingCount": 48,
       "scene": "broadway",
       "firstSeen": null
@@ -647,7 +647,7 @@ window.TM_LIVE = {
       "slug": "the-heart",
       "title": "The Heart",
       "url": "https://www.broadway.com/shows/the-heart/",
-      "fromPrice": 90.19,
+      "fromPrice": 187.31,
       "ratingCount": 14,
       "scene": "off",
       "firstSeen": null
@@ -728,7 +728,7 @@ window.TM_LIVE = {
       "slug": "the-visitors",
       "title": "The Visitors",
       "url": "https://www.broadway.com/shows/the-visitors/",
-      "fromPrice": 102.68,
+      "fromPrice": 130.42,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
