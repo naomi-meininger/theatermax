@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-06T23:32:23.147Z",
+ "checkedAt": "2026-12-07T00:02:29.151Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:29 PM",
+   "updated": "Sunday, 06 December 2026 06:48 PM",
    "shows": [
     {
      "title": "Chicago",
@@ -56,15 +56,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 101,
-     "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -81,15 +72,6 @@ window.TM_TKTS = {
      "lo": 101,
      "hi": 101,
      "time": "7:30 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 61,
-     "hi": 101,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-06"
@@ -98,7 +80,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:29 PM",
+   "updated": "Sunday, 06 December 2026 06:48 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -134,7 +116,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:29 PM",
+   "updated": "Sunday, 06 December 2026 06:48 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
