@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-07T00:02:29.151Z",
+ "checkedAt": "2026-12-07T00:17:32.973Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:48 PM",
+   "updated": "Sunday, 06 December 2026 06:57 PM",
    "shows": [
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 40,
-     "lo": 71,
-     "hi": 125,
-     "time": "7:00 PM"
-    },
     {
      "title": "Hadestown",
      "url": "https://www.tdf.org/shows/17230/hadestown",
@@ -38,33 +29,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 79,
-     "hi": 106,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 71,
-     "hi": 104,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
-     "lo": 94,
-     "hi": 130,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
@@ -80,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:48 PM",
+   "updated": "Sunday, 06 December 2026 06:57 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -90,15 +54,6 @@ window.TM_TKTS = {
      "lo": 38,
      "hi": 83,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Midnight",
-     "url": "https://www.tdf.org/shows/23360/midnight",
-     "tdfId": "23360",
-     "pct": 50,
-     "lo": 35,
-     "hi": 48,
-     "time": "7:30 PM"
     },
     {
      "title": "Perfect Crime",
@@ -116,7 +71,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:48 PM",
+   "updated": "Sunday, 06 December 2026 06:57 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
