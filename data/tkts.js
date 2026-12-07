@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-07T00:17:32.973Z",
+ "checkedAt": "2026-12-07T00:32:36.540Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:57 PM",
+   "updated": "Sunday, 06 December 2026 07:22 PM",
    "shows": [
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 109,
-     "hi": 137,
-     "time": "7:30 PM"
-    },
     {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
@@ -26,15 +17,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 78,
      "hi": 120,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 101,
-     "hi": 101,
      "time": "7:30 PM"
     }
    ],
@@ -44,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:57 PM",
+   "updated": "Sunday, 06 December 2026 07:22 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -71,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 06 December 2026 06:57 PM",
+   "updated": "Sunday, 06 December 2026 07:22 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
