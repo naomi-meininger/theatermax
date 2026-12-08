@@ -2,9 +2,9 @@
 window.TM_RUSH = {
  "source": "https://bwayrush.com/",
  "status": "ok",
- "weekOf": "11/30/26",
- "updatedAt": "2026-11-30T23:36:52.524Z",
- "lastAttemptAt": "2026-11-30T23:36:52.524Z",
+ "weekOf": "12/07/26",
+ "updatedAt": "2026-12-08T00:02:06.537Z",
+ "lastAttemptAt": "2026-12-08T00:02:06.537Z",
  "shows": {
   "860": {
    "title": "860",
@@ -143,6 +143,28 @@ window.TM_RUSH = {
    "theater": "Ambassador Theatre",
    "deals": []
   },
+  "dolly": {
+   "title": "Dolly: A True Original Musical",
+   "theater": "St. James Theatre",
+   "deals": [
+    {
+     "label": "$45 in-person",
+     "url": "https://www.instagram.com/p/DgahkIYjIan/?img_index=2",
+     "type": "rush",
+     "channel": "In-person",
+     "platform": "Box office",
+     "price": 45
+    },
+    {
+     "label": "$45 digital",
+     "url": "https://www.luckyseat.com/shows/dolly-newyork-2026Nov",
+     "type": "lottery",
+     "channel": "Digital",
+     "platform": "Lucky Seat",
+     "price": 45
+    }
+   ]
+  },
   "downstate": {
    "title": "Downstate",
    "theater": "Booth Theatre",
@@ -170,14 +192,6 @@ window.TM_RUSH = {
    "theater": "Hayes Theater",
    "deals": [
     {
-     "label": "$25 student",
-     "url": "https://2st.com/visit/rush-30-under-30#:~:text=student%20access",
-     "type": "student",
-     "channel": null,
-     "platform": "Second Stage",
-     "price": 25
-    },
-    {
      "label": "$45 mobile",
      "url": "https://www.todaytix.com/nyc/shows/47137-the-fantasticks-on-broadway",
      "type": "rush",
@@ -194,8 +208,8 @@ window.TM_RUSH = {
      "price": 30
     },
     {
-     "label": "$30 30 under 30",
-     "url": "https://2st.com/visit/rush-30-under-30#:~:text=age%2030",
+     "label": "$30 30 Under 30",
+     "url": "https://cart.2st.com/events/6334",
      "type": "young",
      "channel": null,
      "platform": "Second Stage",
@@ -208,14 +222,6 @@ window.TM_RUSH = {
    "theater": "Vivian Beaumont Theatre",
    "deals": [
     {
-     "label": "$32 student",
-     "url": "https://www.instagram.com/p/DeKwa_jl6bX/",
-     "type": "student",
-     "channel": null,
-     "platform": "Box office",
-     "price": 32
-    },
-    {
      "label": "$49 digital",
      "url": "https://my.socialtoaster.com/st/lottery_select/?key=BROADWAY",
      "type": "lottery",
@@ -224,12 +230,12 @@ window.TM_RUSH = {
      "price": 49
     },
     {
-     "label": "$35.5 +fee linctix",
-     "url": "https://www.lct.org/linctix/",
+     "label": "$35 +fee LincTix",
+     "url": "https://ltx.insiteticketing.com/lctlinctix.aspx",
      "type": "young",
      "channel": null,
-     "platform": "Lincoln Center Theater",
-     "price": 35.5
+     "platform": "Show website",
+     "price": 35
     }
    ]
   },
@@ -259,14 +265,6 @@ window.TM_RUSH = {
    "title": "The Great Gatsby",
    "theater": "Broadway Theatre",
    "deals": [
-    {
-     "label": "$25 student",
-     "url": "https://www.instagram.com/p/C48RZvUtnNy/?img_index=2",
-     "type": "student",
-     "channel": null,
-     "platform": "Box office",
-     "price": 25
-    },
     {
      "label": "$40 in-person",
      "url": "https://www.instagram.com/p/C48RZvUtnNy/?img_index=2",
@@ -361,6 +359,14 @@ window.TM_RUSH = {
    "title": "Inter Alia",
    "theater": "Music Box Theatre",
    "deals": [
+    {
+     "label": "$45 digital",
+     "url": "https://my.socialtoaster.com/st/rush_select/?key=BROADWAY&source=iframe",
+     "type": "rush",
+     "channel": "Digital",
+     "platform": "Telecharge",
+     "price": 45
+    },
     {
      "label": "$45 in-person",
      "url": "https://interaliabroadway.com/tickets/#:~:text=in%2Dperson%20rush",
@@ -650,14 +656,6 @@ window.TM_RUSH = {
    "theater": "Bernard B. Jacobs Theatre",
    "deals": [
     {
-     "label": "$30 30 under 30",
-     "url": "https://www.instagram.com/p/C4jJkQYOk6Z/?img_index=3",
-     "type": "young",
-     "channel": null,
-     "platform": "Box office",
-     "price": 30
-    },
-    {
      "label": "$45 in-person",
      "url": "https://www.instagram.com/p/C4jJkQYOk6Z/?img_index=2",
      "type": "rush",
@@ -672,6 +670,14 @@ window.TM_RUSH = {
      "channel": "Digital",
      "platform": "Telecharge",
      "price": 49
+    },
+    {
+     "label": "24% off military",
+     "url": "https://offers.govx.com/public-offers/64c339b3-db61-4530-f852-08ddd0369fb1",
+     "type": "special",
+     "channel": null,
+     "platform": "Show website",
+     "price": null
     }
    ]
   },
@@ -742,7 +748,7 @@ window.TM_RUSH = {
      "price": 30
     },
     {
-     "label": "$30 hiptix",
+     "label": "$30 Hiptix",
      "url": "https://www.roundabouttheatre.org/get-tickets/hiptix/",
      "type": "young",
      "channel": null,
@@ -786,28 +792,12 @@ window.TM_RUSH = {
    "theater": "Lena Horne Theatre",
    "deals": [
     {
-     "label": "$35 student",
-     "url": "https://www.instagram.com/p/DAitTktONZY/",
-     "type": "student",
-     "channel": null,
-     "platform": "Box office",
-     "price": 35
-    },
-    {
      "label": "$45 digital",
-     "url": "https://lottery.broadwaydirect.com/show/six-ny ",
+     "url": "https://lottery.broadwaydirect.com/show/six-ny",
      "type": "lottery",
      "channel": "Digital",
      "platform": "Broadway Direct",
      "price": 45
-    },
-    {
-     "label": "$49",
-     "url": "https://sixonbroadway.com/lottery.php",
-     "type": "lottery",
-     "channel": null,
-     "platform": "Show website",
-     "price": 49
     }
    ]
   },
@@ -846,12 +836,12 @@ window.TM_RUSH = {
      "price": 30
     },
     {
-     "label": "$35 digital",
+     "label": "$45 digital",
      "url": "https://my.socialtoaster.com/st/lottery_select/?key=BROADWAY&source=iframe",
      "type": "lottery",
      "channel": "Digital",
      "platform": "Telecharge",
-     "price": 35
+     "price": 45
     }
    ]
   },
@@ -868,63 +858,42 @@ window.TM_RUSH = {
      "price": 45
     },
     {
-     "label": "$45 student",
-     "url": "https://www.instagram.com/p/DX7lqqdiZ22/",
-     "type": "student",
-     "channel": null,
-     "platform": "Box office",
-     "price": 45
-    },
-    {
      "label": "$55/65 digital",
      "url": "https://lottery.broadwaydirect.com/show/wicked/",
      "type": "lottery",
      "channel": "Digital",
      "platform": "Broadway Direct",
      "price": 55
-    },
-    {
-     "label": "$69 student tue-thu only",
-     "url": "https://wickedthemusical.com/broadway-faq/#are-there-student-rates-available",
-     "type": "student",
-     "channel": null,
-     "platform": "Show website",
-     "price": 69
-    },
-    {
-     "label": "$79 military",
-     "url": "https://wickedthemusical.com/broadway-faq/#are-there-military-rates-available",
-     "type": "special",
-     "channel": null,
-     "platform": "Show website",
-     "price": 79
     }
    ]
-  },
-  "dolly": {
-   "title": "Dolly: A True Original Musical",
-   "theater": "St. James Theatre",
-   "deals": []
   },
   "awake-and-sing": {
    "title": "Awake and Sing!",
    "theater": "Samuel J. Friedman Theatre",
    "deals": [
     {
-     "label": "$0 college student nyc only",
+     "label": "$0 NYC undergrads",
      "url": "https://www.manhattantheatreclub.com/_old-join/college-students/",
-     "type": "student",
+     "type": "special",
      "channel": null,
      "platform": "Manhattan Theatre Club",
      "price": 0
     },
     {
-     "label": "$35 mtc35",
-     "url": "https://www.manhattantheatreclub.com/_old-join/mtc35/",
+     "label": "$35 MTC35",
+     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
      "type": "young",
      "channel": null,
-     "platform": "Manhattan Theatre Club",
+     "platform": "Telecharge",
      "price": 35
+    },
+    {
+     "label": "30% off military",
+     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
+     "type": "special",
+     "channel": null,
+     "platform": "Telecharge",
+     "price": null
     }
    ]
   },
@@ -941,7 +910,7 @@ window.TM_RUSH = {
      "price": null
     },
     {
-     "label": "$30 hiptix",
+     "label": "$30 Hiptix",
      "url": "https://www.roundabouttheatre.org/get-tickets/hiptix/",
      "type": "young",
      "channel": null,
@@ -998,14 +967,6 @@ window.TM_RUSH = {
    "theater": "Lunt-Fontanne Theatre",
    "deals": [
     {
-     "label": "$19.79 front rows",
-     "url": "https://www.instagram.com/p/DeuG0BWjJmC/",
-     "type": "special",
-     "channel": null,
-     "platform": "Box office",
-     "price": 19.79
-    },
-    {
      "label": "$79 digital",
      "url": "https://lottery.broadwaydirect.com/",
      "type": "lottery",
@@ -1025,7 +986,7 @@ window.TM_RUSH = {
    "theater": "Hayes Theater",
    "deals": [
     {
-     "label": "$30 30 under 30",
+     "label": "$30 30 Under 30",
      "url": "https://2st.com/shows/gloria#calendar",
      "type": "young",
      "channel": null,
@@ -1039,28 +1000,12 @@ window.TM_RUSH = {
    "theater": "Vivian Beaumont Theatre",
    "deals": [
     {
-     "label": "$32 student",
-     "url": "https://www.lct.org/about/faq/",
-     "type": "student",
-     "channel": null,
-     "platform": "Lincoln Center Theater",
-     "price": 32
-    },
-    {
-     "label": "$16 bo opening only on 9/17",
-     "url": "https://www.instagram.com/p/DdT4q5nO4OL/",
-     "type": "special",
-     "channel": null,
-     "platform": "Box office",
-     "price": 16
-    },
-    {
-     "label": "$35.5 +fee linctix",
-     "url": "https://www.lct.org/linctix/",
+     "label": "$35 +fee LincTix",
+     "url": "https://ltx.insiteticketing.com/lctlinctix.aspx",
      "type": "young",
      "channel": null,
-     "platform": "Lincoln Center Theater",
-     "price": 35.5
+     "platform": "Show website",
+     "price": 35
     }
    ]
   },
@@ -1089,20 +1034,12 @@ window.TM_RUSH = {
    "theater": "Samuel J. Friedman Theatre",
    "deals": [
     {
-     "label": "$0 college student nyc only",
+     "label": "$0 NYC undergrads",
      "url": "https://www.manhattantheatreclub.com/_old-join/college-students/",
-     "type": "student",
+     "type": "special",
      "channel": null,
      "platform": "Manhattan Theatre Club",
      "price": 0
-    },
-    {
-     "label": "$35 mtc35",
-     "url": "https://www.manhattantheatreclub.com/_old-join/mtc35/",
-     "type": "young",
-     "channel": null,
-     "platform": "Manhattan Theatre Club",
-     "price": 35
     }
    ]
   },
