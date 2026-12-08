@@ -2,7 +2,7 @@
 window.TM_TDF = {
   "status": "ok",
   "source": "https://www.tdf.org/on-stage/show-finder/",
-  "updatedAt": "2026-12-02T08:15:59.785Z",
+  "updatedAt": "2026-12-08T22:05:43.138Z",
   "ids": {
     "860": "/shows/23349/860/",
     "lost-lear": "/shows/23651/lost-lear/",
@@ -45,25 +45,12 @@ window.TM_TDF = {
       "venue": "Imperial Theatre",
       "previews": "2026-10-01",
       "opening": "2026-10-21",
-      "closing": "2027-02-14",
+      "closing": "2027-02-28",
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
       "tkts": "Occasionally",
       "fullPrice": "$99.00 - $321.00"
-    },
-    "the-comedy-about-spies": {
-      "url": "https://www.tdf.org/shows/23675/the-comedy-about-spies/",
-      "title": "The Comedy About Spies",
-      "venue": "Music Box Theatre",
-      "previews": "2027-03-27",
-      "opening": "2027-04-15",
-      "closing": "2027-07-25",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$79.00 - $319.00"
     },
     "small-mouth-sounds-broadway": {
       "url": "https://www.tdf.org/shows/23522/small-mouth-sounds/",
@@ -114,21 +101,21 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Occasionally",
+      "tkts": "Frequently",
       "fullPrice": "$59.00 - $524.00"
     },
-    "blue-man-group-a-new-holiday-surprise": {
-      "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise/",
-      "title": "Blue Man Group: A New Holiday Surprise",
-      "venue": "Lunt-Fontanne Theatre",
-      "previews": "2026-11-12",
-      "opening": "2026-11-17",
-      "closing": "2027-01-03",
+    "the-comedy-about-spies": {
+      "url": "https://www.tdf.org/shows/23675/the-comedy-about-spies/",
+      "title": "The Comedy About Spies",
+      "venue": "Music Box Theatre",
+      "previews": "2027-03-27",
+      "opening": "2027-04-15",
+      "closing": "2027-07-25",
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$65.00 - $245.00"
+      "tkts": "Never",
+      "fullPrice": "$79.00 - $319.00"
     },
     "oh-mary": {
       "url": "https://www.tdf.org/shows/21288/oh-mary/",
@@ -156,18 +143,31 @@ window.TM_TDF = {
       "tkts": "Never",
       "fullPrice": "$159.00 - $749.00"
     },
-    "the-amish-project": {
-      "url": "https://www.tdf.org/shows/23614/the-amish-project/",
-      "title": "The Amish Project",
-      "venue": "Broadhurst Theatre",
-      "previews": null,
-      "opening": "2027-02-10",
-      "closing": "2027-05-02",
+    "blue-man-group-a-new-holiday-surprise": {
+      "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise/",
+      "title": "Blue Man Group: A New Holiday Surprise",
+      "venue": "Lunt-Fontanne Theatre",
+      "previews": "2026-11-12",
+      "opening": "2026-11-17",
+      "closing": "2027-01-03",
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$69.00 - $299.00"
+      "tkts": "Frequently",
+      "fullPrice": "$65.00 - $245.00"
+    },
+    "its-a-wonderful-life": {
+      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play/",
+      "title": "It’s A Wonderful Life: A Live Radio Play",
+      "venue": "Broadhurst Theatre",
+      "previews": "2026-11-04",
+      "opening": "2026-11-23",
+      "closing": "2027-01-03",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Frequently",
+      "fullPrice": "$58.00 - $351.00"
     },
     "gloria": {
       "url": "https://www.tdf.org/shows/23329/gloria/",
@@ -221,6 +221,19 @@ window.TM_TDF = {
       "tkts": "Never",
       "fullPrice": "$84.00 - $321.00"
     },
+    "the-amish-project": {
+      "url": "https://www.tdf.org/shows/23614/the-amish-project/",
+      "title": "The Amish Project",
+      "venue": "Broadhurst Theatre",
+      "previews": null,
+      "opening": "2027-02-10",
+      "closing": "2027-05-02",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$69.00 - $299.00"
+    },
     "all-my-sons": {
       "url": "https://www.tdf.org/shows/23655/all-my-sons/",
       "title": "All My Sons",
@@ -233,19 +246,6 @@ window.TM_TDF = {
       "memberPrice": null,
       "tkts": "Never",
       "fullPrice": "$84.00 - $614.88"
-    },
-    "its-a-wonderful-life": {
-      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play/",
-      "title": "It’s A Wonderful Life: A Live Radio Play",
-      "venue": "Broadhurst Theatre",
-      "previews": "2026-11-04",
-      "opening": "2026-11-23",
-      "closing": "2027-01-03",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$58.00 - $351.00"
     },
     "aladdin-broadway": {
       "url": "https://www.tdf.org/shows/12819/aladdin/",
@@ -351,19 +351,6 @@ window.TM_TDF = {
       "tkts": "Frequently",
       "fullPrice": "$65.75 - $299.77"
     },
-    "travesty": {
-      "url": "https://www.tdf.org/shows/23681/travesty/",
-      "title": "Travesty",
-      "venue": "Daryl Roth Theatre",
-      "previews": "2027-02-23",
-      "opening": "2027-02-28",
-      "closing": "2027-03-21",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$41.00 - $216.00"
-    },
     "the-sound-of-music": {
       "url": "https://www.tdf.org/shows/23369/the-sound-of-music/",
       "title": "The Sound of Music",
@@ -441,6 +428,19 @@ window.TM_TDF = {
       "memberPrice": null,
       "tkts": "Never",
       "fullPrice": "$109.00 - $269.00"
+    },
+    "travesty": {
+      "url": "https://www.tdf.org/shows/23681/travesty/",
+      "title": "Travesty",
+      "venue": "Daryl Roth Theatre",
+      "previews": "2027-02-23",
+      "opening": "2027-02-28",
+      "closing": "2027-03-21",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$41.00 - $216.00"
     }
   }
 };
