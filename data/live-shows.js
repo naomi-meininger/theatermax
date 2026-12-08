@@ -2,50 +2,41 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-07T23:51:57.331Z",
-  "lastAttemptAt": "2026-12-07T23:51:57.331Z",
-  "count": 89,
+  "updatedAt": "2026-12-08T21:57:55.546Z",
+  "lastAttemptAt": "2026-12-08T21:57:55.546Z",
+  "count": 90,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-07T23:51:57.331Z",
-      "lastAttemptAt": "2026-12-07T23:51:57.331Z",
-      "count": 66
+      "updatedAt": "2026-12-08T21:57:55.546Z",
+      "lastAttemptAt": "2026-12-08T21:57:55.546Z",
+      "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-07T23:51:57.331Z",
-      "lastAttemptAt": "2026-12-07T23:51:57.331Z",
+      "updatedAt": "2026-12-08T21:57:55.546Z",
+      "lastAttemptAt": "2026-12-08T21:57:55.546Z",
       "count": 24
     }
   },
   "shows": [
     {
+      "slug": "the-outsiders",
+      "title": "The Outsiders",
+      "url": "https://www.broadway.com/shows/the-outsiders/",
+      "fromPrice": 88.16,
+      "ratingCount": 913,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
       "slug": "operation-mincemeat",
       "title": "Operation Mincemeat: A New Musical",
       "url": "https://www.broadway.com/shows/operation-mincemeat/",
       "fromPrice": 65.37,
-      "ratingCount": 707,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "just-in-time",
-      "title": "Just In Time",
-      "url": "https://www.broadway.com/shows/just-in-time/",
-      "fromPrice": 75.14,
-      "ratingCount": 1111,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "hamilton-broadway",
-      "title": "Hamilton",
-      "url": "https://www.broadway.com/shows/hamilton-broadway/",
-      "fromPrice": 126.72,
-      "ratingCount": 737,
+      "ratingCount": 708,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -54,16 +45,25 @@ window.TM_LIVE = {
       "title": "Maybe Happy Ending",
       "url": "https://www.broadway.com/shows/maybe-happy-ending/",
       "fromPrice": 61.03,
-      "ratingCount": 622,
+      "ratingCount": 624,
       "scene": "broadway",
       "firstSeen": null
     },
     {
-      "slug": "the-outsiders",
-      "title": "The Outsiders",
-      "url": "https://www.broadway.com/shows/the-outsiders/",
-      "fromPrice": 88.16,
-      "ratingCount": 909,
+      "slug": "hamilton-broadway",
+      "title": "Hamilton",
+      "url": "https://www.broadway.com/shows/hamilton-broadway/",
+      "fromPrice": 126.72,
+      "ratingCount": 741,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "just-in-time",
+      "title": "Just In Time",
+      "url": "https://www.broadway.com/shows/just-in-time/",
+      "fromPrice": 74.92,
+      "ratingCount": 1118,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -72,7 +72,7 @@ window.TM_LIVE = {
       "title": "Harry Potter and the Cursed Child",
       "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
       "fromPrice": 74.24,
-      "ratingCount": 940,
+      "ratingCount": 943,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -81,7 +81,7 @@ window.TM_LIVE = {
       "title": "Stranger Things: The First Shadow",
       "url": "https://www.broadway.com/shows/stranger-things-the-first-shadow/",
       "fromPrice": 74.87,
-      "ratingCount": 774,
+      "ratingCount": 775,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -90,7 +90,7 @@ window.TM_LIVE = {
       "title": "Galileo",
       "url": "https://www.broadway.com/shows/galileo/",
       "fromPrice": 49.95,
-      "ratingCount": 14,
+      "ratingCount": 21,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -99,7 +99,7 @@ window.TM_LIVE = {
       "title": "Wicked",
       "url": "https://www.broadway.com/shows/wicked/",
       "fromPrice": 85.76,
-      "ratingCount": 817,
+      "ratingCount": 821,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -108,7 +108,7 @@ window.TM_LIVE = {
       "title": "& Juliet",
       "url": "https://www.broadway.com/shows/juliet/",
       "fromPrice": 61.36,
-      "ratingCount": 830,
+      "ratingCount": 833,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -117,7 +117,7 @@ window.TM_LIVE = {
       "title": "Buena Vista Social Club",
       "url": "https://www.broadway.com/shows/buena-vista-social-club/",
       "fromPrice": 90.33,
-      "ratingCount": 1206,
+      "ratingCount": 1211,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -126,7 +126,7 @@ window.TM_LIVE = {
       "title": "SIX: The Musical",
       "url": "https://www.broadway.com/shows/six/",
       "fromPrice": 88.32,
-      "ratingCount": 434,
+      "ratingCount": 436,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -135,7 +135,7 @@ window.TM_LIVE = {
       "title": "Wanted",
       "url": "https://www.broadway.com/shows/wanted/",
       "fromPrice": 65.37,
-      "ratingCount": 60,
+      "ratingCount": 68,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -144,7 +144,7 @@ window.TM_LIVE = {
       "title": "Chicago",
       "url": "https://www.broadway.com/shows/chicago/",
       "fromPrice": 81.1,
-      "ratingCount": 667,
+      "ratingCount": 669,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -153,7 +153,7 @@ window.TM_LIVE = {
       "title": "Schmigadoon!",
       "url": "https://www.broadway.com/shows/schmigadoon/",
       "fromPrice": 64.83,
-      "ratingCount": 253,
+      "ratingCount": 257,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -162,7 +162,7 @@ window.TM_LIVE = {
       "title": "Aladdin",
       "url": "https://www.broadway.com/shows/aladdin-broadway/",
       "fromPrice": 82.46,
-      "ratingCount": 675,
+      "ratingCount": 676,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -171,16 +171,16 @@ window.TM_LIVE = {
       "title": "Masquerade",
       "url": "https://www.broadway.com/shows/masquerade/",
       "fromPrice": 276.11,
-      "ratingCount": 133,
+      "ratingCount": 134,
       "scene": "off",
-      "firstSeen": "2026-12-07"
+      "firstSeen": "2026-12-08"
     },
     {
       "slug": "book-mormon",
       "title": "The Book of Mormon",
       "url": "https://www.broadway.com/shows/book-mormon/",
       "fromPrice": 75.52,
-      "ratingCount": 514,
+      "ratingCount": 516,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -189,7 +189,7 @@ window.TM_LIVE = {
       "title": "MJ",
       "url": "https://www.broadway.com/shows/mj/",
       "fromPrice": 70.25,
-      "ratingCount": 1332,
+      "ratingCount": 1339,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -198,7 +198,7 @@ window.TM_LIVE = {
       "title": "The Lost Boys, A New Musical",
       "url": "https://www.broadway.com/shows/the-lost-boys-a-new-musical/",
       "fromPrice": 59.67,
-      "ratingCount": 406,
+      "ratingCount": 412,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -207,7 +207,7 @@ window.TM_LIVE = {
       "title": "Hadestown",
       "url": "https://www.broadway.com/shows/hadestown/",
       "fromPrice": 62.72,
-      "ratingCount": 677,
+      "ratingCount": 678,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -216,7 +216,7 @@ window.TM_LIVE = {
       "title": "The Great Gatsby",
       "url": "https://www.broadway.com/shows/the-great-gatsby/",
       "fromPrice": 61.03,
-      "ratingCount": 1060,
+      "ratingCount": 1062,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -225,7 +225,7 @@ window.TM_LIVE = {
       "title": "The Lion King",
       "url": "https://www.broadway.com/shows/the-lion-king/",
       "fromPrice": 126.72,
-      "ratingCount": 683,
+      "ratingCount": 685,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -234,7 +234,7 @@ window.TM_LIVE = {
       "title": "The Rocky Horror Show",
       "url": "https://www.broadway.com/shows/the-rocky-horror-show/",
       "fromPrice": 62.54,
-      "ratingCount": 258,
+      "ratingCount": 264,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -270,7 +270,7 @@ window.TM_LIVE = {
       "title": "Other Desert Cities",
       "url": "https://www.broadway.com/shows/other-desert-cities/",
       "fromPrice": 317.74,
-      "ratingCount": 108,
+      "ratingCount": 113,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -279,7 +279,7 @@ window.TM_LIVE = {
       "title": "Oh, Mary!",
       "url": "https://www.broadway.com/shows/oh-mary/",
       "fromPrice": 85.99,
-      "ratingCount": 583,
+      "ratingCount": 589,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -288,7 +288,7 @@ window.TM_LIVE = {
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
       "fromPrice": 126.72,
-      "ratingCount": 48,
+      "ratingCount": 56,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -296,8 +296,8 @@ window.TM_LIVE = {
       "slug": "paranormal-activity",
       "title": "Paranormal Activity: A New Story Live on Broadway",
       "url": "https://www.broadway.com/shows/paranormal-activity/",
-      "fromPrice": 57.6,
-      "ratingCount": 117,
+      "fromPrice": 58.88,
+      "ratingCount": 121,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -306,7 +306,7 @@ window.TM_LIVE = {
       "title": "860",
       "url": "https://www.broadway.com/shows/860/",
       "fromPrice": 96.84,
-      "ratingCount": 213,
+      "ratingCount": 230,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -314,8 +314,8 @@ window.TM_LIVE = {
       "slug": "a-few-good-men",
       "title": "A Few Good Men",
       "url": "https://www.broadway.com/shows/a-few-good-men/",
-      "fromPrice": 248.36,
-      "ratingCount": 36,
+      "fromPrice": 64.29,
+      "ratingCount": 38,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -332,8 +332,8 @@ window.TM_LIVE = {
       "slug": "now-you-see-me-live",
       "title": "Now You See Me Live",
       "url": "https://www.broadway.com/shows/now-you-see-me-live/",
-      "fromPrice": 57.6,
-      "ratingCount": 6,
+      "fromPrice": 49.92,
+      "ratingCount": 9,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -342,7 +342,7 @@ window.TM_LIVE = {
       "title": "It's a Wonderful Life: A Live Radio Play",
       "url": "https://www.broadway.com/shows/its-a-wonderful-life/",
       "fromPrice": 80.56,
-      "ratingCount": 12,
+      "ratingCount": 17,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -351,7 +351,7 @@ window.TM_LIVE = {
       "title": "Inter Alia",
       "url": "https://www.broadway.com/shows/inter-alia/",
       "fromPrice": 65.37,
-      "ratingCount": 15,
+      "ratingCount": 17,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -387,7 +387,7 @@ window.TM_LIVE = {
       "title": "Here There Are Blueberries",
       "url": "https://www.broadway.com/shows/here-there-are-blueberries/",
       "fromPrice": 54.52,
-      "ratingCount": 27,
+      "ratingCount": 31,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -414,7 +414,7 @@ window.TM_LIVE = {
       "title": "Downstate",
       "url": "https://www.broadway.com/shows/downstate/",
       "fromPrice": 56.69,
-      "ratingCount": 13,
+      "ratingCount": 15,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -468,7 +468,7 @@ window.TM_LIVE = {
       "title": "The Fantasticks",
       "url": "https://www.broadway.com/shows/the-fantasticks/",
       "fromPrice": 81.42,
-      "ratingCount": 8,
+      "ratingCount": 9,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -563,6 +563,15 @@ window.TM_LIVE = {
       "firstSeen": "2026-11-19"
     },
     {
+      "slug": "the-heart-offbway",
+      "title": "The Heart",
+      "url": "https://www.broadway.com/shows/the-heart-offbway/",
+      "fromPrice": 187.31,
+      "ratingCount": null,
+      "scene": "broadway",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "slug": "gloria",
       "title": "Gloria",
       "url": "https://www.broadway.com/shows/gloria/",
@@ -621,7 +630,7 @@ window.TM_LIVE = {
       "title": "The Play That Goes Wrong",
       "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
       "fromPrice": 99.01,
-      "ratingCount": 375,
+      "ratingCount": 378,
       "scene": "off",
       "firstSeen": null
     },
@@ -630,7 +639,7 @@ window.TM_LIVE = {
       "title": "Little Shop of Horrors",
       "url": "https://www.broadway.com/shows/little-shop-horrors/",
       "fromPrice": 56.69,
-      "ratingCount": 248,
+      "ratingCount": 250,
       "scene": "off",
       "firstSeen": null
     },
@@ -639,7 +648,7 @@ window.TM_LIVE = {
       "title": "Amaze Magic",
       "url": "https://www.broadway.com/shows/jamie-allans-amaze/",
       "fromPrice": 65.36,
-      "ratingCount": 126,
+      "ratingCount": 127,
       "scene": "off",
       "firstSeen": null
     },
@@ -647,8 +656,8 @@ window.TM_LIVE = {
       "slug": "the-heart",
       "title": "The Heart",
       "url": "https://www.broadway.com/shows/the-heart/",
-      "fromPrice": 187.31,
-      "ratingCount": 14,
+      "fromPrice": 65.37,
+      "ratingCount": 16,
       "scene": "off",
       "firstSeen": null
     },
@@ -666,7 +675,7 @@ window.TM_LIVE = {
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
       "fromPrice": 89.24,
-      "ratingCount": 35,
+      "ratingCount": 40,
       "scene": "off",
       "firstSeen": null
     },
@@ -692,7 +701,7 @@ window.TM_LIVE = {
       "slug": "a-kidman-carol",
       "title": "A Kidman Carol",
       "url": "https://www.broadway.com/shows/a-kidman-carol/",
-      "fromPrice": 30.91,
+      "fromPrice": 29.12,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
@@ -720,7 +729,7 @@ window.TM_LIVE = {
       "title": "The Conversation",
       "url": "https://www.broadway.com/shows/the-conversation/",
       "fromPrice": 71.68,
-      "ratingCount": 5,
+      "ratingCount": 6,
       "scene": "off",
       "firstSeen": null
     },
@@ -791,7 +800,7 @@ window.TM_LIVE = {
       "slug": "big-apple-circus-dance",
       "title": "Big Apple Circus",
       "url": "https://www.broadway.com/shows/big-apple-circus-dance/",
-      "fromPrice": null,
+      "fromPrice": 183.03,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
