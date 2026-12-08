@@ -2,38 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-07T01:15:56.149Z",
+ "checkedAt": "2026-12-08T03:28:18.608Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Sunday, 06 December 2026 08:00 PM",
+   "updated": "Monday, 07 December 2026 08:02 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "note": null
-    },
-    {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "note": null
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "note": null
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "note": null
-    },
     {
      "title": "Chicago",
      "url": "https://www.tdf.org/shows/1581/chicago",
@@ -47,69 +23,9 @@ window.TM_TKTS = {
      "note": null
     },
     {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "note": null
-    },
-    {
-     "title": "Harry Potter and the Cursed Child",
-     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
-     "tdfId": "16274",
-     "note": null
-    },
-    {
      "title": "Here There Are Blueberries",
      "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
      "tdfId": "23494",
-     "note": null
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "note": null
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "note": null
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "note": null
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "note": null
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "note": null
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "note": null
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "note": null
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
      "note": null
     },
     {
@@ -117,76 +33,16 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
      "note": null
-    },
-    {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "note": null
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "note": null
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "note": null
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "note": null
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "note": null
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "note": null
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "note": null
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "note": null
     }
    ],
-   "day": "2026-12-06"
+   "day": "2026-12-07"
   },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Sunday, 06 December 2026 08:00 PM",
+   "updated": "Monday, 07 December 2026 08:02 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "note": null
-    },
-    {
-     "title": "A Ghost in Your Ear",
-     "url": "https://www.tdf.org/shows/23452/a-ghost-in-your-ear",
-     "tdfId": "23452",
-     "note": null
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -203,36 +59,6 @@ window.TM_TKTS = {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
-     "note": null
-    },
-    {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "note": null
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "note": null
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "note": null
-    },
-    {
-     "title": "Maybe Next Time",
-     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
-     "tdfId": "23629",
-     "note": null
-    },
-    {
-     "title": "Midnight",
-     "url": "https://www.tdf.org/shows/23360/midnight",
-     "tdfId": "23360",
      "note": null
     },
     {
@@ -254,31 +80,13 @@ window.TM_TKTS = {
      "note": null
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "note": null
-    },
-    {
-     "title": "The Hope Theory",
-     "url": "https://www.tdf.org/shows/23478/the-hope-theory",
-     "tdfId": "23478",
-     "note": null
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
      "note": null
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "note": null
     }
    ],
-   "day": "2026-12-06"
+   "day": "2026-12-07"
   },
   {
    "booth": "lincoln-center",
@@ -543,12 +351,12 @@ window.TM_TKTS = {
   "1581": {
    "title": "Chicago",
    "tdfId": "1581",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "1681": {
    "title": "Perfect Crime",
    "tdfId": "1681",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "4427": {
    "title": "Gazillion Bubble Show",
@@ -568,7 +376,7 @@ window.TM_TKTS = {
   "10181": {
    "title": "Christmas Spectacular w/ the Radio City Rockettes",
    "tdfId": "10181",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "12819": {
    "title": "Aladdin",
@@ -583,7 +391,7 @@ window.TM_TKTS = {
   "17222": {
    "title": "The Play That Goes Wrong",
    "tdfId": "17222",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "17230": {
    "title": "Hadestown",
@@ -593,7 +401,7 @@ window.TM_TKTS = {
   "17685": {
    "title": "Six",
    "tdfId": "17685",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "18033": {
    "title": "MJ The Musical",
@@ -618,7 +426,7 @@ window.TM_TKTS = {
   "19478": {
    "title": "Singfeld! A Musical About Nothing!",
    "tdfId": "19478",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "19730": {
    "title": "Buena Vista Social Club",
@@ -668,12 +476,12 @@ window.TM_TKTS = {
   "22653": {
    "title": "Amaze Magic",
    "tdfId": "22653",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "22731": {
    "title": "Slam Frank",
    "tdfId": "22731",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "22756": {
    "title": "Two Strangers Carry a Cake Across NY",
@@ -773,12 +581,12 @@ window.TM_TKTS = {
   "23494": {
    "title": "Here There Are Blueberries",
    "tdfId": "23494",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "23521": {
    "title": "Downstate",
    "tdfId": "23521",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "23523": {
    "title": "Now You See Me Live",
@@ -808,7 +616,7 @@ window.TM_TKTS = {
   "23586": {
    "title": "A Kidman Carol",
    "tdfId": "23586",
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "23594": {
    "title": "Traitorz: The Unauthorized Musical Parody",
