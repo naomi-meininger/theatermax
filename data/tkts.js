@@ -2,160 +2,34 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-10T04:59:57.908Z",
+ "checkedAt": "2026-12-11T07:04:59.190Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
-   "status": "open",
-   "updated": "Wednesday, 09 December 2026 06:57 PM",
+   "status": "closed",
+   "updated": "Thursday, 10 December 2026 06:13 PM",
    "shows": [
     {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 62,
-     "hi": 101,
-     "time": "7:30 PM"
+     "title": "Chicago",
+     "url": "https://www.tdf.org/shows/1581/chicago",
+     "tdfId": "1581",
+     "note": null
     },
     {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 89,
-     "hi": 119,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 92,
-     "time": "7:30 PM"
-    }
-   ],
-   "day": "2026-12-09"
-  },
-  {
-   "booth": "times-square",
-   "kind": "off",
-   "status": "open",
-   "updated": "Wednesday, 09 December 2026 06:57 PM",
-   "shows": [
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 43,
-     "hi": 108,
-     "time": "8:00 PM"
-    }
-   ],
-   "day": "2026-12-09"
-  },
-  {
-   "booth": "times-square",
-   "kind": "tomorrow-broadway",
-   "status": "open",
-   "updated": "Wednesday, 09 December 2026 06:57 PM",
-   "shows": [
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 91,
-     "hi": 101,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 88,
-     "hi": 150,
-     "time": "1:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 70,
-     "hi": 110,
-     "time": "2:00 PM"
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "note": null
     },
     {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
-     "pct": 50,
-     "lo": 73,
-     "hi": 111,
-     "time": "1:00 PM"
+     "note": null
     }
    ],
-   "day": "2026-12-09"
-  },
-  {
-   "booth": "times-square",
-   "kind": "tomorrow-off",
-   "status": "open",
-   "updated": "Wednesday, 09 December 2026 06:57 PM",
-   "shows": [
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 48,
-     "hi": 133,
-     "time": "11:00 AM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 73,
-     "hi": 123,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 73,
-     "hi": 173,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 71,
-     "hi": 71,
-     "time": "2:00 PM"
-    }
-   ],
-   "day": "2026-12-09"
+   "day": "2026-12-10"
   },
   {
    "booth": "lincoln-center",
@@ -372,7 +246,7 @@ window.TM_TKTS = {
   "1581": {
    "title": "Chicago",
    "tdfId": "1581",
-   "last": "2026-12-08"
+   "last": "2026-12-10"
   },
   "1681": {
    "title": "Perfect Crime",
@@ -462,7 +336,7 @@ window.TM_TKTS = {
   "19937": {
    "title": "The Outsiders",
    "tdfId": "19937",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "21082": {
    "title": "Monday Night Magic",
@@ -607,7 +481,7 @@ window.TM_TKTS = {
   "23494": {
    "title": "Here There Are Blueberries",
    "tdfId": "23494",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "23521": {
    "title": "Downstate",
