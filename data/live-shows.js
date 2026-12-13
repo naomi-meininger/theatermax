@@ -2,41 +2,41 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-12T03:27:41.990Z",
-  "lastAttemptAt": "2026-12-12T03:27:41.990Z",
+  "updatedAt": "2026-12-13T02:04:18.312Z",
+  "lastAttemptAt": "2026-12-13T02:04:18.312Z",
   "count": 89,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-12T03:27:41.990Z",
-      "lastAttemptAt": "2026-12-12T03:27:41.990Z",
+      "updatedAt": "2026-12-13T02:04:18.312Z",
+      "lastAttemptAt": "2026-12-13T02:04:18.312Z",
       "count": 66
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-12T03:27:41.990Z",
-      "lastAttemptAt": "2026-12-12T03:27:41.990Z",
+      "updatedAt": "2026-12-13T02:04:18.312Z",
+      "lastAttemptAt": "2026-12-13T02:04:18.312Z",
       "count": 24
     }
   },
   "shows": [
+    {
+      "slug": "wicked",
+      "title": "Wicked",
+      "url": "https://www.broadway.com/shows/wicked/",
+      "fromPrice": 85.76,
+      "ratingCount": 821,
+      "scene": "broadway",
+      "firstSeen": null
+    },
     {
       "slug": "stranger-things-the-first-shadow",
       "title": "Stranger Things: The First Shadow",
       "url": "https://www.broadway.com/shows/stranger-things-the-first-shadow/",
       "fromPrice": 74.87,
       "ratingCount": 776,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "schmigadoon",
-      "title": "Schmigadoon!",
-      "url": "https://www.broadway.com/shows/schmigadoon/",
-      "fromPrice": 64.83,
-      "ratingCount": 259,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -50,11 +50,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "wicked",
-      "title": "Wicked",
-      "url": "https://www.broadway.com/shows/wicked/",
-      "fromPrice": 85.76,
-      "ratingCount": 821,
+      "slug": "schmigadoon",
+      "title": "Schmigadoon!",
+      "url": "https://www.broadway.com/shows/schmigadoon/",
+      "fromPrice": 64.83,
+      "ratingCount": 259,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -146,7 +146,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 134,
       "scene": "off",
-      "firstSeen": "2026-12-12"
+      "firstSeen": "2026-12-13"
     },
     {
       "slug": "book-mormon",
@@ -233,7 +233,7 @@ window.TM_LIVE = {
       "slug": "the-great-gatsby",
       "title": "The Great Gatsby",
       "url": "https://www.broadway.com/shows/the-great-gatsby/",
-      "fromPrice": 61.03,
+      "fromPrice": 64.29,
       "ratingCount": 1062,
       "scene": "broadway",
       "firstSeen": null
@@ -332,7 +332,7 @@ window.TM_LIVE = {
       "slug": "now-you-see-me-live",
       "title": "Now You See Me Live",
       "url": "https://www.broadway.com/shows/now-you-see-me-live/",
-      "fromPrice": 49.92,
+      "fromPrice": 57.6,
       "ratingCount": 9,
       "scene": "broadway",
       "firstSeen": null
@@ -626,20 +626,20 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "play-goes-wrong-beginning-february-11-2019",
-      "title": "The Play That Goes Wrong",
-      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
-      "fromPrice": 99.01,
-      "ratingCount": 380,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
       "slug": "jamie-allans-amaze",
       "title": "Amaze Magic",
       "url": "https://www.broadway.com/shows/jamie-allans-amaze/",
       "fromPrice": 65.36,
       "ratingCount": 128,
+      "scene": "off",
+      "firstSeen": null
+    },
+    {
+      "slug": "play-goes-wrong-beginning-february-11-2019",
+      "title": "The Play That Goes Wrong",
+      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
+      "fromPrice": 99.01,
+      "ratingCount": 380,
       "scene": "off",
       "firstSeen": null
     },
@@ -665,7 +665,7 @@ window.TM_LIVE = {
       "slug": "midnight",
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
-      "fromPrice": 89.24,
+      "fromPrice": 65.37,
       "ratingCount": 41,
       "scene": "off",
       "firstSeen": null
