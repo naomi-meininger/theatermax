@@ -2,23 +2,23 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-13T02:04:18.312Z",
-  "lastAttemptAt": "2026-12-13T02:04:18.312Z",
-  "count": 89,
+  "updatedAt": "2026-12-14T01:59:06.367Z",
+  "lastAttemptAt": "2026-12-14T01:59:06.367Z",
+  "count": 88,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-13T02:04:18.312Z",
-      "lastAttemptAt": "2026-12-13T02:04:18.312Z",
+      "updatedAt": "2026-12-14T01:59:06.367Z",
+      "lastAttemptAt": "2026-12-14T01:59:06.367Z",
       "count": 66
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-13T02:04:18.312Z",
-      "lastAttemptAt": "2026-12-13T02:04:18.312Z",
-      "count": 24
+      "updatedAt": "2026-12-14T01:59:06.367Z",
+      "lastAttemptAt": "2026-12-14T01:59:06.367Z",
+      "count": 23
     }
   },
   "shows": [
@@ -32,11 +32,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "stranger-things-the-first-shadow",
-      "title": "Stranger Things: The First Shadow",
-      "url": "https://www.broadway.com/shows/stranger-things-the-first-shadow/",
-      "fromPrice": 74.87,
-      "ratingCount": 776,
+      "slug": "schmigadoon",
+      "title": "Schmigadoon!",
+      "url": "https://www.broadway.com/shows/schmigadoon/",
+      "fromPrice": 64.83,
+      "ratingCount": 259,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -50,11 +50,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "schmigadoon",
-      "title": "Schmigadoon!",
-      "url": "https://www.broadway.com/shows/schmigadoon/",
-      "fromPrice": 64.83,
-      "ratingCount": 259,
+      "slug": "stranger-things-the-first-shadow",
+      "title": "Stranger Things: The First Shadow",
+      "url": "https://www.broadway.com/shows/stranger-things-the-first-shadow/",
+      "fromPrice": 74.87,
+      "ratingCount": 776,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -146,7 +146,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 134,
       "scene": "off",
-      "firstSeen": "2026-12-13"
+      "firstSeen": "2026-12-14"
     },
     {
       "slug": "book-mormon",
@@ -314,7 +314,7 @@ window.TM_LIVE = {
       "slug": "a-few-good-men",
       "title": "A Few Good Men",
       "url": "https://www.broadway.com/shows/a-few-good-men/",
-      "fromPrice": 248.36,
+      "fromPrice": 178.99,
       "ratingCount": 41,
       "scene": "broadway",
       "firstSeen": null
@@ -617,11 +617,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "little-shop-horrors",
-      "title": "Little Shop of Horrors",
-      "url": "https://www.broadway.com/shows/little-shop-horrors/",
-      "fromPrice": 56.69,
-      "ratingCount": 250,
+      "slug": "play-goes-wrong-beginning-february-11-2019",
+      "title": "The Play That Goes Wrong",
+      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
+      "fromPrice": 99.01,
+      "ratingCount": 380,
       "scene": "off",
       "firstSeen": null
     },
@@ -635,11 +635,11 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "play-goes-wrong-beginning-february-11-2019",
-      "title": "The Play That Goes Wrong",
-      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
-      "fromPrice": 99.01,
-      "ratingCount": 380,
+      "slug": "little-shop-horrors",
+      "title": "Little Shop of Horrors",
+      "url": "https://www.broadway.com/shows/little-shop-horrors/",
+      "fromPrice": 56.69,
+      "ratingCount": 250,
       "scene": "off",
       "firstSeen": null
     },
@@ -665,7 +665,7 @@ window.TM_LIVE = {
       "slug": "midnight",
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
-      "fromPrice": 65.37,
+      "fromPrice": 100.09,
       "ratingCount": 41,
       "scene": "off",
       "firstSeen": null
@@ -676,15 +676,6 @@ window.TM_LIVE = {
       "url": "https://www.broadway.com/shows/slam-frank/",
       "fromPrice": 53.71,
       "ratingCount": 11,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
-      "slug": "a-ghost-in-your-ear",
-      "title": "A Ghost in Your Ear",
-      "url": "https://www.broadway.com/shows/a-ghost-in-your-ear/",
-      "fromPrice": 72.83,
-      "ratingCount": 4,
       "scene": "off",
       "firstSeen": null
     },
@@ -755,7 +746,7 @@ window.TM_LIVE = {
       "slug": "travesty",
       "title": "Travesty",
       "url": "https://www.broadway.com/shows/travesty/",
-      "fromPrice": 45.84,
+      "fromPrice": 101.18,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": "2026-11-24"
@@ -764,7 +755,7 @@ window.TM_LIVE = {
       "slug": "magic-mike",
       "title": "Magic Mike Live",
       "url": "https://www.broadway.com/shows/magic-mike/",
-      "fromPrice": 47.18,
+      "fromPrice": 61.05,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
