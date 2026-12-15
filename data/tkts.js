@@ -2,21 +2,21 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-15T19:37:42.413Z",
+ "checkedAt": "2026-12-15T19:52:49.586Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 02:27 PM",
+   "updated": "Tuesday, 15 December 2026 02:42 PM",
    "shows": [
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 84,
-     "hi": 84,
+     "pct": 30,
+     "lo": 88,
+     "hi": 113,
      "time": "7:00 PM"
     },
     {
@@ -233,7 +233,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 02:27 PM",
+   "updated": "Tuesday, 15 December 2026 02:42 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -323,7 +323,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 02:27 PM",
+   "updated": "Tuesday, 15 December 2026 02:42 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -443,6 +443,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 30,
+     "lo": 122,
+     "hi": 122,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -467,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 02:27 PM",
+   "updated": "Tuesday, 15 December 2026 02:42 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -530,15 +539,15 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 02:26 PM",
+   "updated": "Tuesday, 15 December 2026 02:41 PM",
    "shows": [
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 84,
-     "hi": 84,
+     "pct": 30,
+     "lo": 88,
+     "hi": 113,
      "time": "7:00 PM"
     },
     {
@@ -755,7 +764,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 02:26 PM",
+   "updated": "Tuesday, 15 December 2026 02:41 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -809,7 +818,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 02:26 PM",
+   "updated": "Tuesday, 15 December 2026 02:41 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -929,6 +938,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 30,
+     "lo": 122,
+     "hi": 122,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -953,7 +971,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 02:26 PM",
+   "updated": "Tuesday, 15 December 2026 02:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
