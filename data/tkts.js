@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-15T15:35:56.097Z",
+ "checkedAt": "2026-12-15T15:51:03.318Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:35 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -101,6 +101,12 @@ window.TM_TKTS = {
      "note": null
     },
     {
+     "title": "Oh, Mary!",
+     "url": "https://www.tdf.org/shows/21288/oh-mary",
+     "tdfId": "21288",
+     "note": null
+    },
+    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -167,7 +173,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:35 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -212,7 +218,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:34 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -332,6 +338,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Oh, Mary!",
+     "url": "https://www.tdf.org/shows/21288/oh-mary",
+     "tdfId": "21288",
+     "pct": 50,
+     "lo": 138,
+     "hi": 163,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -428,7 +443,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:34 AM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -482,7 +497,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:34 AM",
    "shows": [
     {
      "title": "& Juliet",
@@ -617,7 +632,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 10:31 AM",
+   "updated": "Tuesday, 15 December 2026 10:34 AM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -777,7 +792,7 @@ window.TM_TKTS = {
   "21288": {
    "title": "Oh, Mary!",
    "tdfId": "21288",
-   "last": "2026-12-13"
+   "last": "2026-12-15"
   },
   "21385": {
    "title": "The Great Gatsby",
