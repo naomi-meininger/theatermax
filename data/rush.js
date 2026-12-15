@@ -2,9 +2,9 @@
 window.TM_RUSH = {
  "source": "https://bwayrush.com/",
  "status": "ok",
- "weekOf": "12/07/26",
- "updatedAt": "2026-12-08T00:02:06.537Z",
- "lastAttemptAt": "2026-12-08T00:02:06.537Z",
+ "weekOf": "12/14/26",
+ "updatedAt": "2026-12-15T07:53:46.463Z",
+ "lastAttemptAt": "2026-12-15T07:53:46.463Z",
  "shows": {
   "860": {
    "title": "860",
@@ -69,6 +69,44 @@ window.TM_RUSH = {
      "channel": "Digital",
      "platform": "Broadway Direct",
      "price": 35
+    }
+   ]
+  },
+  "awake-and-sing": {
+   "title": "Awake and Sing!",
+   "theater": "Samuel J. Friedman Theatre",
+   "deals": [
+    {
+     "label": "$49 mobile",
+     "url": "https://www.todaytix.com/nyc/shows/45488-awake-and-sing",
+     "type": "rush",
+     "channel": "Mobile",
+     "platform": "TodayTix",
+     "price": 49
+    },
+    {
+     "label": "$0 NYC undergrads",
+     "url": "https://www.manhattantheatreclub.com/_old-join/college-students/",
+     "type": "special",
+     "channel": null,
+     "platform": "Manhattan Theatre Club",
+     "price": 0
+    },
+    {
+     "label": "$35 MTC35",
+     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
+     "type": "young",
+     "channel": null,
+     "platform": "Telecharge",
+     "price": 35
+    },
+    {
+     "label": "30% off military",
+     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
+     "type": "special",
+     "channel": null,
+     "platform": "Telecharge",
+     "price": null
     }
    ]
   },
@@ -169,6 +207,14 @@ window.TM_RUSH = {
    "title": "Downstate",
    "theater": "Booth Theatre",
    "deals": [
+    {
+     "label": "$49 digital",
+     "url": "https://my.socialtoaster.com/st/rush_select/?key=BROADWAY&source=iframe",
+     "type": "rush",
+     "channel": "Digital",
+     "platform": "Telecharge",
+     "price": 49
+    },
     {
      "label": "$49 in-person",
      "url": "https://downstateonbroadway.com/#:~:text=in%2Dperson%20rush",
@@ -590,6 +636,14 @@ window.TM_RUSH = {
      "price": 43
     },
     {
+     "label": "$5 in-person 12/9 3:30pm",
+     "url": "https://www.instagram.com/p/DgstAWxo7Aw/",
+     "type": "rush",
+     "channel": "In-person",
+     "platform": "Box office",
+     "price": 5
+    },
+    {
      "label": "$47 digital",
      "url": "https://my.socialtoaster.com/st/lottery_select/?key=BROADWAY&source=iframe",
      "type": "lottery",
@@ -867,36 +921,6 @@ window.TM_RUSH = {
     }
    ]
   },
-  "awake-and-sing": {
-   "title": "Awake and Sing!",
-   "theater": "Samuel J. Friedman Theatre",
-   "deals": [
-    {
-     "label": "$0 NYC undergrads",
-     "url": "https://www.manhattantheatreclub.com/_old-join/college-students/",
-     "type": "special",
-     "channel": null,
-     "platform": "Manhattan Theatre Club",
-     "price": 0
-    },
-    {
-     "label": "$35 MTC35",
-     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
-     "type": "young",
-     "channel": null,
-     "platform": "Telecharge",
-     "price": 35
-    },
-    {
-     "label": "30% off military",
-     "url": "https://www.telecharge.com/Awake-And-Sing-Tickets",
-     "type": "special",
-     "channel": null,
-     "platform": "Telecharge",
-     "price": null
-    }
-   ]
-  },
   "mix-and-master": {
    "title": "Mix and Master",
    "theater": "Todd Haimes Theatre",
@@ -957,6 +981,11 @@ window.TM_RUSH = {
    "theater": "Winter Garden Theatre",
    "deals": []
   },
+  "the-heart": {
+   "title": "The Heart",
+   "theater": "Gerald Schoenfeld Theatre",
+   "deals": []
+  },
   "the-odd-couple": {
    "title": "The Odd Couple",
    "theater": "Stephen Sondheim Theatre",
@@ -967,11 +996,11 @@ window.TM_RUSH = {
    "theater": "Lunt-Fontanne Theatre",
    "deals": [
     {
-     "label": "$79 digital",
-     "url": "https://lottery.broadwaydirect.com/",
-     "type": "lottery",
-     "channel": "Digital",
-     "platform": "Broadway Direct",
+     "label": "$79 SELECT79",
+     "url": "https://broadwaydirect.com/Warriors-Select79",
+     "type": "special",
+     "channel": null,
+     "platform": "Show website",
      "price": 79
     }
    ]
@@ -1055,7 +1084,12 @@ window.TM_RUSH = {
   },
   "10-things-i-hate-about-you": {
    "title": "10 Things I Hate About You",
-   "theater": "Unannounced Broadway Theatre",
+   "theater": "Nederlander Theatre",
+   "deals": []
+  },
+  "dreamgirls": {
+   "title": "Dreamgirls",
+   "theater": "Broadhurst Theatre",
    "deals": []
   },
   "annie": {
