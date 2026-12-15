@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-15T16:36:26.883Z",
+ "checkedAt": "2026-12-15T18:52:25.090Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -20,6 +20,12 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
+     "note": null
+    },
+    {
+     "title": "Awake and Sing!",
+     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
+     "tdfId": "23442",
      "note": null
     },
     {
@@ -173,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -200,6 +206,12 @@ window.TM_TKTS = {
      "note": null
     },
     {
+     "title": "Midnight",
+     "url": "https://www.tdf.org/shows/23360/midnight",
+     "tdfId": "23360",
+     "note": null
+    },
+    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -218,17 +230,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 86,
-     "hi": 135,
-     "time": "7:00 PM"
-    },
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
@@ -236,6 +239,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 84,
      "hi": 84,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Awake and Sing!",
+     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
+     "tdfId": "23442",
+     "pct": 50,
+     "lo": 76,
+     "hi": 116,
      "time": "7:00 PM"
     },
     {
@@ -443,7 +455,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -482,6 +494,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Midnight",
+     "url": "https://www.tdf.org/shows/23360/midnight",
+     "tdfId": "23360",
+     "pct": 50,
+     "lo": 63,
+     "hi": 63,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -497,7 +518,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -641,7 +662,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 15 December 2026 11:31 AM",
+   "updated": "Tuesday, 15 December 2026 01:43 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -678,6 +699,15 @@ window.TM_TKTS = {
      "lo": 63,
      "hi": 158,
      "time": "5:00 PM"
+    },
+    {
+     "title": "Midnight",
+     "url": "https://www.tdf.org/shows/23360/midnight",
+     "tdfId": "23360",
+     "pct": 50,
+     "lo": 53,
+     "hi": 53,
+     "time": "2:00 PM"
     },
     {
      "title": "The Conversation",
@@ -911,7 +941,7 @@ window.TM_TKTS = {
   "23360": {
    "title": "Midnight",
    "tdfId": "23360",
-   "last": "2026-12-13"
+   "last": "2026-12-15"
   },
   "23394": {
    "title": "The Imaginary Invalid",
@@ -922,6 +952,11 @@ window.TM_TKTS = {
    "title": "The Heart",
    "tdfId": "23400",
    "last": "2026-11-25"
+  },
+  "23442": {
+   "title": "Awake and Sing!",
+   "tdfId": "23442",
+   "last": "2026-12-15"
   },
   "23452": {
    "title": "A Ghost in Your Ear",
