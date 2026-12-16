@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-16T22:09:30.725Z",
+ "checkedAt": "2026-12-16T23:09:55.180Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:01 PM",
+   "updated": "Wednesday, 16 December 2026 05:55 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -99,6 +99,15 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Much Ado About Nothing",
+     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
+     "tdfId": "23297",
+     "pct": 50,
+     "lo": 106,
+     "hi": 126,
+     "time": "7:30 PM"
     },
     {
      "title": "Oh, Mary!",
@@ -206,17 +215,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:01 PM",
+   "updated": "Wednesday, 16 December 2026 05:55 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 41,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -254,15 +254,6 @@ window.TM_TKTS = {
      "time": "9:00 PM"
     },
     {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 62,
-     "hi": 62,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Little Shop of Horrors",
      "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
      "tdfId": "7596",
@@ -290,15 +281,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Conversation",
-     "url": "https://www.tdf.org/shows/23344/the-conversation",
-     "tdfId": "23344",
-     "pct": 50,
-     "lo": 38,
-     "hi": 66,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -323,7 +305,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:01 PM",
+   "updated": "Wednesday, 16 December 2026 05:55 PM",
    "shows": [
     {
      "title": "Just In Time",
@@ -359,7 +341,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:01 PM",
+   "updated": "Wednesday, 16 December 2026 05:55 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -412,7 +394,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 16 December 2026 04:29 PM",
    "shows": [
     {
@@ -610,7 +592,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 16 December 2026 04:29 PM",
    "shows": [
     {
@@ -682,7 +664,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 16 December 2026 04:29 PM",
    "shows": [
     {
@@ -718,7 +700,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 16 December 2026 04:29 PM",
    "shows": [
     {
@@ -969,7 +951,7 @@ window.TM_TKTS = {
   "23297": {
    "title": "Much Ado About Nothing",
    "tdfId": "23297",
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   "23326": {
    "title": "The Fantasticks",
