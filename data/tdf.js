@@ -2,7 +2,7 @@
 window.TM_TDF = {
   "status": "ok",
   "source": "https://www.tdf.org/on-stage/show-finder/",
-  "updatedAt": "2026-12-08T22:05:43.138Z",
+  "updatedAt": "2026-12-16T05:01:31.137Z",
   "ids": {
     "860": "/shows/23349/860/",
     "lost-lear": "/shows/23651/lost-lear/",
@@ -36,7 +36,8 @@ window.TM_TDF = {
     "birthright": "/shows/23210/birthright/",
     "all-my-sons": "/shows/23655/all-my-sons/",
     "the-comedy-about-spies": "/shows/23675/the-comedy-about-spies/",
-    "travesty": "/shows/23681/travesty/"
+    "travesty": "/shows/23681/travesty/",
+    "dreamgirls": "/shows/23700/dreamgirls/"
   },
   "shows": {
     "860": {
@@ -51,6 +52,110 @@ window.TM_TDF = {
       "memberPrice": null,
       "tkts": "Occasionally",
       "fullPrice": "$99.00 - $321.00"
+    },
+    "dreamgirls": {
+      "url": "https://www.tdf.org/shows/23700/dreamgirls/",
+      "title": "Dreamgirls",
+      "venue": "Broadhurst Theatre",
+      "previews": "2027-09-23",
+      "opening": "2027-10-21",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "N/a",
+      "fullPrice": null
+    },
+    "dolly": {
+      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical/",
+      "title": "DOLLY: A True Original Musical",
+      "venue": "St James Theatre",
+      "previews": "2026-12-07",
+      "opening": "2027-01-19",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$66.08 - $368.48"
+    },
+    "dirty-dancing": {
+      "url": "https://www.tdf.org/shows/23574/dirty-dancing-the-musical/",
+      "title": "Dirty Dancing: The Musical",
+      "venue": "Lena Horne Theatre ",
+      "previews": "2027-02-12",
+      "opening": "2027-03-14",
+      "closing": "2027-09-05",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$79.00 - $299.00"
+    },
+    "damn-yankees": {
+      "url": "https://www.tdf.org/shows/23559/damn-yankees/",
+      "title": "Damn Yankees",
+      "venue": "Marquis Theatre",
+      "previews": "2027-03-24",
+      "opening": "2027-04-20",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$89.75 - $398.50"
+    },
+    "chicago": {
+      "url": "https://www.tdf.org/shows/1581/chicago/",
+      "title": "Chicago",
+      "venue": "Ambassador Theatre",
+      "previews": "1996-10-23",
+      "opening": "1996-11-14",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Frequently",
+      "fullPrice": "$74.50 - $298.00"
+    },
+    "buena-vista-social-club": {
+      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club/",
+      "title": "Buena Vista Social Club",
+      "venue": "Gerald Schoenfeld Theatre",
+      "previews": "2025-02-21",
+      "opening": "2025-03-19",
+      "closing": "2027-01-17",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Frequently",
+      "fullPrice": "$57.00 - $449.00"
+    },
+    "book-mormon": {
+      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon/",
+      "title": "The Book of Mormon",
+      "venue": "Eugene O'Neill Theatre",
+      "previews": "2011-02-24",
+      "opening": "2011-03-24",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Frequently",
+      "fullPrice": "$65.75 - $299.77"
+    },
+    "aladdin-broadway": {
+      "url": "https://www.tdf.org/shows/12819/aladdin/",
+      "title": "Aladdin",
+      "venue": "New Amsterdam Theatre",
+      "previews": "2014-02-26",
+      "opening": "2014-03-20",
+      "closing": null,
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Frequently",
+      "fullPrice": "$64.50 - $329.50"
     },
     "small-mouth-sounds-broadway": {
       "url": "https://www.tdf.org/shows/23522/small-mouth-sounds/",
@@ -247,110 +352,6 @@ window.TM_TDF = {
       "tkts": "Never",
       "fullPrice": "$84.00 - $614.88"
     },
-    "aladdin-broadway": {
-      "url": "https://www.tdf.org/shows/12819/aladdin/",
-      "title": "Aladdin",
-      "venue": "New Amsterdam Theatre",
-      "previews": "2014-02-26",
-      "opening": "2014-03-20",
-      "closing": null,
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$64.50 - $329.50"
-    },
-    "evita": {
-      "url": "https://www.tdf.org/shows/23314/evita/",
-      "title": "Evita",
-      "venue": "Winter Garden",
-      "previews": "2027-02-27",
-      "opening": "2027-03-25",
-      "closing": "2027-11-21",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$74.00 - $447.00"
-    },
-    "dolly": {
-      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical/",
-      "title": "DOLLY: A True Original Musical",
-      "venue": "St James Theatre",
-      "previews": "2026-12-07",
-      "opening": "2027-01-19",
-      "closing": null,
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$66.08 - $368.48"
-    },
-    "dirty-dancing": {
-      "url": "https://www.tdf.org/shows/23574/dirty-dancing-the-musical/",
-      "title": "Dirty Dancing: The Musical",
-      "venue": "Lena Horne Theatre ",
-      "previews": "2027-02-12",
-      "opening": "2027-03-14",
-      "closing": "2027-09-05",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$79.00 - $299.00"
-    },
-    "damn-yankees": {
-      "url": "https://www.tdf.org/shows/23559/damn-yankees/",
-      "title": "Damn Yankees",
-      "venue": "Marquis Theatre",
-      "previews": "2027-03-24",
-      "opening": "2027-04-20",
-      "closing": null,
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Never",
-      "fullPrice": "$89.75 - $398.50"
-    },
-    "chicago": {
-      "url": "https://www.tdf.org/shows/1581/chicago/",
-      "title": "Chicago",
-      "venue": "Ambassador Theatre",
-      "previews": "1996-10-23",
-      "opening": "1996-11-14",
-      "closing": null,
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$74.50 - $298.00"
-    },
-    "buena-vista-social-club": {
-      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club/",
-      "title": "Buena Vista Social Club",
-      "venue": "Gerald Schoenfeld Theatre",
-      "previews": "2025-02-21",
-      "opening": "2025-03-19",
-      "closing": "2027-01-17",
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$57.00 - $449.00"
-    },
-    "book-mormon": {
-      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon/",
-      "title": "The Book of Mormon",
-      "venue": "Eugene O'Neill Theatre",
-      "previews": "2011-02-24",
-      "opening": "2011-03-24",
-      "closing": null,
-      "member": null,
-      "memberAvailable": false,
-      "memberPrice": null,
-      "tkts": "Frequently",
-      "fullPrice": "$65.75 - $299.77"
-    },
     "the-sound-of-music": {
       "url": "https://www.tdf.org/shows/23369/the-sound-of-music/",
       "title": "The Sound of Music",
@@ -403,6 +404,19 @@ window.TM_TDF = {
       "tkts": "Frequently",
       "fullPrice": "$84.00 - $361.00"
     },
+    "evita": {
+      "url": "https://www.tdf.org/shows/23314/evita/",
+      "title": "Evita",
+      "venue": "Winter Garden",
+      "previews": "2027-02-27",
+      "opening": "2027-03-25",
+      "closing": "2027-11-21",
+      "member": null,
+      "memberAvailable": false,
+      "memberPrice": null,
+      "tkts": "Never",
+      "fullPrice": "$74.00 - $447.00"
+    },
     "singfeld-a-musical-about-nothing": {
       "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing/",
       "title": "Singfeld: A Musical About Nothing!",
@@ -426,7 +440,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Never",
+      "tkts": "Occasionally",
       "fullPrice": "$109.00 - $269.00"
     },
     "travesty": {
