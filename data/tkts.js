@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-16T23:25:02.561Z",
+ "checkedAt": "2026-12-16T23:55:13.682Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:55 PM",
+   "updated": "Wednesday, 16 December 2026 06:41 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -215,7 +215,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:55 PM",
+   "updated": "Wednesday, 16 December 2026 06:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -272,15 +272,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -305,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:55 PM",
+   "updated": "Wednesday, 16 December 2026 06:41 PM",
    "shows": [
     {
      "title": "Just In Time",
@@ -341,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 05:55 PM",
+   "updated": "Wednesday, 16 December 2026 06:41 PM",
    "shows": [
     {
      "title": "Amaze Magic",
