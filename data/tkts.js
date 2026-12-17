@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T23:41:27.080Z",
+ "checkedAt": "2026-12-17T23:56:33.724Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:29 PM",
+   "updated": "Thursday, 17 December 2026 06:44 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -155,15 +155,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 50,
-     "lo": 138,
-     "hi": 163,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -278,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:29 PM",
+   "updated": "Thursday, 17 December 2026 06:44 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -359,7 +350,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:29 PM",
+   "updated": "Thursday, 17 December 2026 06:44 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
