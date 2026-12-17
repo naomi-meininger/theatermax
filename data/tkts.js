@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T18:57:28.608Z",
+ "checkedAt": "2026-12-17T19:12:35.020Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 01:30 PM",
+   "updated": "Thursday, 17 December 2026 02:03 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -242,15 +242,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 95,
      "hi": 124,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 95,
-     "hi": 124,
      "time": "8:00 PM"
     },
     {
@@ -296,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 01:30 PM",
+   "updated": "Thursday, 17 December 2026 02:03 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -315,15 +306,6 @@ window.TM_TKTS = {
      "lo": 63,
      "hi": 75,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -413,15 +395,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 40,
      "hi": 71,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 40,
-     "hi": 71,
      "time": "7:00 PM"
     },
     {
@@ -440,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 01:30 PM",
+   "updated": "Thursday, 17 December 2026 02:03 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
