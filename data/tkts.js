@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T22:13:48.118Z",
+ "checkedAt": "2026-12-17T22:28:55.861Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 05:04 PM",
+   "updated": "Thursday, 17 December 2026 05:18 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -287,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 05:04 PM",
+   "updated": "Thursday, 17 December 2026 05:18 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -315,15 +315,6 @@ window.TM_TKTS = {
      "lo": 34,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 58,
-     "hi": 123,
-     "time": "5:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -413,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 05:04 PM",
+   "updated": "Thursday, 17 December 2026 05:18 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
