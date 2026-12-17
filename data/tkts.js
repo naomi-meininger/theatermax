@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T19:12:35.020Z",
+ "checkedAt": "2026-12-17T22:13:48.118Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 02:03 PM",
+   "updated": "Thursday, 17 December 2026 05:04 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -23,9 +23,9 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 84,
-     "hi": 84,
+     "pct": 40,
+     "lo": 83,
+     "hi": 99,
      "time": "7:00 PM"
     },
     {
@@ -287,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 02:03 PM",
+   "updated": "Thursday, 17 December 2026 05:04 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -413,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 02:03 PM",
+   "updated": "Thursday, 17 December 2026 05:04 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
