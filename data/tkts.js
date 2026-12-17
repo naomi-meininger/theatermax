@@ -2,85 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T00:10:21.894Z",
+ "checkedAt": "2026-12-17T00:40:35.807Z",
  "boards": [
-  {
-   "booth": "times-square",
-   "kind": "broadway",
-   "status": "open",
-   "updated": "Wednesday, 16 December 2026 06:56 PM",
-   "shows": [
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 101,
-     "hi": 101,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 123,
-     "hi": 169,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Much Ado About Nothing",
-     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
-     "tdfId": "23297",
-     "pct": 50,
-     "lo": 106,
-     "hi": 126,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 50,
-     "lo": 138,
-     "hi": 163,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 77,
-     "hi": 119,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 76,
-     "hi": 96,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 92,
-     "time": "7:30 PM"
-    }
-   ],
-   "day": "2026-12-16"
-  },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 06:56 PM",
+   "updated": "Wednesday, 16 December 2026 07:28 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -90,24 +18,6 @@ window.TM_TKTS = {
      "lo": 51,
      "hi": 75,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 53,
-     "hi": 148,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Drunk Christmas Carol",
-     "url": "https://www.tdf.org/shows/23582/drunk-christmas-carol",
-     "tdfId": "23582",
-     "pct": 50,
-     "lo": 38,
-     "hi": 58,
-     "time": "9:00 PM"
     }
    ],
    "day": "2026-12-16"
@@ -116,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 06:56 PM",
+   "updated": "Wednesday, 16 December 2026 07:28 PM",
    "shows": [
     {
      "title": "Just In Time",
@@ -152,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 16 December 2026 06:56 PM",
+   "updated": "Wednesday, 16 December 2026 07:28 PM",
    "shows": [
     {
      "title": "Amaze Magic",
