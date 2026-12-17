@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-17T23:11:15.005Z",
+ "checkedAt": "2026-12-17T23:41:27.080Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:01 PM",
+   "updated": "Thursday, 17 December 2026 06:29 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -80,15 +80,6 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 123,
      "hi": 169,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Harry Potter and the Cursed Child",
-     "url": "https://www.tdf.org/shows/16274/harry-potter-and-the-cursed-child",
-     "tdfId": "16274",
-     "pct": 40,
-     "lo": 146,
-     "hi": 146,
      "time": "7:00 PM"
     },
     {
@@ -287,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:01 PM",
+   "updated": "Thursday, 17 December 2026 06:29 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -344,15 +335,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -377,7 +359,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:01 PM",
+   "updated": "Thursday, 17 December 2026 06:29 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
