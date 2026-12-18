@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T19:02:55.163Z",
+ "checkedAt": "2026-12-18T19:18:02.555Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -269,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -297,15 +297,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 88,
-     "hi": 133,
-     "time": "1:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -353,6 +344,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "The Conversation",
+     "url": "https://www.tdf.org/shows/23344/the-conversation",
+     "tdfId": "23344",
+     "pct": 50,
+     "lo": 57,
+     "hi": 66,
+     "time": "7:00 PM"
+    },
+    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -368,7 +368,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -584,7 +584,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -638,7 +638,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -899,7 +899,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -927,15 +927,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 88,
-     "hi": 133,
-     "time": "1:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -983,6 +974,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "The Conversation",
+     "url": "https://www.tdf.org/shows/23344/the-conversation",
+     "tdfId": "23344",
+     "pct": 50,
+     "lo": 57,
+     "hi": 66,
+     "time": "7:00 PM"
+    },
+    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -998,7 +998,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -1214,7 +1214,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:54 PM",
+   "updated": "Friday, 18 December 2026 02:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1479,7 +1479,7 @@ window.TM_TKTS = {
   "23344": {
    "title": "The Conversation",
    "tdfId": "23344",
-   "last": "2026-12-16"
+   "last": "2026-12-18"
   },
   "23360": {
    "title": "Midnight",
