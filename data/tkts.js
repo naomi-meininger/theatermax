@@ -2,12 +2,12 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T19:48:17.271Z",
+ "checkedAt": "2026-12-18T20:18:36.658Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
@@ -268,7 +268,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "off",
-   "status": "closed",
+   "status": "open",
    "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
@@ -430,7 +430,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
-   "status": "closed",
+   "status": "open",
    "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
@@ -646,7 +646,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-off",
-   "status": "closed",
+   "status": "open",
    "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
