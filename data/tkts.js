@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T20:33:46.615Z",
+ "checkedAt": "2026-12-18T20:48:54.258Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:24 PM",
+   "updated": "Friday, 18 December 2026 03:31 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -269,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:24 PM",
+   "updated": "Friday, 18 December 2026 03:31 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -306,15 +306,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 133,
-     "time": "4:00 PM"
     },
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -431,7 +422,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:24 PM",
+   "updated": "Friday, 18 December 2026 03:31 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -656,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:24 PM",
+   "updated": "Friday, 18 December 2026 03:31 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
