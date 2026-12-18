@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T21:49:22.794Z",
+ "checkedAt": "2026-12-18T22:04:53.851Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 04:45 PM",
+   "updated": "Friday, 18 December 2026 05:02 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -251,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 04:45 PM",
+   "updated": "Friday, 18 December 2026 05:02 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -413,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 04:45 PM",
+   "updated": "Friday, 18 December 2026 05:02 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -605,6 +605,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 136,
+     "hi": 186,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -629,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 04:45 PM",
+   "updated": "Friday, 18 December 2026 05:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
