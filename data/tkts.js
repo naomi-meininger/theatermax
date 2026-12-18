@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T00:11:39.983Z",
+ "checkedAt": "2026-12-18T00:41:52.003Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:57 PM",
+   "updated": "Thursday, 17 December 2026 07:30 PM",
    "shows": [
     {
      "title": "The Great Gatsby",
@@ -26,17 +26,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:57 PM",
+   "updated": "Thursday, 17 December 2026 07:30 PM",
    "shows": [
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 133,
-     "time": "8:00 PM"
-    },
     {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
@@ -53,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Thursday, 17 December 2026 06:57 PM",
+   "updated": "Thursday, 17 December 2026 07:30 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
