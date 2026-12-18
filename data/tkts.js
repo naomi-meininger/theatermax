@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T19:18:02.555Z",
+ "checkedAt": "2026-12-18T19:33:09.755Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:07 PM",
+   "updated": "Friday, 18 December 2026 02:15 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -269,8 +269,17 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:07 PM",
+   "updated": "Friday, 18 December 2026 02:15 PM",
    "shows": [
+    {
+     "title": "A Christmas Carol the Musical",
+     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
+     "tdfId": "18528",
+     "pct": 50,
+     "lo": 36,
+     "hi": 61,
+     "time": "7:00 PM"
+    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -308,6 +317,15 @@ window.TM_TKTS = {
      "time": "4:00 PM"
     },
     {
+     "title": "Divine: Beyond The Flamingos!",
+     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
+     "tdfId": "23456",
+     "pct": 50,
+     "lo": 37,
+     "hi": 77,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -317,12 +335,39 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 69,
+     "hi": 76,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Hospital Hour",
+     "url": "https://www.tdf.org/shows/23542/hospital-hour",
+     "tdfId": "23542",
+     "pct": 30,
+     "lo": 43,
+     "hi": 74,
+     "time": "9:00 PM"
+    },
+    {
      "title": "Little Shop of Horrors",
      "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
      "tdfId": "7596",
      "pct": 50,
      "lo": 69,
      "hi": 69,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Maybe Next Time",
+     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
+     "tdfId": "23629",
+     "pct": 30,
+     "lo": 24,
+     "hi": 43,
      "time": "7:00 PM"
     },
     {
@@ -344,6 +389,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "That Tap Dance Show",
+     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
+     "tdfId": "23635",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
+    {
      "title": "The Conversation",
      "url": "https://www.tdf.org/shows/23344/the-conversation",
      "tdfId": "23344",
@@ -360,6 +414,15 @@ window.TM_TKTS = {
      "lo": 71,
      "hi": 71,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-18"
@@ -368,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:07 PM",
+   "updated": "Friday, 18 December 2026 02:15 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -584,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:07 PM",
+   "updated": "Friday, 18 December 2026 02:15 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -623,6 +686,24 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "1:00 PM"
+    },
+    {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "4:00 PM"
+    },
+    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -630,6 +711,15 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 81,
      "time": "2:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-18"
@@ -1344,7 +1434,7 @@ window.TM_TKTS = {
   "18528": {
    "title": "A Christmas Carol the Musical",
    "tdfId": "18528",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "19001": {
    "title": "& Juliet",
@@ -1449,11 +1539,16 @@ window.TM_TKTS = {
   "23194": {
    "title": "Heated Rivalry: The Unauthorized Musical Parody",
    "tdfId": "23194",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "23204": {
    "title": "Inter Alia",
    "tdfId": "23204",
+   "last": "2026-12-18"
+  },
+  "23294": {
+   "title": "That Math Show",
+   "tdfId": "23294",
    "last": "2026-12-18"
   },
   "23295": {
@@ -1509,7 +1604,7 @@ window.TM_TKTS = {
   "23456": {
    "title": "Divine: Beyond The Flamingos!",
    "tdfId": "23456",
-   "last": "2026-12-15"
+   "last": "2026-12-18"
   },
   "23469": {
    "title": "Our Sinatra, a Musical Celebration",
@@ -1539,7 +1634,7 @@ window.TM_TKTS = {
   "23542": {
    "title": "Hospital Hour",
    "tdfId": "23542",
-   "last": "2026-12-04"
+   "last": "2026-12-18"
   },
   "23551": {
    "title": "Blue Man Group: A New Holiday Surprise",
@@ -1564,7 +1659,7 @@ window.TM_TKTS = {
   "23594": {
    "title": "Traitorz: The Unauthorized Musical Parody",
    "tdfId": "23594",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "23607": {
    "title": "Leave a Message After…THE BEEP",
@@ -1579,12 +1674,12 @@ window.TM_TKTS = {
   "23629": {
    "title": "Maybe Next Time",
    "tdfId": "23629",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "23635": {
    "title": "That Tap Dance Show",
    "tdfId": "23635",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "A Christmas Carol The Musical 2026": {
    "title": "A Christmas Carol The Musical 2026",
