@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T21:04:01.646Z",
+ "checkedAt": "2026-12-18T21:34:14.406Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:49 PM",
+   "updated": "Friday, 18 December 2026 04:24 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -71,15 +71,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 81,
      "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 137,
-     "hi": 151,
      "time": "7:00 PM"
     },
     {
@@ -162,15 +153,6 @@ window.TM_TKTS = {
      "lo": 163,
      "hi": 163,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 79,
-     "hi": 88,
-     "time": "8:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -269,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:49 PM",
+   "updated": "Friday, 18 December 2026 04:24 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -422,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:49 PM",
+   "updated": "Friday, 18 December 2026 04:24 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -638,7 +620,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 03:49 PM",
+   "updated": "Friday, 18 December 2026 04:24 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
