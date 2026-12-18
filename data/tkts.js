@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T19:33:09.755Z",
+ "checkedAt": "2026-12-18T19:48:17.271Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:15 PM",
+   "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -230,9 +230,9 @@ window.TM_TKTS = {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
-     "pct": 40,
-     "lo": 83,
-     "hi": 131,
+     "pct": 50,
+     "lo": 71,
+     "hi": 111,
      "time": "7:00 PM"
     },
     {
@@ -269,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:15 PM",
+   "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -431,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:15 PM",
+   "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -647,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 02:15 PM",
+   "updated": "Friday, 18 December 2026 02:39 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
