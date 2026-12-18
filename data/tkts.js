@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T23:25:01.813Z",
+ "checkedAt": "2026-12-18T23:55:14.441Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:10 PM",
+   "updated": "Friday, 18 December 2026 06:40 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -251,17 +251,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:10 PM",
+   "updated": "Friday, 18 December 2026 06:40 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 57,
-     "hi": 66,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -294,15 +285,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 68,
-     "hi": 158,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
      "lo": 58,
      "hi": 133,
      "time": "10:00 PM"
@@ -324,15 +306,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
-     "hi": 76,
-     "time": "7:00 PM"
     },
     {
      "title": "Hospital Hour",
@@ -380,15 +353,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Conversation",
      "url": "https://www.tdf.org/shows/23344/the-conversation",
      "tdfId": "23344",
@@ -422,7 +386,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:10 PM",
+   "updated": "Friday, 18 December 2026 06:40 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -656,7 +620,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:10 PM",
+   "updated": "Friday, 18 December 2026 06:40 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
