@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T22:35:11.155Z",
+ "checkedAt": "2026-12-18T23:09:54.879Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:22 PM",
+   "updated": "Friday, 18 December 2026 05:50 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -23,9 +23,9 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 78,
-     "hi": 78,
+     "pct": 40,
+     "lo": 75,
+     "hi": 92,
      "time": "7:00 PM"
     },
     {
@@ -242,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:22 PM",
+   "updated": "Friday, 18 December 2026 05:50 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -413,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:22 PM",
+   "updated": "Friday, 18 December 2026 05:50 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -647,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:22 PM",
+   "updated": "Friday, 18 December 2026 05:50 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -727,7 +727,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Friday, 18 December 2026 03:21 PM",
    "shows": [
     {
@@ -988,7 +988,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Friday, 18 December 2026 03:21 PM",
    "shows": [
     {
@@ -1087,7 +1087,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Friday, 18 December 2026 03:21 PM",
    "shows": [
     {
@@ -1312,7 +1312,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Friday, 18 December 2026 03:21 PM",
    "shows": [
     {
