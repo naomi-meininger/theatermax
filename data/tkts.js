@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T18:47:47.897Z",
+ "checkedAt": "2026-12-18T19:02:55.163Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -239,9 +239,9 @@ window.TM_TKTS = {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
-     "pct": 40,
-     "lo": 120,
-     "hi": 149,
+     "pct": 30,
+     "lo": 131,
+     "hi": 172,
      "time": "7:00 PM"
     },
     {
@@ -269,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -368,7 +368,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -584,7 +584,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "closed",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -603,6 +603,15 @@ window.TM_TKTS = {
      "lo": 73,
      "hi": 158,
      "time": "10:00 AM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 93,
+     "hi": 158,
+     "time": "1:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -629,7 +638,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -860,9 +869,9 @@ window.TM_TKTS = {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
-     "pct": 40,
-     "lo": 120,
-     "hi": 149,
+     "pct": 30,
+     "lo": 131,
+     "hi": 172,
      "time": "7:00 PM"
     },
     {
@@ -890,7 +899,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -989,7 +998,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -1205,7 +1214,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 01:37 PM",
+   "updated": "Friday, 18 December 2026 01:54 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1224,6 +1233,15 @@ window.TM_TKTS = {
      "lo": 73,
      "hi": 158,
      "time": "10:00 AM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 93,
+     "hi": 158,
+     "time": "1:00 PM"
     },
     {
      "title": "Perfect Crime",
