@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-18T22:04:53.851Z",
+ "checkedAt": "2026-12-18T22:35:11.155Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:02 PM",
+   "updated": "Friday, 18 December 2026 05:22 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -53,15 +53,6 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 95,
      "hi": 107,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Downstate",
-     "url": "https://www.tdf.org/shows/23521/downstate",
-     "tdfId": "23521",
-     "pct": 50,
-     "lo": 83,
-     "hi": 102,
      "time": "7:00 PM"
     },
     {
@@ -251,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:02 PM",
+   "updated": "Friday, 18 December 2026 05:22 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -297,6 +288,15 @@ window.TM_TKTS = {
      "lo": 68,
      "hi": 158,
      "time": "7:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 133,
+     "time": "10:00 PM"
     },
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -413,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:02 PM",
+   "updated": "Friday, 18 December 2026 05:22 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -605,6 +605,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 50,
+     "lo": 83,
+     "hi": 131,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -638,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 05:02 PM",
+   "updated": "Friday, 18 December 2026 05:22 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
