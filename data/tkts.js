@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T19:18:09.117Z",
+ "checkedAt": "2026-12-19T19:48:22.106Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:02 PM",
+   "updated": "Saturday, 19 December 2026 02:31 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -278,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:02 PM",
+   "updated": "Saturday, 19 December 2026 02:31 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -422,15 +422,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 38,
      "hi": 38,
-     "time": "4:00 PM"
-    },
-    {
-     "title": "That Math Show",
-     "url": "https://www.tdf.org/shows/23294/that-math-show",
-     "tdfId": "23294",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
      "time": "7:00 PM"
     },
     {
@@ -476,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:02 PM",
+   "updated": "Saturday, 19 December 2026 02:31 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -674,7 +665,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:02 PM",
+   "updated": "Saturday, 19 December 2026 02:31 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
