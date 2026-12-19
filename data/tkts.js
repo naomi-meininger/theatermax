@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T19:48:22.106Z",
+ "checkedAt": "2026-12-19T20:18:35.350Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:31 PM",
+   "updated": "Saturday, 19 December 2026 03:11 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -123,15 +123,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
      "pct": 40,
-     "lo": 79,
-     "hi": 148,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
      "lo": 64,
      "hi": 148,
      "time": "7:30 PM"
@@ -191,15 +182,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 91,
-     "hi": 116,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Stranger Things: The First Shadow",
      "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
      "tdfId": "21916",
@@ -225,6 +207,15 @@ window.TM_TKTS = {
      "lo": 52,
      "hi": 117,
      "time": "7:00 PM"
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 50,
+     "lo": 124,
+     "hi": 149,
+     "time": "8:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -254,15 +245,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 73,
-     "hi": 108,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Wanted",
      "url": "https://www.tdf.org/shows/23169/wanted",
      "tdfId": "23169",
@@ -278,8 +260,17 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:31 PM",
+   "updated": "Saturday, 19 December 2026 03:11 PM",
    "shows": [
+    {
+     "title": "A Christmas Carol the Musical",
+     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
+     "tdfId": "18528",
+     "pct": 50,
+     "lo": 36,
+     "hi": 61,
+     "time": "7:00 PM"
+    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -306,15 +297,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 78,
-     "hi": 168,
-     "time": "4:00 PM"
     },
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -348,18 +330,18 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
      "tdfId": "23194",
      "pct": 30,
-     "lo": 46,
-     "hi": 78,
-     "time": "8:30 PM"
+     "lo": 69,
+     "hi": 90,
+     "time": "5:00 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
      "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
-     "hi": 90,
-     "time": "5:00 PM"
+     "pct": 40,
+     "lo": 46,
+     "hi": 78,
+     "time": "8:30 PM"
     },
     {
      "title": "Maybe Next Time",
@@ -407,33 +389,6 @@ window.TM_TKTS = {
      "time": "9:00 PM"
     },
     {
-     "title": "That Math Show",
-     "url": "https://www.tdf.org/shows/23294/that-math-show",
-     "tdfId": "23294",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "That Math Show",
-     "url": "https://www.tdf.org/shows/23294/that-math-show",
-     "tdfId": "23294",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "That Math Show",
-     "url": "https://www.tdf.org/shows/23294/that-math-show",
-     "tdfId": "23294",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "4:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -441,24 +396,6 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 81,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "8:30 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-19"
@@ -467,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:31 PM",
+   "updated": "Saturday, 19 December 2026 03:11 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -665,7 +602,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 02:31 PM",
+   "updated": "Saturday, 19 December 2026 03:11 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -773,7 +710,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:59 PM",
+   "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -888,15 +825,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
      "pct": 40,
-     "lo": 79,
-     "hi": 148,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
      "lo": 64,
      "hi": 148,
      "time": "7:30 PM"
@@ -956,15 +884,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 91,
-     "hi": 116,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Stranger Things: The First Shadow",
      "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
      "tdfId": "21916",
@@ -990,6 +909,15 @@ window.TM_TKTS = {
      "lo": 52,
      "hi": 117,
      "time": "7:00 PM"
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 50,
+     "lo": 124,
+     "hi": 149,
+     "time": "8:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -1019,15 +947,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 73,
-     "hi": 108,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Wanted",
      "url": "https://www.tdf.org/shows/23169/wanted",
      "tdfId": "23169",
@@ -1043,7 +962,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:59 PM",
+   "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1071,15 +990,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 78,
-     "hi": 168,
-     "time": "4:00 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -1151,7 +1061,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:59 PM",
+   "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -1349,7 +1259,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:59 PM",
+   "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
