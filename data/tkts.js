@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T19:03:02.016Z",
+ "checkedAt": "2026-12-19T19:18:09.117Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 02:02 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -278,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 02:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -317,6 +317,15 @@ window.TM_TKTS = {
      "time": "4:00 PM"
     },
     {
+     "title": "Divine: Beyond The Flamingos!",
+     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
+     "tdfId": "23456",
+     "pct": 50,
+     "lo": 37,
+     "hi": 77,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -332,16 +341,34 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 53,
      "hi": 53,
-     "time": "2:00 PM"
+     "time": "4:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 46,
+     "hi": 78,
+     "time": "8:30 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 69,
+     "hi": 90,
+     "time": "5:00 PM"
+    },
+    {
+     "title": "Maybe Next Time",
+     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
+     "tdfId": "23629",
+     "pct": 30,
+     "lo": 24,
+     "hi": 43,
+     "time": "7:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -380,6 +407,42 @@ window.TM_TKTS = {
      "time": "9:00 PM"
     },
     {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "4:00 PM"
+    },
+    {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "That Math Show",
+     "url": "https://www.tdf.org/shows/23294/that-math-show",
+     "tdfId": "23294",
+     "pct": 50,
+     "lo": 38,
+     "hi": 38,
+     "time": "4:00 PM"
+    },
+    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -387,6 +450,24 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 81,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "8:30 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-19"
@@ -395,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 02:02 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -593,7 +674,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 02:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -701,7 +782,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 01:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -971,7 +1052,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 01:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1017,15 +1098,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "2:00 PM"
     },
     {
      "title": "Gazillion Bubble Show",
@@ -1088,7 +1160,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 01:59 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -1286,7 +1358,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:58 PM",
+   "updated": "Saturday, 19 December 2026 01:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
