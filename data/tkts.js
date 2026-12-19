@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T21:03:53.990Z",
+ "checkedAt": "2026-12-19T21:34:05.613Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:01 PM",
+   "updated": "Saturday, 19 December 2026 04:22 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -89,6 +89,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 66,
      "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Its A Wonderful Life: A Live Radio Play",
+     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
+     "tdfId": "23562",
+     "pct": 50,
+     "lo": 66,
+     "hi": 96,
      "time": "7:00 PM"
     },
     {
@@ -218,6 +227,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 50,
+     "lo": 124,
+     "hi": 124,
+     "time": "8:00 PM"
+    },
+    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
@@ -260,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:01 PM",
+   "updated": "Saturday, 19 December 2026 04:22 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -422,7 +440,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:01 PM",
+   "updated": "Saturday, 19 December 2026 04:22 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -620,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:01 PM",
+   "updated": "Saturday, 19 December 2026 04:22 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
