@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T18:17:42.378Z",
+ "checkedAt": "2026-12-19T18:32:48.859Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 12:50 PM",
+   "updated": "Saturday, 19 December 2026 01:18 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -20,21 +20,30 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "pct": 20,
-     "lo": 87,
-     "hi": 87,
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 40,
+     "lo": 98,
+     "hi": 173,
      "time": "2:00 PM"
     },
     {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 50,
-     "lo": 91,
-     "hi": 91,
+     "pct": 20,
+     "lo": 87,
+     "hi": 155,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "Aladdin",
+     "url": "https://www.tdf.org/shows/12819/aladdin",
+     "tdfId": "12819",
+     "pct": 20,
+     "lo": 85,
+     "hi": 139,
      "time": "7:30 PM"
     },
     {
@@ -422,7 +431,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 12:50 PM",
+   "updated": "Saturday, 19 December 2026 01:18 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -674,7 +683,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 12:50 PM",
+   "updated": "Saturday, 19 December 2026 01:18 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -881,7 +890,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 12:50 PM",
+   "updated": "Saturday, 19 December 2026 01:18 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
