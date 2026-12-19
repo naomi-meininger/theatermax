@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T18:32:48.859Z",
+ "checkedAt": "2026-12-19T18:47:55.312Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:18 PM",
+   "updated": "Saturday, 19 December 2026 01:29 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -371,6 +371,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 40,
+     "lo": 95,
+     "hi": 146,
+     "time": "7:30 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -431,7 +440,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:18 PM",
+   "updated": "Saturday, 19 December 2026 01:29 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -683,7 +692,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:18 PM",
+   "updated": "Saturday, 19 December 2026 01:29 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -890,7 +899,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 01:18 PM",
+   "updated": "Saturday, 19 December 2026 01:29 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
