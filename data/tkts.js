@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T23:25:49.765Z",
+ "checkedAt": "2026-12-19T23:40:57.572Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:07 PM",
+   "updated": "Saturday, 19 December 2026 06:21 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -242,17 +242,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:07 PM",
+   "updated": "Saturday, 19 December 2026 06:21 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 61,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -326,15 +317,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "6:30 PM"
-    },
-    {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
@@ -377,7 +359,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:07 PM",
+   "updated": "Saturday, 19 December 2026 06:21 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -575,7 +557,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:07 PM",
+   "updated": "Saturday, 19 December 2026 06:21 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
