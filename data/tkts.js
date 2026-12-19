@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T00:10:20.869Z",
+ "checkedAt": "2026-12-19T00:55:41.808Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:55 PM",
+   "updated": "Friday, 18 December 2026 07:41 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -36,33 +36,6 @@ window.TM_TKTS = {
      "lo": 88,
      "hi": 150,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 50,
-     "lo": 138,
-     "hi": 163,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 163,
-     "hi": 163,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 73,
-     "hi": 113,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-18"
@@ -71,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:55 PM",
+   "updated": "Friday, 18 December 2026 07:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -92,15 +65,6 @@ window.TM_TKTS = {
      "time": "10:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -110,15 +74,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Hospital Hour",
-     "url": "https://www.tdf.org/shows/23542/hospital-hour",
-     "tdfId": "23542",
-     "pct": 30,
-     "lo": 43,
-     "hi": 74,
-     "time": "9:00 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -126,24 +81,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
-     "lo": 70,
-     "hi": 70,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-18"
@@ -152,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:55 PM",
+   "updated": "Friday, 18 December 2026 07:41 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -386,7 +323,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 18 December 2026 06:55 PM",
+   "updated": "Friday, 18 December 2026 07:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
