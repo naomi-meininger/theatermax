@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T21:34:05.613Z",
+ "checkedAt": "2026-12-19T21:55:13.076Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:22 PM",
+   "updated": "Saturday, 19 December 2026 04:50 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -143,15 +143,6 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 163,
      "hi": 193,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
      "time": "8:30 PM"
     },
     {
@@ -236,15 +227,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 40,
-     "lo": 95,
-     "hi": 146,
-     "time": "7:30 PM"
-    },
-    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -278,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:22 PM",
+   "updated": "Saturday, 19 December 2026 04:50 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -288,15 +270,6 @@ window.TM_TKTS = {
      "lo": 36,
      "hi": 61,
      "time": "7:00 PM"
-    },
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 69,
-     "hi": 81,
-     "time": "5:00 PM"
     },
     {
      "title": "A Kidman Carol",
@@ -342,15 +315,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
     },
     {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
@@ -422,15 +386,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 59,
      "hi": 59,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
      "time": "8:30 PM"
     }
    ],
@@ -440,7 +395,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:22 PM",
+   "updated": "Saturday, 19 December 2026 04:50 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -638,7 +593,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:22 PM",
+   "updated": "Saturday, 19 December 2026 04:50 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
