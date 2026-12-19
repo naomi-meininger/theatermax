@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T21:55:13.076Z",
+ "checkedAt": "2026-12-19T23:10:42.034Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:50 PM",
+   "updated": "Saturday, 19 December 2026 05:58 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -209,24 +209,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 124,
-     "hi": 149,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 124,
-     "hi": 124,
-     "time": "8:00 PM"
-    },
-    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -260,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:50 PM",
+   "updated": "Saturday, 19 December 2026 05:58 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -395,7 +377,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:50 PM",
+   "updated": "Saturday, 19 December 2026 05:58 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -593,7 +575,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 04:50 PM",
+   "updated": "Saturday, 19 December 2026 05:58 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -700,7 +682,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
@@ -952,7 +934,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
@@ -1051,7 +1033,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
@@ -1249,7 +1231,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Saturday, 19 December 2026 03:08 PM",
    "shows": [
     {
