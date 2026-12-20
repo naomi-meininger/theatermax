@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-20T00:26:26.464Z",
+ "checkedAt": "2026-12-20T00:56:45.002Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 07:09 PM",
+   "updated": "Saturday, 19 December 2026 07:40 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -20,15 +20,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Aladdin",
-     "url": "https://www.tdf.org/shows/12819/aladdin",
-     "tdfId": "12819",
-     "pct": 20,
-     "lo": 85,
-     "hi": 139,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
      "tdfId": "23442",
@@ -36,24 +27,6 @@ window.TM_TKTS = {
      "lo": 76,
      "hi": 116,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 80,
-     "hi": 80,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 40,
-     "lo": 89,
-     "hi": 101,
-     "time": "7:30 PM"
     },
     {
      "title": "Downstate",
@@ -74,21 +47,21 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 20,
-     "lo": 153,
-     "hi": 169,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
      "pct": 50,
      "lo": 115,
      "hi": 150,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "MJ The Musical",
+     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
+     "tdfId": "18033",
+     "pct": 30,
+     "lo": 178,
+     "hi": 178,
      "time": "8:00 PM"
     },
     {
@@ -101,15 +74,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
-     "lo": 64,
-     "hi": 148,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Oh, Mary!",
      "url": "https://www.tdf.org/shows/21288/oh-mary",
      "tdfId": "21288",
@@ -119,15 +83,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 138,
-     "hi": 191,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Paranormal Activity",
      "url": "https://www.tdf.org/shows/23295/paranormal-activity",
      "tdfId": "23295",
@@ -135,15 +90,6 @@ window.TM_TKTS = {
      "lo": 79,
      "hi": 115,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 89,
-     "hi": 107,
-     "time": "7:30 PM"
     },
     {
      "title": "Six",
@@ -188,7 +134,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 07:09 PM",
+   "updated": "Saturday, 19 December 2026 07:40 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -209,30 +155,12 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
      "pct": 30,
      "lo": 49,
      "hi": 57,
-     "time": "8:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 40,
-     "lo": 46,
-     "hi": 78,
      "time": "8:30 PM"
     },
     {
@@ -278,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 07:09 PM",
+   "updated": "Saturday, 19 December 2026 07:40 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -476,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 07:09 PM",
+   "updated": "Saturday, 19 December 2026 07:40 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -884,7 +812,7 @@ window.TM_TKTS = {
   "18033": {
    "title": "MJ The Musical",
    "tdfId": "18033",
-   "last": "2026-12-17"
+   "last": "2026-12-19"
   },
   "18504": {
    "title": "Friends! The Musical Parody",
