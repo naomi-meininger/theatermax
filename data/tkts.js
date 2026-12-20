@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-20T00:11:17.024Z",
+ "checkedAt": "2026-12-20T00:26:26.464Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:59 PM",
+   "updated": "Saturday, 19 December 2026 07:09 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -188,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:59 PM",
+   "updated": "Saturday, 19 December 2026 07:09 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -278,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:59 PM",
+   "updated": "Saturday, 19 December 2026 07:09 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -476,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:59 PM",
+   "updated": "Saturday, 19 December 2026 07:09 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
