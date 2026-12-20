@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-19T23:56:06.435Z",
+ "checkedAt": "2026-12-20T00:11:17.024Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:46 PM",
+   "updated": "Saturday, 19 December 2026 06:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -74,31 +74,13 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 71,
-     "hi": 91,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 66,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 66,
-     "hi": 96,
-     "time": "7:00 PM"
+     "title": "Hadestown",
+     "url": "https://www.tdf.org/shows/17230/hadestown",
+     "tdfId": "17230",
+     "pct": 20,
+     "lo": 153,
+     "hi": 169,
+     "time": "7:30 PM"
     },
     {
      "title": "Just In Time",
@@ -108,15 +90,6 @@ window.TM_TKTS = {
      "lo": 115,
      "hi": 150,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 50,
-     "lo": 107,
-     "hi": 115,
-     "time": "7:00 PM"
     },
     {
      "title": "Much Ado About Nothing",
@@ -182,33 +155,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 77,
-     "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
-     "lo": 118,
-     "hi": 166,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 52,
-     "hi": 117,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -242,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:46 PM",
+   "updated": "Saturday, 19 December 2026 06:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -290,15 +236,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Maybe Next Time",
-     "url": "https://www.tdf.org/shows/23629/maybe-next-time",
-     "tdfId": "23629",
-     "pct": 30,
-     "lo": 24,
-     "hi": 43,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -315,15 +252,6 @@ window.TM_TKTS = {
      "lo": 56,
      "hi": 70,
      "time": "9:00 PM"
-    },
-    {
-     "title": "That Tap Dance Show",
-     "url": "https://www.tdf.org/shows/23635/that-tap-dance-show",
-     "tdfId": "23635",
-     "pct": 50,
-     "lo": 38,
-     "hi": 38,
-     "time": "7:00 PM"
     },
     {
      "title": "The Play That Goes Wrong",
@@ -350,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:46 PM",
+   "updated": "Saturday, 19 December 2026 06:59 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -548,7 +476,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 19 December 2026 06:46 PM",
+   "updated": "Saturday, 19 December 2026 06:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -946,7 +874,7 @@ window.TM_TKTS = {
   "17230": {
    "title": "Hadestown",
    "tdfId": "17230",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   "17685": {
    "title": "Six",
