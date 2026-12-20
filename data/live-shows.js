@@ -2,44 +2,26 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-19T15:29:41.970Z",
-  "lastAttemptAt": "2026-12-19T15:29:41.970Z",
+  "updatedAt": "2026-12-20T15:42:54.372Z",
+  "lastAttemptAt": "2026-12-20T15:42:54.372Z",
   "count": 89,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-19T15:29:41.970Z",
-      "lastAttemptAt": "2026-12-19T15:29:41.970Z",
+      "updatedAt": "2026-12-20T15:42:54.372Z",
+      "lastAttemptAt": "2026-12-20T15:42:54.372Z",
       "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-19T15:29:41.970Z",
-      "lastAttemptAt": "2026-12-19T15:29:41.970Z",
+      "updatedAt": "2026-12-20T15:42:54.372Z",
+      "lastAttemptAt": "2026-12-20T15:42:54.372Z",
       "count": 23
     }
   },
   "shows": [
-    {
-      "slug": "the-lion-king",
-      "title": "The Lion King",
-      "url": "https://www.broadway.com/shows/the-lion-king/",
-      "fromPrice": 112.64,
-      "ratingCount": 690,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "dolly",
-      "title": "DOLLY: A True Original Musical",
-      "url": "https://www.broadway.com/shows/dolly/",
-      "fromPrice": 70.4,
-      "ratingCount": 28,
-      "scene": "broadway",
-      "firstSeen": null
-    },
     {
       "slug": "mj",
       "title": "MJ",
@@ -64,6 +46,24 @@ window.TM_LIVE = {
       "url": "https://www.broadway.com/shows/wanted/",
       "fromPrice": 65.37,
       "ratingCount": 80,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "dolly",
+      "title": "DOLLY: A True Original Musical",
+      "url": "https://www.broadway.com/shows/dolly/",
+      "fromPrice": 70.4,
+      "ratingCount": 28,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "the-lion-king",
+      "title": "The Lion King",
+      "url": "https://www.broadway.com/shows/the-lion-king/",
+      "fromPrice": 112.64,
+      "ratingCount": 690,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -125,7 +125,7 @@ window.TM_LIVE = {
       "slug": "buena-vista-social-club",
       "title": "Buena Vista Social Club",
       "url": "https://www.broadway.com/shows/buena-vista-social-club/",
-      "fromPrice": 103.35,
+      "fromPrice": 107.69,
       "ratingCount": 1228,
       "scene": "broadway",
       "firstSeen": null
@@ -134,7 +134,7 @@ window.TM_LIVE = {
       "slug": "six",
       "title": "SIX: The Musical",
       "url": "https://www.broadway.com/shows/six/",
-      "fromPrice": 101.12,
+      "fromPrice": 111.68,
       "ratingCount": 442,
       "scene": "broadway",
       "firstSeen": null
@@ -173,7 +173,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 137,
       "scene": "off",
-      "firstSeen": "2026-12-19"
+      "firstSeen": "2026-12-20"
     },
     {
       "slug": "hamilton-broadway",
@@ -251,7 +251,7 @@ window.TM_LIVE = {
       "slug": "small-mouth-sounds-broadway",
       "title": "Small Mouth Sounds",
       "url": "https://www.broadway.com/shows/small-mouth-sounds-broadway/",
-      "fromPrice": 131.2,
+      "fromPrice": 184,
       "ratingCount": null,
       "scene": "broadway",
       "firstSeen": null
@@ -296,7 +296,7 @@ window.TM_LIVE = {
       "slug": "much-ado-about-nothing",
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
-      "fromPrice": 103.35,
+      "fromPrice": 107.69,
       "ratingCount": 67,
       "scene": "broadway",
       "firstSeen": null
@@ -656,7 +656,7 @@ window.TM_LIVE = {
       "slug": "imitation-of-life",
       "title": "Imitation of Life",
       "url": "https://www.broadway.com/shows/imitation-of-life/",
-      "fromPrice": 112.39,
+      "fromPrice": 127.65,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
@@ -665,7 +665,7 @@ window.TM_LIVE = {
       "slug": "midnight",
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
-      "fromPrice": 135.68,
+      "fromPrice": 148.48,
       "ratingCount": 43,
       "scene": "off",
       "firstSeen": null
