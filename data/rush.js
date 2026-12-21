@@ -2,9 +2,9 @@
 window.TM_RUSH = {
  "source": "https://bwayrush.com/",
  "status": "ok",
- "weekOf": "12/14/26",
- "updatedAt": "2026-12-15T07:53:46.463Z",
- "lastAttemptAt": "2026-12-15T07:53:46.463Z",
+ "weekOf": "12/21/26",
+ "updatedAt": "2026-12-21T19:59:57.624Z",
+ "lastAttemptAt": "2026-12-21T19:59:57.624Z",
  "shows": {
   "860": {
    "title": "860",
