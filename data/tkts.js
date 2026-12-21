@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-21T22:00:16.991Z",
+ "checkedAt": "2026-12-21T22:15:24.050Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Monday, 21 December 2026 04:27 PM",
+   "updated": "Monday, 21 December 2026 05:07 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -53,6 +53,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 76,
      "hi": 96,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 91,
+     "hi": 101,
      "time": "7:00 PM"
     },
     {
@@ -152,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 04:27 PM",
+   "updated": "Monday, 21 December 2026 05:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -221,9 +230,9 @@ window.TM_TKTS = {
      "title": "Traitorz: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
      "tdfId": "23594",
-     "pct": 30,
-     "lo": 70,
-     "hi": 70,
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
      "time": "7:00 PM"
     }
    ],
@@ -233,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 04:27 PM",
+   "updated": "Monday, 21 December 2026 05:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -305,7 +314,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Monday, 21 December 2026 03:43 PM",
+   "updated": "Monday, 21 December 2026 05:05 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -353,6 +362,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Here There Are Blueberries",
+     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
+     "tdfId": "23494",
+     "pct": 50,
+     "lo": 91,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Inter Alia",
      "url": "https://www.tdf.org/shows/23204/inter-alia",
      "tdfId": "23204",
@@ -377,15 +395,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 98,
      "hi": 150,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 141,
-     "hi": 141,
      "time": "7:00 PM"
     },
     {
@@ -443,15 +452,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 30,
-     "lo": 129,
-     "hi": 171,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Wanted",
      "url": "https://www.tdf.org/shows/23169/wanted",
      "tdfId": "23169",
@@ -467,7 +467,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 03:43 PM",
+   "updated": "Monday, 21 December 2026 05:05 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -486,15 +486,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 78,
-     "hi": 158,
-     "time": "4:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -530,7 +521,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 03:43 PM",
+   "updated": "Monday, 21 December 2026 05:05 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -863,7 +854,7 @@ window.TM_TKTS = {
   "23494": {
    "title": "Here There Are Blueberries",
    "tdfId": "23494",
-   "last": "2026-12-19"
+   "last": "2026-12-21"
   },
   "23521": {
    "title": "Downstate",
