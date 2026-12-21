@@ -2,7 +2,7 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-21T22:15:24.050Z",
+ "checkedAt": "2026-12-21T23:15:52.648Z",
  "boards": [
   {
    "booth": "times-square",
@@ -313,152 +313,122 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
-   "updated": "Monday, 21 December 2026 05:05 PM",
+   "status": "closed",
+   "updated": "Monday, 21 December 2026 05:59 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
      "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
      "tdfId": "23551",
-     "pct": 50,
-     "lo": 91,
-     "hi": 91,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Buena Vista Social Club",
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
      "tdfId": "19730",
-     "pct": 50,
-     "lo": 91,
-     "hi": 111,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Chicago",
      "url": "https://www.tdf.org/shows/1581/chicago",
      "tdfId": "1581",
-     "pct": 40,
-     "lo": 101,
-     "hi": 119,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Downstate",
      "url": "https://www.tdf.org/shows/23521/downstate",
      "tdfId": "23521",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Galileo",
      "url": "https://www.tdf.org/shows/23112/galileo",
      "tdfId": "23112",
-     "pct": 50,
-     "lo": 76,
-     "hi": 96,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Here There Are Blueberries",
      "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
      "tdfId": "23494",
-     "pct": 50,
-     "lo": 91,
-     "hi": 101,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Inter Alia",
      "url": "https://www.tdf.org/shows/23204/inter-alia",
      "tdfId": "23204",
-     "pct": 50,
-     "lo": 101,
-     "hi": 101,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Its A Wonderful Life: A Live Radio Play",
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
-     "pct": 50,
-     "lo": 96,
-     "hi": 96,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
-     "pct": 50,
-     "lo": 98,
-     "hi": 150,
-     "time": "7:00 PM"
+     "note": null
+    },
+    {
+     "title": "Maybe Happy Ending",
+     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
+     "tdfId": "21710",
+     "note": null
     },
     {
      "title": "Now You See Me Live",
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
-     "pct": 40,
-     "lo": 55,
-     "hi": 130,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Oh, Mary!",
      "url": "https://www.tdf.org/shows/21288/oh-mary",
      "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
-     "time": "7:30 PM"
+     "note": null
     },
     {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
-     "pct": 30,
-     "lo": 104,
-     "hi": 138,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Paranormal Activity",
      "url": "https://www.tdf.org/shows/23295/paranormal-activity",
      "tdfId": "23295",
-     "pct": 50,
-     "lo": 60,
-     "hi": 85,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
-     "pct": 50,
-     "lo": 101,
-     "hi": 125,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Six",
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
-     "pct": 50,
-     "lo": 76,
-     "hi": 116,
-     "time": "7:00 PM"
+     "note": null
+    },
+    {
+     "title": "The Book of Mormon",
+     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
+     "tdfId": "8843",
+     "note": null
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "note": null
     },
     {
      "title": "Wanted",
      "url": "https://www.tdf.org/shows/23169/wanted",
      "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 113,
-     "time": "7:00 PM"
+     "note": null
     }
    ],
    "day": "2026-12-21"
@@ -466,125 +436,50 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
-   "updated": "Monday, 21 December 2026 05:05 PM",
+   "status": "closed",
+   "updated": "Monday, 21 December 2026 05:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
      "tdfId": "23586",
-     "pct": 40,
-     "lo": 63,
-     "hi": 75,
-     "time": "7:00 PM"
+     "note": null
     },
     {
      "title": "Amaze Magic",
      "url": "https://www.tdf.org/shows/22653/amaze-magic",
      "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "8:00 PM"
+     "note": null
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "note": null
+    },
+    {
+     "title": "Gazillion Bubble Show",
+     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
+     "tdfId": "4427",
+     "note": null
     },
     {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "8:00 PM"
+     "note": null
     },
     {
      "title": "Singfeld! A Musical About Nothing!",
      "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
      "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "7:30 PM"
+     "note": null
     },
     {
      "title": "Slam Frank",
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
-     "pct": 30,
-     "lo": 70,
-     "hi": 70,
-     "time": "7:00 PM"
-    }
-   ],
-   "day": "2026-12-21"
-  },
-  {
-   "booth": "lincoln-center",
-   "kind": "tomorrow-off",
-   "status": "open",
-   "updated": "Monday, 21 December 2026 05:05 PM",
-   "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 63,
-     "hi": 75,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 183,
-     "time": "11:00 AM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 183,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 183,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "11:00 AM"
-    },
-    {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "2:00 PM"
+     "note": null
     }
    ],
    "day": "2026-12-21"
@@ -704,7 +599,7 @@ window.TM_TKTS = {
   "21385": {
    "title": "The Great Gatsby",
    "tdfId": "21385",
-   "last": "2026-12-19"
+   "last": "2026-12-21"
   },
   "21710": {
    "title": "Maybe Happy Ending",
