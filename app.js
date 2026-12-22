@@ -959,7 +959,9 @@
         [nthWeekday(y, 10, 4, 4), "🦃", "Thanksgiving"], [new Date(y, 11, 24), "🎄", "Christmas Eve"], [new Date(y, 11, 25), "🎄", "Christmas"],
         [new Date(y, 11, 31), "🥂", "New Year's Eve"],
       ];
-      HOLIDAY_CACHE[y] = Object.fromEntries(list.map(([d, icon, name]) => [dayKey(d), { icon, name }]));
+      // Short labels for the small tag on the date chip (the full name stays in the tooltip and heading).
+      const SHORT = { "New Year's Day": "New Year's", "New Year's Eve": "NYE", "Christmas Eve": "Xmas Eve", "Valentine's Day": "Valentine's", "Fourth of July": "July 4", "Thanksgiving": "Thanksgiving", "Mother's Day": "Mother's Day", "Father's Day": "Father's Day", "Memorial Day": "Memorial Day" };
+      HOLIDAY_CACHE[y] = Object.fromEntries(list.map(([d, icon, name]) => [dayKey(d), { icon, name, short: SHORT[name] || name }]));
     }
     return HOLIDAY_CACHE[y][dayKey(date)] || null;
   }
@@ -1481,13 +1483,13 @@
             }
             if (!perfsFor(show, dt).length || !performsOn(show, dt.date)) {
               const why = !perfsFor(show, dt).length ? (hasLive(show) && inLiveWindow(dt.date) ? "—" : "Dark") : show.closing && dt.date > show.closing.date ? "Closed" : "—";
-              return `<button class="date-chip dark ${holidayOn(dt.date) ? "holiday" : ""}" disabled title="${holidayOn(dt.date) ? holidayOn(dt.date).name + " · " : ""}${why === "Closed" ? "After the final performance" : why === "Dark" ? "No show this day" : "Before the first performance"}">${holidayOn(dt.date) ? `<div class="final-tag hol-tag">${holidayOn(dt.date).icon} ${holidayOn(dt.date).name}</div>` : ""}<div class="dow">${fmtDow(dt.date)}</div><div class="day">${dt.date.getDate()}</div><div class="lo muted">${why}</div></button>`;
+              return `<button class="date-chip dark ${holidayOn(dt.date) ? "holiday" : ""}" disabled title="${holidayOn(dt.date) ? holidayOn(dt.date).name + " · " : ""}${why === "Closed" ? "After the final performance" : why === "Dark" ? "No show this day" : "Before the first performance"}">${holidayOn(dt.date) ? `<div class="final-tag hol-tag">${holidayOn(dt.date).icon} ${holidayOn(dt.date).short}</div>` : ""}<div class="dow">${fmtDow(dt.date)}</div><div class="day">${dt.date.getDate()}</div><div class="lo muted">${why}</div></button>`;
             }
             const isOpening = show.opening && show.opening.precision === "day" && dt.date.getTime() === show.opening.date.getTime();
             const isFinal = show.closing && show.closing.precision === "day" && dt.date.getTime() === show.closing.date.getTime();
             const isFirstPreview = show.previews && show.previews.precision === "day" && !show.previews.assumed && !isOpening && dt.date.getTime() === show.previews.date.getTime();
             const cls = ["date-chip", isOpening ? "opening-day" : "", isFirstPreview ? "preview-day" : "", isFinal ? "final-day" : "", i === state.dateIdx ? "active" : "", lo && lo.total === cheapestVal ? "cheapest-day" : "", target && lo && lo.total <= target ? "alert-hit" : ""].join(" ");
-            return `<button class="${cls} ${holidayOn(dt.date) ? "holiday" : ""}" data-date="${i}" aria-pressed="${i === state.dateIdx}"${isFinal ? ' title="Final performance"' : holidayOn(dt.date) ? ` title="${holidayOn(dt.date).name}"` : ""}>${isFinal ? `<div class="final-tag">Final show</div>` : isOpening ? `<div class="final-tag open-tag">🎉 Opening night</div>` : isFirstPreview ? `<div class="final-tag prev-tag">🎭 First preview</div>` : holidayOn(dt.date) ? `<div class="final-tag hol-tag">${holidayOn(dt.date).icon} ${holidayOn(dt.date).name}</div>` : ""}<div class="dow">${dt.offset === 0 ? "Today" : fmtDow(dt.date)}</div><div class="day">${dt.date.getDate() === 1 || i === 0 ? dt.date.toLocaleDateString("en-US", { month: "short" }) + " " : ""}${dt.date.getDate()}</div><div class="lo ${!lo && upcoming(dt).length ? "sold-out" : ""}">${lo ? money0(lo.total) : upcoming(dt).length ? "No tickets" : "—"}</div></button>`;
+            return `<button class="${cls} ${holidayOn(dt.date) ? "holiday" : ""}" data-date="${i}" aria-pressed="${i === state.dateIdx}"${isFinal ? ' title="Final performance"' : holidayOn(dt.date) ? ` title="${holidayOn(dt.date).name}"` : ""}>${isFinal ? `<div class="final-tag">Final show</div>` : isOpening ? `<div class="final-tag open-tag">🎉 Opening night</div>` : isFirstPreview ? `<div class="final-tag prev-tag">🎭 First preview</div>` : holidayOn(dt.date) ? `<div class="final-tag hol-tag">${holidayOn(dt.date).icon} ${holidayOn(dt.date).short}</div>` : ""}<div class="dow">${dt.offset === 0 ? "Today" : fmtDow(dt.date)}</div><div class="day">${dt.date.getDate() === 1 || i === 0 ? dt.date.toLocaleDateString("en-US", { month: "short" }) + " " : ""}${dt.date.getDate()}</div><div class="lo ${!lo && upcoming(dt).length ? "sold-out" : ""}">${lo ? money0(lo.total) : upcoming(dt).length ? "No tickets" : "—"}</div></button>`;
           }).join("")}
         </div>
         <div class="time-row">

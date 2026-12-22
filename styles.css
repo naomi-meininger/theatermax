@@ -599,6 +599,7 @@ main { view-transition-name: page; }
   position: absolute; top: -9px; left: 50%; transform: translateX(-50%); white-space: nowrap;
   background: var(--gold); color: #fff; font-size: 9px; font-weight: 800; letter-spacing: .04em;
   padding: 2px 6px; border-radius: 999px;
+  max-width: calc(100% - 6px); overflow: hidden; text-overflow: ellipsis; /* never wider than its own date */
 }
 .date-chip.holiday.active { background: var(--ink); border-color: var(--gold); }
 .date-chip.dark .hol { font-size: 12px; }
