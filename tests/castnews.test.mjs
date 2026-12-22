@@ -16,3 +16,23 @@ test("cast news headlines are sorted correctly", () => {
   ];
   for (const [headline, kind] of cases) assert.equal(classify(headline), kind, headline);
 });
+
+test("interviews and show news get their own kinds", () => {
+  const cases = [
+    ["Galileo Delays Broadway Closing With 2-Week Extension, Free Educator Tickets", "show"],
+    ["Galileo, Starring Raúl Esparza, Sets New Broadway Closing Date", "show"],
+    ["Hadestown Extends Through 2028", "show"],
+    ["Wicked Launches New Digital Lottery", "show"],
+    ["Maybe Happy Ending Recoups Its Investment", "show"],
+    ["Raúl Esparza on Why Galileo Brought Him Back to Broadway", "interview"],
+    ["Joy Woods Talks Playing Virginia in Galileo", "interview"],
+    ["Backstage With the Company of Hamilton", "interview"],
+    ["Q&A: The Outsiders Star on Finding Ponyboy", "interview"],
+    // Cast changes still win where they apply.
+    ["Jane Doe Will Play Elphaba in Wicked Beginning March 3", "joining"],
+    ["John Smith Plays His Final Performance in Chicago", "leaving"],
+    // Grosses are still not news we show.
+    ["Galileo Grosses Climb After Extension", null],
+  ];
+  for (const [headline, kind] of cases) assert.equal(classify(headline), kind, headline);
+});

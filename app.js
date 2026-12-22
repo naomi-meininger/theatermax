@@ -234,14 +234,18 @@
     return CASTNEWS.filter((n) => n.slug === show.slug && n.date >= since); };
   // The date on cast news is when Playbill posted it, not when the change happens, so it sits
   // with the source ("Playbill · Dec 21"), and the label says what kind of change it is.
-  const CAST_LABEL = { joining: "New cast", leaving: "Leaving", understudy: "Understudies on" };
-  function castStrip(inScene) {
+  const CAST_LABEL = { joining: "New cast", leaving: "Leaving", understudy: "Understudies on", interview: "Interview", show: "Show news" };
+  const CAST_KINDS = ["joining", "leaving", "understudy"], NEWS_KINDS = ["interview", "show"];
+  // Two home-page sections from the same Playbill headlines: cast changes, and show news & interviews.
+  const castStrip = (inScene) => newsStrip(inScene, CAST_KINDS, "cast-h", "🎭 Cast changes");
+  const showNewsStrip = (inScene) => newsStrip(inScene, NEWS_KINDS, "news-h", "🗞️ Show news &amp; interviews");
+  function newsStrip(inScene, kinds, id, heading) {
     const since = new Date(TODAY.getTime() - 7 * 864e5).toISOString().slice(0, 10);
-    const list = CASTNEWS.filter((n) => n.date >= since).map((n) => ({ n, s: SHOWS.find((x) => x.slug === n.slug) }))
+    const list = CASTNEWS.filter((n) => n.date >= since && kinds.includes(n.kind)).map((n) => ({ n, s: SHOWS.find((x) => x.slug === n.slug) }))
       .filter(({ s }) => s && inScene(s)).slice(0, 10);
     if (!list.length) return "";
-    return `<section class="announced cast-news" aria-labelledby="cast-h">
-      <div class="announced-head"><h2 id="cast-h">🎭 Cast changes</h2><span class="muted">Headlines from Playbill</span></div>
+    return `<section class="announced cast-news" aria-labelledby="${id}">
+      <div class="announced-head"><h2 id="${id}">${heading}</h2><span class="muted">Headlines from Playbill</span></div>
       <div class="announced-row">${list.map(({ n, s }) => `<div class="ann-card cast-card">
           <span class="ann-when ${n.kind}">${CAST_LABEL[n.kind] || "Cast news"}</span>
           <a class="cast-show" href="#show-${s.slug}"><strong>${esc(s.title)}</strong></a>
@@ -251,7 +255,7 @@
   function castNewsBox(show) {
     const list = castNewsFor(show);
     if (!list.length) return "";
-    return `<div class="cast-news-box"><h3>🎭 Cast news</h3><ul>${list.map((n) => `<li><span class="ann-when ${n.kind}">${CAST_LABEL[n.kind] || "Cast news"}</span>
+    return `<div class="cast-news-box"><h3>🎭 ${list.every((n) => CAST_KINDS.includes(n.kind)) ? "Cast news" : "News"}</h3><ul>${list.map((n) => `<li><span class="ann-when ${n.kind}">${CAST_LABEL[n.kind] || "Cast news"}</span>
       <a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)} ↗</a> <span class="muted">Posted ${fmtNews(n.date)} · ${esc(n.source)}</span></li>`).join("")}</ul></div>`;
   }
 
@@ -1054,6 +1058,7 @@
       ${thisWeekBanner((s) => sc === "all" || sceneKey(s) === sc)}
       ${announcedStrip((s) => sc === "all" || sceneKey(s) === sc)}
       ${castStrip((s) => sc === "all" || sceneKey(s) === sc)}
+      ${showNewsStrip((s) => sc === "all" || sceneKey(s) === sc)}
       <div class="filters" id="filters"></div>
       <div class="section-head"><h2 id="grid-title"></h2><span class="muted" id="count"></span></div>
       <div class="grid" id="grid"></div>
