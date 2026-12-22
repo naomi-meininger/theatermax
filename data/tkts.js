@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T20:22:01.849Z",
+ "checkedAt": "2026-12-22T21:22:25.779Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:58 PM",
+   "updated": "Tuesday, 22 December 2026 04:12 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -200,15 +200,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 40,
-     "lo": 118,
-     "hi": 147,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
@@ -251,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:58 PM",
+   "updated": "Tuesday, 22 December 2026 04:12 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -377,7 +368,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:58 PM",
+   "updated": "Tuesday, 22 December 2026 04:12 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -602,7 +593,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:58 PM",
+   "updated": "Tuesday, 22 December 2026 04:12 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
