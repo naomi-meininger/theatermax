@@ -45,17 +45,7 @@
   // broadwaydirect.com/ai.txt allows agents to use its pricing and availability data; each
   // price links to the performance's booking page (publicUrl), as its agent guide asks.
   const BD = window.TM_BD || { shows: {} };
-  // Broadway Direct's API prices include its online fee, which it doesn't publish. Seen at checkout
-  // (The Lost Boys and Wicked, Nov 2026), ticket prices are whole dollars and the fee is a flat step:
-  //   $49, $79 → $10.75 · $86, $99 → $11.75 · $119, $125, $139 → $14 · $222, $225, $275, $299 → $21.
-  // So a total ending in .75 has a $10.75 or $11.75 fee, and one ending in .00 has $14 or $21.
-  // Cut-offs between steps are estimates: $80 (10.75 → 11.75) and $200 (14 → 21).
-  const bdFee = (total) => {
-    const cents = Math.round(total * 100) % 100;
-    if (cents === 75) return total - 11.75 >= 80 ? 11.75 : 10.75;
-    if (cents === 0) return total - 21 >= 200 ? 21 : 14;
-    return total - 21 >= 200 ? 21 : total - 14 >= 100 ? 14 : total - 11.75 >= 80 ? 11.75 : 10.75;
-  };
+  const { bdFee, ttNoPriceText } = window.TM_LIB; // shared.js
   const bdFor = (show, perf) => { const b = BD.shows && BD.shows[show.slug]; return b && b.perfs && b.perfs[perf.key] ? { ...b.perfs[perf.key], showUrl: b.url } : null; };
   // Dates TodayTix prices were loaded for: the next two weeks, plus a later show's first two weeks.
   // Far-out weeks are loaded for 2 tickets only.
@@ -1560,11 +1550,7 @@
           ${(() => { const id = TT.ids && TT.ids[show.slug]; if (!id || !id.url) return "";
             const inWin = ttCovers(show, perf.key.slice(0, 10));
             if (ttFor(show, perf)) return "";
-            return `<p class="also-check">🎟 <a href="${esc(id.url)}" target="_blank" rel="noopener">${esc(show.title)} on TodayTix ↗</a> <span class="muted">${inWin ? `${ttQty() && !(TT.shows[show.slug] && (TT.shows[show.slug].byQty ? TT.shows[show.slug].byQty[ttQty()] : ttQty() === 2)) ? `TodayTix prices for ${ttQty() === 1 ? "1 ticket" : ttQty() + " tickets"} aren't loaded for this show yet.` : ttQty() ? (() => { const tt = TT.shows[show.slug] || {}, q = ttQty(), group = q === 1 ? "single seats" : q + " seats together";
-              if (tt.unchecked && (tt.unchecked[q] || []).includes(perf.key.slice(0, 10))) return `TodayTix's price check didn't finish for this date today, so we don't know whether it has ${group}. Check TodayTix directly.`;
-              const t1 = q > 1 && tt.byQty && tt.byQty[1] && tt.byQty[1][perf.key];
-              return t1 ? `When we checked (${fmtNY(TT.updatedAt)}), TodayTix had single seats from ${money0(t1.low)} for this performance, but no ${group}. Set Tickets to 1 to see the singles. Our TodayTix data may leave out partial-view seats, and new seats may have opened up since.`
-                : `When we checked (${fmtNY(TT.updatedAt)}), TodayTix had no ${group} for this performance. Our TodayTix data may leave out partial-view seats, and new seats may have opened up since.`; })() : "We only load TodayTix prices for up to 4 tickets. Check TodayTix for bigger groups."}` : "TodayTix prices for this date aren't loaded yet. We load the next two weeks, and a show's first two weeks if it starts later."}</span></p>`; })()}
+            return `<p class="also-check">🎟 <a href="${esc(id.url)}" target="_blank" rel="noopener">${esc(show.title)} on TodayTix ↗</a> <span class="muted">${inWin ? `${ttQty() && !(TT.shows[show.slug] && (TT.shows[show.slug].byQty ? TT.shows[show.slug].byQty[ttQty()] : ttQty() === 2)) ? `TodayTix prices for ${ttQty() === 1 ? "1 ticket" : ttQty() + " tickets"} aren't loaded for this show yet.` : ttQty() ? ttNoPriceText({ tt: TT.shows[show.slug], q: ttQty(), perfKey: perf.key, when: fmtNY(TT.updatedAt), money: money0 }) : "We only load TodayTix prices for up to 4 tickets. Check TodayTix for bigger groups."}` : "TodayTix prices for this date aren't loaded yet. We load the next two weeks, and a show's first two weeks if it starts later."}</span></p>`; })()}
           <p class="also-check">${all.some((o) => o.seller === "TDF" || o.seller === "TKTS") ? "More on TDF: " + tdfLinks(show) : `We don't have a TDF or TKTS price for this show. Check them directly: ${tdfLinks(show)}`}</p>
           <p class="also-check">Also check: <a href="https://apps.apple.com/us/app/theatr-app/id1580002886" target="_blank" rel="noopener">Theatr fan resale ↗</a> <span class="muted">(app-only, no public prices; resale capped at face value, plus Theatr fees)</span>${dateObj.offset === 0 && perf && toMinutes(perf.time) - nowMin <= 120 ? `<br><b>Curtain is in under 2 hours:</b> more fans tend to list tickets on Theatr close to show time, so it's worth checking now.` : ""}</p>
           <p class="muted" style="margin-top:-4px">${(() => { const n = offers.filter((o) => !o.sample).length, k = new Set(offers.filter((o) => !o.sample).map((o) => o.seller)).size; return `${n} ${n === 1 ? "price" : "prices"} from ${k} ${k === 1 ? "source" : "sources"}`; })()}${offers.some((o) => o.sample) ? ` · ${new Set(offers.filter((o) => o.sample).map((o) => o.seller)).size} more without live prices` : ""}${offers.some((o) => o.chance) ? " · lottery, rush, TDF, and “often at TKTS” shown but never picked as “Best deal”, since they aren't guaranteed · if it's on today's TKTS board, it counts toward the best price" : ""}</p>

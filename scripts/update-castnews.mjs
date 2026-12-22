@@ -4,6 +4,7 @@
 // shows on TheaterMax, and classify each one as someone joining or someone leaving.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import vm from "node:vm";
+import { LEAVING, JOINING, NOT_CAST, UNDERSTUDY, classify } from "./lib/castnews-classify.mjs";
 
 const OUT = "data/castnews.js";
 const FEEDS = [{ source: "Playbill", url: "https://playbill.com/rss/news" }];
@@ -21,13 +22,6 @@ const decode = (t) => String(t).replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").rep
 const norm = (t) => decode(t).toLowerCase().replace(/[’'`!?.:,]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, " ").trim();
 const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`)); return m ? decode(m[1]) : ""; };
 
-// Headline patterns. Leaving is checked first ("final performance" beats "star").
-const LEAVING = /\b(final performance|last performance|play(s|ing)? (his|her|their) (final|last)|depart|exits?\b|exiting|leav(e|es|ing)|farewell|bows? out|final bow)\b/i;
-const JOINING = /\b(join(s|ing)?|will (play|star|lead|headline|return|step|take over|replace)|to (play|star|lead|headline|return|step|take over|replace)|takes? over|step(s|ping)? into|returns? to|returning to|replac(e|es|ing)|new cast|cast set|full cast|casting|cast (is )?announced|will be (played|led)|debut)\b/i;
-// Not a cast change even though a cast word appears ("Joins The $1 Million Club", grosses, sales).
-const NOT_CAST = /\b(gross(es)?|box office|million club|sells? out|sold out|ticket sales|capacity|attendance)\b/i;
-// Understudies and standbys going on: not someone new joining the company.
-const UNDERSTUDY = /\b(understud(y|ies)|standbys?|swings?|alternates?)\b/i;
 const NOT_NYC = /\b(tour|touring|west end|london|chicago production|australia|toronto|la production|los angeles|old globe|regional|licens|concert|reading|workshop|benefit|film|movie|tv series|album|recording)\b/i;
 
 // Match a headline to one of our shows. Long titles first so "Les Misérables" doesn't lose to "Les".
@@ -39,7 +33,6 @@ const titles = shows.flatMap((s) => variants(s.title).map((key) => ({ slug: s.sl
   .sort((a, b) => b.key.length - a.key.length);
 const matchShow = (headline) => { const h = ` ${norm(headline)} `; const t = titles.find((t) => h.includes(` ${t.key} `)); return t || null; };
 
-const classify = (t) => NOT_CAST.test(t) ? null : UNDERSTUDY.test(t) ? "understudy" : LEAVING.test(t) ? "leaving" : JOINING.test(t) ? "joining" : null;
 // Re-check items kept from earlier runs with today's rules (drops old false matches, fixes their kind).
 const seen = new Map((prev.items || []).map((i) => [i.link, { ...i, kind: classify(i.title) }]).filter(([, i]) => i.kind));
 let added = 0;

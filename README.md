@@ -18,6 +18,17 @@
 - **Lottery & Rush**: every show's same-day policy in one table.
 - **Discount Guide**: all seven sources from *Naomi's Guide to Discount Broadway*.
 
+## Tests
+
+Run `npm test` (Node 22 or later; nothing to install). The tests cover:
+
+- TodayTix: retrying skipped dates, marking dates "not checked", reading prices and sections.
+- The site's TodayTix messages ("not checked", singles but no pairs, no seats) and the Broadway Direct fee estimate (`shared.js`).
+- Cast news headline sorting (joining, leaving, understudies, and non-cast news).
+- Every script parses, and every data file loads.
+
+GitHub runs them on every push (`.github/workflows/test.yml`).
+
 ## Live show list (daily scraper)
 
 `scripts/update-shows.mjs` reads Broadway.com's **Broadway** and **Off-Broadway** listings and writes `data/live-shows.js`. That file contains each show's title, link, lowest "from" price, review count, and whether it's Broadway or Off-Broadway. It doesn't copy show descriptions or images. Each list falls back to its own last good copy, so if one listing fails, the other still updates.

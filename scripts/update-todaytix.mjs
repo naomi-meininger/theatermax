@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import vm from "node:vm";
 import { connect, callTool, sleep } from "./todaytix-mcp.mjs";
+import { norm, sameShow, secId, to12, addDays, makeAsker, perfsFrom } from "./lib/todaytix-helpers.mjs";
 
 const OUT = "data/todaytix.js";
 const load = (file, name) => { if (!existsSync(file)) return null; const ctx = { window: {} }; vm.runInNewContext(readFileSync(file, "utf8"), ctx); return ctx.window[name] || null; };
@@ -17,19 +18,9 @@ const live = load("data/live-shows.js", "TM_LIVE") || { shows: [] };
 const extra = load("data/extra-shows.js", "TM_EXTRA_SHOWS") || [];
 // Shows that start later: also price their first two weeks (from Broadway.com's calendar).
 const cals = (load("data/schedules.js", "TM_SCHEDULES") || {}).shows || {};
-const addDays = (isoDay, n) => { const d = new Date(isoDay + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ours = [...live.shows, ...(Array.isArray(extra) ? extra : [])].filter((s) => s.slug && s.title);
 
-const norm = (t) => String(t).toLowerCase().replace(/&#x?[0-9a-f]+;/gi, "'").replace(/\((the met|encores!?|nycb)\)/g, "")
-  .replace(/\b(on|off)[- ]broadway\b/g, "").replace(/\bthe musical\b|\bthe play\b|\bbroadway\b/g, "")
-  .replace(/[’'`]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, " ").replace(/^the /, "").trim();
-const sameShow = (a, b) => { const x = norm(a), y = norm(b); return x === y || (Math.min(x.length, y.length) >= 6 && (x.startsWith(y) || y.startsWith(x))); };
 
-// TodayTix section codes (ORCH, ORCHST, FMEZZ, RMEZZ, BALC, BOXL…) → our section ids.
-const secId = (name) => { const n = String(name).toUpperCase();
-  if (/STAGE/.test(n)) return "stage"; if (/^R(EAR)?\s*MEZ/.test(n)) return "rmezz"; if (/BOX|LOGE/.test(n)) return "box"; if (/BALC|GALL/.test(n)) return "balc";
-  if (/MEZ|DRESS|CIRCLE|TIER/.test(n)) return "mezz"; if (/ORCH|ORC|STALL|PARQ|PARTERRE|PIT/.test(n)) return "orch"; return null; };
-const to12 = (hhmm) => { const h = +hhmm.slice(0, 2), m = hhmm.slice(2); return `${h % 12 || 12}:${m} ${h < 12 ? "AM" : "PM"}`; };
 const ny = (d) => new Date(d.toLocaleString("en-US", { timeZone: "America/New_York" }));
 const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const today = ny(new Date()), from = iso(today), to = iso(new Date(today.getTime() + 13 * 864e5));
@@ -67,30 +58,8 @@ try {
       for (const q of QTYS) {
       // compare_prices can run out of time and skip performances (performancesNotSearched),
       // so ask a week at a time and re-ask for any dates it skipped.
-      const results = [];
-      const unchecked = new Set();
-      // Skipped dates are asked again one day at a time, waiting longer each round (2s, 4s, 8s, 16s)
-      // so TodayTix's server has time to catch up. Dates still skipped after that are recorded as
-      // "not checked", so the site never reads a skipped performance as "no seats".
-      const ask = async (a, b, depth = 0) => {
-        let r;
-        try { r = await call("compare_prices", { showId: id.id, location: "nyc", startDate: a, endDate: b, quantity: q }); }
-        catch (e) {
-          if (/No performances/i.test(e.message)) return;
-          if (/denied|throttled/.test(e.message)) throw e;
-          // A timeout or server error on one ask: retry it, then mark its days not checked.
-          if (depth < 4) { await sleep(2000 * 2 ** depth); return ask(a, b, depth + 1); }
-          for (let d = a; d <= b; d = addDays(d, 1)) unchecked.add(d);
-          return;
-        }
-        results.push(...(r.results || []));
-        const missed = [...new Set((r.performancesNotSearched || []).map((x) => String(x.date || x).slice(0, 10)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort();
-        if (!missed.length) return;
-        stats.skipped += missed.length;
-        if (depth >= 4) { missed.forEach((d) => unchecked.add(d)); return; }
-        await sleep(2000 * 2 ** depth);
-        for (const d of missed) await ask(d, d, depth + 1);
-      };
+      const { ask, results, unchecked } = makeAsker({ stats, wait: sleep,
+        call: async (range) => call("compare_prices", { showId: id.id, location: "nyc", quantity: q, ...range }) });
       const mid = iso(new Date(today.getTime() + 6 * 864e5)), mid2 = iso(new Date(today.getTime() + 7 * 864e5));
       await ask(from, mid); await ask(mid2, to);
       const first = cals[s.slug] && cals[s.slug].from;
@@ -99,19 +68,7 @@ try {
       // Shows not open yet: weeks 3–12 (counted from their first performance if that's later), 2 tickets.
       const farStart = first && first > to ? addDays(first, 14) : addDays(from, 14);
       if (q === 2 && extendToday(s.slug)) for (let w = 0; w < 10; w++) { const a = addDays(farStart, w * 7); await ask(a, addDays(a, 6)); }
-      const seenPerf = new Set();
-      const perfs = {};
-      for (const p of results) {
-        const pk = p.date + p.time; if (seenPerf.has(pk)) continue; seenPerf.add(pk);
-        if (!p.date || !p.time || p.cheapest == null) continue;
-        const secs = {};
-        for (const x of p.sections || []) { const k = secId(x.name); if (k && x.cheapest != null && (secs[k] == null || x.cheapest < secs[k])) secs[k] = x.cheapest; }
-        perfs[`${p.date.slice(0, 10)} ${to12(String(p.time).padStart(4, "0"))}`] = {
-          low: p.cheapest, med: p.median ?? null, high: p.mostExpensive ?? null, secs,
-          best: p.cheapestBlock ? { sec: secId(p.cheapestBlock.section), row: p.cheapestBlock.row || null, url: p.cheapestBlock.seatingPlanUrl || null } : null,
-          deal: !!(p.discount || p.promotion),
-        };
-      }
+      const perfs = perfsFrom(results);
       // A date that later came back with prices was checked after all.
       for (const k of Object.keys(perfs)) unchecked.delete(k.slice(0, 10));
       if (Object.keys(perfs).length) byQty[q] = perfs;
