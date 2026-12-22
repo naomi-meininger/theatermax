@@ -2,104 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-21T23:15:52.648Z",
+ "checkedAt": "2026-12-22T00:16:15.019Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Monday, 21 December 2026 05:07 PM",
+   "updated": "Monday, 21 December 2026 06:58 PM",
    "shows": [
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 50,
-     "lo": 91,
-     "hi": 91,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
-     "lo": 91,
-     "hi": 111,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 40,
-     "lo": 101,
-     "hi": 119,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Downstate",
-     "url": "https://www.tdf.org/shows/23521/downstate",
-     "tdfId": "23521",
-     "pct": 50,
-     "lo": 102,
-     "hi": 102,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 76,
-     "hi": 96,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 91,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 101,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 96,
-     "hi": 96,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 98,
-     "hi": 150,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 40,
-     "lo": 55,
-     "hi": 130,
-     "time": "7:00 PM"
-    },
     {
      "title": "Oh, Mary!",
      "url": "https://www.tdf.org/shows/21288/oh-mary",
@@ -108,51 +18,6 @@ window.TM_TKTS = {
      "lo": 163,
      "hi": 193,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 104,
-     "hi": 138,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 50,
-     "lo": 60,
-     "hi": 85,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 50,
-     "lo": 101,
-     "hi": 125,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 76,
-     "hi": 116,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 113,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-21"
@@ -161,17 +26,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 05:07 PM",
+   "updated": "Monday, 21 December 2026 06:58 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 63,
-     "hi": 75,
-     "time": "7:00 PM"
-    },
     {
      "title": "Amaze Magic",
      "url": "https://www.tdf.org/shows/22653/amaze-magic",
@@ -180,24 +36,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 76,
-     "hi": 90,
-     "time": "7:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -216,24 +54,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
-     "lo": 70,
-     "hi": 70,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-21"
@@ -242,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 05:07 PM",
+   "updated": "Monday, 21 December 2026 06:58 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
