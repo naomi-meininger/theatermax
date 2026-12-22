@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T23:38:32.673Z",
+ "checkedAt": "2026-12-22T23:57:18.276Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:32 PM",
+   "updated": "Tuesday, 22 December 2026 06:44 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 159,
-     "hi": 198,
-     "time": "7:00 PM"
-    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -63,15 +54,6 @@ window.TM_TKTS = {
      "lo": 115,
      "hi": 129,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Downstate",
-     "url": "https://www.tdf.org/shows/23521/downstate",
-     "tdfId": "23521",
-     "pct": 50,
-     "lo": 78,
-     "hi": 102,
-     "time": "7:00 PM"
     },
     {
      "title": "Galileo",
@@ -242,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:32 PM",
+   "updated": "Tuesday, 22 December 2026 06:44 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -332,7 +314,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:32 PM",
+   "updated": "Tuesday, 22 December 2026 06:44 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -557,7 +539,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:32 PM",
+   "updated": "Tuesday, 22 December 2026 06:44 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
