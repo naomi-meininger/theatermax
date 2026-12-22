@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T23:23:26.561Z",
+ "checkedAt": "2026-12-22T23:38:32.673Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:17 PM",
+   "updated": "Tuesday, 22 December 2026 06:32 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -209,12 +209,12 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
      "pct": 50,
-     "lo": 91,
-     "hi": 124,
+     "lo": 186,
+     "hi": 186,
      "time": "7:00 PM"
     },
     {
@@ -242,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:17 PM",
+   "updated": "Tuesday, 22 December 2026 06:32 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -332,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:17 PM",
+   "updated": "Tuesday, 22 December 2026 06:32 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -557,7 +557,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:17 PM",
+   "updated": "Tuesday, 22 December 2026 06:32 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
