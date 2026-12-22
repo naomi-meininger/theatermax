@@ -1,4 +1,5 @@
-// Run dates used for the "Now playing / In previews / Upcoming" filter.
+// Run dates used for the "Now playing / In previews / Upcoming" filter. These only fill in what
+// Broadway.com (data/schedules.js, daily) and TDF don't list: their dates win when both have one.
 // Keys are Broadway.com slugs. Dates are YYYY-MM-DD (or YYYY-MM / YYYY when only that is known).
 //   previews: first preview   opening: opening night   closing: final performance (omit if open-ended)
 //   nowOpen: true  — known to be running, exact opening date not recorded

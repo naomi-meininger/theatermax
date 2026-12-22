@@ -99,10 +99,10 @@
     return p.date.toLocaleDateString("en-US", sameYear ? { month: "short", day: "numeric" } : { month: "short", day: "numeric", year: "numeric" });
   }
   function runInfo(slug, onSale, ratingCount, scene) {
-    // Dates entered by hand win; otherwise Broadway.com's "Show Dates" (daily), then TDF's (weekly).
+    // Broadway.com's "Show Dates" (daily), then TDF's (weekly); hand-entered dates fill gaps (shared.js).
     const auto = (window.TM_SCHEDULES && window.TM_SCHEDULES.runs || {})[slug]
       || (() => { const t = ((window.TM_TDF || {}).shows || {})[slug]; return t && (t.opening || t.previews) ? { previews: t.previews, opening: t.opening, closing: t.closing } : null; })();
-    const sc = RUN_DATES[slug] || (auto && Object.fromEntries(Object.entries(auto).filter(([, v]) => v)));
+    const sc = window.TM_LIB.mergeRunDates(RUN_DATES[slug], auto);
     if (!sc) {
       // Best guess when we have no dates (shown as "estimated" in the preview):
       // not on sale → upcoming. Off-Broadway listings with tickets are almost always current runs.

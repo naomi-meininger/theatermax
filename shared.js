@@ -26,7 +26,16 @@
       : `When we checked (${when}), TodayTix had no ${group} for this performance. Our TodayTix data may leave out partial-view seats, and new seats may have opened up since.`;
   };
 
-  const lib = { bdFee, ttNoPriceText };
+  // Run dates for one show. Broadway.com's "Show Dates" (updated daily) or TDF's win field by field,
+  // because they pick up closing notices and extensions; dates entered by hand in data/schedule.js
+  // fill in what those don't list (and nowOpen, which only the hand file has).
+  const mergeRunDates = (hand, auto) => {
+    const clean = (o) => Object.fromEntries(Object.entries(o || {}).filter(([, v]) => v));
+    const out = { ...clean(hand), ...clean(auto) };
+    return Object.keys(out).length ? out : null;
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

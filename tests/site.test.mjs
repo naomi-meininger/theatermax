@@ -40,3 +40,17 @@ test("'unchecked' for another party size doesn't count", () => {
   const t = ttNoPriceText({ ...base, tt: { unchecked: { 4: ["2027-01-06"] }, byQty: {} } });
   assert.match(t, /had no 2 seats together/);
 });
+
+const { mergeRunDates } = createRequire(import.meta.url)("../shared.js");
+
+test("Broadway.com's run dates win over hand-entered ones, field by field", () => {
+  // Galileo: the hand file had only opening night, so its closing date was ignored.
+  assert.deepEqual(mergeRunDates({ opening: "2026-12-06" }, { previews: "2026-11-10", opening: "2026-12-06", closing: "2027-01-24" }),
+    { opening: "2026-12-06", previews: "2026-11-10", closing: "2027-01-24" });
+  // An extension on Broadway.com beats an old hand-entered closing date.
+  assert.equal(mergeRunDates({ closing: "2026-11-08" }, { closing: "2027-01-03" }).closing, "2027-01-03");
+  // Hand-entered dates fill gaps, and nowOpen is kept.
+  assert.deepEqual(mergeRunDates({ nowOpen: true, closing: "2027-05-02" }, { opening: "2026-10-01", closing: null }),
+    { nowOpen: true, closing: "2027-05-02", opening: "2026-10-01" });
+  assert.equal(mergeRunDates(undefined, null), null);
+});
