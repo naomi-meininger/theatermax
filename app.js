@@ -242,6 +242,9 @@
   const fmtNews = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
   const castNewsFor = (show, days = 7) => { const since = new Date(TODAY.getTime() - days * 864e5).toISOString().slice(0, 10);
     return CASTNEWS.filter((n) => n.slug === show.slug && n.date >= since); };
+  // The date on cast news is when Playbill posted it, not when the change happens, so it sits
+  // with the source ("Playbill · Dec 21"), and the label says what kind of change it is.
+  const CAST_LABEL = { joining: "New cast", leaving: "Leaving", understudy: "Understudies on" };
   function castStrip(inScene) {
     const since = new Date(TODAY.getTime() - 7 * 864e5).toISOString().slice(0, 10);
     const list = CASTNEWS.filter((n) => n.date >= since).map((n) => ({ n, s: SHOWS.find((x) => x.slug === n.slug) }))
@@ -250,16 +253,16 @@
     return `<section class="announced cast-news" aria-labelledby="cast-h">
       <div class="announced-head"><h2 id="cast-h">🎭 Cast changes</h2><span class="muted">Headlines from Playbill</span></div>
       <div class="announced-row">${list.map(({ n, s }) => `<div class="ann-card cast-card">
-          <span class="ann-when ${n.kind}">${n.kind === "leaving" ? "Leaving" : "Joining"} · ${fmtNews(n.date)}</span>
+          <span class="ann-when ${n.kind}">${CAST_LABEL[n.kind] || "Cast news"}</span>
           <a class="cast-show" href="#show-${s.slug}"><strong>${esc(s.title)}</strong></a>
           <a class="cast-head" href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)} ↗</a>
-          <span class="muted">${esc(n.source)}</span></div>`).join("")}</div></section>`;
+          <span class="muted">Posted ${fmtNews(n.date)} · ${esc(n.source)}</span></div>`).join("")}</div></section>`;
   }
   function castNewsBox(show) {
     const list = castNewsFor(show);
     if (!list.length) return "";
-    return `<div class="cast-news-box"><h3>🎭 Cast news</h3><ul>${list.map((n) => `<li><span class="ann-when ${n.kind}">${n.kind === "leaving" ? "Leaving" : "Joining"} · ${fmtNews(n.date)}</span>
-      <a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)} ↗</a> <span class="muted">${esc(n.source)}</span></li>`).join("")}</ul></div>`;
+    return `<div class="cast-news-box"><h3>🎭 Cast news</h3><ul>${list.map((n) => `<li><span class="ann-when ${n.kind}">${CAST_LABEL[n.kind] || "Cast news"}</span>
+      <a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)} ↗</a> <span class="muted">Posted ${fmtNews(n.date)} · ${esc(n.source)}</span></li>`).join("")}</ul></div>`;
   }
 
   function announcedStrip(inScene) {

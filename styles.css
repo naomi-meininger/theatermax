@@ -640,6 +640,7 @@ main { view-transition-name: page; }
 .cast-card .cast-head { font-size: 14px; line-height: 1.35; color: var(--ink); }
 .ann-when.joining { color: #1f6b3a; }
 .ann-when.leaving { color: #b3261e; }
+.ann-when.understudy { color: #6b4fb0; }
 .cast-news-box { margin: 10px 0 14px; padding: 12px 14px; border: 1px solid var(--line, #ddd); border-radius: var(--radius); background: #fff; }
 .cast-news-box h3 { margin: 0 0 6px; font-size: 15px; }
 .cast-news-box ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
