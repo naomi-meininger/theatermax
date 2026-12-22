@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T21:52:44.790Z",
+ "checkedAt": "2026-12-22T22:07:52.104Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:48 PM",
+   "updated": "Tuesday, 22 December 2026 04:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -260,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:48 PM",
+   "updated": "Tuesday, 22 December 2026 04:59 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -377,7 +377,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:48 PM",
+   "updated": "Tuesday, 22 December 2026 04:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -602,7 +602,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:48 PM",
+   "updated": "Tuesday, 22 December 2026 04:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
