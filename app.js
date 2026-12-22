@@ -124,7 +124,7 @@
     return { status, guessed: false, opening, closing, previews };
   }
   // ---- closing soon ----
-  const CLOSING_SOON_DAYS = 30;
+  const CLOSING_SOON_DAYS = 45; // closing notices usually go up 2–6 weeks ahead
   function daysLeft(s) {
     if (!s.closing || s.closing.precision !== "day" || s.status === "closed") return null;
     return Math.round((s.closing.date - TODAY) / 864e5);
@@ -320,7 +320,7 @@
 
   const STATUS_LABEL = { playing: "Now playing", previews: "In previews", upcoming: "Upcoming", closed: "Closed" };
   function statusBadge(s, long) {
-    const soon = s.closing && s.closing.precision === "day" && (s.closing.date - TODAY) / 864e5 <= 45;
+    const soon = s.closing && s.closing.precision === "day" && (s.closing.date - TODAY) / 864e5 <= CLOSING_SOON_DAYS;
     if (s.status === "playing") return soon && long ? `<span class="badge red">Closes ${fmtRunDate(s.closing)}</span>` : (long ? `<span class="badge green">Now playing</span>` : soon && !isClosingSoon(s) ? `<span class="badge red">Closes ${fmtRunDate(s.closing)}</span>` : "");
     if (s.status === "previews") return `<span class="badge st-previews">In previews${s.opening && (long || !isOpeningSoon(s)) ? " · opens " + fmtRunDate(s.opening) : ""}</span>`;
     if (s.status === "upcoming") return `<span class="badge st-upcoming">${s.opening ? "Opens " + fmtRunDate(s.opening) : "Upcoming"}</span>`;

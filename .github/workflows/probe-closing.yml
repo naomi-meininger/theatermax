@@ -1,8 +1,0 @@
-name: probe-closing
-on: workflow_dispatch
-jobs:
-  p:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          curl -sL -A "TheaterMaxBot/1.0" https://www.broadway.com/shows/galileo/ | sed 's/<[^>]*>/ /g' | tr -s ' \n' | grep -oiE ".{0,80}(closing|scheduled to end|final performance|Previews:|Opening:).{0,80}" | head -20
