@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T21:22:25.779Z",
+ "checkedAt": "2026-12-22T21:37:37.608Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:12 PM",
+   "updated": "Tuesday, 22 December 2026 04:24 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -173,6 +173,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 96,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Stranger Things: The First Shadow",
      "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
      "tdfId": "21916",
@@ -197,6 +206,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 52,
      "hi": 117,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 40,
+     "lo": 118,
+     "hi": 147,
      "time": "7:00 PM"
     },
     {
@@ -242,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:12 PM",
+   "updated": "Tuesday, 22 December 2026 04:24 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -368,7 +386,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:12 PM",
+   "updated": "Tuesday, 22 December 2026 04:24 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -593,7 +611,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 04:12 PM",
+   "updated": "Tuesday, 22 December 2026 04:24 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -692,7 +710,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:56 PM",
+   "updated": "Tuesday, 22 December 2026 04:22 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -857,6 +875,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 96,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Stranger Things: The First Shadow",
      "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
      "tdfId": "21916",
@@ -935,7 +962,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:56 PM",
+   "updated": "Tuesday, 22 December 2026 04:22 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1025,7 +1052,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:56 PM",
+   "updated": "Tuesday, 22 December 2026 04:22 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -1250,7 +1277,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 02:56 PM",
+   "updated": "Tuesday, 22 December 2026 04:22 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1401,7 +1428,7 @@ window.TM_TKTS = {
   "17685": {
    "title": "Six",
    "tdfId": "17685",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   "18033": {
    "title": "MJ The Musical",
