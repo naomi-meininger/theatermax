@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T22:23:01.347Z",
+ "checkedAt": "2026-12-22T22:38:08.157Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 05:12 PM",
+   "updated": "Tuesday, 22 December 2026 05:25 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -209,30 +209,12 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 40,
-     "lo": 118,
-     "hi": 147,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
      "pct": 50,
      "lo": 91,
      "hi": 124,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 136,
-     "hi": 186,
      "time": "7:00 PM"
     },
     {
@@ -260,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 05:12 PM",
+   "updated": "Tuesday, 22 December 2026 05:25 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -377,7 +359,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 05:12 PM",
+   "updated": "Tuesday, 22 December 2026 05:25 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -602,7 +584,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 05:12 PM",
+   "updated": "Tuesday, 22 December 2026 05:25 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -678,8 +660,8 @@ window.TM_TKTS = {
     },
     {
      "title": "The Jackie Mason Musical",
-     "url": null,
-     "tdfId": null,
+     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
+     "tdfId": "23613",
      "pct": 50,
      "lo": 33,
      "hi": 34,
@@ -1343,6 +1325,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Jackie Mason Musical",
+     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
+     "tdfId": "23613",
+     "pct": 50,
+     "lo": 33,
+     "hi": 34,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -1670,6 +1661,11 @@ window.TM_TKTS = {
    "title": "Leave a Message After…THE BEEP",
    "tdfId": "23607",
    "last": "2026-11-21"
+  },
+  "23613": {
+   "title": "The Jackie Mason Musical",
+   "tdfId": "23613",
+   "last": "2026-12-22"
   },
   "23628": {
    "title": "Nutty Natty's Magic Puppet Show",
