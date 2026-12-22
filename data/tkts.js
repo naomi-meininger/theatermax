@@ -2,31 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T00:16:15.019Z",
+ "checkedAt": "2026-12-22T00:46:27.706Z",
  "boards": [
-  {
-   "booth": "times-square",
-   "kind": "broadway",
-   "status": "open",
-   "updated": "Monday, 21 December 2026 06:58 PM",
-   "shows": [
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
-     "time": "7:30 PM"
-    }
-   ],
-   "day": "2026-12-21"
-  },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 06:58 PM",
+   "updated": "Monday, 21 December 2026 07:28 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -45,15 +27,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-21"
@@ -62,7 +35,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Monday, 21 December 2026 06:58 PM",
+   "updated": "Monday, 21 December 2026 07:28 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
