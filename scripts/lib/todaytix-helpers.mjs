@@ -24,7 +24,7 @@ export function makeAsker({ call, wait, stats = { skipped: 0 }, log = () => {} }
     let r;
     try { r = await call({ startDate: a, endDate: b }); }
     catch (e) {
-      if (/No performances/i.test(e.message)) return;
+      if (/No performances|Show not found/i.test(e.message)) return; // TodayTix doesn't sell it then
       if (/denied|throttled/.test(e.message)) throw e;
       if (depth < MAX_DEPTH) { await wait(2000 * 2 ** depth); return ask(a, b, depth + 1); }
       log(`${a}..${b} not checked after ${MAX_DEPTH + 1} tries: ${e.message.slice(0, 200)}`);

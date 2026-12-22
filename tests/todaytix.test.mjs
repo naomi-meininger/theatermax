@@ -68,10 +68,14 @@ test("throttling stops the run instead of retrying", async () => {
   await assert.rejects(a.ask("2027-01-05", "2027-01-07"), /throttled/);
 });
 
-test("'No performances' is not an error", async () => {
-  const a = makeAsker({ call: async () => { throw new Error("No performances found"); }, wait: noWait });
-  await a.ask("2027-01-05", "2027-01-07");
-  assert.equal(a.unchecked.size, 0);
+test("'No performances' and 'Show not found' are not errors or unchecked dates", async () => {
+  for (const msg of ["No performances found", "compare_prices: Show not found"]) {
+    let n = 0;
+    const a = makeAsker({ call: async () => { n++; throw new Error(msg); }, wait: noWait });
+    await a.ask("2027-01-05", "2027-01-07");
+    assert.equal(a.unchecked.size, 0, msg);
+    assert.equal(n, 1, `${msg}: asked once, not retried`);
+  }
 });
 
 test("prices are read per performance, cheapest per section", () => {
