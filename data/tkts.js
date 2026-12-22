@@ -2,12 +2,12 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-22T00:46:27.706Z",
+ "checkedAt": "2026-12-22T01:01:34.085Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Monday, 21 December 2026 07:28 PM",
    "shows": [
     {
@@ -34,7 +34,7 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Monday, 21 December 2026 07:28 PM",
    "shows": [
     {
