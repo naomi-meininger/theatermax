@@ -18,7 +18,7 @@ export const MAX_DEPTH = 4;
 // waiting longer each round (2s, 4s, 8s, 16s). Dates still skipped after that, or whose
 // ask kept failing, go in `unchecked`, so the site never reads them as "no seats".
 // `call(args)` runs one compare_prices request; `wait(ms)` sleeps.
-export function makeAsker({ call, wait, stats = { skipped: 0 } }) {
+export function makeAsker({ call, wait, stats = { skipped: 0 }, log = () => {} }) {
   const results = [], unchecked = new Set();
   const ask = async (a, b, depth = 0) => {
     let r;
@@ -27,6 +27,7 @@ export function makeAsker({ call, wait, stats = { skipped: 0 } }) {
       if (/No performances/i.test(e.message)) return;
       if (/denied|throttled/.test(e.message)) throw e;
       if (depth < MAX_DEPTH) { await wait(2000 * 2 ** depth); return ask(a, b, depth + 1); }
+      log(`${a}..${b} not checked after ${MAX_DEPTH + 1} tries: ${e.message.slice(0, 200)}`);
       for (let d = a; d <= b; d = addDays(d, 1)) unchecked.add(d);
       return;
     }

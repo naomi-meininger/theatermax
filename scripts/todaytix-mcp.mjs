@@ -4,7 +4,9 @@
 const ENDPOINT = "https://www.todaytix.com/mcp";
 const UA = "TheaterMax/1.0 (+https://naomi-meininger.github.io/theatermax/; price comparison)";
 let session = null, nextId = 1;
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// Tests set TODAYTIX_FAKE to a module that answers tool calls, so the updater runs offline.
+const FAKE = process.env.TODAYTIX_FAKE ? await import(new URL(`file://${process.env.TODAYTIX_FAKE}`)) : null;
+const sleep = FAKE ? async () => {} : (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function rpc(method, params, { notify = false } = {}) {
   const body = { jsonrpc: "2.0", method, ...(params ? { params } : {}), ...(notify ? {} : { id: nextId++ }) };
@@ -33,6 +35,7 @@ async function rpc(method, params, { notify = false } = {}) {
 }
 
 export async function connect() {
+  if (FAKE) return {};
   const init = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "theatermax", version: "1.0" } });
   await rpc("notifications/initialized", null, { notify: true });
   return init;
@@ -41,6 +44,7 @@ export const listTools = async () => (await rpc("tools/list", {})).tools || [];
 
 // Call a tool; returns structuredContent if present, else parsed JSON text content, else raw text.
 export async function callTool(name, args) {
+  if (FAKE) return FAKE.callTool(name, args);
   const r = await rpc("tools/call", { name, arguments: args });
   if (r.isError) throw new Error(`${name}: ${(r.content || []).map((c) => c.text).join(" ").slice(0, 300)}`);
   if (r.structuredContent) return r.structuredContent;

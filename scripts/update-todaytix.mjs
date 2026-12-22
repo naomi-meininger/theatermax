@@ -54,15 +54,16 @@ try {
       }
       if (!id || id.id == null) continue;
       // 2) prices for the next 13 days, for parties of 1, 2 and 4 (seats together)
+      // First performance, for shows that start later (used inside and after the loop below).
+      const first = cals[s.slug] && cals[s.slug].from;
       const byQty = {}, uncheckedBy = {};
       for (const q of QTYS) {
       // compare_prices can run out of time and skip performances (performancesNotSearched),
       // so ask a week at a time and re-ask for any dates it skipped.
-      const { ask, results, unchecked } = makeAsker({ stats, wait: sleep,
+      const { ask, results, unchecked } = makeAsker({ stats, wait: sleep, log: (m) => console.error(`${s.slug} (${q}): ${m}`),
         call: async (range) => call("compare_prices", { showId: id.id, location: "nyc", quantity: q, ...range }) });
       const mid = iso(new Date(today.getTime() + 6 * 864e5)), mid2 = iso(new Date(today.getTime() + 7 * 864e5));
       await ask(from, mid); await ask(mid2, to);
-      const first = cals[s.slug] && cals[s.slug].from;
       if (first && first > to) { await ask(first, addDays(first, 6)); await ask(addDays(first, 7), addDays(first, 13)); }
       // Further out (weeks 3–12), party of 2 only, refreshed for each show once a week.
       // Shows not open yet: weeks 3–12 (counted from their first performance if that's later), 2 tickets.

@@ -22,7 +22,7 @@
 
 Run `npm test` (Node 22 or later; nothing to install). The tests cover:
 
-- TodayTix: retrying skipped dates, marking dates "not checked", reading prices and sections.
+- TodayTix: retrying skipped dates, marking dates "not checked", reading prices and sections, plus a full run of the updater against a fake TodayTix (`tests/fixtures/todaytix-fake.mjs`).
 - The site's TodayTix messages ("not checked", singles but no pairs, no seats) and the Broadway Direct fee estimate (`shared.js`).
 - Cast news headline sorting (joining, leaving, understudies, and non-cast news).
 - Every script parses, and every data file loads.
