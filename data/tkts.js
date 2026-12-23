@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T19:53:53.146Z",
+ "checkedAt": "2026-12-23T20:09:01.921Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:59 PM",
+   "updated": "Wednesday, 23 December 2026 02:59 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -137,15 +137,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -222,15 +213,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
      "pct": 50,
-     "lo": 68,
-     "hi": 103,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
      "lo": 61,
      "hi": 101,
      "time": "8:00 PM"
@@ -242,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:59 PM",
+   "updated": "Wednesday, 23 December 2026 02:59 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -359,7 +341,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:59 PM",
+   "updated": "Wednesday, 23 December 2026 02:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -431,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:59 PM",
+   "updated": "Wednesday, 23 December 2026 02:59 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -467,7 +449,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:57 PM",
+   "updated": "Wednesday, 23 December 2026 02:58 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -596,15 +578,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -681,15 +654,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
      "pct": 50,
-     "lo": 68,
-     "hi": 103,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
      "lo": 61,
      "hi": 101,
      "time": "8:00 PM"
@@ -701,7 +665,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:57 PM",
+   "updated": "Wednesday, 23 December 2026 02:58 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -773,7 +737,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:57 PM",
+   "updated": "Wednesday, 23 December 2026 02:58 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -845,7 +809,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 01:57 PM",
+   "updated": "Wednesday, 23 December 2026 02:58 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
