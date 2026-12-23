@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T21:24:50.080Z",
+ "checkedAt": "2026-12-23T21:39:57.477Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:08 PM",
+   "updated": "Wednesday, 23 December 2026 04:23 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -155,6 +155,15 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 86,
+     "hi": 101,
+     "time": "7:00 PM"
+    },
+    {
      "title": "Stranger Things: The First Shadow",
      "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
      "tdfId": "21916",
@@ -215,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:08 PM",
+   "updated": "Wednesday, 23 December 2026 04:23 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -332,7 +341,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:08 PM",
+   "updated": "Wednesday, 23 December 2026 04:23 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -404,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:08 PM",
+   "updated": "Wednesday, 23 December 2026 04:23 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -897,7 +906,7 @@ window.TM_TKTS = {
   "17685": {
    "title": "Six",
    "tdfId": "17685",
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   "18033": {
    "title": "MJ The Musical",
