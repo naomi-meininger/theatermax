@@ -35,7 +35,19 @@
     return Object.keys(out).length ? out : null;
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates };
+  // Does a SeatGeek event title ("MJ - The Musical - New York", "Billy Crystal: 860 - New York")
+  // name the same show as ours ("MJ", "860")? Equal after cleanup, or one is the other with
+  // whole words added at the start or end ("Richard O'Brien's The Rocky Horror Show").
+  const sgNorm = (t) => String(t).toLowerCase().replace(/\s*-\s*new york( city)?\s*$/, "").replace(/\s*-\s*the (musical|play)\b/, "")
+    .replace(/\bthe (musical|play)\b/, "").replace(/\(.*?\)/g, "").replace(/^(disney'?s|the)\s+/, "")
+    .replace(/[’'`:!.,]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, " ").trim();
+  const sgSameShow = (ours, theirs) => {
+    const a = sgNorm(ours), b = sgNorm(theirs);
+    if (!a || !b) return false;
+    return a === b || b.startsWith(a + " ") || b.endsWith(" " + a) || a.startsWith(b + " ") || a.endsWith(" " + b);
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

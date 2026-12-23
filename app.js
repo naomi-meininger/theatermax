@@ -719,6 +719,38 @@
 
   // ---------- offers (sample generator) ----------
   const cache = new Map();
+  // ---------- SeatGeek: exact performance links (SeatGeek API, looked up live) ----------
+  // SeatGeek approved TheaterMax for its API (Dec 2026). The API has no prices or listings, only
+  // events, so it gives each performance's SeatGeek page and whether SeatGeek is selling it.
+  // Its terms bar storing its data in bulk, so we ask live for the one performance being viewed
+  // and keep the answer only in memory. Every SeatGeek row shows the SeatGeek logo, linked to
+  // SeatGeek's home page, as the terms require. The client ID is public by design (it goes in
+  // the request URL); the client secret is never used here.
+  const SG_CLIENT_ID = "NjQzODIyNDl8MTc5Nzk5NjQ2NC44ODY3MjU3";
+  const SG_DAY = {}; // "slug|YYYY-MM-DD" → "pending" | [{ mins, url, open }]
+  function sgFor(show, perf) {
+    const day = perf.key.slice(0, 10), k = show.slug + "|" + day, got = SG_DAY[k];
+    if (got === undefined) {
+      SG_DAY[k] = "pending";
+      const name = show.title.replace(/\s*\((The Met|Encores!|NYCB)\)\s*/g, " ").replace(/:\s.*$/, "").trim();
+      const q = new URLSearchParams({ client_id: SG_CLIENT_ID, q: name, "venue.city": "New York", per_page: "25",
+        "datetime_local.gte": day + "T00:00:00", "datetime_local.lte": day + "T23:59:59" });
+      fetch("https://api.seatgeek.com/2/events?" + q).then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+        .then((j) => {
+          // If two SeatGeek events match at one time, prefer the one at our theater.
+          const atOurs = (e) => (show.theater && e.venue && e.venue.name && e.venue.name.toLowerCase().includes(show.theater.toLowerCase().replace(/\s+theat(re|er)$/, "")) ? 0 : 1);
+          SG_DAY[k] = (j.events || []).filter((e) => window.TM_LIB.sgSameShow(name, e.short_title || e.title)).sort((a, b) => atOurs(a) - atOurs(b))
+            .map((e) => ({ mins: toMinutes(new Date(e.datetime_local).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })), url: e.url, open: e.is_open !== false && e.status !== "cancelled" && e.status !== "postponed" }));
+        })
+        .catch(() => { SG_DAY[k] = []; })
+        .then(() => { if (currentSlug === show.slug) rerenderShow(); });
+      return "pending";
+    }
+    if (got === "pending") return "pending";
+    return got.find((e) => e.mins === toMinutes(perf.time)) || null;
+  }
+  const SG_LOGO = `<a class="sg-logo" href="https://seatgeek.com/" target="_blank" rel="noopener" title="SeatGeek"><img src="img-seatgeek-logo.svg" alt="SeatGeek" width="34" height="24"></a>`;
+
   function buildOffers(show, perf) {
     const ck = show.slug + "|" + perf.key + "|" + ttQty();
     if (cache.has(ck)) return cache.get(ck);
@@ -1371,7 +1403,12 @@
     const overall = { total: cheapestVal };
 
     // offers
-    const all = buildOffers(show, perf);
+    // SeatGeek rows: link straight to this performance on SeatGeek, and say if SeatGeek isn't selling it.
+    // (buildOffers is cached, so SeatGeek rows are copied, never changed in place.)
+    const built = buildOffers(show, perf);
+    const sg = perf && built.some((o) => /^SeatGeek/.test(o.seller)) ? sgFor(show, perf) : null;
+    const all = built.map((o) => !/^SeatGeek/.test(o.seller) ? o : { ...o, sgLogo: true,
+      ...(sg && sg !== "pending" ? { url: sg.url, note: [o.note, sg.open ? "Links to this performance on SeatGeek" : "SeatGeek isn't selling this performance right now"].filter(Boolean).join(" · ") } : {}) });
     const preGroup = all.filter((o) =>
       (state.section === "all" || !o.sec || o.sec.id === state.section) &&
       !(state.hideMember && o.member) &&
@@ -1405,7 +1442,7 @@
       return `
         <article class="offer ${isBest ? "best" : ""}" style="--i:${Math.min(offers.indexOf(o), 10)}">
           <div>
-            <div class="seller">${esc(o.seller)}
+            <div class="seller">${esc(o.seller)}${o.sgLogo ? SG_LOGO : ""}
               ${isBest ? `<span class="badge red">Best deal</span>` : ""}
               ${o.chance ? `<span class="badge gold">${/lottery/i.test(o.kind) ? "Lottery · not guaranteed" : o.seller === "TKTS" ? "Estimate · same day" : o.seller === "TDF" ? "Members · if offered" : "Rush · while they last"}</span>` : ""}
               ${o.member ? `<span class="badge">Members</span>` : ""}

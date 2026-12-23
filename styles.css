@@ -647,3 +647,7 @@ main { view-transition-name: page; }
 .cast-news-box h3 { margin: 0 0 6px; font-size: 15px; }
 .cast-news-box ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
 .cast-news-box li { display: grid; gap: 2px; font-size: 14px; }
+
+/* SeatGeek logo (required by SeatGeek's API terms wherever its data is shown; links to seatgeek.com) */
+.sg-logo { display: inline-flex; vertical-align: middle; margin-left: 6px; line-height: 0; }
+.sg-logo img { width: 34px; height: 24px; }

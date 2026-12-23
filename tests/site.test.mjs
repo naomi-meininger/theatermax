@@ -54,3 +54,26 @@ test("Broadway.com's run dates win over hand-entered ones, field by field", () =
     { nowOpen: true, closing: "2027-05-02", opening: "2026-10-01" });
   assert.equal(mergeRunDates(undefined, null), null);
 });
+
+const { sgSameShow } = createRequire(import.meta.url)("../shared.js");
+
+test("SeatGeek event titles match our shows", () => {
+  // Titles as SeatGeek's API returns them (Dec 2026).
+  for (const [ours, theirs] of [
+    ["Hamilton", "Hamilton - New York"],
+    ["MJ", "MJ - The Musical - New York"],
+    ["Chicago", "Chicago - The Musical - New York"],
+    ["Buena Vista Social Club", "Buena Vista Social Club - The Musical - New York"],
+    ["& Juliet", "& Juliet - New York"],
+    ["860", "Billy Crystal: 860 - New York"],
+    ["The Rocky Horror Show", "Richard O'Brien's The Rocky Horror Show - New York"],
+    ["August Wilson’s Seven Guitars", "Seven Guitars - New York"],
+    ["The Lion King", "Disney's The Lion King - New York"],
+    ["A Christmas Carol", "A Christmas Carol - New York City"],
+  ]) assert.ok(sgSameShow(ours, theirs), `${ours} ↔ ${theirs}`);
+  for (const [ours, theirs] of [
+    ["A Christmas Carol", "A Drunk Christmas Carol - New York"],
+    ["A Christmas Carol", "A Kidman Carol - New York"],
+    ["Six", "Sixteen Candles - New York"],
+  ]) assert.ok(!sgSameShow(ours, theirs), `${ours} ≠ ${theirs}`);
+});
