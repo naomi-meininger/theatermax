@@ -740,7 +740,9 @@
           // If two SeatGeek events match at one time, prefer the one at our theater.
           const atOurs = (e) => (show.theater && e.venue && e.venue.name && e.venue.name.toLowerCase().includes(show.theater.toLowerCase().replace(/\s+theat(re|er)$/, "")) ? 0 : 1);
           SG_DAY[k] = (j.events || []).filter((e) => window.TM_LIB.sgSameShow(name, e.short_title || e.title)).sort((a, b) => atOurs(a) - atOurs(b))
-            .map((e) => ({ mins: toMinutes(new Date(e.datetime_local).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })), url: e.url, open: e.is_open !== false && e.status !== "cancelled" && e.status !== "postponed" }));
+            .map((e) => ({ mins: toMinutes(new Date(e.datetime_local).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })), url: e.url,
+              // "is_open" is false on every event, so it isn't "on sale". Not selling = cancelled, postponed, or sales have ended.
+              open: !/cancel|postpon/i.test(e.status || "") && !(e.sales_end_datetime_utc && new Date(e.sales_end_datetime_utc + "Z") < new Date()) }));
         })
         .catch(() => { SG_DAY[k] = []; })
         .then(() => { if (currentSlug === show.slug) rerenderShow(); });
