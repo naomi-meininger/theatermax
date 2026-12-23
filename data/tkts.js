@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T00:12:24.458Z",
+ "checkedAt": "2026-12-23T00:42:35.819Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:56 PM",
+   "updated": "Tuesday, 22 December 2026 07:24 PM",
    "shows": [
     {
      "title": "DOLLY: A True Original Musical",
@@ -18,15 +18,6 @@ window.TM_TKTS = {
      "lo": 115,
      "hi": 129,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 40,
-     "lo": 163,
-     "hi": 193,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-22"
@@ -35,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:56 PM",
+   "updated": "Tuesday, 22 December 2026 07:24 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -56,15 +47,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -80,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:56 PM",
+   "updated": "Tuesday, 22 December 2026 07:24 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -305,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 22 December 2026 06:56 PM",
+   "updated": "Tuesday, 22 December 2026 07:24 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
