@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T20:39:23.781Z",
+ "checkedAt": "2026-12-23T21:24:50.080Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 03:34 PM",
+   "updated": "Wednesday, 23 December 2026 04:08 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -149,9 +149,9 @@ window.TM_TKTS = {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
-     "pct": 40,
-     "lo": 89,
-     "hi": 148,
+     "pct": 50,
+     "lo": 76,
+     "hi": 101,
      "time": "7:30 PM"
     },
     {
@@ -215,7 +215,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 03:34 PM",
+   "updated": "Wednesday, 23 December 2026 04:08 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -332,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 03:34 PM",
+   "updated": "Wednesday, 23 December 2026 04:08 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -404,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 03:34 PM",
+   "updated": "Wednesday, 23 December 2026 04:08 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
