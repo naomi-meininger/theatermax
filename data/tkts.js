@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T22:25:21.440Z",
+ "checkedAt": "2026-12-23T22:40:29.821Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 05:12 PM",
+   "updated": "Wednesday, 23 December 2026 05:31 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -123,7 +123,7 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
      "tdfId": "23297",
      "pct": 50,
-     "lo": 76,
+     "lo": 91,
      "hi": 91,
      "time": "7:30 PM"
     },
@@ -233,7 +233,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 05:12 PM",
+   "updated": "Wednesday, 23 December 2026 05:31 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -315,15 +315,6 @@ window.TM_TKTS = {
      "lo": 46,
      "hi": 90,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "8:00 PM"
     }
    ],
    "day": "2026-12-23"
@@ -332,7 +323,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 05:12 PM",
+   "updated": "Wednesday, 23 December 2026 05:31 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -404,7 +395,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 05:12 PM",
+   "updated": "Wednesday, 23 December 2026 05:31 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
