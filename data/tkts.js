@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T21:39:57.477Z",
+ "checkedAt": "2026-12-23T22:10:13.133Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:23 PM",
+   "updated": "Wednesday, 23 December 2026 04:57 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -50,9 +50,9 @@ window.TM_TKTS = {
      "title": "DOLLY: A True Original Musical",
      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
      "tdfId": "23392",
-     "pct": 30,
-     "lo": 101,
-     "hi": 150,
+     "pct": 40,
+     "lo": 88,
+     "hi": 124,
      "time": "8:00 PM"
     },
     {
@@ -224,25 +224,16 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:23 PM",
+   "updated": "Wednesday, 23 December 2026 04:57 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 61,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
      "tdfId": "23586",
-     "pct": 40,
+     "pct": 50,
      "lo": 63,
      "hi": 75,
-     "time": "5:00 PM"
+     "time": "7:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -259,35 +250,8 @@ window.TM_TKTS = {
      "tdfId": "10181",
      "pct": 50,
      "lo": 68,
-     "hi": 183,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
      "hi": 178,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 40,
-     "lo": 78,
-     "hi": 84,
-     "time": "7:00 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -315,24 +279,6 @@ window.TM_TKTS = {
      "lo": 46,
      "hi": 90,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "8:00 PM"
     }
    ],
    "day": "2026-12-23"
@@ -341,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:23 PM",
+   "updated": "Wednesday, 23 December 2026 04:57 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -413,7 +359,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 04:23 PM",
+   "updated": "Wednesday, 23 December 2026 04:57 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
