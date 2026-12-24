@@ -2,32 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-23T23:10:44.212Z",
+ "checkedAt": "2026-12-24T00:10:40.654Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:04 PM",
+   "updated": "Wednesday, 23 December 2026 06:56 PM",
    "shows": [
-    {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 61,
-     "hi": 116,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 80,
-     "hi": 80,
-     "time": "7:00 PM"
-    },
     {
      "title": "Buena Vista Social Club",
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
@@ -36,15 +18,6 @@ window.TM_TKTS = {
      "lo": 96,
      "hi": 96,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 40,
-     "lo": 83,
-     "hi": 119,
-     "time": "7:00 PM"
     },
     {
      "title": "DOLLY: A True Original Musical",
@@ -56,42 +29,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 76,
-     "hi": 96,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Here There Are Blueberries",
-     "url": "https://www.tdf.org/shows/23494/here-there-are-blueberries",
-     "tdfId": "23494",
-     "pct": 50,
-     "lo": 71,
-     "hi": 91,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 66,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 111,
-     "hi": 111,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
@@ -99,42 +36,6 @@ window.TM_TKTS = {
      "lo": 83,
      "hi": 150,
      "time": "8:00 PM"
-    },
-    {
-     "title": "MJ The Musical",
-     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
-     "tdfId": "18033",
-     "pct": 30,
-     "lo": 178,
-     "hi": 192,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 126,
-     "hi": 135,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Much Ado About Nothing",
-     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
-     "tdfId": "23297",
-     "pct": 50,
-     "lo": 91,
-     "hi": 91,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 70,
-     "hi": 150,
-     "time": "7:00 PM"
     },
     {
      "title": "Operation Mincemeat",
@@ -162,42 +63,6 @@ window.TM_TKTS = {
      "lo": 76,
      "hi": 101,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 86,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 77,
-     "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 30,
-     "lo": 115,
-     "hi": 171,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 52,
-     "hi": 117,
-     "time": "7:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -233,17 +98,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:04 PM",
+   "updated": "Wednesday, 23 December 2026 06:56 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 50,
-     "lo": 63,
-     "hi": 75,
-     "time": "7:00 PM"
-    },
     {
      "title": "Amaze Magic",
      "url": "https://www.tdf.org/shows/22653/amaze-magic",
@@ -263,15 +119,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Little Shop of Horrors",
      "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
      "tdfId": "7596",
@@ -279,15 +126,6 @@ window.TM_TKTS = {
      "lo": 84,
      "hi": 84,
      "time": "8:00 PM"
-    },
-    {
-     "title": "The Play That Goes Wrong",
-     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
-     "tdfId": "17222",
-     "pct": 50,
-     "lo": 46,
-     "hi": 90,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-23"
@@ -296,7 +134,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:04 PM",
+   "updated": "Wednesday, 23 December 2026 06:56 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -368,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:04 PM",
+   "updated": "Wednesday, 23 December 2026 06:56 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
