@@ -2,7 +2,7 @@
 // News headlines (headline, date, and link only) from Playbill's public news RSS feed, last 7 days:
 // cast changes, interviews, and show news.
 window.TM_CASTNEWS = {
- "updatedAt": "2026-12-22T18:53:15.985Z",
+ "updatedAt": "2026-12-24T01:36:21.417Z",
  "items": [
   {
    "title": "Galileo Delays Broadway Closing With 2-Week Extension, Free Educator Tickets",
@@ -27,22 +27,6 @@ window.TM_CASTNEWS = {
    "slug": "gloria",
    "kind": "joining",
    "date": "2026-12-17"
-  },
-  {
-   "title": "Ephraim Sykes Will Join Cast of Broadway's The Great Gatsby",
-   "link": "https://playbill.com/article/ephraim-sykes-will-join-cast-of-broadways-the-great-gatsby",
-   "source": "Playbill",
-   "slug": "the-great-gatsby",
-   "kind": "joining",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Santino Fontana, Lea DeLaria, Lauren Worsham, More Will Lead Let 'Em Eat Cake for Encores!",
-   "link": "https://playbill.com/article/santino-fontana-lea-delaria-lauren-worsham-more-will-lead-let-em-eat-cake-for-encores",
-   "source": "Playbill",
-   "slug": "citycenter-let-em-eat-cake",
-   "kind": "joining",
-   "date": "2026-12-16"
   }
  ]
 };
