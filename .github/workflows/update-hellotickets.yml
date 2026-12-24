@@ -1,0 +1,45 @@
+name: Update Hellotickets prices
+
+# Daily: Hellotickets prices for the next 13 days from the Hellotickets Discovery API.
+# Needs the HELLOTICKETS_API_KEY repository secret (the public key, "pub-…").
+on:
+  schedule:
+    - cron: "41 11 * * *"   # daily ≈6:41 AM New York
+  workflow_dispatch:
+    inputs:
+      inspect:
+        description: "Only print sample responses (writes nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hellotickets
+  cancel-in-progress: false
+
+jobs:
+  hellotickets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch Hellotickets prices
+        env:
+          HELLOTICKETS_API_KEY: ${{ secrets.HELLOTICKETS_API_KEY }}
+          HT_INSPECT: ${{ inputs.inspect && '1' || '' }}
+        run: node scripts/update-hellotickets.mjs
+      - name: Commit if prices changed
+        if: ${{ !inputs.inspect }}
+        run: |
+          [ -f data/hellotickets.js ] || exit 0
+          git add -N data/hellotickets.js
+          if git diff --quiet -- data/hellotickets.js; then echo "No changes."; exit 0; fi
+          git config user.name "theatermax-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hellotickets.js
+          git commit -m "Update Hellotickets prices ($(date -u +%Y-%m-%d))"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push && break; sleep $((i*10)); done
