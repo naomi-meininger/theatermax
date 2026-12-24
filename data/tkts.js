@@ -2,21 +2,21 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-24T00:25:49.970Z",
+ "checkedAt": "2026-12-24T00:40:57.669Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 07:08 PM",
+   "updated": "Wednesday, 23 December 2026 07:30 PM",
    "shows": [
     {
      "title": "DOLLY: A True Original Musical",
      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
      "tdfId": "23392",
      "pct": 40,
-     "lo": 88,
-     "hi": 124,
+     "lo": 111,
+     "hi": 111,
      "time": "8:00 PM"
     },
     {
@@ -27,51 +27,6 @@ window.TM_TKTS = {
      "lo": 83,
      "hi": 150,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 138,
-     "hi": 156,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 88,
-     "hi": 106,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 50,
-     "lo": 76,
-     "hi": 101,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 81,
-     "hi": 111,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 161,
-     "hi": 161,
-     "time": "7:30 PM"
     },
     {
      "title": "The Rocky Horror Show",
@@ -89,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 07:08 PM",
+   "updated": "Wednesday, 23 December 2026 07:30 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -98,15 +53,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 102,
      "hi": 102,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 178,
      "time": "8:00 PM"
     },
     {
@@ -125,7 +71,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 07:08 PM",
+   "updated": "Wednesday, 23 December 2026 07:30 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -197,7 +143,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 07:08 PM",
+   "updated": "Wednesday, 23 December 2026 07:30 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
