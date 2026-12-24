@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-24T00:10:40.654Z",
+ "checkedAt": "2026-12-24T00:25:49.970Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:56 PM",
+   "updated": "Wednesday, 23 December 2026 07:08 PM",
    "shows": [
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
-     "lo": 96,
-     "hi": 96,
-     "time": "7:30 PM"
-    },
     {
      "title": "DOLLY: A True Original Musical",
      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
@@ -98,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:56 PM",
+   "updated": "Wednesday, 23 December 2026 07:08 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -134,7 +125,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:56 PM",
+   "updated": "Wednesday, 23 December 2026 07:08 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -206,7 +197,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 23 December 2026 06:56 PM",
+   "updated": "Wednesday, 23 December 2026 07:08 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
