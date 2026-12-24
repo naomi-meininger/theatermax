@@ -2,41 +2,41 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-23T17:25:07.395Z",
-  "lastAttemptAt": "2026-12-23T17:25:07.395Z",
+  "updatedAt": "2026-12-24T17:19:39.870Z",
+  "lastAttemptAt": "2026-12-24T17:19:39.870Z",
   "count": 89,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-23T17:25:07.395Z",
-      "lastAttemptAt": "2026-12-23T17:25:07.395Z",
+      "updatedAt": "2026-12-24T17:19:39.870Z",
+      "lastAttemptAt": "2026-12-24T17:19:39.870Z",
       "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-23T17:25:07.395Z",
-      "lastAttemptAt": "2026-12-23T17:25:07.395Z",
+      "updatedAt": "2026-12-24T17:19:39.870Z",
+      "lastAttemptAt": "2026-12-24T17:19:39.870Z",
       "count": 23
     }
   },
   "shows": [
-    {
-      "slug": "six",
-      "title": "SIX: The Musical",
-      "url": "https://www.broadway.com/shows/six/",
-      "fromPrice": 126.72,
-      "ratingCount": 448,
-      "scene": "broadway",
-      "firstSeen": null
-    },
     {
       "slug": "harry-potter-and-cursed-child-broadway",
       "title": "Harry Potter and the Cursed Child",
       "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
       "fromPrice": 74.24,
       "ratingCount": 952,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "six",
+      "title": "SIX: The Musical",
+      "url": "https://www.broadway.com/shows/six/",
+      "fromPrice": 126.72,
+      "ratingCount": 448,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -50,20 +50,20 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
+      "slug": "buena-vista-social-club",
+      "title": "Buena Vista Social Club",
+      "url": "https://www.broadway.com/shows/buena-vista-social-club/",
+      "fromPrice": 107.69,
+      "ratingCount": 1235,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
       "slug": "aladdin-broadway",
       "title": "Aladdin",
       "url": "https://www.broadway.com/shows/aladdin-broadway/",
       "fromPrice": 82.46,
       "ratingCount": 684,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "buena-vista-social-club",
-      "title": "Buena Vista Social Club",
-      "url": "https://www.broadway.com/shows/buena-vista-social-club/",
-      "fromPrice": 91.41,
-      "ratingCount": 1235,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -146,7 +146,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 143,
       "scene": "off",
-      "firstSeen": "2026-12-23"
+      "firstSeen": "2026-12-24"
     },
     {
       "slug": "the-rocky-horror-show",
@@ -197,7 +197,7 @@ window.TM_LIVE = {
       "slug": "stranger-things-the-first-shadow",
       "title": "Stranger Things: The First Shadow",
       "url": "https://www.broadway.com/shows/stranger-things-the-first-shadow/",
-      "fromPrice": 112.32,
+      "fromPrice": 181.76,
       "ratingCount": 787,
       "scene": "broadway",
       "firstSeen": null
@@ -251,7 +251,7 @@ window.TM_LIVE = {
       "slug": "small-mouth-sounds-broadway",
       "title": "Small Mouth Sounds",
       "url": "https://www.broadway.com/shows/small-mouth-sounds-broadway/",
-      "fromPrice": 184,
+      "fromPrice": 131.2,
       "ratingCount": null,
       "scene": "broadway",
       "firstSeen": null
@@ -278,7 +278,7 @@ window.TM_LIVE = {
       "slug": "other-desert-cities",
       "title": "Other Desert Cities",
       "url": "https://www.broadway.com/shows/other-desert-cities/",
-      "fromPrice": 220.61,
+      "fromPrice": 248.36,
       "ratingCount": 129,
       "scene": "broadway",
       "firstSeen": null
@@ -296,7 +296,7 @@ window.TM_LIVE = {
       "slug": "much-ado-about-nothing",
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
-      "fromPrice": 107.69,
+      "fromPrice": 122.88,
       "ratingCount": 74,
       "scene": "broadway",
       "firstSeen": null
@@ -305,7 +305,7 @@ window.TM_LIVE = {
       "slug": "paranormal-activity",
       "title": "Paranormal Activity: A New Story Live on Broadway",
       "url": "https://www.broadway.com/shows/paranormal-activity/",
-      "fromPrice": 56.32,
+      "fromPrice": 58.88,
       "ratingCount": 136,
       "scene": "broadway",
       "firstSeen": null
@@ -323,7 +323,7 @@ window.TM_LIVE = {
       "slug": "a-few-good-men",
       "title": "A Few Good Men",
       "url": "https://www.broadway.com/shows/a-few-good-men/",
-      "fromPrice": 206.74,
+      "fromPrice": 152.32,
       "ratingCount": 49,
       "scene": "broadway",
       "firstSeen": null
@@ -341,7 +341,7 @@ window.TM_LIVE = {
       "slug": "now-you-see-me-live",
       "title": "Now You See Me Live",
       "url": "https://www.broadway.com/shows/now-you-see-me-live/",
-      "fromPrice": 62.44,
+      "fromPrice": 49.92,
       "ratingCount": 16,
       "scene": "broadway",
       "firstSeen": null
@@ -395,7 +395,7 @@ window.TM_LIVE = {
       "slug": "here-there-are-blueberries",
       "title": "Here There Are Blueberries",
       "url": "https://www.broadway.com/shows/here-there-are-blueberries/",
-      "fromPrice": 64.29,
+      "fromPrice": 67.99,
       "ratingCount": 42,
       "scene": "broadway",
       "firstSeen": null
@@ -626,6 +626,15 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
+      "slug": "play-goes-wrong-beginning-february-11-2019",
+      "title": "The Play That Goes Wrong",
+      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
+      "fromPrice": 99.01,
+      "ratingCount": 385,
+      "scene": "off",
+      "firstSeen": null
+    },
+    {
       "slug": "little-shop-horrors",
       "title": "Little Shop of Horrors",
       "url": "https://www.broadway.com/shows/little-shop-horrors/",
@@ -644,19 +653,10 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "play-goes-wrong-beginning-february-11-2019",
-      "title": "The Play That Goes Wrong",
-      "url": "https://www.broadway.com/shows/play-goes-wrong-beginning-february-11-2019/",
-      "fromPrice": 99.01,
-      "ratingCount": 385,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
       "slug": "imitation-of-life",
       "title": "Imitation of Life",
       "url": "https://www.broadway.com/shows/imitation-of-life/",
-      "fromPrice": 99.9,
+      "fromPrice": 116.55,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
@@ -665,7 +665,7 @@ window.TM_LIVE = {
       "slug": "midnight",
       "title": "Midnight",
       "url": "https://www.broadway.com/shows/midnight/",
-      "fromPrice": 188.7,
+      "fromPrice": 327.45,
       "ratingCount": 46,
       "scene": "off",
       "firstSeen": null
@@ -692,7 +692,7 @@ window.TM_LIVE = {
       "slug": "seven-guitars",
       "title": "August Wilson’s Seven Guitars",
       "url": "https://www.broadway.com/shows/seven-guitars/",
-      "fromPrice": 206.74,
+      "fromPrice": 139.52,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
