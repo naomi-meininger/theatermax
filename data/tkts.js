@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-25T21:45:17.028Z",
+ "checkedAt": "2026-12-25T22:15:31.623Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 25 December 2026 04:35 PM",
+   "updated": "Friday, 25 December 2026 05:08 PM",
    "shows": [
     {
      "title": "Wanted",
@@ -26,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 04:35 PM",
+   "updated": "Friday, 25 December 2026 05:08 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -36,15 +36,6 @@ window.TM_TKTS = {
      "lo": 48,
      "hi": 133,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 113,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-25"
@@ -53,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 25 December 2026 04:35 PM",
+   "updated": "Friday, 25 December 2026 05:08 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -260,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 04:35 PM",
+   "updated": "Friday, 25 December 2026 05:08 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
