@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-25T20:14:36.671Z",
+ "checkedAt": "2026-12-25T21:15:01.627Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 25 December 2026 03:02 PM",
+   "updated": "Friday, 25 December 2026 03:59 PM",
    "shows": [
     {
      "title": "Wanted",
@@ -26,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 03:02 PM",
+   "updated": "Friday, 25 December 2026 03:59 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -45,15 +45,6 @@ window.TM_TKTS = {
      "lo": 63,
      "hi": 113,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 68,
-     "hi": 133,
-     "time": "4:00 PM"
     }
    ],
    "day": "2026-12-25"
@@ -62,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 25 December 2026 03:02 PM",
+   "updated": "Friday, 25 December 2026 03:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -209,15 +200,6 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 151,
-     "hi": 151,
-     "time": "1:00 PM"
-    },
-    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -287,7 +269,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 03:02 PM",
+   "updated": "Friday, 25 December 2026 03:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
