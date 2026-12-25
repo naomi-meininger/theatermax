@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-25T19:44:19.893Z",
+ "checkedAt": "2026-12-25T20:14:36.671Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
-   "status": "closed",
-   "updated": "Friday, 25 December 2026 02:33 PM",
+   "status": "open",
+   "updated": "Friday, 25 December 2026 03:02 PM",
    "shows": [
     {
      "title": "Wanted",
@@ -25,8 +25,8 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "off",
-   "status": "closed",
-   "updated": "Friday, 25 December 2026 02:33 PM",
+   "status": "open",
+   "updated": "Friday, 25 December 2026 03:02 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -61,8 +61,8 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
-   "status": "closed",
-   "updated": "Friday, 25 December 2026 02:33 PM",
+   "status": "open",
+   "updated": "Friday, 25 December 2026 03:02 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -77,7 +77,7 @@ window.TM_TKTS = {
      "title": "Aladdin",
      "url": "https://www.tdf.org/shows/12819/aladdin",
      "tdfId": "12819",
-     "pct": 20,
+     "pct": 50,
      "lo": 74,
      "hi": 74,
      "time": "2:00 PM"
@@ -245,6 +245,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 50,
+     "lo": 101,
+     "hi": 124,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -277,8 +286,8 @@ window.TM_TKTS = {
   {
    "booth": "times-square",
    "kind": "tomorrow-off",
-   "status": "closed",
-   "updated": "Friday, 25 December 2026 02:33 PM",
+   "status": "open",
+   "updated": "Friday, 25 December 2026 03:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -724,7 +733,7 @@ window.TM_TKTS = {
   "22920": {
    "title": "The Lost Boys",
    "tdfId": "22920",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "23016": {
    "title": "Going Bacharach",
