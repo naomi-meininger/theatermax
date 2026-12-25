@@ -2,41 +2,41 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-24T17:19:39.870Z",
-  "lastAttemptAt": "2026-12-24T17:19:39.870Z",
+  "updatedAt": "2026-12-25T17:15:42.765Z",
+  "lastAttemptAt": "2026-12-25T17:15:42.765Z",
   "count": 89,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-24T17:19:39.870Z",
-      "lastAttemptAt": "2026-12-24T17:19:39.870Z",
+      "updatedAt": "2026-12-25T17:15:42.765Z",
+      "lastAttemptAt": "2026-12-25T17:15:42.765Z",
       "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-24T17:19:39.870Z",
-      "lastAttemptAt": "2026-12-24T17:19:39.870Z",
+      "updatedAt": "2026-12-25T17:15:42.765Z",
+      "lastAttemptAt": "2026-12-25T17:15:42.765Z",
       "count": 23
     }
   },
   "shows": [
+    {
+      "slug": "six",
+      "title": "SIX: The Musical",
+      "url": "https://www.broadway.com/shows/six/",
+      "fromPrice": 139.52,
+      "ratingCount": 449,
+      "scene": "broadway",
+      "firstSeen": null
+    },
     {
       "slug": "harry-potter-and-cursed-child-broadway",
       "title": "Harry Potter and the Cursed Child",
       "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
       "fromPrice": 74.24,
       "ratingCount": 952,
-      "scene": "broadway",
-      "firstSeen": null
-    },
-    {
-      "slug": "six",
-      "title": "SIX: The Musical",
-      "url": "https://www.broadway.com/shows/six/",
-      "fromPrice": 126.72,
-      "ratingCount": 448,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -146,7 +146,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 143,
       "scene": "off",
-      "firstSeen": "2026-12-24"
+      "firstSeen": "2026-12-25"
     },
     {
       "slug": "the-rocky-horror-show",
@@ -189,7 +189,7 @@ window.TM_LIVE = {
       "title": "Wicked",
       "url": "https://www.broadway.com/shows/wicked/",
       "fromPrice": 85.76,
-      "ratingCount": 832,
+      "ratingCount": 833,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -296,7 +296,7 @@ window.TM_LIVE = {
       "slug": "much-ado-about-nothing",
       "title": "Much Ado About Nothing",
       "url": "https://www.broadway.com/shows/much-ado-about-nothing/",
-      "fromPrice": 122.88,
+      "fromPrice": 133.12,
       "ratingCount": 74,
       "scene": "broadway",
       "firstSeen": null
@@ -315,7 +315,7 @@ window.TM_LIVE = {
       "title": "860",
       "url": "https://www.broadway.com/shows/860/",
       "fromPrice": 96.84,
-      "ratingCount": 285,
+      "ratingCount": 286,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -323,7 +323,7 @@ window.TM_LIVE = {
       "slug": "a-few-good-men",
       "title": "A Few Good Men",
       "url": "https://www.broadway.com/shows/a-few-good-men/",
-      "fromPrice": 152.32,
+      "fromPrice": 276.11,
       "ratingCount": 49,
       "scene": "broadway",
       "firstSeen": null
@@ -351,7 +351,7 @@ window.TM_LIVE = {
       "title": "It's a Wonderful Life: A Live Radio Play",
       "url": "https://www.broadway.com/shows/its-a-wonderful-life/",
       "fromPrice": 65.37,
-      "ratingCount": 24,
+      "ratingCount": 25,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -395,7 +395,7 @@ window.TM_LIVE = {
       "slug": "here-there-are-blueberries",
       "title": "Here There Are Blueberries",
       "url": "https://www.broadway.com/shows/here-there-are-blueberries/",
-      "fromPrice": 67.99,
+      "fromPrice": 102.26,
       "ratingCount": 42,
       "scene": "broadway",
       "firstSeen": null
@@ -635,15 +635,6 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "little-shop-horrors",
-      "title": "Little Shop of Horrors",
-      "url": "https://www.broadway.com/shows/little-shop-horrors/",
-      "fromPrice": 56.69,
-      "ratingCount": 252,
-      "scene": "off",
-      "firstSeen": null
-    },
-    {
       "slug": "jamie-allans-amaze",
       "title": "Amaze Magic",
       "url": "https://www.broadway.com/shows/jamie-allans-amaze/",
@@ -653,10 +644,19 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
+      "slug": "little-shop-horrors",
+      "title": "Little Shop of Horrors",
+      "url": "https://www.broadway.com/shows/little-shop-horrors/",
+      "fromPrice": 56.69,
+      "ratingCount": 252,
+      "scene": "off",
+      "firstSeen": null
+    },
+    {
       "slug": "imitation-of-life",
       "title": "Imitation of Life",
       "url": "https://www.broadway.com/shows/imitation-of-life/",
-      "fromPrice": 116.55,
+      "fromPrice": 127.65,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
@@ -692,7 +692,7 @@ window.TM_LIVE = {
       "slug": "seven-guitars",
       "title": "August Wilson’s Seven Guitars",
       "url": "https://www.broadway.com/shows/seven-guitars/",
-      "fromPrice": 139.52,
+      "fromPrice": 206.74,
       "ratingCount": null,
       "scene": "off",
       "firstSeen": null
