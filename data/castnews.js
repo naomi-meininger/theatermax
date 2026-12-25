@@ -2,7 +2,7 @@
 // News headlines (headline, date, and link only) from Playbill's public news RSS feed, last 7 days:
 // cast changes, interviews, and show news.
 window.TM_CASTNEWS = {
- "updatedAt": "2026-12-24T01:36:21.417Z",
+ "updatedAt": "2026-12-25T01:29:06.800Z",
  "items": [
   {
    "title": "Galileo Delays Broadway Closing With 2-Week Extension, Free Educator Tickets",
@@ -19,14 +19,6 @@ window.TM_CASTNEWS = {
    "slug": "the-rocky-horror-show",
    "kind": "understudy",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Isa Briones, Chris Perfetti, More to Star in Branden Jacobs-Jenkins’ Gloria on Broadway",
-   "link": "https://playbill.com/article/see-whos-starring-in-branden-jacobs-jenkins-gloria-on-broadway",
-   "source": "Playbill",
-   "slug": "gloria",
-   "kind": "joining",
-   "date": "2026-12-17"
   }
  ]
 };
