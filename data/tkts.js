@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T20:47:40.781Z",
+ "checkedAt": "2026-12-26T21:02:48.334Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:37 PM",
+   "updated": "Saturday, 26 December 2026 03:45 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -63,15 +63,6 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 101,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 137,
-     "hi": 169,
-     "time": "7:30 PM"
     },
     {
      "title": "Inter Alia",
@@ -251,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:37 PM",
+   "updated": "Saturday, 26 December 2026 03:45 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -308,6 +299,15 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
+     "title": "Divine: Beyond The Flamingos!",
+     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
+     "tdfId": "23456",
+     "pct": 50,
+     "lo": 37,
+     "hi": 77,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -324,6 +324,15 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 53,
      "time": "4:30 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 37,
+     "hi": 97,
+     "time": "8:30 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -369,6 +378,24 @@ window.TM_TKTS = {
      "lo": 101,
      "hi": 101,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "8:30 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-26"
@@ -377,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:37 PM",
+   "updated": "Saturday, 26 December 2026 03:45 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -611,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:37 PM",
+   "updated": "Saturday, 26 December 2026 03:45 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
