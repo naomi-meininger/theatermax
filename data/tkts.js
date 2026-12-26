@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T20:02:23.638Z",
+ "checkedAt": "2026-12-26T20:47:40.781Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:55 PM",
+   "updated": "Saturday, 26 December 2026 03:37 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -251,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:55 PM",
+   "updated": "Saturday, 26 December 2026 03:37 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -299,22 +299,13 @@ window.TM_TKTS = {
      "time": "10:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
      "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:30 PM"
+     "lo": 58,
+     "hi": 123,
+     "time": "7:00 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -333,24 +324,6 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 53,
      "time": "4:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
-     "hi": 111,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
-     "hi": 97,
-     "time": "8:30 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -386,34 +359,16 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 34,
      "hi": 34,
-     "time": "4:00 PM"
-    },
-    {
-     "title": "The Jackie Mason Musical",
-     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
-     "tdfId": "23613",
-     "pct": 50,
-     "lo": 34,
-     "hi": 34,
      "time": "8:00 PM"
     },
     {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
+     "title": "The Play That Goes Wrong",
+     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
+     "tdfId": "17222",
      "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "8:30 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
+     "lo": 101,
+     "hi": 101,
+     "time": "8:00 PM"
     }
    ],
    "day": "2026-12-26"
@@ -422,7 +377,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:55 PM",
+   "updated": "Saturday, 26 December 2026 03:37 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -614,6 +569,15 @@ window.TM_TKTS = {
      "time": "1:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 40,
+     "lo": 107,
+     "hi": 161,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -647,7 +611,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:55 PM",
+   "updated": "Saturday, 26 December 2026 03:37 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -746,7 +710,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:43 PM",
+   "updated": "Saturday, 26 December 2026 03:38 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -836,6 +800,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 130,
      "hi": 140,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "MJ The Musical",
+     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
+     "tdfId": "18033",
+     "pct": 30,
+     "lo": 164,
+     "hi": 192,
      "time": "8:00 PM"
     },
     {
@@ -980,7 +953,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:43 PM",
+   "updated": "Saturday, 26 December 2026 03:38 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1028,13 +1001,13 @@ window.TM_TKTS = {
      "time": "10:00 PM"
     },
     {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:30 PM"
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 123,
+     "time": "7:00 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -1088,15 +1061,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 34,
      "hi": 34,
-     "time": "4:00 PM"
+     "time": "8:00 PM"
     },
     {
-     "title": "The Jackie Mason Musical",
-     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
-     "tdfId": "23613",
+     "title": "The Play That Goes Wrong",
+     "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
+     "tdfId": "17222",
      "pct": 50,
-     "lo": 34,
-     "hi": 34,
+     "lo": 101,
+     "hi": 101,
      "time": "8:00 PM"
     }
    ],
@@ -1106,7 +1079,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:43 PM",
+   "updated": "Saturday, 26 December 2026 03:38 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -1298,6 +1271,15 @@ window.TM_TKTS = {
      "time": "1:00 PM"
     },
     {
+     "title": "The Lost Boys",
+     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
+     "tdfId": "22920",
+     "pct": 40,
+     "lo": 107,
+     "hi": 161,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -1331,7 +1313,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:43 PM",
+   "updated": "Saturday, 26 December 2026 03:38 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1481,7 +1463,7 @@ window.TM_TKTS = {
   "17222": {
    "title": "The Play That Goes Wrong",
    "tdfId": "17222",
-   "last": "2026-12-23"
+   "last": "2026-12-26"
   },
   "17230": {
    "title": "Hadestown",
