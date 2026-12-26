@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T21:18:00.564Z",
+ "checkedAt": "2026-12-26T22:18:23.745Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 04:07 PM",
+   "updated": "Saturday, 26 December 2026 05:01 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -53,6 +53,15 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 122,
      "hi": 150,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "Downstate",
+     "url": "https://www.tdf.org/shows/23521/downstate",
+     "tdfId": "23521",
+     "pct": 50,
+     "lo": 83,
+     "hi": 102,
      "time": "8:00 PM"
     },
     {
@@ -242,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 04:07 PM",
+   "updated": "Saturday, 26 December 2026 05:01 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -395,7 +404,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 04:07 PM",
+   "updated": "Saturday, 26 December 2026 05:01 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -638,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 04:07 PM",
+   "updated": "Saturday, 26 December 2026 05:01 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
