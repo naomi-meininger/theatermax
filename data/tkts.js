@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-25T22:30:41.467Z",
+ "checkedAt": "2026-12-26T00:06:40.293Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 05:17 PM",
+   "updated": "Friday, 25 December 2026 07:02 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -26,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 25 December 2026 05:17 PM",
+   "updated": "Friday, 25 December 2026 07:02 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -116,6 +116,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 130,
      "hi": 140,
+     "time": "2:00 PM"
+    },
+    {
+     "title": "MJ The Musical",
+     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
+     "tdfId": "18033",
+     "pct": 30,
+     "lo": 164,
+     "hi": 178,
      "time": "2:00 PM"
     },
     {
@@ -233,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 25 December 2026 05:17 PM",
+   "updated": "Friday, 25 December 2026 07:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -584,7 +593,7 @@ window.TM_TKTS = {
   "18033": {
    "title": "MJ The Musical",
    "tdfId": "18033",
-   "last": "2026-12-23"
+   "last": "2026-12-25"
   },
   "18504": {
    "title": "Friends! The Musical Parody",
