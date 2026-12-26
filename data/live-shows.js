@@ -2,41 +2,41 @@
 // Shows currently listed on Broadway.com (titles, links, lowest "from" price, rating count).
 window.TM_LIVE = {
   "status": "ok",
-  "updatedAt": "2026-12-25T17:15:42.765Z",
-  "lastAttemptAt": "2026-12-25T17:15:42.765Z",
+  "updatedAt": "2026-12-26T16:28:35.878Z",
+  "lastAttemptAt": "2026-12-26T16:28:35.878Z",
   "count": 89,
   "categories": {
     "broadway": {
       "source": "https://www.broadway.com/shows/tickets/?category=broadway&view_all=true",
       "status": "ok",
-      "updatedAt": "2026-12-25T17:15:42.765Z",
-      "lastAttemptAt": "2026-12-25T17:15:42.765Z",
+      "updatedAt": "2026-12-26T16:28:35.878Z",
+      "lastAttemptAt": "2026-12-26T16:28:35.878Z",
       "count": 67
     },
     "off": {
       "source": "https://www.broadway.com/shows/tickets/?category=off-broadway",
       "status": "ok",
-      "updatedAt": "2026-12-25T17:15:42.765Z",
-      "lastAttemptAt": "2026-12-25T17:15:42.765Z",
+      "updatedAt": "2026-12-26T16:28:35.878Z",
+      "lastAttemptAt": "2026-12-26T16:28:35.878Z",
       "count": 23
     }
   },
   "shows": [
-    {
-      "slug": "six",
-      "title": "SIX: The Musical",
-      "url": "https://www.broadway.com/shows/six/",
-      "fromPrice": 139.52,
-      "ratingCount": 449,
-      "scene": "broadway",
-      "firstSeen": null
-    },
     {
       "slug": "harry-potter-and-cursed-child-broadway",
       "title": "Harry Potter and the Cursed Child",
       "url": "https://www.broadway.com/shows/harry-potter-and-cursed-child-broadway/",
       "fromPrice": 74.24,
       "ratingCount": 952,
+      "scene": "broadway",
+      "firstSeen": null
+    },
+    {
+      "slug": "buena-vista-social-club",
+      "title": "Buena Vista Social Club",
+      "url": "https://www.broadway.com/shows/buena-vista-social-club/",
+      "fromPrice": 109.61,
+      "ratingCount": 1235,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -50,20 +50,20 @@ window.TM_LIVE = {
       "firstSeen": null
     },
     {
-      "slug": "buena-vista-social-club",
-      "title": "Buena Vista Social Club",
-      "url": "https://www.broadway.com/shows/buena-vista-social-club/",
-      "fromPrice": 107.69,
-      "ratingCount": 1235,
+      "slug": "aladdin-broadway",
+      "title": "Aladdin",
+      "url": "https://www.broadway.com/shows/aladdin-broadway/",
+      "fromPrice": 77.04,
+      "ratingCount": 684,
       "scene": "broadway",
       "firstSeen": null
     },
     {
-      "slug": "aladdin-broadway",
-      "title": "Aladdin",
-      "url": "https://www.broadway.com/shows/aladdin-broadway/",
-      "fromPrice": 82.46,
-      "ratingCount": 684,
+      "slug": "six",
+      "title": "SIX: The Musical",
+      "url": "https://www.broadway.com/shows/six/",
+      "fromPrice": 206.74,
+      "ratingCount": 449,
       "scene": "broadway",
       "firstSeen": null
     },
@@ -146,7 +146,7 @@ window.TM_LIVE = {
       "fromPrice": 276.11,
       "ratingCount": 143,
       "scene": "off",
-      "firstSeen": "2026-12-25"
+      "firstSeen": "2026-12-26"
     },
     {
       "slug": "the-rocky-horror-show",
@@ -422,7 +422,7 @@ window.TM_LIVE = {
       "slug": "downstate",
       "title": "Downstate",
       "url": "https://www.broadway.com/shows/downstate/",
-      "fromPrice": 85.99,
+      "fromPrice": 96.84,
       "ratingCount": 21,
       "scene": "broadway",
       "firstSeen": null
