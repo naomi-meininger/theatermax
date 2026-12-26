@@ -64,14 +64,12 @@
   // Show images: each show's own share image (og:image), hotlinked from its page.
   const IMAGES = Object.fromEntries(Object.entries((window.TM_SCHEDULES && window.TM_SCHEDULES.images) || {}).filter(([, u]) => !/\/fallback\//.test(u)));
   const dollars = (str) => (String(str || "").match(/\d[\d,]*(?:\.\d+)?/g) || []).map((x) => +x.replace(/,/g, ""));
-  // TKTS + TDF links for a show, using what TDF's own show page says (weekly) when we have it.
+  // TKTS link for a show, with how often TDF's own show page says it's listed there (weekly).
   function tdfLinks(show) {
     const t = TDF[show.slug], a = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener">${label} ↗</a>`;
     const TKTS = "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/";
-    if (!t) return a(TKTS, "TKTS Live (same-day, plus next-day matinees at Times Square)") + " · " + a("https://www.tdf.org/on-stage/show-finder/", "TDF member tickets");
-    const tkts = t.tkts && t.tkts !== "N/a" ? ` (TDF says: ${esc(t.tkts.toLowerCase())} listed)` : "";
-    const member = t.memberAvailable ? `TDF member tickets${t.memberPrice ? " " + esc(t.memberPrice) : ""}` : "TDF page (no member tickets right now)";
-    return a(TKTS, "TKTS Live" + tkts) + " · " + a(t.url, member);
+    const tkts = t && t.tkts && t.tkts !== "N/a" ? ` (TDF says: ${esc(t.tkts.toLowerCase())} listed)` : "";
+    return a(TKTS, (t ? "TKTS Live" : "TKTS Live (same-day, plus next-day matinees at Times Square)") + tkts);
   }
   // understudies.org show pages (confirmed paths); otherwise jump to its top search result.
   const UNDERSTUDIES = { "wicked": "wicked-nyc", "the-lion-king": "the-lion-king-nyc", "aladdin-broadway": "aladdin" };
@@ -512,14 +510,6 @@
 
   // Know before you go: running time, address, age guidance and advisories (from the show's
   // Broadway.com page, daily), plus the official seller's page for box office hours & accessibility.
-  // TDF members: the same note on every show (prices from TDF's join page, Dec 2026). Members see
-  // which shows and dates have member tickets only after logging in, so we never guess a price.
-  function tdfMemberNote(show) {
-    if (sceneKey(show) === "arts" && !/ballet|dance/i.test(typeOf(show))) return "";
-    const t = TDF[show.slug], listed = t && t.memberAvailable;
-    const range = sceneKey(show) === "broadway" ? "$53.50–$62.50 on Broadway" : "from $11 off-Broadway";
-    return `<p class="also-check">🎭 <b>TDF members</b> <span class="muted">${listed ? `TDF lists member tickets for this show (${esc(t.memberPrice)}).` : `(${range}) may have tickets to this show. Only members can see what TDF offers, after they log in.`} Students, teachers, artists, retirees, and others qualify. <a href="${esc(t ? t.url : "https://www.tdf.org/discount-ticket-programs/tdf-membership/tdf-membership-join/")}" target="_blank" rel="noopener">${t ? "This show on TDF" : "About TDF membership"} ↗</a></span></p>`;
-  }
   // The box office is a place, not a website: say where it is instead of linking anywhere.
   function boxOfficeWhere(show) {
     const inf = ((window.TM_SCHEDULES && window.TM_SCHEDULES.info) || {})[show.slug] || {};
@@ -904,13 +894,8 @@
         price: p, fee: 0, feesIncluded: true, url: ht.url, live: "hellotickets",
         note: `Cheapest ${hq === 1 ? "single seat" : hq + " seats together"} Hellotickets lists${sec ? " in this section" : ""}${state.qty === 3 ? " (price for 4)" : ""}, as of this morning · fees included` }));
     }
-    // TDF member tickets: only members can see which shows and dates have member tickets, so a
-    // TDF price row appears only when TDF's public page lists a member price for this show.
-    // Every other show gets the same short TDF note under the prices (tdfMemberNote).
+    // TDF member tickets aren't shown (only members can see what TDF offers). TDF data still feeds TKTS.
     const tdf = TDF[show.slug];
-    const tdfExact = tdf && tdf.memberAvailable && dollars(tdf.memberPrice).length ? dollars(tdf.memberPrice)[0] : null;
-    if (tdfExact) result.push({ seller: "TDF", kind: "Member tickets", sec: null, row: null, price: tdfExact, fee: 0, url: tdf.url,
-      member: true, note: `TDF lists member tickets at ${tdf.memberPrice} · membership required` });
     // TKTS: on today's board (TKTS Live) → a real same-day option; otherwise, if TDF says it's
     // often there or it was on a recent board, an "often at TKTS" possibility like lottery/rush.
     // TKTS doesn't post prices online, so the price is an estimate (~40% off) and never "Best deal".
@@ -1631,8 +1616,7 @@
             const inWin = ttCovers(show, perf.key.slice(0, 10));
             if (ttFor(show, perf)) return "";
             return `<p class="also-check">🎟 <a href="${esc(id.url)}" target="_blank" rel="noopener">${esc(show.title)} on TodayTix ↗</a> <span class="muted">${inWin ? `${ttQty() && !(TT.shows[show.slug] && (TT.shows[show.slug].byQty ? TT.shows[show.slug].byQty[ttQty()] : ttQty() === 2)) ? `TodayTix prices for ${ttQty() === 1 ? "1 ticket" : ttQty() + " tickets"} aren't loaded for this show yet.` : ttQty() ? ttNoPriceText({ tt: TT.shows[show.slug], q: ttQty(), perfKey: perf.key, when: fmtNY(TT.updatedAt), money: money0 }) : "We only load TodayTix prices for up to 4 tickets. Check TodayTix for bigger groups."}` : "TodayTix prices for this date aren't loaded yet. We load the next two weeks, and a show's first two weeks if it starts later."}</span></p>`; })()}
-          ${tdfMemberNote(show)}
-          <p class="also-check">${all.some((o) => o.seller === "TDF" || o.seller === "TKTS") ? "More on TDF: " + tdfLinks(show) : `We don't have a TDF or TKTS price for this show. Check them directly: ${tdfLinks(show)}`}</p>
+          <p class="also-check">${all.some((o) => o.seller === "TKTS") ? "More on TKTS: " + tdfLinks(show) : `We don't have a TKTS price for this show. Check it directly: ${tdfLinks(show)}`}</p>
           <p class="also-check">Also check: <a href="https://apps.apple.com/us/app/theatr-app/id1580002886" target="_blank" rel="noopener">Theatr fan resale ↗</a> <span class="muted">(app-only, no public prices; resale capped at face value, plus Theatr fees)</span>${dateObj.offset === 0 && perf && toMinutes(perf.time) - nowMin <= 120 ? `<br><b>Curtain is in under 2 hours:</b> more fans tend to list tickets on Theatr close to show time, so it's worth checking now.` : ""}</p>
           <p class="muted" style="margin-top:-4px">${(() => { const n = offers.filter((o) => !o.sample).length, k = new Set(offers.filter((o) => !o.sample).map((o) => o.seller)).size; return `${n} ${n === 1 ? "price" : "prices"} from ${k} ${k === 1 ? "source" : "sources"}`; })()}${offers.some((o) => o.sample) ? ` · ${new Set(offers.filter((o) => o.sample).map((o) => o.seller)).size} more without live prices` : ""}${offers.some((o) => o.chance) ? " · lottery, rush, TDF, and “often at TKTS” shown but never picked as “Best deal”, since they aren't guaranteed · if it's on today's TKTS board, it counts toward the best price" : ""}</p>
           ${state.section === "all" && state.group === "all" ? bySectionTable(show, preGroup) : ""}
