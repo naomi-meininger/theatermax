@@ -81,11 +81,12 @@ test("SeatGeek event titles match our shows", () => {
 const { historyChart, priceLevel: sitePriceLevel } = createRequire(import.meta.url)("../shared.js");
 
 test("history chart uses all-in prices and says the change since a week ago", () => {
-  const rows = [["2027-01-01", 150, null, 160, 120], ["2027-01-05", 140, 145, null, 118], ["2027-01-09", 132, null, null, 115]];
+  const rows = [["2027-01-01", 150, null, 160, 120], ["2027-01-05", 140, null, 150, 118], ["2027-01-09", 132, 90, 140, 115]];
   const html = historyChart(rows);
   assert.match(html, /<svg/);
+  // Hellotickets ($90) only appears on the last day, so it's left out: no fake $60 drop.
   assert.match(html, /\$132<\/b> today · down \$18 since Jan 1/);
-  assert.match(html, /fees included/);
+  assert.match(html, /on TodayTix and Broadway Direct, fees included/);
   // Only Broadway.com prices: falls back to its listed price.
   assert.match(historyChart([["2027-01-01", null, null, null, 99], ["2027-01-02", null, null, null, 89]]), /Broadway.com's lowest listed price/);
   assert.equal(historyChart([["2027-01-01", 150, null, null, null]]), "");

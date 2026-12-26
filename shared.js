@@ -60,9 +60,14 @@
   // Uses the all-in sellers when they have at least two days; otherwise Broadway.com's listed price.
   const historyChart = (rows, { money = (n) => "$" + Math.round(n) } = {}) => {
     if (!rows || rows.length < 2) return "";
-    const allIn = rows.map((r) => { const v = [r[1], r[2], r[3]].filter((x) => x != null); return [r[0], v.length ? Math.min(...v) : null]; }).filter((x) => x[1] != null);
+    // Only sellers tracked on (nearly) every day, so a seller joining or leaving isn't read as a price change.
+    const NAMES = { 1: "TodayTix", 2: "Hellotickets", 3: "Broadway Direct" };
+    const steady = [1, 2, 3].filter((i) => rows.filter((r) => r[i] != null).length >= Math.max(2, Math.ceil(rows.length * 0.8)));
+    const allIn = steady.length ? rows.map((r) => { const v = steady.map((i) => r[i]).filter((x) => x != null); return [r[0], v.length ? Math.min(...v) : null]; }).filter((x) => x[1] != null) : [];
     const bdc = rows.map((r) => [r[0], r[4]]).filter((x) => x[1] != null);
-    const [pts, label] = allIn.length >= 2 ? [allIn, "Cheapest price, fees included"] : bdc.length >= 2 ? [bdc, "Broadway.com's lowest listed price"] : [null];
+    const names = steady.map((i) => NAMES[i]);
+    const who = names.length > 1 ? names.slice(0, -1).join(", ") + (names.length > 2 ? "," : "") + " and " + names[names.length - 1] : names[0];
+    const [pts, label] = allIn.length >= 2 ? [allIn, `Cheapest price on ${who}, fees included`] : bdc.length >= 2 ? [bdc, "Broadway.com's lowest listed price"] : [null];
     if (!pts) return "";
     const W = 280, H = 64, pad = 6, vals = pts.map((p) => p[1]), lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
     const x = (i) => pad + (i * (W - 2 * pad)) / (pts.length - 1), y = (v) => H - pad - ((v - lo) * (H - 2 * pad)) / span;
