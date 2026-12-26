@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T21:02:48.334Z",
+ "checkedAt": "2026-12-26T21:18:00.564Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:45 PM",
+   "updated": "Saturday, 26 December 2026 04:07 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -158,9 +158,9 @@ window.TM_TKTS = {
      "title": "Six",
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
-     "pct": 40,
-     "lo": 107,
-     "hi": 149,
+     "pct": 50,
+     "lo": 91,
+     "hi": 126,
      "time": "8:00 PM"
     },
     {
@@ -242,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:45 PM",
+   "updated": "Saturday, 26 December 2026 04:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -317,20 +317,11 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
-    },
-    {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
      "tdfId": "23194",
      "pct": 30,
-     "lo": 37,
+     "lo": 69,
      "hi": 97,
      "time": "8:30 PM"
     },
@@ -404,7 +395,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:45 PM",
+   "updated": "Saturday, 26 December 2026 04:07 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -569,6 +560,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 111,
+     "hi": 126,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -638,7 +638,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:45 PM",
+   "updated": "Saturday, 26 December 2026 04:07 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -737,7 +737,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:38 PM",
+   "updated": "Saturday, 26 December 2026 04:05 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -792,15 +792,6 @@ window.TM_TKTS = {
      "lo": 81,
      "hi": 101,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Hadestown",
-     "url": "https://www.tdf.org/shows/17230/hadestown",
-     "tdfId": "17230",
-     "pct": 30,
-     "lo": 137,
-     "hi": 169,
-     "time": "7:30 PM"
     },
     {
      "title": "Inter Alia",
@@ -896,9 +887,9 @@ window.TM_TKTS = {
      "title": "Six",
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
-     "pct": 40,
-     "lo": 107,
-     "hi": 149,
+     "pct": 50,
+     "lo": 91,
+     "hi": 126,
      "time": "8:00 PM"
     },
     {
@@ -980,7 +971,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:38 PM",
+   "updated": "Saturday, 26 December 2026 04:05 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1046,15 +1037,6 @@ window.TM_TKTS = {
      "time": "8:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 53,
-     "hi": 53,
-     "time": "4:30 PM"
-    },
-    {
      "title": "Little Shop of Horrors",
      "url": "https://www.tdf.org/shows/7596/little-shop-of-horrors",
      "tdfId": "7596",
@@ -1106,7 +1088,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:38 PM",
+   "updated": "Saturday, 26 December 2026 04:05 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -1271,6 +1253,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 111,
+     "hi": 126,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -1340,7 +1331,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 03:38 PM",
+   "updated": "Saturday, 26 December 2026 04:05 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
