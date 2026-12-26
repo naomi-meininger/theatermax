@@ -50,6 +50,13 @@
   // daily, under its affiliate program; every link carries our affiliate tracking.
   const HT = window.TM_HELLOTICKETS || { shows: {} };
   const htFor = (show, perf) => { const h = HT.shows && HT.shows[show.slug]; return h && h.perfs && h.perfs[perf.key] ? h.perfs[perf.key] : null; };
+  // Cheapest all-in price per ticket right now for a performance, from the sellers with live
+  // prices (TodayTix, Hellotickets, Broadway Direct), for the chosen party size where they vary.
+  const liveBest = (show, perf) => {
+    const t = ttFor(show, perf), h = htFor(show, perf), b = bdFor(show, perf), q = ttQty();
+    const v = [t && t.low, h && q && h.byQty && h.byQty[q], b && b.low].filter((x) => Number.isFinite(x) && x > 0);
+    return v.length ? Math.min(...v) : null;
+  };
   const bdFor = (show, perf) => { const b = BD.shows && BD.shows[show.slug]; return b && b.perfs && b.perfs[perf.key] ? { ...b.perfs[perf.key], showUrl: b.url } : null; };
   // Dates TodayTix prices were loaded for: the next two weeks, plus a later show's first two weeks.
   // Far-out weeks are loaded for 2 tickets only.
@@ -1598,6 +1605,17 @@
         </aside>
 
         <section>
+          ${(() => {
+            // Low / typical / high: this performance's best live price vs the show's other
+            // performances in the next two weeks (like Google Flights' price insight).
+            const now = liveBest(show, perf);
+            const others = DATES.slice(0, FIRST_WINDOW).flatMap((dt) => upcoming(dt).map((p) => liveBest(show, p))).filter((x) => x != null);
+            const lv = now != null && window.TM_LIB.priceLevel(now, others);
+            const hist = `<div class="price-history" data-history="${esc(show.slug)}|${esc(perf.key)}"></div>`;
+            if (!lv) return `<div class="insight">${hist}</div>`;
+            const word = { low: "low", typical: "typical", high: "high" }[lv.level];
+            return `<div class="insight ${lv.level}"><p><b>${money0(now)} is ${word}</b> for ${esc(show.title)}${ttQty() ? ` (${ttQty() === 1 ? "1 ticket" : ttQty() + " seats together"}, fees included)` : ""}. Most of its performances in the next two weeks are ${money0(lv.p25)}–${money0(lv.p75)}${lv.level === "high" ? `, and the cheapest is ${money0(lv.min)}` : ""}.</p>${hist}</div>`;
+          })()}
           <div class="offers-head">
             ${perf.soldOut || !lowest(all, { noMember: false }) ? `<p class="sold-out-note">No tickets available for this performance right now. Seats can come back through resale or returns, so check again later, or try the lottery, rush, TKTS, or the box office.</p>` : ""}<h2>${fmtLong(dateObj.date)} · ${perf.time}${perf.special ? " · " + perf.special : ""}${holidayOn(dateObj.date) ? ` · ${holidayOn(dateObj.date).icon} ${holidayOn(dateObj.date).name}` : ""}</h2><p class="understudy-line">🎭 Who's on that night? <a href="${esc(understudyUrl(show))}" target="_blank" rel="noopener">Understudy reports on understudies.org ↗</a> <span class="muted">(community-reported; usually posted the day of)</span></p>${castNewsBox(show)}${perf.approx ? `<p class="muted" style="margin-top:-6px">*Curtain time not confirmed for this special performance. Check with the seller.</p>` : ""}
             <select id="sort" aria-label="Sort offers">
@@ -1787,6 +1805,24 @@
           </article>`).join("")}
       </div>`;
   }
+
+  // ---------- price history chart (data/history/<slug>.json, one row a day) ----------
+  const HIST_CACHE = {};
+  function fillHistory(root) {
+    const el = root.querySelector && root.querySelector(".price-history[data-history]:not([data-done])");
+    if (!el) return;
+    el.dataset.done = "1";
+    const [slug, key] = el.dataset.history.split("|");
+    const since = window.TM_HISTORY && window.TM_HISTORY.since && window.TM_HISTORY.since[slug];
+    if (!since) return;
+    const v = (window.TM_HISTORY.updatedAt || "").slice(0, 10);
+    (HIST_CACHE[slug] ||= fetch(`data/history/${slug}.json?d=${v}`).then((r) => (r.ok ? r.json() : null)).catch(() => null)).then((h) => {
+      const rows = h && h.perfs && h.perfs[key];
+      const html = window.TM_LIB.historyChart(rows, { money: money0 });
+      if (html && el.isConnected) el.innerHTML = html;
+    });
+  }
+  new MutationObserver(() => fillHistory(document)).observe(document.documentElement, { childList: true, subtree: true });
 
   // ---------- router & events ----------
   let currentSlug = null;

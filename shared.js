@@ -47,7 +47,38 @@
     return a === b || b.startsWith(a + " ") || b.endsWith(" " + a) || a.startsWith(b + " ") || a.endsWith(" " + b);
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow };
+  // Low / typical / high vs the show's other performances (same rule as scripts/lib/price-history.mjs).
+  const priceLevel = (price, others) => {
+    const v = others.filter((x) => Number.isFinite(x)).sort((a, b) => a - b);
+    if (!Number.isFinite(price) || v.length < 5) return null;
+    const q = (f) => { const i = (v.length - 1) * f, lo = Math.floor(i), hi = Math.ceil(i); return v[lo] + (v[hi] - v[lo]) * (i - lo); };
+    const p25 = Math.round(q(0.25)), p75 = Math.round(q(0.75));
+    return { level: price <= p25 ? "low" : price >= p75 ? "high" : "typical", p25, p75, n: v.length, min: v[0], max: v[v.length - 1] };
+  };
+
+  // A small chart of one performance's cheapest price by day. rows = [[day, tt, ht, bd, bdc], ...].
+  // Uses the all-in sellers when they have at least two days; otherwise Broadway.com's listed price.
+  const historyChart = (rows, { money = (n) => "$" + Math.round(n) } = {}) => {
+    if (!rows || rows.length < 2) return "";
+    const allIn = rows.map((r) => { const v = [r[1], r[2], r[3]].filter((x) => x != null); return [r[0], v.length ? Math.min(...v) : null]; }).filter((x) => x[1] != null);
+    const bdc = rows.map((r) => [r[0], r[4]]).filter((x) => x[1] != null);
+    const [pts, label] = allIn.length >= 2 ? [allIn, "Cheapest price, fees included"] : bdc.length >= 2 ? [bdc, "Broadway.com's lowest listed price"] : [null];
+    if (!pts) return "";
+    const W = 280, H = 64, pad = 6, vals = pts.map((p) => p[1]), lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+    const x = (i) => pad + (i * (W - 2 * pad)) / (pts.length - 1), y = (v) => H - pad - ((v - lo) * (H - 2 * pad)) / span;
+    const line = pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(p[1]).toFixed(1)}`).join(" ");
+    const last = pts[pts.length - 1], d7 = new Date(last[0] + "T12:00:00Z"); d7.setUTCDate(d7.getUTCDate() - 7);
+    const ref = [...pts].reverse().find((p) => p[0] <= d7.toISOString().slice(0, 10)) || pts[0];
+    const diff = Math.round(last[1] - ref[1]);
+    const fmtDay = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+    const change = diff === 0 ? `no change since ${fmtDay(ref[0])}` : `${diff < 0 ? "down" : "up"} ${money(Math.abs(diff))} since ${fmtDay(ref[0])}`;
+    return `<div class="hist"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${label} for this performance, ${fmtDay(pts[0][0])} to ${fmtDay(last[0])}: ${money(pts[0][1])} to ${money(last[1])}">` +
+      `<path d="${line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>` +
+      pts.map((p, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(p[1]).toFixed(1)}" r="${i === pts.length - 1 ? 3.5 : 2}" fill="currentColor"><title>${fmtDay(p[0])}: ${money(p[1])}</title></circle>`).join("") +
+      `</svg><div class="hist-text"><b>${money(last[1])}</b> today · ${change}<br><span>${label}, tracked since ${fmtDay(pts[0][0])}</span></div></div>`;
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

@@ -77,3 +77,20 @@ test("SeatGeek event titles match our shows", () => {
     ["Six", "Sixteen Candles - New York"],
   ]) assert.ok(!sgSameShow(ours, theirs), `${ours} ≠ ${theirs}`);
 });
+
+const { historyChart, priceLevel: sitePriceLevel } = createRequire(import.meta.url)("../shared.js");
+
+test("history chart uses all-in prices and says the change since a week ago", () => {
+  const rows = [["2027-01-01", 150, null, 160, 120], ["2027-01-05", 140, 145, null, 118], ["2027-01-09", 132, null, null, 115]];
+  const html = historyChart(rows);
+  assert.match(html, /<svg/);
+  assert.match(html, /\$132<\/b> today · down \$18 since Jan 1/);
+  assert.match(html, /fees included/);
+  // Only Broadway.com prices: falls back to its listed price.
+  assert.match(historyChart([["2027-01-01", null, null, null, 99], ["2027-01-02", null, null, null, 89]]), /Broadway.com's lowest listed price/);
+  assert.equal(historyChart([["2027-01-01", 150, null, null, null]]), "");
+});
+
+test("the site's price level matches the updater's", () => {
+  assert.equal(sitePriceLevel(95, [100, 110, 120, 130, 140, 150]).level, "low");
+});
