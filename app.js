@@ -377,7 +377,7 @@
   const OFFICIAL_BY_THEATER = {
     Telecharge: ["Ambassador", "Ethel Barrymore", "Belasco", "Booth", "Broadhurst", "Broadway Theatre", "John Golden", "Imperial", "Bernard B. Jacobs",
       "Longacre", "Lyceum", "Majestic", "Music Box", "Gerald Schoenfeld", "Shubert Theatre", "Winter Garden", "James Earl Jones", "Circle in the Square",
-      "New World Stages", "Stage 42"],
+      "New World Stages", "Stage 42", "Westside Theatre"],
     "Broadway Direct": ["Lena Horne", "Gershwin", "Lunt-Fontanne", "Marquis", "Minskoff", "Nederlander Theatre", "Neil Simon", "Palace", "Richard Rodgers", "Stephen Sondheim"],
     // ATG's seven Broadway houses, including the five ex-Jujamcyn theaters (off SeatGeek since May 2025).
     "ATG Tickets": ["Hudson Theatre", "Lyric Theatre", "Al Hirschfeld", "August Wilson", "Eugene O'Neill", "St. James", "Walter Kerr"],
@@ -512,6 +512,11 @@
 
   // Know before you go: running time, address, age guidance and advisories (from the show's
   // Broadway.com page, daily), plus the official seller's page for box office hours & accessibility.
+  // The box office is a place, not a website: say where it is instead of linking anywhere.
+  function boxOfficeWhere(show) {
+    const inf = ((window.TM_SCHEDULES && window.TM_SCHEDULES.info) || {})[show.slug] || {};
+    return `<div class="actions in-person">Buy in person at ${esc(show.theater || "the theater")}${inf.address ? `, ${esc(inf.address)}` : ""}</div>`;
+  }
   function infoLine(show) {
     const inf = ((window.TM_SCHEDULES && window.TM_SCHEDULES.info) || {})[show.slug] || {};
     const bits = [
@@ -1489,13 +1494,13 @@
           ${o.sample ? `<div class="price na">
             <div class="total na">Price not available right now</div>
             <div class="breakdown">${o.seller === "TodayTix" ? "TodayTix prices load for the next two weeks (and a later show's first two). Check TodayTix for this date." : o.boxOffice ? "Same tickets as the official seller, without online fees. Ask at the box office." : `We don't get live prices from ${esc(o.seller)}. Check its site for this performance.`}</div>
-            <div class="actions"><a class="btn ghost" href="${esc(o.url)}" target="_blank" rel="noopener">Check price →</a></div>
+            ${o.boxOffice ? boxOfficeWhere(show) : `<div class="actions"><a class="btn ghost" href="${esc(o.url)}" target="_blank" rel="noopener">Check price →</a></div>`}
           </div>` : `<div class="price">
             <div class="total">${o.approx ? "~" : ""}${money(shown * state.qty)}</div>
             ${state.qty > 1 ? `<div class="breakdown"><b>for ${state.qty} tickets</b> · ${money(shown)} each</div>` : ""}
             <div class="breakdown">${o.chance && o.seller !== "TKTS" ? "price set by the program · any fee shown at checkout" : o.code && o.code.feesIncl ? "from · fees included" : o.approx ? "estimated · no online fee" : o.live === "seatgeek" || o.live === "todaytix" || o.live === "broadwaydirect" || o.live === "hellotickets" ? "all-in" : o.live === "broadwaycom" ? "as listed" : state.fees ? `${money(o.price)} + ${o.feeEstimated ? "~" : ""}${money(o.fee)} fees` : "before fees"} · each</div>
             ${save > 1 ? `<div class="save">Save ${money0(save * state.qty)} vs. the official site</div>` : ""}
-            <div class="actions"><a class="btn ${isBest ? "" : "ghost"}" href="${esc(o.url)}" target="_blank" rel="noopener">${o.chance ? "Enter" : "View"} →</a></div>
+            ${o.boxOffice ? boxOfficeWhere(show) : `<div class="actions"><a class="btn ${isBest ? "" : "ghost"}" href="${esc(o.url)}" target="_blank" rel="noopener">${o.chance ? "Enter" : "View"} →</a></div>`}
           </div>`}
         </article>`;
     };

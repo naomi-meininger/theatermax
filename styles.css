@@ -651,3 +651,6 @@ main { view-transition-name: page; }
 /* SeatGeek logo (required by SeatGeek's API terms wherever its data is shown; links to seatgeek.com) */
 .sg-logo { display: inline-flex; vertical-align: middle; margin-left: 6px; line-height: 0; }
 .sg-logo img { width: 34px; height: 24px; }
+
+/* Box office rows: where to go, not a link */
+.actions.in-person { font-size: 13px; color: var(--muted, #6b6b6b); text-align: right; max-width: 220px; margin-left: auto; }
