@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T19:47:15.224Z",
+ "checkedAt": "2026-12-26T20:02:23.638Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:55 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -27,15 +27,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 116,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 90,
-     "hi": 107,
-     "time": "3:00 PM"
     },
     {
      "title": "Buena Vista Social Club",
@@ -110,6 +101,15 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
+     "title": "MJ The Musical",
+     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
+     "tdfId": "18033",
+     "pct": 30,
+     "lo": 164,
+     "hi": 192,
+     "time": "8:00 PM"
+    },
+    {
      "title": "Maybe Happy Ending",
      "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
      "tdfId": "21710",
@@ -135,15 +135,6 @@ window.TM_TKTS = {
      "lo": 80,
      "hi": 192,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 91,
-     "hi": 192,
-     "time": "3:00 PM"
     },
     {
      "title": "Operation Mincemeat",
@@ -180,15 +171,6 @@ window.TM_TKTS = {
      "lo": 107,
      "hi": 149,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 111,
-     "hi": 126,
-     "time": "3:00 PM"
     },
     {
      "title": "Stranger Things: The First Shadow",
@@ -251,15 +233,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 86,
      "hi": 101,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 86,
-     "hi": 101,
      "time": "8:00 PM"
     },
     {
@@ -278,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:55 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -326,6 +299,15 @@ window.TM_TKTS = {
      "time": "10:00 PM"
     },
     {
+     "title": "Divine: Beyond The Flamingos!",
+     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
+     "tdfId": "23456",
+     "pct": 50,
+     "lo": 37,
+     "hi": 77,
+     "time": "7:30 PM"
+    },
+    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -351,6 +333,24 @@ window.TM_TKTS = {
      "lo": 53,
      "hi": 53,
      "time": "4:30 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 69,
+     "hi": 111,
+     "time": "5:00 PM"
+    },
+    {
+     "title": "Heated Rivalry: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
+     "tdfId": "23194",
+     "pct": 30,
+     "lo": 69,
+     "hi": 97,
+     "time": "8:30 PM"
     },
     {
      "title": "Little Shop of Horrors",
@@ -396,6 +396,24 @@ window.TM_TKTS = {
      "lo": 34,
      "hi": 34,
      "time": "8:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "8:30 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
+     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-26"
@@ -404,7 +422,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:55 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -629,7 +647,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:55 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -728,7 +746,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:43 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -747,15 +765,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 116,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 90,
-     "hi": 107,
-     "time": "3:00 PM"
     },
     {
      "title": "Buena Vista Social Club",
@@ -857,15 +866,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 91,
-     "hi": 192,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -900,15 +900,6 @@ window.TM_TKTS = {
      "lo": 107,
      "hi": 149,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 111,
-     "hi": 126,
-     "time": "3:00 PM"
     },
     {
      "title": "Stranger Things: The First Shadow",
@@ -971,15 +962,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 86,
      "hi": 101,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 86,
-     "hi": 101,
      "time": "8:00 PM"
     },
     {
@@ -998,7 +980,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:43 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1124,7 +1106,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:43 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -1349,7 +1331,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 02:28 PM",
+   "updated": "Saturday, 26 December 2026 02:43 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
