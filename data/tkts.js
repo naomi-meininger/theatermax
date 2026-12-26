@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T22:18:23.745Z",
+ "checkedAt": "2026-12-26T22:33:31.396Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:01 PM",
+   "updated": "Saturday, 26 December 2026 05:19 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -137,6 +137,15 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
+     "title": "Oh, Mary!",
+     "url": "https://www.tdf.org/shows/21288/oh-mary",
+     "tdfId": "21288",
+     "pct": 40,
+     "lo": 163,
+     "hi": 163,
+     "time": "8:30 PM"
+    },
+    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -251,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:01 PM",
+   "updated": "Saturday, 26 December 2026 05:19 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -404,7 +413,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:01 PM",
+   "updated": "Saturday, 26 December 2026 05:19 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -647,7 +656,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:01 PM",
+   "updated": "Saturday, 26 December 2026 05:19 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1545,7 +1554,7 @@ window.TM_TKTS = {
   "21288": {
    "title": "Oh, Mary!",
    "tdfId": "21288",
-   "last": "2026-12-23"
+   "last": "2026-12-26"
   },
   "21385": {
    "title": "The Great Gatsby",
