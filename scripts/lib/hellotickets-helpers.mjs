@@ -17,7 +17,7 @@ export const perfKey = (localDate, localTime) => `${localDate} ${to12(String(loc
 export function summarizeTickets(tickets, qtys = [1, 2, 4]) {
   const ok = (tickets || []).filter((t) => Number.isFinite(+t.ticket_price) && +t.ticket_price > 0);
   if (!ok.length) return null;
-  const secs = {}, byQty = {};
+  const secs = {}, byQty = {}, secsByQty = {};
   let low = Infinity, high = 0;
   for (const t of ok) {
     const p = +t.ticket_price;
@@ -25,7 +25,11 @@ export function summarizeTickets(tickets, qtys = [1, 2, 4]) {
     const k = secId(t.section || t.category || "");
     if (k && (secs[k] == null || p < secs[k])) secs[k] = p;
     const splits = Array.isArray(t.valid_splits) && t.valid_splits.length ? t.valid_splits.map(Number) : [Number(t.quantity) || 1];
-    for (const q of qtys) if (splits.includes(q) && (byQty[q] == null || p < byQty[q])) byQty[q] = p;
+    for (const q of qtys) {
+      if (!splits.includes(q)) continue;
+      if (byQty[q] == null || p < byQty[q]) byQty[q] = p;
+      if (k) { const m = (secsByQty[q] ||= {}); if (m[k] == null || p < m[k]) m[k] = p; }
+    }
   }
-  return { low, high, listings: ok.length, secs, byQty };
+  return { low, high, listings: ok.length, secs, byQty, secsByQty };
 }

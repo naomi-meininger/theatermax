@@ -46,6 +46,10 @@
   // price links to the performance's booking page (publicUrl), as its agent guide asks.
   const BD = window.TM_BD || { shows: {} };
   const { bdFee, ttNoPriceText } = window.TM_LIB; // shared.js
+  // Hellotickets: real prices (per ticket, fees included, USD) from the Hellotickets Discovery API,
+  // daily, under its affiliate program; every link carries our affiliate tracking.
+  const HT = window.TM_HELLOTICKETS || { shows: {} };
+  const htFor = (show, perf) => { const h = HT.shows && HT.shows[show.slug]; return h && h.perfs && h.perfs[perf.key] ? h.perfs[perf.key] : null; };
   const bdFor = (show, perf) => { const b = BD.shows && BD.shows[show.slug]; return b && b.perfs && b.perfs[perf.key] ? { ...b.perfs[perf.key], showUrl: b.url } : null; };
   // Dates TodayTix prices were loaded for: the next two weeks, plus a later show's first two weeks.
   // Far-out weeks are loaded for 2 tickets only.
@@ -375,8 +379,8 @@
       "Longacre", "Lyceum", "Majestic", "Music Box", "Gerald Schoenfeld", "Shubert Theatre", "Winter Garden", "James Earl Jones", "Circle in the Square",
       "New World Stages", "Stage 42"],
     "Broadway Direct": ["Lena Horne", "Gershwin", "Lunt-Fontanne", "Marquis", "Minskoff", "Nederlander Theatre", "Neil Simon", "Palace", "Richard Rodgers", "Stephen Sondheim"],
-    "SeatGeek (official)": ["Al Hirschfeld", "August Wilson", "Eugene O'Neill", "St. James", "Walter Kerr"],
-    "ATG Tickets": ["Hudson Theatre", "Lyric Theatre"],
+    // ATG's seven Broadway houses, including the five ex-Jujamcyn theaters (off SeatGeek since May 2025).
+    "ATG Tickets": ["Hudson Theatre", "Lyric Theatre", "Al Hirschfeld", "August Wilson", "Eugene O'Neill", "St. James", "Walter Kerr"],
     Ticketmaster: ["New Amsterdam"],
     Roundabout: ["American Airlines", "Studio 54", "Todd Haimes"],
     "Lincoln Center Theater": ["Vivian Beaumont", "Mitzi E. Newhouse", "Claire Tow"],
@@ -571,7 +575,7 @@
     dateIdx: null, perfIdx: 0, section: "all", qty: 2,
     fees: true, hideMember: false, sort: "total",
     homeQuery: "", homeSort: "price", group: "all",
-    f: { scene: "all", type: "all", status: "all" },
+    f: { scene: "all", type: "all", status: "all", seller: "all" },
   };
 
   // ---------- helpers ----------
@@ -875,6 +879,18 @@
     } else if (bd && bd.low == null && show.official === "Broadway Direct") {
       result = result.filter((o) => o.seller !== "Broadway Direct" || o.code);
     }
+    // Hellotickets live prices: cheapest per section for the chosen party size (its listings say
+    // which group sizes each block of seats can be split into).
+    const ht = htFor(show, perf), hq = ttQty();
+    if (ht) {
+      result = result.filter((o) => o.seller !== "Hellotickets");
+      const secs = sectionsFor(show), bySec = (hq && ht.secsByQty && ht.secsByQty[hq]) || {};
+      const rows = Object.entries(bySec).map(([id, p]) => [secs.find((x) => x.id === id), p]).filter(([sec]) => sec);
+      const low = hq && ht.byQty ? ht.byQty[hq] : null;
+      if (low != null) (rows.length ? rows : [[null, low]]).forEach(([sec, p]) => result.push({ seller: "Hellotickets", kind: "Resale · ticket site", sec, row: null,
+        price: p, fee: 0, feesIncluded: true, url: ht.url, live: "hellotickets",
+        note: `Cheapest ${hq === 1 ? "single seat" : hq + " seats together"} Hellotickets lists${sec ? " in this section" : ""}${state.qty === 3 ? " (price for 4)" : ""}, as of this morning · fees included` }));
+    }
     // TDF member tickets: TDF's public pages give the member price range ($11–$60) but only members
     // can see which shows have tickets on a given night, so this is "if offered", never "Best deal".
     const tdf = TDF[show.slug];
@@ -1016,11 +1032,21 @@
     type: [["all", "All types"], ["Musical", "Musicals"], ["Play", "Plays"], ["Opera", "Opera"], ["Ballet", "Ballet & dance"], ["Special", "Specials"], ["Other", "Other"]],
     status: [["all", "Any time"], ["playing", "Now playing"], ["previews", "In previews"], ["upcoming", "Upcoming"], ["opening", "🎉 Opening this week"], ["closing", "⏳ Closing soon"], ["new", "📣 Recently announced"], ["longrun", "🏆 Long-running (5+ yrs)"], ["anniv", "🎂 Anniversary year"]],
   };
+  // "Sold on": shows a seller has. Live-price sellers count when we have their data for the show;
+  // official sellers count from the theater; TKTS counts if it's on (or was recently on) the board.
+  FILTERS.seller = [["all", "Any seller"], ["TodayTix", "TodayTix"], ["Hellotickets", "Hellotickets"], ["TKTS", "TKTS"],
+    ["Telecharge", "Telecharge"], ["Broadway Direct", "Broadway Direct"], ["ATG Tickets", "ATG Tickets"], ["Ticketmaster", "Ticketmaster"]];
+  const sellsOn = (s, v) => v === "TodayTix" ? hasTT(s) || !!s.todaytixUrl
+    : v === "Hellotickets" ? !!(HT.shows && HT.shows[s.slug])
+    : v === "TKTS" ? tktsBoardsFor(s).length > 0 || !!recentTkts(s)
+    : v === "Broadway Direct" ? s.official === v || !!(BD.shows && BD.shows[s.slug])
+    : s.official === v;
   const SCENE_HASH = { all: "#home", broadway: "#broadway", off: "#off-broadway", arts: "#opera-ballet" };
   function passes(s, f, skip) {
     if (s.status === "closed") return false;
     if (skip !== "scene" && f.scene !== "all" && f.scene !== sceneKey(s)) return false;
     if (skip !== "type" && f.type !== "all" && typeOf(s) !== f.type) return false;
+    if (skip !== "seller" && f.seller && f.seller !== "all" && !sellsOn(s, f.seller)) return false;
     if (skip !== "status" && f.status === "closing" && !isClosingSoon(s)) return false;
     if (skip !== "status" && f.status === "opening" && !isOpeningSoon(s)) return false;
     if (skip !== "status" && f.status === "new" && !announcedOn(s)) return false;
@@ -1035,14 +1061,14 @@
         <span class="filter-label">${label}</span>
         ${FILTERS[key].map(([val, text]) => {
           const n = SHOWS.filter((s) => passes(s, { ...state.f, [key]: val }, null)).length;
-          if (val === "Other" && !n) return "";
+          if ((val === "Other" || (key === "seller" && val !== "all")) && !n) return "";
           const active = state.f[key] === val;
           const attrs = key === "scene" ? `href="${SCENE_HASH[val]}"` : `href="#" data-filter="${key}:${val}"`;
           return `<a class="pill ${active ? "active" : ""} ${n ? "" : "empty-pill"}" ${attrs} aria-pressed="${active}">${text} <span class="n">${n}</span></a>`;
         }).join("")}
       </div>`;
-    return row("scene", "Where") + row("type", "Type") + row("status", "When") +
-      (state.f.type !== "all" || state.f.status !== "all" || state.f.scene !== "all"
+    return row("scene", "Where") + row("type", "Type") + row("status", "When") + row("seller", "Sold on") +
+      (state.f.type !== "all" || state.f.status !== "all" || state.f.scene !== "all" || state.f.seller !== "all"
         ? `<a href="#home" class="clear-filters" data-clear>Clear filters</a>` : "");
   }
 
@@ -1118,7 +1144,7 @@
     const whenWord = { all: "", playing: " now playing", previews: " in previews", upcoming: " coming soon", closing: " closing soon", opening: " opening this week", new: " recently announced", longrun: " running 5+ years", anniv: " in an anniversary year" }[f.status]
       ?? ` · ${(FILTERS.status.find((x) => x[0] === f.status) || [, ""])[1].replace(/^\P{L}+/u, "").toLowerCase()}`;
     const whereWord = { all: "", broadway: " on Broadway", off: " off-Broadway", arts: " · opera & ballet" }[f.scene] ?? "";
-    $("#grid-title").textContent = typeWord + whenWord + whereWord;
+    $("#grid-title").textContent = typeWord + whenWord + whereWord + (f.seller && f.seller !== "all" ? ` on ${f.seller}` : "");
     $("#count").textContent = `${list.length} show${list.length === 1 ? "" : "s"}`;
     const grid = $("#grid");
     grid.classList.remove("grid-in"); void grid.offsetWidth; grid.classList.add("grid-in"); // replay the fade
@@ -1467,7 +1493,7 @@
           </div>` : `<div class="price">
             <div class="total">${o.approx ? "~" : ""}${money(shown * state.qty)}</div>
             ${state.qty > 1 ? `<div class="breakdown"><b>for ${state.qty} tickets</b> · ${money(shown)} each</div>` : ""}
-            <div class="breakdown">${o.chance && o.seller !== "TKTS" ? "price set by the program · any fee shown at checkout" : o.code && o.code.feesIncl ? "from · fees included" : o.approx ? "estimated · no online fee" : o.live === "seatgeek" || o.live === "todaytix" || o.live === "broadwaydirect" ? "all-in" : o.live === "broadwaycom" ? "as listed" : state.fees ? `${money(o.price)} + ${o.feeEstimated ? "~" : ""}${money(o.fee)} fees` : "before fees"} · each</div>
+            <div class="breakdown">${o.chance && o.seller !== "TKTS" ? "price set by the program · any fee shown at checkout" : o.code && o.code.feesIncl ? "from · fees included" : o.approx ? "estimated · no online fee" : o.live === "seatgeek" || o.live === "todaytix" || o.live === "broadwaydirect" || o.live === "hellotickets" ? "all-in" : o.live === "broadwaycom" ? "as listed" : state.fees ? `${money(o.price)} + ${o.feeEstimated ? "~" : ""}${money(o.fee)} fees` : "before fees"} · each</div>
             ${save > 1 ? `<div class="save">Save ${money0(save * state.qty)} vs. the official site</div>` : ""}
             <div class="actions"><a class="btn ${isBest ? "" : "ghost"}" href="${esc(o.url)}" target="_blank" rel="noopener">${o.chance ? "Enter" : "View"} →</a></div>
           </div>`}
@@ -1820,7 +1846,7 @@
     }
     const clr = e.target.closest("[data-clear]");
     if (clr) {
-      state.f.type = "all"; state.f.status = "all"; state.homeQuery = "";
+      state.f.type = "all"; state.f.status = "all"; state.f.seller = "all"; state.homeQuery = "";
       if (location.hash === "#home" || location.hash === "") { e.preventDefault(); route(); }
       return;
     }

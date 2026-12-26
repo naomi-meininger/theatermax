@@ -26,5 +26,6 @@ test("tickets are summarized per section and party size", () => {
   assert.equal(s.listings, 3);
   assert.deepEqual(s.secs, { orch: 189, rmezz: 99, mezz: 129 });
   assert.deepEqual(s.byQty, { 1: 129, 2: 99, 4: 99 });
+  assert.deepEqual(s.secsByQty, { 1: { orch: 189, mezz: 129 }, 2: { orch: 189, rmezz: 99 }, 4: { rmezz: 99 } });
   assert.equal(summarizeTickets([]), null);
 });
