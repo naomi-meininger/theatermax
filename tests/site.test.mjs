@@ -85,7 +85,7 @@ test("history chart uses all-in prices and says the change since a week ago", ()
   const html = historyChart(rows);
   assert.match(html, /<svg/);
   // Hellotickets ($90) only appears on the last day, so it's left out: no fake $60 drop.
-  assert.match(html, /\$132<\/b> today · down \$18 since Jan 1/);
+  assert.match(html, /TodayTix, Broadway Direct \(cheapest\)|TodayTix and Broadway Direct \(cheapest\): <b>\$132<\/b> today, down \$18 since Jan 1/);
   assert.match(html, /on TodayTix and Broadway Direct, fees included/);
   // Only Broadway.com prices: falls back to its listed price.
   assert.match(historyChart([["2027-01-01", null, null, null, 99], ["2027-01-02", null, null, null, 89]]), /Broadway.com's lowest listed price/);

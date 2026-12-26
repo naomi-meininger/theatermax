@@ -67,7 +67,7 @@
     const bdc = rows.map((r) => [r[0], r[4]]).filter((x) => x[1] != null);
     const names = steady.map((i) => NAMES[i]);
     const who = names.length > 1 ? names.slice(0, -1).join(", ") + (names.length > 2 ? "," : "") + " and " + names[names.length - 1] : names[0];
-    const [pts, label] = allIn.length >= 2 ? [allIn, `Cheapest price on ${who}, fees included`] : bdc.length >= 2 ? [bdc, "Broadway.com's lowest listed price"] : [null];
+    const [pts, label, head] = allIn.length >= 2 ? [allIn, `Cheapest price on ${who}, fees included`, `${who}${names.length > 1 ? " (cheapest)" : ""}`] : bdc.length >= 2 ? [bdc, "Broadway.com's lowest listed price", "Broadway.com (listed price)"] : [null];
     if (!pts) return "";
     const W = 280, H = 64, pad = 6, vals = pts.map((p) => p[1]), lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
     const x = (i) => pad + (i * (W - 2 * pad)) / (pts.length - 1), y = (v) => H - pad - ((v - lo) * (H - 2 * pad)) / span;
@@ -80,7 +80,7 @@
     return `<div class="hist"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${label} for this performance, ${fmtDay(pts[0][0])} to ${fmtDay(last[0])}: ${money(pts[0][1])} to ${money(last[1])}">` +
       `<path d="${line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>` +
       pts.map((p, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(p[1]).toFixed(1)}" r="${i === pts.length - 1 ? 3.5 : 2}" fill="currentColor"><title>${fmtDay(p[0])}: ${money(p[1])}</title></circle>`).join("") +
-      `</svg><div class="hist-text"><b>${money(last[1])}</b> today · ${change}<br><span>${label}, tracked since ${fmtDay(pts[0][0])}</span></div></div>`;
+      `</svg><div class="hist-text">Price history · ${head}: <b>${money(last[1])}</b> today, ${change}<br><span>${label}, tracked since ${fmtDay(pts[0][0])}${names.length < 3 && allIn.length >= 2 ? ". Other sellers join the chart once we have a week of their prices" : ""}</span></div></div>`;
   };
 
   const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart };
