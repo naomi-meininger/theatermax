@@ -921,7 +921,8 @@
       });
       const nextDay = listings.every((x) => x.nextDay);
       result.push({ seller: "TKTS", kind: nextDay ? `On today's board for tomorrow's matinee · ${where}` : `On today's board · ${where}`, nextDay, sec: null, row: null, price: best.lo, fee: 0, url: TKTS_URL, live: "tkts", booths,
-        note: `${best.pct ? best.pct + "% off · " : ""}${best.hi && best.hi !== best.lo ? `${money0(best.lo)}–${money0(best.hi)}` : money0(best.lo)} on the board (updated ${best.updated.replace(/^\w+, /, "")}) · ${nextDay ? `sold today for tomorrow's matinee, so buy at the ${where} booth before it closes tonight` : `buy at the ${where} ${where.includes("&") ? "booths" : "booth"} while they last`}${(() => {
+        // TDF: "All discounted prices include our $8 per ticket service charge" (TKTS Live, Dec 2026).
+        note: `${best.pct ? best.pct + "% off · " : ""}${best.hi && best.hi !== best.lo ? `${money0(best.lo)}–${money0(best.hi)}` : money0(best.lo)} on the board, including TKTS's $8 per-ticket service charge (some shows add a theater fee) · updated ${best.updated.replace(/^\w+, /, "")} · ${nextDay ? `sold today for tomorrow's matinee, so buy at the ${where} booth before it closes tonight` : `buy at the ${where} ${where.includes("&") ? "booths" : "booth"} while they last`}${(() => {
           const closed = boards.filter((b) => b.day === today && b.status === "closed" && !listings.some((x) => x.booth === (BOOTH[b.booth] || b.booth))).map((b) => BOOTH[b.booth] || b.booth);
           return closed.length ? ` · the ${[...new Set(closed)].join(" & ")} booth has closed for today` : "";
         })()}` });
@@ -1488,7 +1489,7 @@
           </div>` : `<div class="price">
             <div class="total">${o.approx ? "~" : ""}${money(shown * state.qty)}</div>
             ${state.qty > 1 ? `<div class="breakdown"><b>for ${state.qty} tickets</b> · ${money(shown)} each</div>` : ""}
-            <div class="breakdown">${o.chance && o.seller !== "TKTS" ? "price set by the program · any fee shown at checkout" : o.code && o.code.feesIncl ? "from · fees included" : o.approx ? "estimated · no online fee" : o.live === "seatgeek" || o.live === "todaytix" || o.live === "broadwaydirect" || o.live === "hellotickets" ? "all-in" : o.live === "broadwaycom" ? "as listed" : state.fees ? `${money(o.price)} + ${o.feeEstimated ? "~" : ""}${money(o.fee)} fees` : "before fees"} · each</div>
+            <div class="breakdown">${o.chance && o.seller !== "TKTS" ? "price set by the program · any fee shown at checkout" : o.code && o.code.feesIncl ? "from · fees included" : o.approx ? "estimated · no online fee" : o.live === "tkts" ? "incl. TKTS's $8 service charge" : o.live === "seatgeek" || o.live === "todaytix" || o.live === "broadwaydirect" || o.live === "hellotickets" ? "all-in" : o.live === "broadwaycom" ? "as listed" : state.fees ? `${money(o.price)} + ${o.feeEstimated ? "~" : ""}${money(o.fee)} fees` : "before fees"} · each</div>
             ${save > 1 ? `<div class="save">Save ${money0(save * state.qty)} vs. the official site</div>` : ""}
             ${o.boxOffice ? boxOfficeWhere(show) : `<div class="actions"><a class="btn ${isBest ? "" : "ghost"}" href="${esc(o.url)}" target="_blank" rel="noopener">${o.chance ? "Enter" : "View"} →</a></div>`}
           </div>`}
