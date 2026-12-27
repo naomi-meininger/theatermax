@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T19:49:27.524Z",
+ "checkedAt": "2026-12-27T20:04:34.211Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:41 PM",
+   "updated": "Sunday, 27 December 2026 03:02 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -18,15 +18,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 106,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 107,
-     "hi": 134,
-     "time": "3:00 PM"
     },
     {
      "title": "Buena Vista Social Club",
@@ -108,15 +99,6 @@ window.TM_TKTS = {
      "lo": 141,
      "hi": 141,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 91,
-     "hi": 192,
-     "time": "3:00 PM"
     },
     {
      "title": "Now You See Me Live",
@@ -224,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:41 PM",
+   "updated": "Sunday, 27 December 2026 03:02 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -308,15 +290,6 @@ window.TM_TKTS = {
      "time": "6:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 61,
-     "hi": 61,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Heated Rivalry: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
      "tdfId": "23194",
@@ -324,15 +297,6 @@ window.TM_TKTS = {
      "lo": 69,
      "hi": 111,
      "time": "5:30 PM"
-    },
-    {
-     "title": "Perfect Crime",
-     "url": "https://www.tdf.org/shows/1681/perfect-crime",
-     "tdfId": "1681",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -368,8 +332,17 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:41 PM",
+   "updated": "Sunday, 27 December 2026 03:02 PM",
    "shows": [
+    {
+     "title": "Blue Man Group: A New Holiday Surprise",
+     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
+     "tdfId": "23551",
+     "pct": 50,
+     "lo": 107,
+     "hi": 107,
+     "time": "2:00 PM"
+    },
     {
      "title": "Now You See Me Live",
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
@@ -395,7 +368,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:41 PM",
+   "updated": "Sunday, 27 December 2026 03:02 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -467,7 +440,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:40 PM",
+   "updated": "Sunday, 27 December 2026 03:01 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -477,15 +450,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 106,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 40,
-     "lo": 107,
-     "hi": 134,
-     "time": "3:00 PM"
     },
     {
      "title": "Buena Vista Social Club",
@@ -567,15 +531,6 @@ window.TM_TKTS = {
      "lo": 141,
      "hi": 141,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 91,
-     "hi": 192,
-     "time": "3:00 PM"
     },
     {
      "title": "Now You See Me Live",
@@ -683,7 +638,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:40 PM",
+   "updated": "Sunday, 27 December 2026 03:01 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -758,24 +713,6 @@ window.TM_TKTS = {
      "time": "6:30 PM"
     },
     {
-     "title": "Gazillion Bubble Show",
-     "url": "https://www.tdf.org/shows/4427/gazillion-bubble-show",
-     "tdfId": "4427",
-     "pct": 50,
-     "lo": 61,
-     "hi": 61,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Perfect Crime",
-     "url": "https://www.tdf.org/shows/1681/perfect-crime",
-     "tdfId": "1681",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:00 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -800,8 +737,17 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:40 PM",
+   "updated": "Sunday, 27 December 2026 03:01 PM",
    "shows": [
+    {
+     "title": "Blue Man Group: A New Holiday Surprise",
+     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
+     "tdfId": "23551",
+     "pct": 50,
+     "lo": 107,
+     "hi": 107,
+     "time": "2:00 PM"
+    },
     {
      "title": "Now You See Me Live",
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
@@ -827,7 +773,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:40 PM",
+   "updated": "Sunday, 27 December 2026 03:01 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
