@@ -1168,14 +1168,24 @@
     grid.innerHTML = list.length ? shown.map((x, i) => cardHtml(x, i)).join("") : `<div class="empty">No shows match${state.homeQuery ? ` “${esc(state.homeQuery)}” with` : ""} these filters. <a href="#home" data-clear>Clear filters</a></div>`;
   }
 
-  // The lowest REAL price we know: Broadway.com's listed price, a live API price, or a verified code.
+  // The card's "from" price: the cheapest all-in price per ticket we have for any upcoming
+  // performance (TodayTix and Hellotickets for 2 seats together, Broadway Direct, verified
+  // codes), named by seller. Broadway.com's listed price is used only when no
+  // seller with live prices has the show, and is labelled "listed" (it may not include fees).
   function realFrom(s) {
+    const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+    const lowIn = (perfs, get) => { let m = null; for (const [k, p] of Object.entries(perfs || {})) { if (k.slice(0, 10) < today) continue; const v = get(p); if (Number.isFinite(v) && v > 0 && (m == null || v < m)) m = v; } return m; };
     const c = [];
-    if (s.bdcFrom != null) c.push({ v: s.bdcFrom, src: "Broadway.com" });
+    const tt = TT.shows && TT.shows[s.slug];
+    if (tt) c.push({ v: lowIn((tt.byQty && tt.byQty[2]) || tt.perfs, (p) => p.low), src: "TodayTix" });
+    const ht = HT.shows && HT.shows[s.slug];
+    if (ht) c.push({ v: lowIn(ht.perfs, (p) => p.byQty && p.byQty[2]), src: "Hellotickets" });
+    const bd = BD.shows && BD.shows[s.slug];
+    if (bd) c.push({ v: lowIn(bd.perfs, (p) => p.low), src: "Broadway Direct" });
     validCodes(s).forEach((k) => c.push({ v: k.from, src: `code ${k.code}` }));
-    const live = PRICES.shows && PRICES.shows[s.slug];
-    if (live) Object.values(live).forEach((p) => { if (p.seatgeek) c.push({ v: p.seatgeek.low, src: "SeatGeek" }); if (p.ticketmaster) c.push({ v: p.ticketmaster.min, src: "Ticketmaster" }); });
-    return c.sort((a, b) => a.v - b.v)[0] || null;
+    const allIn = c.filter((x) => x.v != null).sort((a, b) => a.v - b.v)[0];
+    if (allIn) return allIn;
+    return s.bdcFrom != null ? { v: s.bdcFrom, src: "Broadway.com (listed)" } : null;
   }
 
   function cardHtml({ s }, i = 0) {
@@ -1198,7 +1208,7 @@
               ? ""
               : s.onSale && realFrom(s)
               ? `<span class="from">from <strong>${money0(realFrom(s).v)}</strong></span>
-                 <span class="muted" style="font-size:12px">${esc(realFrom(s).src)}</span>`
+                 <span class="muted" style="font-size:12px">${/^(code|Broadway\.com)/.test(realFrom(s).src) ? esc(realFrom(s).src) : "on " + esc(realFrom(s).src)}</span>`
               : s.tickets ? `<span class="from">Tickets on ${esc(new URL(s.tickets).hostname.replace(/^www\./, ""))}</span>`
               : `<span class="from">Tickets not on sale yet</span>`}</div>
             <div class="badges">
@@ -1639,7 +1649,7 @@
             return `<p class="also-check">🎟 <a href="${esc(id.url)}" target="_blank" rel="noopener">${esc(show.title)} on TodayTix ↗</a> <span class="muted">${inWin ? `${ttQty() && !(TT.shows[show.slug] && (TT.shows[show.slug].byQty ? TT.shows[show.slug].byQty[ttQty()] : ttQty() === 2)) ? `TodayTix prices for ${ttQty() === 1 ? "1 ticket" : ttQty() + " tickets"} aren't loaded for this show yet.` : ttQty() ? ttNoPriceText({ tt: TT.shows[show.slug], q: ttQty(), perfKey: perf.key, when: fmtNY(TT.updatedAt), money: money0 }) : "We only load TodayTix prices for up to 4 tickets. Check TodayTix for bigger groups."}` : "TodayTix prices for this date aren't loaded yet. We load the next two weeks, and a show's first two weeks if it starts later."}</span></p>`; })()}
           <p class="also-check">${all.some((o) => o.seller === "TKTS") ? "More on TKTS: " + tdfLinks(show) : `We don't have a TKTS price for this show. Check it directly: ${tdfLinks(show)}`}</p>
           <p class="also-check">Also check: <a href="https://apps.apple.com/us/app/theatr-app/id1580002886" target="_blank" rel="noopener">Theatr fan resale ↗</a> <span class="muted">(app-only, no public prices; resale capped at face value, plus Theatr fees)</span>${dateObj.offset === 0 && perf && toMinutes(perf.time) - nowMin <= 120 ? `<br><b>Curtain is in under 2 hours:</b> more fans tend to list tickets on Theatr close to show time, so it's worth checking now.` : ""}</p>
-          <p class="muted" style="margin-top:-4px">${(() => { const n = offers.filter((o) => !o.sample).length, k = new Set(offers.filter((o) => !o.sample).map((o) => o.seller)).size; return `${n} ${n === 1 ? "price" : "prices"} from ${k} ${k === 1 ? "source" : "sources"}`; })()}${offers.some((o) => o.sample) ? ` · ${new Set(offers.filter((o) => o.sample).map((o) => o.seller)).size} more without live prices` : ""}${offers.some((o) => o.chance) ? " · lottery, rush, TDF, and “often at TKTS” shown but never picked as “Best deal”, since they aren't guaranteed · if it's on today's TKTS board, it counts toward the best price" : ""}</p>
+          <p class="muted" style="margin-top:-4px">${(() => { const n = offers.filter((o) => !o.sample).length, k = new Set(offers.filter((o) => !o.sample).map((o) => o.seller)).size; return `${n} ${n === 1 ? "price" : "prices"} from ${k} ${k === 1 ? "source" : "sources"}`; })()}${offers.some((o) => o.sample) ? ` · ${new Set(offers.filter((o) => o.sample).map((o) => o.seller)).size} more without live prices` : ""}${offers.some((o) => o.chance) ? " · lottery, rush, and “often at TKTS” shown but never picked as “Best deal”, since they aren't guaranteed · if it's on today's TKTS board, it counts toward the best price" : ""}</p>
           ${state.section === "all" && state.group === "all" ? bySectionTable(show, preGroup) : ""}
           ${offerHtml || `<div class="empty">No offers match these filters. Try another section or fewer tickets.</div>`}
         </section>
