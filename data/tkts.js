@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T23:33:00.573Z",
+ "checkedAt": "2026-12-27T23:48:08.842Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:23 PM",
+   "updated": "Sunday, 27 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -161,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:23 PM",
+   "updated": "Sunday, 27 December 2026 06:35 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -180,15 +180,6 @@ window.TM_TKTS = {
      "lo": 102,
      "hi": 102,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 63,
-     "hi": 133,
-     "time": "7:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -224,7 +215,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:23 PM",
+   "updated": "Sunday, 27 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -260,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:23 PM",
+   "updated": "Sunday, 27 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
