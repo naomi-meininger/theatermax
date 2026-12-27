@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T20:49:56.438Z",
+ "checkedAt": "2026-12-27T21:05:03.272Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 03:52 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -188,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 03:52 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -272,15 +272,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "The Jackie Mason Musical",
-     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
-     "tdfId": "23613",
-     "pct": 50,
-     "lo": 34,
-     "hi": 34,
-     "time": "4:00 PM"
-    },
-    {
      "title": "Traitorz: The Unauthorized Musical Parody",
      "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
      "tdfId": "23594",
@@ -296,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 03:52 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -332,7 +323,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 03:52 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
