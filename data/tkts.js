@@ -2,14 +2,23 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T20:34:46.894Z",
+ "checkedAt": "2026-12-27T20:49:56.438Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:29 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
+    {
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 40,
+     "lo": 125,
+     "hi": 131,
+     "time": "6:30 PM"
+    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -137,15 +146,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 100,
-     "hi": 124,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
@@ -188,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:29 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -296,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:29 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -332,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:29 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -404,8 +404,17 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:28 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
+    {
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 40,
+     "lo": 125,
+     "hi": 131,
+     "time": "6:30 PM"
+    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -515,15 +524,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 61,
-     "hi": 142,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
@@ -539,15 +539,6 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 154,
      "hi": 178,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Great Gatsby",
-     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
-     "tdfId": "21385",
-     "pct": 50,
-     "lo": 100,
-     "hi": 124,
      "time": "7:00 PM"
     },
     {
@@ -593,7 +584,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:28 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -674,7 +665,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:28 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -710,7 +701,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:28 PM",
+   "updated": "Sunday, 27 December 2026 03:41 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -863,7 +854,7 @@ window.TM_TKTS = {
   "19001": {
    "title": "& Juliet",
    "tdfId": "19001",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "19478": {
    "title": "Singfeld! A Musical About Nothing!",
