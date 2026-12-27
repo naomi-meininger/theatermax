@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T22:35:38.754Z",
+ "checkedAt": "2026-12-27T22:47:39.383Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:30 PM",
+   "updated": "Sunday, 27 December 2026 05:36 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -110,15 +110,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 89,
-     "hi": 119,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Six",
      "url": "https://www.tdf.org/shows/17685/six",
      "tdfId": "17685",
@@ -179,7 +170,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:30 PM",
+   "updated": "Sunday, 27 December 2026 05:36 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -260,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:30 PM",
+   "updated": "Sunday, 27 December 2026 05:36 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -296,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:30 PM",
+   "updated": "Sunday, 27 December 2026 05:36 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
