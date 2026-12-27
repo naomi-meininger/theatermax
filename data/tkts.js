@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-26T23:09:33.497Z",
+ "checkedAt": "2026-12-27T00:09:58.365Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:19 PM",
+   "updated": "Saturday, 26 December 2026 06:59 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -74,24 +74,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Inter Alia",
-     "url": "https://www.tdf.org/shows/23204/inter-alia",
-     "tdfId": "23204",
-     "pct": 50,
-     "lo": 91,
-     "hi": 101,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 111,
-     "hi": 111,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Just In Time",
      "url": "https://www.tdf.org/shows/22112/just-in-time",
      "tdfId": "22112",
@@ -108,15 +90,6 @@ window.TM_TKTS = {
      "lo": 164,
      "hi": 192,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 141,
-     "hi": 141,
-     "time": "7:00 PM"
     },
     {
      "title": "Much Ado About Nothing",
@@ -182,33 +155,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Stranger Things: The First Shadow",
-     "url": "https://www.tdf.org/shows/21916/stranger-things-the-first-shadow",
-     "tdfId": "21916",
-     "pct": 50,
-     "lo": 151,
-     "hi": 151,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
-     "lo": 112,
-     "hi": 160,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 52,
-     "hi": 117,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Great Gatsby",
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
@@ -260,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:19 PM",
+   "updated": "Saturday, 26 December 2026 06:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -269,25 +215,7 @@ window.TM_TKTS = {
      "pct": 40,
      "lo": 57,
      "hi": 81,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 57,
-     "hi": 81,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 134,
-     "hi": 134,
-     "time": "5:00 PM"
     },
     {
      "title": "Amaze Magic",
@@ -306,24 +234,6 @@ window.TM_TKTS = {
      "lo": 43,
      "hi": 123,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 58,
-     "hi": 123,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "7:30 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -362,15 +272,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "6:30 PM"
-    },
-    {
      "title": "The Jackie Mason Musical",
      "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
      "tdfId": "23613",
@@ -396,15 +297,6 @@ window.TM_TKTS = {
      "lo": 59,
      "hi": 59,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-26"
@@ -413,7 +305,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:19 PM",
+   "updated": "Saturday, 26 December 2026 06:59 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -656,7 +548,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 26 December 2026 05:19 PM",
+   "updated": "Saturday, 26 December 2026 06:59 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
