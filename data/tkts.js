@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T19:34:21.135Z",
+ "checkedAt": "2026-12-27T19:49:27.524Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:25 PM",
+   "updated": "Sunday, 27 December 2026 02:41 PM",
    "shows": [
-    {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 96,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -42,15 +33,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
      "tdfId": "19730",
      "pct": 50,
-     "lo": 86,
-     "hi": 136,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
      "lo": 91,
      "hi": 136,
      "time": "7:30 PM"
@@ -63,15 +45,6 @@ window.TM_TKTS = {
      "lo": 115,
      "hi": 136,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 30,
-     "lo": 102,
-     "hi": 122,
-     "time": "2:00 PM"
     },
     {
      "title": "DOLLY: A True Original Musical",
@@ -90,15 +63,6 @@ window.TM_TKTS = {
      "lo": 92,
      "hi": 102,
      "time": "6:30 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 81,
-     "hi": 101,
-     "time": "2:00 PM"
     },
     {
      "title": "Galileo",
@@ -133,26 +97,8 @@ window.TM_TKTS = {
      "tdfId": "22112",
      "pct": 50,
      "lo": 115,
-     "hi": 140,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 115,
      "hi": 150,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 97,
-     "hi": 141,
-     "time": "2:00 PM"
     },
     {
      "title": "Maybe Happy Ending",
@@ -191,24 +137,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 184,
-     "hi": 184,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 70,
-     "hi": 100,
-     "time": "2:00 PM"
-    },
-    {
      "title": "Paranormal Activity",
      "url": "https://www.tdf.org/shows/23295/paranormal-activity",
      "tdfId": "23295",
@@ -216,15 +144,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 142,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 107,
-     "hi": 148,
-     "time": "2:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -245,24 +164,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 111,
-     "hi": 126,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
-     "lo": 130,
-     "hi": 178,
-     "time": "2:00 PM"
-    },
-    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -272,15 +173,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 77,
-     "hi": 117,
-     "time": "2:00 PM"
-    },
-    {
      "title": "The Great Gatsby",
      "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
      "tdfId": "21385",
@@ -288,15 +180,6 @@ window.TM_TKTS = {
      "lo": 100,
      "hi": 124,
      "time": "7:00 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 40,
-     "lo": 107,
-     "hi": 161,
-     "time": "2:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -315,24 +198,6 @@ window.TM_TKTS = {
      "lo": 186,
      "hi": 186,
      "time": "7:30 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 83,
-     "hi": 83,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 61,
-     "hi": 101,
-     "time": "2:00 PM"
     },
     {
      "title": "The Rocky Horror Show",
@@ -359,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:25 PM",
+   "updated": "Sunday, 27 December 2026 02:41 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -457,15 +322,6 @@ window.TM_TKTS = {
      "tdfId": "23194",
      "pct": 30,
      "lo": 69,
-     "hi": 97,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
      "hi": 111,
      "time": "5:30 PM"
     },
@@ -503,15 +359,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 59,
      "hi": 59,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
      "time": "6:30 PM"
     }
    ],
@@ -521,7 +368,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:25 PM",
+   "updated": "Sunday, 27 December 2026 02:41 PM",
    "shows": [
     {
      "title": "Now You See Me Live",
@@ -548,7 +395,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 02:25 PM",
+   "updated": "Sunday, 27 December 2026 02:41 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -620,17 +467,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:03 PM",
+   "updated": "Sunday, 27 December 2026 02:40 PM",
    "shows": [
-    {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 96,
-     "hi": 111,
-     "time": "2:00 PM"
-    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -654,15 +492,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
      "tdfId": "19730",
      "pct": 50,
-     "lo": 86,
-     "hi": 136,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
      "lo": 91,
      "hi": 136,
      "time": "7:30 PM"
@@ -675,24 +504,6 @@ window.TM_TKTS = {
      "lo": 115,
      "hi": 136,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 30,
-     "lo": 102,
-     "hi": 122,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "DOLLY: A True Original Musical",
-     "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
-     "tdfId": "23392",
-     "pct": 30,
-     "lo": 122,
-     "hi": 122,
-     "time": "2:00 PM"
     },
     {
      "title": "DOLLY: A True Original Musical",
@@ -711,15 +522,6 @@ window.TM_TKTS = {
      "lo": 92,
      "hi": 102,
      "time": "6:30 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 81,
-     "hi": 101,
-     "time": "2:00 PM"
     },
     {
      "title": "Galileo",
@@ -754,26 +556,8 @@ window.TM_TKTS = {
      "tdfId": "22112",
      "pct": 50,
      "lo": 115,
-     "hi": 140,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 115,
      "hi": 150,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 97,
-     "hi": 141,
-     "time": "2:00 PM"
     },
     {
      "title": "Maybe Happy Ending",
@@ -812,24 +596,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 184,
-     "hi": 184,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 70,
-     "hi": 100,
-     "time": "2:00 PM"
-    },
-    {
      "title": "Paranormal Activity",
      "url": "https://www.tdf.org/shows/23295/paranormal-activity",
      "tdfId": "23295",
@@ -837,15 +603,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 142,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 107,
-     "hi": 148,
-     "time": "2:00 PM"
     },
     {
      "title": "Schmigadoon!",
@@ -870,27 +627,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
      "pct": 40,
-     "lo": 130,
-     "hi": 178,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Book of Mormon",
-     "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
-     "tdfId": "8843",
-     "pct": 40,
      "lo": 154,
      "hi": 178,
      "time": "7:00 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 50,
-     "lo": 77,
-     "hi": 117,
-     "time": "2:00 PM"
     },
     {
      "title": "The Great Gatsby",
@@ -900,15 +639,6 @@ window.TM_TKTS = {
      "lo": 100,
      "hi": 124,
      "time": "7:00 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 40,
-     "lo": 107,
-     "hi": 161,
-     "time": "2:00 PM"
     },
     {
      "title": "The Lost Boys",
@@ -935,15 +665,6 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 61,
      "hi": 101,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 61,
-     "hi": 101,
      "time": "7:00 PM"
     },
     {
@@ -962,7 +683,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:03 PM",
+   "updated": "Sunday, 27 December 2026 02:40 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -1079,7 +800,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:03 PM",
+   "updated": "Sunday, 27 December 2026 02:40 PM",
    "shows": [
     {
      "title": "Now You See Me Live",
@@ -1106,7 +827,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:03 PM",
+   "updated": "Sunday, 27 December 2026 02:40 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
