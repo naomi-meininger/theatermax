@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T23:17:52.620Z",
+ "checkedAt": "2026-12-27T23:33:00.573Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:01 PM",
+   "updated": "Sunday, 27 December 2026 06:23 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -122,9 +122,9 @@ window.TM_TKTS = {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
-     "pct": 40,
-     "lo": 107,
-     "hi": 161,
+     "pct": 50,
+     "lo": 81,
+     "hi": 125,
      "time": "7:30 PM"
     },
     {
@@ -161,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:01 PM",
+   "updated": "Sunday, 27 December 2026 06:23 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -209,15 +209,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "6:30 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -225,15 +216,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "6:30 PM"
     }
    ],
    "day": "2026-12-27"
@@ -242,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:01 PM",
+   "updated": "Sunday, 27 December 2026 06:23 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -278,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:01 PM",
+   "updated": "Sunday, 27 December 2026 06:23 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
