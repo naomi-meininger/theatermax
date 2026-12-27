@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T22:20:30.921Z",
+ "checkedAt": "2026-12-27T22:35:38.754Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:05 PM",
+   "updated": "Sunday, 27 December 2026 05:30 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -25,7 +25,7 @@ window.TM_TKTS = {
      "tdfId": "1581",
      "pct": 30,
      "lo": 115,
-     "hi": 136,
+     "hi": 164,
      "time": "7:00 PM"
     },
     {
@@ -42,7 +42,7 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23521/downstate",
      "tdfId": "23521",
      "pct": 50,
-     "lo": 92,
+     "lo": 102,
      "hi": 102,
      "time": "6:30 PM"
     },
@@ -60,7 +60,7 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23204/inter-alia",
      "tdfId": "23204",
      "pct": 50,
-     "lo": 66,
+     "lo": 101,
      "hi": 101,
      "time": "7:00 PM"
     },
@@ -69,7 +69,7 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
      "tdfId": "23562",
      "pct": 50,
-     "lo": 111,
+     "lo": 48,
      "hi": 111,
      "time": "7:00 PM"
     },
@@ -78,8 +78,17 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
      "tdfId": "21710",
      "pct": 40,
-     "lo": 141,
+     "lo": 114,
      "hi": 141,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Much Ado About Nothing",
+     "url": "https://www.tdf.org/shows/23297/much-ado-about-nothing",
+     "tdfId": "23297",
+     "pct": 50,
+     "lo": 91,
+     "hi": 111,
      "time": "7:00 PM"
     },
     {
@@ -108,6 +117,15 @@ window.TM_TKTS = {
      "lo": 89,
      "hi": 119,
      "time": "7:30 PM"
+    },
+    {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 126,
+     "hi": 126,
+     "time": "7:00 PM"
     },
     {
      "title": "The Book of Mormon",
@@ -161,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:05 PM",
+   "updated": "Sunday, 27 December 2026 05:30 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -218,15 +236,6 @@ window.TM_TKTS = {
      "time": "6:30 PM"
     },
     {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 69,
-     "hi": 111,
-     "time": "5:30 PM"
-    },
-    {
      "title": "Perfect Crime",
      "url": "https://www.tdf.org/shows/1681/perfect-crime",
      "tdfId": "1681",
@@ -251,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:05 PM",
+   "updated": "Sunday, 27 December 2026 05:30 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -287,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 05:05 PM",
+   "updated": "Sunday, 27 December 2026 05:30 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -359,17 +368,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 05:23 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 125,
-     "hi": 131,
-     "time": "6:30 PM"
-    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -378,15 +378,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 106,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
-     "lo": 91,
-     "hi": 136,
-     "time": "7:30 PM"
     },
     {
      "title": "Chicago",
@@ -443,15 +434,6 @@ window.TM_TKTS = {
      "time": "7:00 PM"
     },
     {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 115,
-     "hi": 150,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Maybe Happy Ending",
      "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
      "tdfId": "21710",
@@ -486,6 +468,15 @@ window.TM_TKTS = {
      "lo": 89,
      "hi": 119,
      "time": "7:30 PM"
+    },
+    {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 126,
+     "hi": 126,
+     "time": "7:00 PM"
     },
     {
      "title": "The Book of Mormon",
@@ -539,17 +530,8 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 05:23 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 57,
-     "hi": 81,
-     "time": "5:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -603,15 +585,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "7:30 PM"
-    },
-    {
-     "title": "The Jackie Mason Musical",
-     "url": "https://www.tdf.org/shows/23613/the-jackie-mason-musical",
-     "tdfId": "23613",
-     "pct": 50,
-     "lo": 34,
-     "hi": 34,
-     "time": "4:00 PM"
     }
    ],
    "day": "2026-12-27"
@@ -620,7 +593,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 05:23 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -656,7 +629,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:41 PM",
+   "updated": "Sunday, 27 December 2026 05:23 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -929,7 +902,7 @@ window.TM_TKTS = {
   "23297": {
    "title": "Much Ado About Nothing",
    "tdfId": "23297",
-   "last": "2026-12-26"
+   "last": "2026-12-27"
   },
   "23326": {
    "title": "The Fantasticks",
