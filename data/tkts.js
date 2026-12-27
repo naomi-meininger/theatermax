@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T21:05:03.272Z",
+ "checkedAt": "2026-12-27T22:20:30.921Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:52 PM",
+   "updated": "Sunday, 27 December 2026 05:05 PM",
    "shows": [
-    {
-     "title": "& Juliet",
-     "url": "https://www.tdf.org/shows/19001/and-juliet",
-     "tdfId": "19001",
-     "pct": 40,
-     "lo": 125,
-     "hi": 131,
-     "time": "6:30 PM"
-    },
     {
      "title": "Awake and Sing!",
      "url": "https://www.tdf.org/shows/23442/awake-and-sing",
@@ -27,15 +18,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 106,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Buena Vista Social Club",
-     "url": "https://www.tdf.org/shows/19730/buena-vista-social-club",
-     "tdfId": "19730",
-     "pct": 50,
-     "lo": 91,
-     "hi": 136,
-     "time": "7:30 PM"
     },
     {
      "title": "Chicago",
@@ -90,15 +72,6 @@ window.TM_TKTS = {
      "lo": 111,
      "hi": 111,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Just In Time",
-     "url": "https://www.tdf.org/shows/22112/just-in-time",
-     "tdfId": "22112",
-     "pct": 50,
-     "lo": 115,
-     "hi": 150,
-     "time": "7:30 PM"
     },
     {
      "title": "Maybe Happy Ending",
@@ -188,17 +161,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:52 PM",
+   "updated": "Sunday, 27 December 2026 05:05 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 57,
-     "hi": 81,
-     "time": "5:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -287,7 +251,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:52 PM",
+   "updated": "Sunday, 27 December 2026 05:05 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -323,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:52 PM",
+   "updated": "Sunday, 27 December 2026 05:05 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
