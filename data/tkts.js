@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T18:49:03.292Z",
+ "checkedAt": "2026-12-27T19:34:21.135Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:16 PM",
+   "updated": "Sunday, 27 December 2026 02:25 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -359,7 +359,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:16 PM",
+   "updated": "Sunday, 27 December 2026 02:25 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -414,15 +414,6 @@ window.TM_TKTS = {
      "lo": 48,
      "hi": 108,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "2:30 PM"
     },
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -530,7 +521,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:16 PM",
+   "updated": "Sunday, 27 December 2026 02:25 PM",
    "shows": [
     {
      "title": "Now You See Me Live",
@@ -557,7 +548,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 01:16 PM",
+   "updated": "Sunday, 27 December 2026 02:25 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
