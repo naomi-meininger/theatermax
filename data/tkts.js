@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-27T20:04:34.211Z",
+ "checkedAt": "2026-12-27T20:34:46.894Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:02 PM",
+   "updated": "Sunday, 27 December 2026 03:29 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -119,15 +119,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 61,
-     "hi": 142,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Schmigadoon!",
      "url": "https://www.tdf.org/shows/22904/schmigadoon",
      "tdfId": "22904",
@@ -135,15 +126,6 @@ window.TM_TKTS = {
      "lo": 89,
      "hi": 119,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 40,
-     "lo": 130,
-     "hi": 149,
-     "time": "7:00 PM"
     },
     {
      "title": "The Book of Mormon",
@@ -206,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:02 PM",
+   "updated": "Sunday, 27 December 2026 03:29 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -240,15 +222,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 68,
-     "hi": 123,
-     "time": "4:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
      "lo": 63,
      "hi": 133,
      "time": "7:00 PM"
@@ -270,15 +243,6 @@ window.TM_TKTS = {
      "lo": 37,
      "hi": 77,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:30 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -332,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:02 PM",
+   "updated": "Sunday, 27 December 2026 03:29 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -368,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:02 PM",
+   "updated": "Sunday, 27 December 2026 03:29 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -440,7 +404,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:01 PM",
+   "updated": "Sunday, 27 December 2026 03:28 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -569,15 +533,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 40,
-     "lo": 130,
-     "hi": 149,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Book of Mormon",
      "url": "https://www.tdf.org/shows/8843/the-book-of-mormon",
      "tdfId": "8843",
@@ -638,7 +593,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:01 PM",
+   "updated": "Sunday, 27 December 2026 03:28 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -672,15 +627,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
      "tdfId": "10181",
      "pct": 50,
-     "lo": 68,
-     "hi": 123,
-     "time": "4:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
      "lo": 63,
      "hi": 133,
      "time": "7:00 PM"
@@ -693,15 +639,6 @@ window.TM_TKTS = {
      "lo": 48,
      "hi": 108,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:30 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -737,7 +674,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:01 PM",
+   "updated": "Sunday, 27 December 2026 03:28 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -773,7 +710,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 03:01 PM",
+   "updated": "Sunday, 27 December 2026 03:28 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
