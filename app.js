@@ -1638,11 +1638,32 @@
               return lv && { sec, now: mine[sec.id], lv };
             }).filter(Boolean);
             if (!rows.length) return `<div class="insight">${hist}</div>`;
-            const tag = { low: "Low", typical: "Typical", high: "High" };
-            return `<div class="insight by-section"><p><b>How this performance compares</b> <span class="muted">· cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included, vs this show's other performances in the next two weeks</span></p>
-              <table class="insight-table"><thead><tr><th>Section</th><th>This performance</th><th>Usual range</th><th></th></tr></thead><tbody>
-              ${rows.map((r) => `<tr><td>${esc(r.sec.name)}</td><td><b>${money0(r.now.price)}</b> <span class="muted">${esc(r.now.seller)}</span></td><td>${money0(r.lv.p25)}–${money0(r.lv.p75)}</td><td><span class="lvl ${r.lv.level}">${tag[r.lv.level]}</span></td></tr>`).join("")}
-              </tbody></table>${hist}</div>`;
+            // Like Google Flights: one headline, then a low-to-high bar per section with a marker
+            // at this performance's price (green = lowest quarter, red = highest quarter).
+            const word = { low: "low", typical: "typical", high: "high" };
+            const best = rows.slice().sort((x, y) => x.now.price - y.now.price)[0];
+            const lows = rows.filter((r) => r.lv.level === "low").length, highs = rows.filter((r) => r.lv.level === "high").length;
+            const overall = lows > rows.length / 2 ? "low" : highs > rows.length / 2 ? "high" : lows && !highs ? "low" : highs && !lows ? "high" : "typical";
+            const mid = (r) => Math.round((r.lv.p25 + r.lv.p75) / 2);
+            const diff = mid(best) - best.now.price;
+            const sub = overall === "low" ? `${best.sec.name} from ${money0(best.now.price)}${diff > 0 ? `, ${money0(diff)} below its usual price` : ""}.`
+              : overall === "high" ? `Other performances in the next two weeks are usually cheaper.`
+              : `About what this show usually costs in the next two weeks.`;
+            const bar = (r) => {
+              const lo = Math.min(r.lv.min, r.now.price), hi = Math.max(r.lv.max, r.now.price), span = hi - lo || 1;
+              const pct = (v) => Math.max(0, Math.min(100, ((v - lo) / span) * 100));
+              const a1 = pct(r.lv.p25), a2 = pct(r.lv.p75), m = pct(r.now.price);
+              return `<div class="pi-row"><div class="pi-sec">${esc(r.sec.name)}<span>${money0(r.now.price)} · ${esc(r.now.seller)}</span></div>
+                <div class="pi-bar" role="img" aria-label="${esc(r.sec.name)}: ${money0(r.now.price)} is ${word[r.lv.level]}. Usual range ${money0(r.lv.p25)} to ${money0(r.lv.p75)}.">
+                  <div class="pi-track" style="background:linear-gradient(90deg,#3c9a5f 0 ${a1}%,#e5b93a ${a1}% ${a2}%,#d0613a ${a2}% 100%)"></div>
+                  <div class="pi-mark ${r.lv.level}" style="left:${m}%"><b>${money0(r.now.price)}</b></div>
+                  <div class="pi-ends"><span>${money0(lo)}</span><span>${money0(hi)}</span></div>
+                </div></div>`;
+            };
+            return `<div class="insight pi ${overall}">
+              <p class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b></p>
+              <p class="pi-sub">${sub} <span class="muted">Compared with this show's other performances in the next two weeks${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " seats together"}` : ""}, fees included.</span></p>
+              ${rows.map(bar).join("")}${hist}</div>`;
           })()}
           <div class="offers-head">
             ${perf.soldOut || !lowest(all, { noMember: false }) ? `<p class="sold-out-note">No tickets available for this performance right now. Seats can come back through resale or returns, so check again later, or try the lottery, rush, TKTS, or the box office.</p>` : ""}<h2>${fmtLong(dateObj.date)} · ${perf.time}${perf.special ? " · " + perf.special : ""}${holidayOn(dateObj.date) ? ` · ${holidayOn(dateObj.date).icon} ${holidayOn(dateObj.date).name}` : ""}</h2><p class="understudy-line">🎭 Who's on that night? <a href="${esc(understudyUrl(show))}" target="_blank" rel="noopener">Understudy reports on understudies.org ↗</a> <span class="muted">(community-reported; usually posted the day of)</span></p>${castNewsBox(show)}${perf.approx ? `<p class="muted" style="margin-top:-6px">*Curtain time not confirmed for this special performance. Check with the seller.</p>` : ""}

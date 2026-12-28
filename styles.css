@@ -665,11 +665,18 @@ main { view-transition-name: page; }
 .hist svg { max-width: 100%; height: auto; }
 .hist-text { color: inherit; font-size: 13px; line-height: 1.45; }
 .hist-text span { color: #6b6b6b; }
-.insight.by-section { border-color: var(--line, #e3ddd2); background: transparent; }
-.insight-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 6px 0 10px; }
-.insight-table th { text-align: left; font-weight: 500; color: #6b6b6b; font-size: 12px; padding: 4px 6px; border-bottom: 1px solid var(--line, #e3ddd2); }
-.insight-table td { padding: 6px; border-bottom: 1px solid #f0ebe2; }
-.lvl { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
-.lvl.low { background: #e3f3e8; color: #1f6b3d; }
-.lvl.typical { background: #efece6; color: #5a554c; }
-.lvl.high { background: #fbe9e0; color: #9a3f17; }
+/* Price insight, Google Flights style: headline, then a low-to-high bar per section */
+.insight.pi { border: 1px solid var(--line, #e3ddd2); background: #fff; }
+.pi-head { font-size: 18px; margin: 0 0 2px; }
+.lvl-word.low { color: #1f7a44; } .lvl-word.typical { color: #9a6b00; } .lvl-word.high { color: #b4451c; }
+.pi-sub { margin: 0 0 12px; font-size: 14px; }
+.pi-row { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; margin: 0 0 16px; }
+.pi-sec { font-weight: 600; font-size: 14px; line-height: 1.25; }
+.pi-sec span { display: block; font-weight: 400; font-size: 12px; color: #6b6b6b; }
+.pi-bar { position: relative; padding: 18px 0 16px; }
+.pi-track { height: 6px; border-radius: 3px; }
+.pi-mark { position: absolute; top: 0; transform: translateX(-50%); font-size: 12px; white-space: nowrap; }
+.pi-mark b { display: block; padding: 0 2px; }
+.pi-mark::after { content: ""; position: absolute; left: 50%; top: 16px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #fff; border: 3px solid #16130f; }
+.pi-ends { display: flex; justify-content: space-between; font-size: 11px; color: #6b6b6b; margin-top: 6px; }
+@media (max-width: 560px) { .pi-row { grid-template-columns: 1fr; gap: 4px; } }
