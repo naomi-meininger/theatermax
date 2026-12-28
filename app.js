@@ -1647,7 +1647,7 @@
             const mid = (r) => Math.round((r.lv.p25 + r.lv.p75) / 2);
             const diff = mid(best) - best.now.price;
             const sub = overall === "low" ? `${best.sec.name} from ${money0(best.now.price)}${diff > 0 ? `, ${money0(diff)} below its usual price` : ""}.`
-              : overall === "high" ? `Other performances in the next two weeks are usually cheaper.`
+              : overall === "high" ? `Other dates are usually cheaper: ${best.sec.name} seats go as low as ${money0(best.lv.min)} in the next two weeks.`
               : `About what this show usually costs in the next two weeks.`;
             const bar = (r) => {
               const lo = Math.min(r.lv.min, r.now.price), hi = Math.max(r.lv.max, r.now.price), span = hi - lo || 1;
@@ -1662,7 +1662,7 @@
             };
             return `<div class="insight pi ${overall}">
               <p class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b></p>
-              <p class="pi-sub">${sub} <span class="muted">Compared with this show's other performances in the next two weeks${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " seats together"}` : ""}, fees included.</span></p>
+              <p class="pi-sub">${sub} <span class="muted">Cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included. Bars run from the lowest to the highest price in the next two weeks.</span></p>
               ${rows.map(bar).join("")}${hist}</div>`;
           })()}
           <div class="offers-head">
