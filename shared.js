@@ -143,7 +143,46 @@
     return { cls: ad.verdict, title: { buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict], body, note };
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText };
+  // Who sells a theater's tickets first-hand. Shubert houses → Telecharge; Nederlander → Broadway Direct;
+  // ATG (incl. the five ex-Jujamcyn houses) → ATG Tickets; Disney's New Amsterdam → Ticketmaster;
+  // Roundabout's Stephen Sondheim rentals → Criterion Ticketing (Roundabout's own system, 2022);
+  // nonprofits sell through their own sites. Names are matched loosely (case, periods, a leading
+  // "The", and a missing first name), so "Schoenfeld Theatre" and "Samuel J Friedman" still match.
+  // Order matters: "New York City Center Stage" (MTC) is checked before "New York City Center".
+  const OFFICIAL_BY_THEATER = {
+    Telecharge: ["Ambassador", "Ethel Barrymore", "Belasco", "Booth", "Broadhurst", "Broadway Theatre", "John Golden", "Golden Theatre", "Imperial",
+      "Bernard B. Jacobs", "Jacobs Theatre", "Longacre", "Lyceum", "Majestic", "Music Box", "Gerald Schoenfeld", "Schoenfeld", "Shubert Theatre",
+      "Winter Garden", "James Earl Jones", "Circle in the Square", "New World Stages", "Stage 42", "Westside Theatre"],
+    "Broadway Direct": ["Lena Horne", "Gershwin", "Lunt-Fontanne", "Marquis", "Minskoff", "Nederlander Theatre", "Neil Simon", "Palace", "Richard Rodgers"],
+    "ATG Tickets": ["Hudson Theatre", "Lyric Theatre", "Al Hirschfeld", "August Wilson", "Eugene O'Neill", "St. James", "Walter Kerr"],
+    Ticketmaster: ["New Amsterdam"],
+    "Criterion Ticketing": ["Stephen Sondheim"],
+    Roundabout: ["American Airlines", "Studio 54", "Todd Haimes", "Laura Pels"],
+    "Lincoln Center Theater": ["Vivian Beaumont", "Mitzi E. Newhouse", "Claire Tow"],
+    "Manhattan Theatre Club": ["Samuel J. Friedman", "Friedman Theatre", "New York City Center Stage"],
+    "Second Stage": ["Hayes Theat", "Tony Kiser"],
+    "New York City Center": ["New York City Center"],
+    "The Shed": ["The Shed"],
+    "The Met": ["Metropolitan Opera House"],
+    "NYC Ballet": ["David H. Koch"],
+  };
+  const normTheater = (t) => String(t).toLowerCase().replace(/[.’']/g, "").replace(/\s+/g, " ").trim().replace(/^the /, "");
+  const officialFor = (theater, map = OFFICIAL_BY_THEATER) => {
+    if (!theater) return "Box office";
+    const t = normTheater(theater);
+    for (const [seller, list] of Object.entries(map)) if (list.some((n) => t.startsWith(normTheater(n)))) return seller;
+    return "Box office";
+  };
+  // Show-page listings split into the show's official sellers (its own ticketing, online or at the
+  // box office, and codes redeemed there) and everyone else (apps, ticket sites, resale, TKTS, lotteries).
+  const isOfficialOffer = (o) => !!(o && (o.officialRow || o.boxOffice || o.tag === "official"));
+  const splitOfficial = (items, pick = (x) => x) => {
+    const official = [], other = [];
+    items.forEach((x) => (isOfficialOffer(pick(x)) ? official : other).push(x));
+    return { official, other };
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

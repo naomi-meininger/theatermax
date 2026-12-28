@@ -388,33 +388,11 @@
     price: /^\$[\d.]+$/.test(d.price) ? parseFloat(d.price.slice(1)) : null, program: true })));
   // Undo any HTML entities left in scraped titles (e.g. "It&#x27;s" → "It's").
   const unent = (t) => typeof t === "string" ? t.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&apos;/g, "'") : t;
-  // Who sells a theater's tickets first-hand. Shubert houses → Telecharge; Nederlander → Broadway Direct;
-  // Jujamcyn (now ATG) → SeatGeek; ATG's Hudson & Lyric → ATG Tickets; Disney's New Amsterdam → Ticketmaster;
-  // nonprofits sell through their own box office.
-  const OFFICIAL_BY_THEATER = {
-    Telecharge: ["Ambassador", "Ethel Barrymore", "Belasco", "Booth", "Broadhurst", "Broadway Theatre", "John Golden", "Imperial", "Bernard B. Jacobs",
-      "Longacre", "Lyceum", "Majestic", "Music Box", "Gerald Schoenfeld", "Shubert Theatre", "Winter Garden", "James Earl Jones", "Circle in the Square",
-      "New World Stages", "Stage 42", "Westside Theatre"],
-    "Broadway Direct": ["Lena Horne", "Gershwin", "Lunt-Fontanne", "Marquis", "Minskoff", "Nederlander Theatre", "Neil Simon", "Palace", "Richard Rodgers", "Stephen Sondheim"],
-    // ATG's seven Broadway houses, including the five ex-Jujamcyn theaters (off SeatGeek since May 2025).
-    "ATG Tickets": ["Hudson Theatre", "Lyric Theatre", "Al Hirschfeld", "August Wilson", "Eugene O'Neill", "St. James", "Walter Kerr"],
-    Ticketmaster: ["New Amsterdam"],
-    Roundabout: ["American Airlines", "Studio 54", "Todd Haimes"],
-    "Lincoln Center Theater": ["Vivian Beaumont", "Mitzi E. Newhouse", "Claire Tow"],
-    "Manhattan Theatre Club": ["Samuel J. Friedman", "New York City Center Stage"],
-    "Second Stage": ["Hayes Theat", "Tony Kiser"],
-    "New York City Center": ["New York City Center"],
-    "The Met": ["Metropolitan Opera House"],
-    "NYC Ballet": ["David H. Koch"],
-  };
+  // Who sells each theater's tickets first-hand: see OFFICIAL_BY_THEATER in shared.js.
   // Shows sold by their producing company rather than the theater's usual seller.
   const OFFICIAL_BY_SHOW = { "the-visitors": "Second Stage" };
   const INFO_THEATER = (slug, title) => { const t = (((window.TM_SCHEDULES && window.TM_SCHEDULES.info) || {})[slug] || {}).theater; return t && !/\btheaters$|get directions|available on|^(studio|stage)$/i.test(t) && (!title || t.toLowerCase() !== String(title).toLowerCase()) ? t : null; };
-  function officialFor(theater) {
-    if (!theater) return "Box office";
-    for (const [seller, list] of Object.entries(OFFICIAL_BY_THEATER)) if (list.some((n) => theater.startsWith(n))) return seller;
-    return "Box office";
-  }
+  const officialFor = (theater) => window.TM_LIB.officialFor(theater);
   const SHOWS = [...(LIVE ? LIVE.shows : []).filter((l) => !/^(find-by-date|tickets|calendar|gift-cards?)$/.test(l.slug))
     .map((l) => ({ ...l, title: String(l.title).replace(/\s+from\s+\$[\d,.]+\s*$/i, "") }))
     .filter((l, i, arr) => { const off = arr.findIndex((x) => x.slug === l.slug && x.scene === "off"); return i === (off >= 0 ? off : arr.findIndex((x) => x.slug === l.slug)); }), ...EXTRA_SHOWS].map((l) => ({ ...l, title: unent(l.title) })).map((l, i, arr) => {
@@ -560,7 +538,7 @@
   // (TodayTix ids from its official feed), otherwise DuckDuckGo's "jump to first result" on that site.
   const SELLER_SITE = { TodayTix: "todaytix.com/nyc/shows", SeatGeek: "seatgeek.com", "SeatGeek (official)": "seatgeek.com", Telecharge: "telecharge.com",
     "Broadway Direct": "broadwaydirect.com/show", "ATG Tickets": "atgtickets.com", Ticketmaster: "ticketmaster.com", Roundabout: "roundabouttheatre.org",
-    "Lincoln Center Theater": "lct.org", "Manhattan Theatre Club": "manhattantheatreclub.com", "Second Stage": "2st.com", "New York City Center": "nycitycenter.org",
+    "Lincoln Center Theater": "lct.org", "Manhattan Theatre Club": "manhattantheatreclub.com", "Criterion Ticketing": "criterionticketing.com", "The Shed": "theshed.org", "Second Stage": "2st.com", "New York City Center": "nycitycenter.org",
     "The Met": "metopera.org", "NYC Ballet": "nycballet.com" };
   function showLink(seller, show) {
     const tt = window.TM_TODAYTIX && window.TM_TODAYTIX.ids && window.TM_TODAYTIX.ids[show.slug];
@@ -587,6 +565,8 @@
     "Lincoln Center Theater": "https://www.lct.org",
     "Manhattan Theatre Club": "https://www.manhattantheatreclub.com",
     "Second Stage": "https://2st.com",
+    "Criterion Ticketing": "https://www.criterionticketing.com",
+    "The Shed": "https://theshed.org",
     "New York City Center": "https://www.nycitycenter.org",
     "The Met": "https://www.metopera.org/season/tickets/",
     "NYC Ballet": "https://www.nycballet.com",
@@ -1521,11 +1501,16 @@
       groups.get(k).push(o);
     });
     const lead = (g) => g.slice().sort((a, b) => a[key] - b[key])[0];
-    const offerHtml = [...groups.values()].map((g) => renderOffer(lead(g), g)).join("") + (naOffers.length ? `
+    // Official sellers first, then third-party and resale, each under its own heading.
+    const split = window.TM_LIB.splitOfficial([...groups.values()], lead);
+    const splitHead = (cls, title, note) => `<div class="seller-split ${cls}"><h3>${title}</h3><p class="muted">${note}</p></div>`;
+    const offerHtml = (split.official.length ? splitHead("official", "Official sellers", `${show.official === "Box office" ? "The theater's own ticketing" : esc(show.official)}, online or at the box office`) + split.official.map((g) => renderOffer(lead(g), g)).join("") : "")
+      + (split.other.length ? splitHead("third", "Third party &amp; resale", "Discount apps, ticket sites, resale, TKTS, and lotteries") + split.other.map((g) => renderOffer(lead(g), g)).join("") : "")
+      + (naOffers.length ? `
       <div class="na-section">
         <h3>No live prices right now</h3>
         <p class="muted">We can't get prices from these sellers yet. Tap through to check this performance on their site.</p>
-      </div>${naOffers.map((o) => renderOffer(o)).join("")}` : "");
+      </div>${(({ official, other }) => [...official, ...other])(window.TM_LIB.splitOfficial(naOffers)).map((o) => renderOffer(o)).join("")}` : "");
 
     const matches = target ? lows.filter((o) => o && o.total <= target).length : 0;
 

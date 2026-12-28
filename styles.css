@@ -718,3 +718,8 @@ details.insight.pi[open] > summary .pi-more::after { content: " ▴"; }
   details.insight.pi > summary .pi-more::after { display: inline-block; transition: transform .35s ease; content: " ▾"; }
   details.insight.pi[open] > summary .pi-more::after { transform: rotate(180deg); content: " ▾"; }
 }
+.seller-split { margin: 18px 0 8px; }
+.seller-split:first-of-type { margin-top: 6px; }
+.seller-split h3 { margin: 0 0 2px; font-size: 18px; }
+.seller-split p { margin: 0; font-size: 13px; }
+.seller-split.third { padding-top: 14px; border-top: 1px solid #e4dccd; }
