@@ -2,9 +2,9 @@
 window.TM_RUSH = {
  "source": "https://bwayrush.com/",
  "status": "ok",
- "weekOf": "12/21/26",
- "updatedAt": "2026-12-21T19:59:57.624Z",
- "lastAttemptAt": "2026-12-21T19:59:57.624Z",
+ "weekOf": "12/28/26",
+ "updatedAt": "2026-12-28T21:00:27.074Z",
+ "lastAttemptAt": "2026-12-28T21:00:27.074Z",
  "shows": {
   "860": {
    "title": "860",
@@ -658,12 +658,12 @@ window.TM_RUSH = {
    "theater": "John Golden Theatre",
    "deals": [
     {
-     "label": "$49 in-person",
+     "label": "$35 in-person",
      "url": "https://operationbroadway.com/tickets/",
      "type": "rush",
      "channel": "In-person",
      "platform": "Show website",
-     "price": 49
+     "price": 35
     },
     {
      "label": "$59 digital",
