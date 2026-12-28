@@ -20,9 +20,13 @@
     const tdfPath = window.TM_TDF && window.TM_TDF.ids && window.TM_TDF.ids[show.slug];
     const id = tdfPath && (tdfPath.match(/\/shows\/(\d+)\//) || [])[1];
     const key = tktsNorm(show.title);
-    return (TKTS_LIVE.boards || []).filter((b) => b.shows.some((x) => (id && x.tdfId === id) || tktsNorm(x.title) === key));
+    const today = isoDay(new Date());
+    return (TKTS_LIVE.boards || []).filter((b) => tktsSeenOk(show, today) && b.shows.some((x) => (id && x.tdfId === id) || tktsNorm(x.title) === key));
   }
-  const recentTkts = (show) => Object.values(TKTS_LIVE.recent || {}).find((x) => tktsMatch(show, x)) || null;
+  // Skip TKTS listings from before the show's first performance (a different show with the same name).
+  const isoDay = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const tktsSeenOk = (show, seen) => window.TM_LIB.tktsDateOk(show.previews && show.previews.date ? isoDay(show.previews.date) : null, seen);
+  const recentTkts = (show) => Object.values(TKTS_LIVE.recent || {}).find((x) => tktsMatch(show, x) && tktsSeenOk(show, x.last)) || null;
   const tktsMatch = (show, x) => {
     const tdfPath = window.TM_TDF && window.TM_TDF.ids && window.TM_TDF.ids[show.slug];
     const id = tdfPath && (tdfPath.match(/\/shows\/(\d+)\//) || [])[1];

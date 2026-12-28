@@ -48,3 +48,11 @@ test("split works on grouped cards via a pick function", () => {
   assert.equal(official.length, 1);
   assert.equal(other.length, 1);
 });
+
+test("a TKTS listing from before a show's first performance isn't that show", async () => {
+  const { tktsDateOk } = createRequire(import.meta.url)("../shared.js");
+  assert.equal(tktsDateOk("2027-03-02", "2026-11-25"), false); // The Heart: listed Nov 25, previews Mar 2
+  assert.equal(tktsDateOk("2026-12-15", "2026-12-27"), true);  // Awake and Sing!: in previews, on the board
+  assert.equal(tktsDateOk("2027-03-02", "2027-03-02"), true);  // first preview day counts
+  assert.equal(tktsDateOk(null, "2026-11-25"), true);          // no dates known: keep the match
+});

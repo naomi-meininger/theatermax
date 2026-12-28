@@ -182,7 +182,11 @@
     return { official, other };
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial };
+  // A TKTS listing seen on `seen` (YYYY-MM-DD) can't be this show if its first performance is later:
+  // TKTS only sells today's (and next-day matinee) seats, so it's another production with the same name.
+  const tktsDateOk = (firstPerf, seen) => !firstPerf || !seen || seen >= firstPerf;
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
