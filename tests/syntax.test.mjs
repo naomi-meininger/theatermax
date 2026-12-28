@@ -23,3 +23,10 @@ test("index.html loads shared.js before app.js, with the same version", () => {
   assert.ok(s && a, "both scripts are on the page");
   assert.ok(html.indexOf("shared.js") < html.indexOf("app.js"));
 });
+
+test("the price insight animates open and closed, except for people who ask for less motion", () => {
+  const css = readFileSync("styles.css", "utf8");
+  const block = css.slice(css.indexOf("@media (prefers-reduced-motion: no-preference) {\n  details.insight.pi"));
+  assert.match(block, /details\.insight\.pi::details-content \{[^}]*transition: block-size/);
+  assert.match(block, /details\.insight\.pi\[open\]::details-content \{ block-size: auto/);
+});

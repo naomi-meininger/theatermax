@@ -1051,12 +1051,8 @@
   // official sellers count from the theater; TKTS counts if it's on (or was recently on) the board.
   FILTERS.seller = [["all", "Any seller"], ["TodayTix", "TodayTix"], ["Hellotickets", "Hellotickets"], ["TKTS", "TKTS"],
     ["Broadway.com", "Broadway.com"], ["Telecharge", "Telecharge"], ["Broadway Direct", "Broadway Direct"], ["ATG Tickets", "ATG Tickets"], ["Ticketmaster", "Ticketmaster"]];
-  const sellsOn = (s, v) => v === "TodayTix" ? hasTT(s) || !!s.todaytixUrl
-    : v === "Broadway.com" ? !!(s.onSale && s.bdcUrl && s.bdcFrom != null)
-    : v === "Hellotickets" ? !!(HT.shows && HT.shows[s.slug])
-    : v === "TKTS" ? tktsBoardsFor(s).length > 0 || !!recentTkts(s)
-    : v === "Broadway Direct" ? s.official === v || !!(BD.shows && BD.shows[s.slug])
-    : s.official === v;
+  const sellsOn = (s, v) => window.TM_LIB.sellsOn(v, { tt: hasTT(s), todaytixUrl: s.todaytixUrl, onSale: s.onSale, bdcUrl: s.bdcUrl, bdcFrom: s.bdcFrom,
+    ht: !!(HT.shows && HT.shows[s.slug]), tkts: tktsBoardsFor(s).length > 0 || !!recentTkts(s), official: s.official, bd: !!(BD.shows && BD.shows[s.slug]) });
   const SCENE_HASH = { all: "#home", broadway: "#broadway", off: "#off-broadway", arts: "#opera-ballet" };
   function passes(s, f, skip) {
     if (s.status === "closed") return false;
@@ -1184,19 +1180,8 @@
   // codes), named by seller. Broadway.com's listed price is used only when no
   // seller with live prices has the show, and is labelled "listed" (it may not include fees).
   function realFrom(s) {
-    const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
-    const lowIn = (perfs, get) => { let m = null; for (const [k, p] of Object.entries(perfs || {})) { if (k.slice(0, 10) < today) continue; const v = get(p); if (Number.isFinite(v) && v > 0 && (m == null || v < m)) m = v; } return m; };
-    const c = [];
-    const tt = TT.shows && TT.shows[s.slug];
-    if (tt) c.push({ v: lowIn((tt.byQty && tt.byQty[2]) || tt.perfs, (p) => p.low), src: "TodayTix" });
-    const ht = HT.shows && HT.shows[s.slug];
-    if (ht) c.push({ v: lowIn(ht.perfs, (p) => p.byQty && p.byQty[2]), src: "Hellotickets" });
-    const bd = BD.shows && BD.shows[s.slug];
-    if (bd) c.push({ v: lowIn(bd.perfs, (p) => p.low), src: "Broadway Direct" });
-    validCodes(s).forEach((k) => c.push({ v: k.from, src: `code ${k.code}` }));
-    const allIn = c.filter((x) => x.v != null).sort((a, b) => a.v - b.v)[0];
-    if (allIn) return allIn;
-    return s.bdcFrom != null ? { v: s.bdcFrom, src: "Broadway.com (listed)" } : null;
+    return window.TM_LIB.cardFrom({ tt: TT.shows && TT.shows[s.slug], ht: HT.shows && HT.shows[s.slug], bd: BD.shows && BD.shows[s.slug],
+      codes: validCodes(s), bdcFrom: s.bdcFrom }, new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" }));
   }
 
   function cardHtml({ s }, i = 0) {
@@ -1665,8 +1650,7 @@
             // section (or any section), colored low / typical / high, the picked date outlined.
             const secPick = state.section !== "all" ? sectionsFor(show).find((x) => x.id === state.section) : null;
             const dayVal = (dt) => { const v = upcoming(dt).map((p) => secPick ? (liveBySection(show, p)[secPick.id] || {}).price : liveBest(show, p)).filter((x) => x != null).map(Number); return v.length ? Math.min(...v) : null; };
-            let days = DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).slice(0, 28);
-            while (days.length && days[days.length - 1].v == null) days.pop(); // stop where prices stop
+            const days = window.TM_LIB.trimDays(DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).slice(0, 28)); // stop where prices stop
             const vals = days.map((d) => d.v).filter((x) => x != null);
             const graph = (() => {
               if (vals.length < 5) return "";
@@ -1907,11 +1891,8 @@
       const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
       const ad = h ? window.TM_LIB.buyAdvice(h.perfs, today) : { verdict: null, n: 0 };
       const days = Math.round((new Date(key.slice(0, 10) + "T12:00:00Z") - new Date(today + "T12:00:00Z")) / 864e5);
-      const advice = days < 2 ? `<div class="advice none"><b>${days <= 0 ? "Tonight" : "Tomorrow"}</b> · <span class="muted">Too close to forecast. Same-day deals: TKTS, rush, and lotteries.</span></div>` : ad.verdict ? `<div class="advice ${ad.verdict}"><b>${{ buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict]}</b> · ${
-        ad.verdict === "buy" ? `For this show, prices have usually gone up about ${ad.pct}% in the last week before a performance.`
-        : ad.verdict === "wait" ? `For this show, prices have usually dropped about ${-ad.pct}% by the day of the show. Check TodayTix, TKTS and rush that day.`
-        : `For this show, prices have usually stayed about the same in the last week.`} <span class="muted">Early read from ${ad.n} recent performances since Dec 18, not a guarantee${today <= "2027-01-12" ? ". Most of these were holiday weeks, when prices run high, so this may change after New Year's" : ""}.</span></div>`
-        : `<div class="advice none"><b>Buy now or wait?</b> <span class="muted">We're still collecting this show's price history (${ad.n} of 4 performances needed). Check back in a few days.</span></div>`;
+      const t = window.TM_LIB.adviceText(ad, days, today);
+      const advice = `<div class="advice ${t.cls}"><b>${t.title}</b> · ${t.note ? `${t.body} <span class="muted">${t.note}</span>` : `<span class="muted">${t.body}</span>`}</div>`;
       if ((html || advice) && el.isConnected) el.innerHTML = advice + html;
     });
   }

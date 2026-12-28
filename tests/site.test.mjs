@@ -106,3 +106,44 @@ test("buy now or wait reads how prices moved before past performances", () => {
   assert.equal(buyAdvice(falling, "2027-01-09").verdict, "wait");
   assert.deepEqual(buyAdvice({ "2027-01-07 7:00 PM": mk(7, 100, 120) }, "2027-01-09"), { verdict: null, n: 1 });
 });
+
+const L = createRequire(import.meta.url)("../shared.js");
+
+test("a show card's 'from' price is the cheapest all-in price, named by seller", () => {
+  const today = "2027-01-05";
+  const tt = { byQty: { 2: { "2027-01-04 7:00 PM": { low: 40 }, "2027-01-06 7:00 PM": { low: 99 } } } }; // Jan 4 is past
+  const ht = { perfs: { "2027-01-07 7:00 PM": { byQty: { 2: 89 } } } };
+  const bd = { perfs: { "2027-01-08 7:00 PM": { low: 120 } } };
+  assert.deepEqual(L.cardFrom({ tt, ht, bd, bdcFrom: 50 }, today), { v: 89, src: "Hellotickets" });
+  assert.deepEqual(L.cardFrom({ tt, codes: [{ from: 79, code: "SAVE" }] }, today), { v: 79, src: "code SAVE" });
+  // Broadway.com's listed price only when no seller with live prices has the show.
+  assert.deepEqual(L.cardFrom({ bdcFrom: 64 }, today), { v: 64, src: "Broadway.com (listed)" });
+  assert.equal(L.cardFrom({}, today), null);
+});
+
+test("Sold on: which sellers sell a show", () => {
+  const f = { tt: false, todaytixUrl: null, onSale: true, bdcUrl: "https://www.broadway.com/shows/x/", bdcFrom: 64, ht: true, tkts: false, official: "Telecharge", bd: false };
+  assert.ok(L.sellsOn("Broadway.com", f));
+  assert.ok(L.sellsOn("Hellotickets", f));
+  assert.ok(L.sellsOn("Telecharge", f));
+  assert.ok(!L.sellsOn("TodayTix", f));
+  assert.ok(!L.sellsOn("Broadway Direct", f));
+  assert.ok(L.sellsOn("Broadway Direct", { ...f, bd: true })); // Broadway Direct also sells some non-Nederlander shows
+  assert.ok(!L.sellsOn("Broadway.com", { ...f, bdcFrom: null }));
+});
+
+test("price graph stops where prices stop", () => {
+  assert.deepEqual(L.trimDays([{ v: 1 }, { v: null }, { v: 2 }, { v: null }, { v: null }]).length, 3);
+  assert.deepEqual(L.trimDays([{ v: null }]), []);
+});
+
+test("buy now or wait: no forecast for tonight or tomorrow", () => {
+  assert.equal(L.adviceText({ verdict: "buy", pct: 20, n: 5 }, 0, "2027-02-01").title, "Tonight");
+  assert.equal(L.adviceText({ verdict: "buy", pct: 20, n: 5 }, 1, "2027-02-01").title, "Tomorrow");
+  const t = L.adviceText({ verdict: "buy", pct: 20, n: 5 }, 9, "2027-02-01");
+  assert.equal(t.title, "Buy now");
+  assert.match(t.body, /gone up about 20%/);
+  assert.doesNotMatch(t.note, /holiday/); // holiday caveat ends Jan 12
+  assert.match(L.adviceText({ verdict: "wait", pct: -10, n: 5 }, 9, "2027-01-02").note, /holiday weeks/);
+  assert.match(L.adviceText({ verdict: null, n: 2 }, 9, "2027-02-01").body, /2 of 4/);
+});

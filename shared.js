@@ -107,7 +107,43 @@
     return { verdict, pct, n: ratios.length };
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice };
+  // A show card's "from" price: the cheapest all-in price per ticket for any performance from
+  // today on (TodayTix and Hellotickets for 2 together, Broadway Direct, verified codes), named
+  // by seller; Broadway.com's listed price only when none of those has the show.
+  const cardFrom = ({ tt, ht, bd, codes = [], bdcFrom = null }, today) => {
+    const lowIn = (perfs, get) => { let m = null; for (const [k, p] of Object.entries(perfs || {})) { if (k.slice(0, 10) < today) continue; const v = get(p); if (Number.isFinite(v) && v > 0 && (m == null || v < m)) m = v; } return m; };
+    const c = [];
+    if (tt) c.push({ v: lowIn((tt.byQty && tt.byQty[2]) || tt.perfs, (p) => p.low), src: "TodayTix" });
+    if (ht) c.push({ v: lowIn(ht.perfs, (p) => p.byQty && p.byQty[2]), src: "Hellotickets" });
+    if (bd) c.push({ v: lowIn(bd.perfs, (p) => p.low), src: "Broadway Direct" });
+    codes.forEach((k) => c.push({ v: k.from, src: `code ${k.code}` }));
+    const best = c.filter((x) => x.v != null).sort((a, b) => a.v - b.v)[0];
+    return best || (bdcFrom != null ? { v: bdcFrom, src: "Broadway.com (listed)" } : null);
+  };
+
+  // "Sold on" filter: does seller v sell this show? facts = what we know about the show.
+  const sellsOn = (v, f) => v === "TodayTix" ? !!(f.tt || f.todaytixUrl)
+    : v === "Broadway.com" ? !!(f.onSale && f.bdcUrl && f.bdcFrom != null)
+    : v === "Hellotickets" ? !!f.ht
+    : v === "TKTS" ? !!f.tkts
+    : v === "Broadway Direct" ? f.official === v || !!f.bd
+    : f.official === v;
+
+  // Price graph days: drop the trailing days we have no prices for yet.
+  const trimDays = (days) => { const d = days.slice(); while (d.length && d[d.length - 1].v == null) d.pop(); return d; };
+
+  // What the "buy now or wait" line says. daysUntil = days from today to the performance.
+  const adviceText = (ad, daysUntil, today) => {
+    if (daysUntil < 2) return { cls: "none", title: daysUntil <= 0 ? "Tonight" : "Tomorrow", body: "Too close to forecast. Same-day deals: TKTS, rush, and lotteries." };
+    if (!ad || !ad.verdict) return { cls: "none", title: "Buy now or wait?", body: `We're still collecting this show's price history (${ad ? ad.n : 0} of 4 performances needed). Check back in a few days.` };
+    const body = ad.verdict === "buy" ? `For this show, prices have usually gone up about ${ad.pct}% in the last week before a performance.`
+      : ad.verdict === "wait" ? `For this show, prices have usually dropped about ${-ad.pct}% by the day of the show. Check TodayTix, TKTS, and rush that day.`
+      : "For this show, prices have usually stayed about the same in the last week.";
+    const note = `Early read from ${ad.n} recent performances since Dec 18, not a guarantee${today <= "2027-01-12" ? ". Most of these were holiday weeks, when prices run high, so this may change after New Year's" : ""}.`;
+    return { cls: ad.verdict, title: { buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict], body, note };
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

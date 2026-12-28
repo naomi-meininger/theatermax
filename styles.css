@@ -709,3 +709,12 @@ details.insight.pi > summary .pi-more { font-size: 13px; font-weight: 400; color
 details.insight.pi > summary .pi-more::after { content: " ▾"; }
 details.insight.pi[open] > summary { margin-bottom: 10px; }
 details.insight.pi[open] > summary .pi-more::after { content: " ▴"; }
+/* Price insight opens and closes smoothly (height + fade). Browsers without ::details-content just snap open. */
+@media (prefers-reduced-motion: no-preference) {
+  details.insight.pi { interpolate-size: allow-keywords; }
+  details.insight.pi::details-content { block-size: 0; opacity: 0; overflow: hidden;
+    transition: block-size .35s ease, opacity .25s ease, content-visibility .35s allow-discrete; }
+  details.insight.pi[open]::details-content { block-size: auto; opacity: 1; }
+  details.insight.pi > summary .pi-more::after { display: inline-block; transition: transform .35s ease; content: " ▾"; }
+  details.insight.pi[open] > summary .pi-more::after { transform: rotate(180deg); content: " ▾"; }
+}
