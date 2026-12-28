@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-28T00:03:15.004Z",
+ "checkedAt": "2026-12-28T00:33:32.969Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:59 PM",
+   "updated": "Sunday, 27 December 2026 07:24 PM",
    "shows": [
     {
      "title": "DOLLY: A True Original Musical",
@@ -18,51 +18,6 @@ window.TM_TKTS = {
      "lo": 108,
      "hi": 143,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 50,
-     "lo": 71,
-     "hi": 91,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 91,
-     "hi": 171,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 184,
-     "hi": 184,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 50,
-     "lo": 81,
-     "hi": 125,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 186,
-     "hi": 186,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-27"
@@ -71,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:59 PM",
+   "updated": "Sunday, 27 December 2026 07:24 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -99,24 +54,6 @@ window.TM_TKTS = {
      "lo": 48,
      "hi": 108,
      "time": "10:00 PM"
-    },
-    {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 77,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Perfect Crime",
-     "url": "https://www.tdf.org/shows/1681/perfect-crime",
-     "tdfId": "1681",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-27"
@@ -125,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:59 PM",
+   "updated": "Sunday, 27 December 2026 07:24 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -161,7 +98,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Sunday, 27 December 2026 06:59 PM",
+   "updated": "Sunday, 27 December 2026 07:24 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
