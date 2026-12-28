@@ -1693,11 +1693,12 @@
                 <rect x="0" y="${yT(lv.p75)}" width="${W}" height="${Math.max(1, yT(lv.p25) - yT(lv.p75))}" fill="#efe9dc"/>${bars}</svg>
                 <div class="pg-key"><span class="k low"></span>Low <span class="k typical"></span>Typical <span class="k high"></span>High</div></div>`;
             })();
-            return `<div class="insight pi ${overall}">
-              <p class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b></p>
+            // Collapsed by default so the price listings come first; remembers if you open it.
+            return `<details class="insight pi ${overall}" id="price-insight"${state.insightOpen ? " open" : ""}>
+              <summary class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b><span class="pi-more">Price graph, history &amp; buy now or wait</span></summary>
               ${graph}
               <p class="pi-sub">${sub} <span class="muted">Cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included. Bars run from the lowest to the highest price in the next two weeks.</span></p>
-              ${rows.map(bar).join("")}${hist}</div>`;
+              ${rows.map(bar).join("")}${hist}</details>`;
           })()}
           <div class="offers-head">
             ${perf.soldOut || !lowest(all, { noMember: false }) ? `<p class="sold-out-note">No tickets available for this performance right now. Seats can come back through resale or returns, so check again later, or try the lottery, rush, TKTS, or the box office.</p>` : ""}<h2>${fmtLong(dateObj.date)} · ${perf.time}${perf.special ? " · " + perf.special : ""}${holidayOn(dateObj.date) ? ` · ${holidayOn(dateObj.date).icon} ${holidayOn(dateObj.date).name}` : ""}</h2><p class="understudy-line">🎭 Who's on that night? <a href="${esc(understudyUrl(show))}" target="_blank" rel="noopener">Understudy reports on understudies.org ↗</a> <span class="muted">(community-reported; usually posted the day of)</span></p>${castNewsBox(show)}${perf.approx ? `<p class="muted" style="margin-top:-6px">*Curtain time not confirmed for this special performance. Check with the seller.</p>` : ""}
@@ -2004,6 +2005,7 @@
     else if (t.dataset.qty) state.qty = Math.min(8, Math.max(1, state.qty + +t.dataset.qty));
     rerenderShow();
   });
+  document.addEventListener("toggle", (e) => { if (e.target && e.target.id === "price-insight") state.insightOpen = e.target.open; }, true);
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closePreview();
     if ((e.key === "Enter" || e.key === " ") && e.target.matches(".sec")) { e.preventDefault(); e.target.dispatchEvent(new MouseEvent("click", { bubbles: true })); }

@@ -702,3 +702,10 @@ main { view-transition-name: page; }
 .advice.buy { background: #fbe9e0; } .advice.buy b { color: #9a3f17; }
 .advice.wait { background: #e3f3e8; } .advice.wait b { color: #1f6b3d; }
 .advice.steady b { color: #5a554c; }
+/* Price insight collapses to its headline */
+details.insight.pi > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0; }
+details.insight.pi > summary::-webkit-details-marker { display: none; }
+details.insight.pi > summary .pi-more { font-size: 13px; font-weight: 400; color: #6b6b6b; margin-left: auto; }
+details.insight.pi > summary .pi-more::after { content: " ▾"; }
+details.insight.pi[open] > summary { margin-bottom: 10px; }
+details.insight.pi[open] > summary .pi-more::after { content: " ▴"; }
