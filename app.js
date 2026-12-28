@@ -59,6 +59,16 @@
     const [price, seller] = v.sort((a, c) => a[0] - c[0])[0];
     return Object.assign(Number(price), { seller });
   };
+  // Cheapest all-in price per section right now: { orch: { price, seller }, ... }.
+  const liveBySection = (show, perf) => {
+    const out = {}, q = ttQty();
+    const add = (secs, seller) => Object.entries(secs || {}).forEach(([id, v]) => { if (Number.isFinite(v) && v > 0 && (!out[id] || v < out[id].price)) out[id] = { price: v, seller }; });
+    const t = ttFor(show, perf), h = htFor(show, perf), b = bdFor(show, perf);
+    if (t) add(t.secs, "TodayTix");
+    if (h && q && h.secsByQty) add(h.secsByQty[q], "Hellotickets");
+    if (b) add(b.secs, "Broadway Direct");
+    return out;
+  };
   const bdFor = (show, perf) => { const b = BD.shows && BD.shows[show.slug]; return b && b.perfs && b.perfs[perf.key] ? { ...b.perfs[perf.key], showUrl: b.url } : null; };
   // Dates TodayTix prices were loaded for: the next two weeks, plus a later show's first two weeks.
   // Far-out weeks are loaded for 2 tickets only.
@@ -1618,15 +1628,21 @@
 
         <section>
           ${(() => {
-            // Low / typical / high: this performance's best live price vs the show's other
-            // performances in the next two weeks (like Google Flights' price insight).
-            const now = liveBest(show, perf);
-            const others = DATES.slice(0, FIRST_WINDOW).flatMap((dt) => upcoming(dt).map((p) => liveBest(show, p))).filter((x) => x != null).map(Number);
-            const lv = now != null && window.TM_LIB.priceLevel(Number(now), others);
+            // Low / typical / high, section by section: this performance's cheapest seat in each
+            // section vs the same section at the show's other performances in the next two weeks.
             const hist = `<div class="price-history" data-history="${esc(show.slug)}|${esc(perf.key)}"></div>`;
-            if (!lv) return `<div class="insight">${hist}</div>`;
-            const word = { low: "low", typical: "typical", high: "high" }[lv.level];
-            return `<div class="insight ${lv.level}"><p><b>${money0(now)} on ${esc(now.seller)} is ${word}</b> for ${esc(show.title)}${ttQty() ? ` (${ttQty() === 1 ? "1 ticket" : ttQty() + " seats together"}, fees included)` : ""}. Most of its performances in the next two weeks are ${money0(lv.p25)}–${money0(lv.p75)}${lv.level === "high" ? `, and the cheapest is ${money0(lv.min)}` : ""}.</p>${hist}</div>`;
+            const mine = liveBySection(show, perf);
+            const others = DATES.slice(0, FIRST_WINDOW).flatMap((dt) => upcoming(dt)).map((p) => liveBySection(show, p));
+            const rows = sectionsFor(show).filter((sec) => mine[sec.id] && (state.section === "all" || state.section === sec.id)).map((sec) => {
+              const lv = window.TM_LIB.priceLevel(mine[sec.id].price, others.map((o) => o[sec.id] && o[sec.id].price).filter((x) => x != null));
+              return lv && { sec, now: mine[sec.id], lv };
+            }).filter(Boolean);
+            if (!rows.length) return `<div class="insight">${hist}</div>`;
+            const tag = { low: "Low", typical: "Typical", high: "High" };
+            return `<div class="insight by-section"><p><b>How this performance compares</b> <span class="muted">· cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included, vs this show's other performances in the next two weeks</span></p>
+              <table class="insight-table"><thead><tr><th>Section</th><th>This performance</th><th>Usual range</th><th></th></tr></thead><tbody>
+              ${rows.map((r) => `<tr><td>${esc(r.sec.name)}</td><td><b>${money0(r.now.price)}</b> <span class="muted">${esc(r.now.seller)}</span></td><td>${money0(r.lv.p25)}–${money0(r.lv.p75)}</td><td><span class="lvl ${r.lv.level}">${tag[r.lv.level]}</span></td></tr>`).join("")}
+              </tbody></table>${hist}</div>`;
           })()}
           <div class="offers-head">
             ${perf.soldOut || !lowest(all, { noMember: false }) ? `<p class="sold-out-note">No tickets available for this performance right now. Seats can come back through resale or returns, so check again later, or try the lottery, rush, TKTS, or the box office.</p>` : ""}<h2>${fmtLong(dateObj.date)} · ${perf.time}${perf.special ? " · " + perf.special : ""}${holidayOn(dateObj.date) ? ` · ${holidayOn(dateObj.date).icon} ${holidayOn(dateObj.date).name}` : ""}</h2><p class="understudy-line">🎭 Who's on that night? <a href="${esc(understudyUrl(show))}" target="_blank" rel="noopener">Understudy reports on understudies.org ↗</a> <span class="muted">(community-reported; usually posted the day of)</span></p>${castNewsBox(show)}${perf.approx ? `<p class="muted" style="margin-top:-6px">*Curtain time not confirmed for this special performance. Check with the seller.</p>` : ""}

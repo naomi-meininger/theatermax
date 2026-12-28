@@ -665,3 +665,11 @@ main { view-transition-name: page; }
 .hist svg { max-width: 100%; height: auto; }
 .hist-text { color: inherit; font-size: 13px; line-height: 1.45; }
 .hist-text span { color: #6b6b6b; }
+.insight.by-section { border-color: var(--line, #e3ddd2); background: transparent; }
+.insight-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 6px 0 10px; }
+.insight-table th { text-align: left; font-weight: 500; color: #6b6b6b; font-size: 12px; padding: 4px 6px; border-bottom: 1px solid var(--line, #e3ddd2); }
+.insight-table td { padding: 6px; border-bottom: 1px solid #f0ebe2; }
+.lvl { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.lvl.low { background: #e3f3e8; color: #1f6b3d; }
+.lvl.typical { background: #efece6; color: #5a554c; }
+.lvl.high { background: #fbe9e0; color: #9a3f17; }
