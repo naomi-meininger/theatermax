@@ -95,3 +95,14 @@ test("history chart uses all-in prices and says the change since a week ago", ()
 test("the site's price level matches the updater's", () => {
   assert.equal(sitePriceLevel(95, [100, 110, 120, 130, 140, 150]).level, "low");
 });
+
+const { buyAdvice } = createRequire(import.meta.url)("../shared.js");
+
+test("buy now or wait reads how prices moved before past performances", () => {
+  const mk = (day, early, late) => [[`2027-01-0${day - 6}`, early, null, null, null], [`2027-01-0${day - 1}`, late, null, null, null]];
+  const rising = { "2027-01-07 7:00 PM": mk(7, 100, 120), "2027-01-08 7:00 PM": mk(8, 100, 115), "2027-01-09 7:00 PM": mk(9, 100, 110), "2027-01-09 2:00 PM": mk(9, 100, 125) };
+  assert.deepEqual(buyAdvice(rising, "2027-01-09"), { verdict: "buy", pct: 20, n: 4 });
+  const falling = Object.fromEntries(Object.entries(rising).map(([k, r]) => [k, r.map((x, i) => (i ? [x[0], 80, null, null, null] : x))]));
+  assert.equal(buyAdvice(falling, "2027-01-09").verdict, "wait");
+  assert.deepEqual(buyAdvice({ "2027-01-07 7:00 PM": mk(7, 100, 120) }, "2027-01-09"), { verdict: null, n: 1 });
+});

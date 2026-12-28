@@ -698,3 +698,7 @@ main { view-transition-name: page; }
 .pg-key { font-size: 12px; color: #6b6b6b; display: flex; gap: 6px; align-items: center; margin-top: 2px; }
 .pg-key .k { width: 10px; height: 10px; border-radius: 2px; display: inline-block; margin-left: 8px; }
 .pg-key .k.low { background: #3c9a5f; } .pg-key .k.typical { background: #e5b93a; } .pg-key .k.high { background: #d0613a; }
+.advice { border-radius: 10px; padding: 8px 12px; margin: 4px 0 10px; font-size: 14px; background: #f4f1ea; }
+.advice.buy { background: #fbe9e0; } .advice.buy b { color: #9a3f17; }
+.advice.wait { background: #e3f3e8; } .advice.wait b { color: #1f6b3d; }
+.advice.steady b { color: #5a554c; }

@@ -1901,7 +1901,16 @@
     (HIST_CACHE[slug] ||= fetch(`data/history/${slug}.json?d=${v}`).then((r) => (r.ok ? r.json() : null)).catch(() => null)).then((h) => {
       const rows = h && h.perfs && h.perfs[key];
       const html = window.TM_LIB.historyChart(rows, { money: money0 });
-      if (html && el.isConnected) el.innerHTML = html;
+      // Buy now or wait: an early read from how this show's prices moved before past performances.
+      const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+      const ad = h ? window.TM_LIB.buyAdvice(h.perfs, today) : { verdict: null, n: 0 };
+      const days = Math.round((new Date(key.slice(0, 10) + "T12:00:00Z") - new Date(today + "T12:00:00Z")) / 864e5);
+      const advice = days < 2 ? "" : ad.verdict ? `<div class="advice ${ad.verdict}"><b>${{ buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict]}</b> · ${
+        ad.verdict === "buy" ? `For this show, prices have usually gone up about ${ad.pct}% in the last week before a performance.`
+        : ad.verdict === "wait" ? `For this show, prices have usually dropped about ${-ad.pct}% by the day of the show. Check TodayTix, TKTS and rush that day.`
+        : `For this show, prices have usually stayed about the same in the last week.`} <span class="muted">Early read from ${ad.n} recent performances since Dec 18, not a guarantee${today <= "2027-01-12" ? ". Most of these were holiday weeks, when prices run high, so this may change after New Year's" : ""}.</span></div>`
+        : `<div class="advice none"><b>Buy now or wait?</b> <span class="muted">We're still collecting this show's price history (${ad.n} of 4 performances needed). Check back in a few days.</span></div>`;
+      if ((html || advice) && el.isConnected) el.innerHTML = advice + html;
     });
   }
   new MutationObserver(() => fillHistory(document)).observe(document.documentElement, { childList: true, subtree: true });

@@ -83,7 +83,31 @@
       `</svg><div class="hist-text">Price history · ${head}: <b>${money(last[1])}</b> today, ${change}<br><span>${label}, tracked since ${fmtDay(pts[0][0])}${names.length < 3 && allIn.length >= 2 ? ". Other sellers join the chart once we have a week of their prices" : ""}</span></div></div>`;
   };
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart };
+  // "Buy now or wait?": how this show's prices moved as past performances got close, from our
+  // daily history. For each performance already played (or today), compare its price a week or
+  // more out with its price 0–1 days out (TodayTix, the seller tracked longest; Broadway Direct
+  // if TodayTix has none). Needs 4+ such performances; says how many it's based on.
+  const buyAdvice = (perfs, today) => {
+    const days = (a, b) => Math.round((new Date(b + "T12:00:00Z") - new Date(a + "T12:00:00Z")) / 864e5);
+    const ratios = [];
+    for (const [key, rows] of Object.entries(perfs || {})) {
+      const d = key.slice(0, 10);
+      if (d > today) continue;
+      for (const col of [1, 3]) {
+        const pts = rows.filter((r) => r[col] != null).map((r) => ({ before: days(r[0], d), v: r[col] }));
+        const early = pts.filter((p) => p.before >= 5).sort((a, b) => b.before - a.before)[0];
+        const late = pts.filter((p) => p.before <= 1).sort((a, b) => a.before - b.before)[0];
+        if (early && late) { ratios.push(late.v / early.v); break; }
+      }
+    }
+    if (ratios.length < 4) return { verdict: null, n: ratios.length };
+    ratios.sort((a, b) => a - b);
+    const med = ratios[Math.floor(ratios.length / 2)], pct = Math.round((med - 1) * 100);
+    const verdict = pct <= -5 ? "wait" : pct >= 5 ? "buy" : "steady";
+    return { verdict, pct, n: ratios.length };
+  };
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
