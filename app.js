@@ -1050,8 +1050,9 @@
   // "Sold on": shows a seller has. Live-price sellers count when we have their data for the show;
   // official sellers count from the theater; TKTS counts if it's on (or was recently on) the board.
   FILTERS.seller = [["all", "Any seller"], ["TodayTix", "TodayTix"], ["Hellotickets", "Hellotickets"], ["TKTS", "TKTS"],
-    ["Telecharge", "Telecharge"], ["Broadway Direct", "Broadway Direct"], ["ATG Tickets", "ATG Tickets"], ["Ticketmaster", "Ticketmaster"]];
+    ["Broadway.com", "Broadway.com"], ["Telecharge", "Telecharge"], ["Broadway Direct", "Broadway Direct"], ["ATG Tickets", "ATG Tickets"], ["Ticketmaster", "Ticketmaster"]];
   const sellsOn = (s, v) => v === "TodayTix" ? hasTT(s) || !!s.todaytixUrl
+    : v === "Broadway.com" ? !!(s.onSale && s.bdcUrl && s.bdcFrom != null)
     : v === "Hellotickets" ? !!(HT.shows && HT.shows[s.slug])
     : v === "TKTS" ? tktsBoardsFor(s).length > 0 || !!recentTkts(s)
     : v === "Broadway Direct" ? s.official === v || !!(BD.shows && BD.shows[s.slug])
@@ -1125,7 +1126,7 @@
         <div class="stats">
           <div class="stat"><strong>${LIST.length}</strong><span>${sc === "arts" ? where : "shows " + where}</span>${sc === "all" ? `<span class="stat-split">${["broadway", "off", "arts"].map((k) => `${LIST.filter((x) => sceneKey(x) === k).length} ${SCENE_LABEL[k]}`).join(" · ")}</span>` : ""}</div>
           <div class="stat"><strong>${playing}</strong><span>playing now</span></div>
-          <div class="stat"><strong>${SOURCES.length}</strong><span>ticket sources compared</span></div>
+          <div class="stat"><strong>${FILTERS.seller.length - 1}</strong><span>ticket sellers compared</span></div>
           <div class="stat"><strong>${withLot}</strong><span>with lottery or rush this week</span></div>
         </div>
         <p class="updated ${fresh.stale ? "stale" : ""}">${fresh.stale ? "⚠ " : "● "}${esc(fresh.text)}</p>
@@ -1660,8 +1661,40 @@
                   <div class="pi-ends"><span>${money0(lo)}</span><span>${money0(hi)}</span></div>
                 </div></div>`;
             };
+            // Price graph by date (like Google Flights): the cheapest seat each day for the chosen
+            // section (or any section), colored low / typical / high, the picked date outlined.
+            const secPick = state.section !== "all" ? sectionsFor(show).find((x) => x.id === state.section) : null;
+            const dayVal = (dt) => { const v = upcoming(dt).map((p) => secPick ? (liveBySection(show, p)[secPick.id] || {}).price : liveBest(show, p)).filter((x) => x != null).map(Number); return v.length ? Math.min(...v) : null; };
+            const days = DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).filter((d, j, arr) => j < 28);
+            const vals = days.map((d) => d.v).filter((x) => x != null);
+            const graph = (() => {
+              if (vals.length < 5) return "";
+              const lv = window.TM_LIB.priceLevel(vals[0], vals) || {};
+              const W = 640, H = 170, top = 22, base = 128, bw = W / days.length, max = Math.max(...vals);
+              const lvl = (v) => (v <= lv.p25 ? "low" : v >= lv.p75 ? "high" : "typical");
+              const minV = Math.min(...vals);
+              const bars = days.map((d, k) => {
+                const x = k * bw + 2, w = bw - 4, label = d.dt.date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+                const dow = d.dt.date.toLocaleDateString("en-US", { weekday: "narrow" }), dnum = d.dt.date.getDate();
+                const sel = d.i === state.dateIdx, mon = d.dt.date.getDay() === 1 && k > 0;
+                const sep = mon ? `<line x1="${k * bw}" y1="${top - 8}" x2="${k * bw}" y2="${base + 30}" stroke="#d9d2c5" stroke-dasharray="2 3"/>` : "";
+                if (d.v == null) return `${sep}<text x="${x + w / 2}" y="${base + 14}" text-anchor="middle" class="pg-d">${dow}</text><text x="${x + w / 2}" y="${base + 27}" text-anchor="middle" class="pg-n">${dnum}</text>`;
+                const h = Math.max(4, ((d.v) / max) * (base - top)), y = base - h;
+                return `${sep}<g data-date="${d.i}" class="pg-bar ${lvl(d.v)}${sel ? " sel" : ""}" role="button" tabindex="0" aria-label="${label}: from ${money0(d.v)}">
+                  <title>${label}: from ${money0(d.v)}</title><rect x="${x}" y="${top - 8}" width="${w}" height="${base + 30 - top + 8}" fill="transparent"/>
+                  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>
+                  ${sel || d.v === minV ? `<text x="${x + w / 2}" y="${y - 5}" text-anchor="middle" class="pg-v">${money0(d.v)}</text>` : ""}
+                  <text x="${x + w / 2}" y="${base + 14}" text-anchor="middle" class="pg-d">${dow}</text><text x="${x + w / 2}" y="${base + 27}" text-anchor="middle" class="pg-n">${dnum}</text></g>`;
+              }).join("");
+              const yT = (v) => base - (v / max) * (base - top);
+              return `<div class="pg"><div class="pg-title">Cheapest ${secPick ? esc(secPick.name) : "seat"} by date <span class="muted">· tap a bar to pick that date · shaded band = usual range (${money0(lv.p25)}–${money0(lv.p75)})</span></div>
+                <svg viewBox="0 0 ${W} ${H}" width="100%" role="group" aria-label="Cheapest price by date">
+                <rect x="0" y="${yT(lv.p75)}" width="${W}" height="${Math.max(1, yT(lv.p25) - yT(lv.p75))}" fill="#efe9dc"/>${bars}</svg>
+                <div class="pg-key"><span class="k low"></span>Low <span class="k typical"></span>Typical <span class="k high"></span>High</div></div>`;
+            })();
             return `<div class="insight pi ${overall}">
               <p class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b></p>
+              ${graph}
               <p class="pi-sub">${sub} <span class="muted">Cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included. Bars run from the lowest to the highest price in the next two weeks.</span></p>
               ${rows.map(bar).join("")}${hist}</div>`;
           })()}
