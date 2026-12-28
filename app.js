@@ -1665,7 +1665,8 @@
             // section (or any section), colored low / typical / high, the picked date outlined.
             const secPick = state.section !== "all" ? sectionsFor(show).find((x) => x.id === state.section) : null;
             const dayVal = (dt) => { const v = upcoming(dt).map((p) => secPick ? (liveBySection(show, p)[secPick.id] || {}).price : liveBest(show, p)).filter((x) => x != null).map(Number); return v.length ? Math.min(...v) : null; };
-            const days = DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).filter((d, j, arr) => j < 28);
+            let days = DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).slice(0, 28);
+            while (days.length && days[days.length - 1].v == null) days.pop(); // stop where prices stop
             const vals = days.map((d) => d.v).filter((x) => x != null);
             const graph = (() => {
               if (vals.length < 5) return "";
@@ -1905,7 +1906,7 @@
       const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
       const ad = h ? window.TM_LIB.buyAdvice(h.perfs, today) : { verdict: null, n: 0 };
       const days = Math.round((new Date(key.slice(0, 10) + "T12:00:00Z") - new Date(today + "T12:00:00Z")) / 864e5);
-      const advice = days < 2 ? "" : ad.verdict ? `<div class="advice ${ad.verdict}"><b>${{ buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict]}</b> · ${
+      const advice = days < 2 ? `<div class="advice none"><b>${days <= 0 ? "Tonight" : "Tomorrow"}</b> · <span class="muted">Too close to forecast. Same-day deals: TKTS, rush, and lotteries.</span></div>` : ad.verdict ? `<div class="advice ${ad.verdict}"><b>${{ buy: "Buy now", wait: "Waiting may pay off", steady: "No rush" }[ad.verdict]}</b> · ${
         ad.verdict === "buy" ? `For this show, prices have usually gone up about ${ad.pct}% in the last week before a performance.`
         : ad.verdict === "wait" ? `For this show, prices have usually dropped about ${-ad.pct}% by the day of the show. Check TodayTix, TKTS and rush that day.`
         : `For this show, prices have usually stayed about the same in the last week.`} <span class="muted">Early read from ${ad.n} recent performances since Dec 18, not a guarantee${today <= "2027-01-12" ? ". Most of these were holiday weeks, when prices run high, so this may change after New Year's" : ""}.</span></div>`
