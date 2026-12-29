@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T23:25:29.466Z",
+ "checkedAt": "2026-12-29T23:40:37.281Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:14 PM",
+   "updated": "Tuesday, 29 December 2026 06:31 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -27,6 +27,15 @@ window.TM_TKTS = {
      "lo": 77,
      "hi": 77,
      "time": "7:00 PM"
+    },
+    {
+     "title": "DOLLY: A True Original Musical",
+     "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
+     "tdfId": "23392",
+     "pct": 30,
+     "lo": 108,
+     "hi": 156,
+     "time": "8:00 PM"
     },
     {
      "title": "Galileo",
@@ -56,6 +65,15 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
+     "title": "Schmigadoon!",
+     "url": "https://www.tdf.org/shows/22904/schmigadoon",
+     "tdfId": "22904",
+     "pct": 40,
+     "lo": 148,
+     "hi": 148,
+     "time": "7:00 PM"
+    },
+    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -71,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:14 PM",
+   "updated": "Tuesday, 29 December 2026 06:31 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -143,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:14 PM",
+   "updated": "Tuesday, 29 December 2026 06:31 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -287,7 +305,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:14 PM",
+   "updated": "Tuesday, 29 December 2026 06:31 PM",
    "shows": [
     {
      "title": "Amaze Magic",
