@@ -2,7 +2,7 @@
 window.TM_TDF = {
   "status": "ok",
   "source": "https://www.tdf.org/on-stage/show-finder/",
-  "updatedAt": "2026-12-22T17:53:15.628Z",
+  "updatedAt": "2026-12-29T18:25:30.001Z",
   "ids": {
     "860": "/shows/23349/860/",
     "lost-lear": "/shows/23651/lost-lear/",
@@ -284,7 +284,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Never",
+      "tkts": "Frequently",
       "fullPrice": "$66.08 - $368.48"
     },
     "dirty-dancing": {
@@ -440,7 +440,7 @@ window.TM_TDF = {
       "member": null,
       "memberAvailable": false,
       "memberPrice": null,
-      "tkts": "Occasionally",
+      "tkts": "Rarely",
       "fullPrice": "$109.00 - $269.00"
     },
     "travesty": {
