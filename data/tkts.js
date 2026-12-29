@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T22:24:59.230Z",
+ "checkedAt": "2026-12-29T22:55:14.468Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 05:21 PM",
+   "updated": "Tuesday, 29 December 2026 05:38 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -47,15 +47,6 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 50,
-     "lo": 111,
-     "hi": 126,
-     "time": "7:00 PM"
-    },
-    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -71,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 05:21 PM",
+   "updated": "Tuesday, 29 December 2026 05:38 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -170,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 05:21 PM",
+   "updated": "Tuesday, 29 December 2026 05:38 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -314,7 +305,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 05:21 PM",
+   "updated": "Tuesday, 29 December 2026 05:38 PM",
    "shows": [
     {
      "title": "Amaze Magic",
