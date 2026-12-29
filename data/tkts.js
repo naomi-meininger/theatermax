@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T21:39:40.154Z",
+ "checkedAt": "2026-12-29T21:54:46.991Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:28 PM",
+   "updated": "Tuesday, 29 December 2026 04:43 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:28 PM",
+   "updated": "Tuesday, 29 December 2026 04:43 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -188,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:28 PM",
+   "updated": "Tuesday, 29 December 2026 04:43 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -332,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:28 PM",
+   "updated": "Tuesday, 29 December 2026 04:43 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -395,6 +395,15 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 70,
      "hi": 70,
+     "time": "5:00 PM"
+    },
+    {
+     "title": "Traitorz: The Unauthorized Musical Parody",
+     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
+     "tdfId": "23594",
+     "pct": 50,
+     "lo": 59,
+     "hi": 59,
      "time": "5:00 PM"
     }
    ],
