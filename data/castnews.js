@@ -2,7 +2,7 @@
 // News headlines (headline, date, and link only) from Playbill's public news RSS feed, last 7 days:
 // cast changes, interviews, and show news.
 window.TM_CASTNEWS = {
- "updatedAt": "2026-12-25T01:29:06.800Z",
+ "updatedAt": "2026-12-29T07:28:21.507Z",
  "items": [
   {
    "title": "Galileo Delays Broadway Closing With 2-Week Extension, Free Educator Tickets",
@@ -11,14 +11,6 @@ window.TM_CASTNEWS = {
    "slug": "galileo",
    "kind": "show",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Understudies From The Rocky Horror Show, The Lost Boys, More Step Into the Spotlight December 21",
-   "link": "https://playbill.com/article/understudies-from-the-rocky-horror-show-the-lost-boys-more-step-into-the-spotlight-december-21",
-   "source": "Playbill",
-   "slug": "the-rocky-horror-show",
-   "kind": "understudy",
-   "date": "2026-12-21"
   }
  ]
 };
