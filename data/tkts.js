@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T23:40:37.281Z",
+ "checkedAt": "2026-12-29T23:55:44.153Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:31 PM",
+   "updated": "Tuesday, 29 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:31 PM",
+   "updated": "Tuesday, 29 December 2026 06:35 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -161,7 +161,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:31 PM",
+   "updated": "Tuesday, 29 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -216,15 +216,6 @@ window.TM_TKTS = {
      "lo": 66,
      "hi": 101,
      "time": "1:00 PM"
-    },
-    {
-     "title": "Maybe Happy Ending",
-     "url": "https://www.tdf.org/shows/21710/maybe-happy-ending",
-     "tdfId": "21710",
-     "pct": 40,
-     "lo": 132,
-     "hi": 141,
-     "time": "2:00 PM"
     },
     {
      "title": "Now You See Me Live",
@@ -305,7 +296,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:31 PM",
+   "updated": "Tuesday, 29 December 2026 06:35 PM",
    "shows": [
     {
      "title": "Amaze Magic",
