@@ -2,40 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T00:15:59.571Z",
+ "checkedAt": "2026-12-29T00:46:13.161Z",
  "boards": [
-  {
-   "booth": "times-square",
-   "kind": "broadway",
-   "status": "open",
-   "updated": "Monday, 28 December 2026 06:58 PM",
-   "shows": [
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 98,
-     "hi": 192,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Oh, Mary!",
-     "url": "https://www.tdf.org/shows/21288/oh-mary",
-     "tdfId": "21288",
-     "pct": 50,
-     "lo": 163,
-     "hi": 163,
-     "time": "7:30 PM"
-    }
-   ],
-   "day": "2026-12-28"
-  },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Monday, 28 December 2026 06:58 PM",
+   "updated": "Monday, 28 December 2026 07:30 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -65,15 +38,6 @@ window.TM_TKTS = {
      "time": "10:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -98,7 +62,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Monday, 28 December 2026 06:58 PM",
+   "updated": "Monday, 28 December 2026 07:30 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -224,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Monday, 28 December 2026 06:58 PM",
+   "updated": "Monday, 28 December 2026 07:30 PM",
    "shows": [
     {
      "title": "Amaze Magic",
