@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T21:09:27.878Z",
+ "checkedAt": "2026-12-29T21:39:40.154Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:01 PM",
+   "updated": "Tuesday, 29 December 2026 04:28 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -65,6 +65,15 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
+     "pct": 50,
+     "lo": 111,
+     "hi": 126,
+     "time": "7:00 PM"
+    },
+    {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
      "tdfId": "22915",
@@ -72,15 +81,6 @@ window.TM_TKTS = {
      "lo": 86,
      "hi": 101,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 78,
-     "hi": 113,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-29"
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:01 PM",
+   "updated": "Tuesday, 29 December 2026 04:28 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -117,15 +117,6 @@ window.TM_TKTS = {
      "lo": 134,
      "hi": 134,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Christmas Spectacular w/ the Radio City Rockettes",
-     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
-     "tdfId": "10181",
-     "pct": 50,
-     "lo": 58,
-     "hi": 148,
-     "time": "5:00 PM"
     },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -189,15 +180,6 @@ window.TM_TKTS = {
      "lo": 59,
      "hi": 59,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
     }
    ],
    "day": "2026-12-29"
@@ -206,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:01 PM",
+   "updated": "Tuesday, 29 December 2026 04:28 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -317,15 +299,6 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
-     "title": "The Lost Boys",
-     "url": "https://www.tdf.org/shows/22920/the-lost-boys",
-     "tdfId": "22920",
-     "pct": 40,
-     "lo": 107,
-     "hi": 161,
-     "time": "2:00 PM"
-    },
-    {
      "title": "The Outsiders",
      "url": "https://www.tdf.org/shows/19937/the-outsiders",
      "tdfId": "19937",
@@ -359,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 04:01 PM",
+   "updated": "Tuesday, 29 December 2026 04:28 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -431,7 +404,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 03:11 PM",
+   "updated": "Tuesday, 29 December 2026 04:22 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -446,9 +419,9 @@ window.TM_TKTS = {
      "title": "Blue Man Group: A New Holiday Surprise",
      "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
      "tdfId": "23551",
-     "pct": 40,
-     "lo": 80,
-     "hi": 80,
+     "pct": 20,
+     "lo": 77,
+     "hi": 77,
      "time": "7:00 PM"
     },
     {
@@ -488,31 +461,13 @@ window.TM_TKTS = {
      "time": "7:30 PM"
     },
     {
-     "title": "Paranormal Activity",
-     "url": "https://www.tdf.org/shows/23295/paranormal-activity",
-     "tdfId": "23295",
-     "pct": 40,
-     "lo": 82,
-     "hi": 130,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 119,
-     "hi": 136,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
+     "title": "Six",
+     "url": "https://www.tdf.org/shows/17685/six",
+     "tdfId": "17685",
      "pct": 50,
-     "lo": 161,
-     "hi": 186,
-     "time": "7:30 PM"
+     "lo": 111,
+     "hi": 126,
+     "time": "7:00 PM"
     },
     {
      "title": "The Rocky Horror Show",
@@ -539,7 +494,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 03:11 PM",
+   "updated": "Tuesday, 29 December 2026 04:22 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -602,15 +557,6 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 49,
      "hi": 57,
-     "time": "3:30 PM"
-    },
-    {
-     "title": "Perfect Crime",
-     "url": "https://www.tdf.org/shows/1681/perfect-crime",
-     "tdfId": "1681",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
      "time": "8:00 PM"
     }
    ],
@@ -620,7 +566,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 03:11 PM",
+   "updated": "Tuesday, 29 December 2026 04:22 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -773,7 +719,7 @@ window.TM_TKTS = {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 03:11 PM",
+   "updated": "Tuesday, 29 December 2026 04:22 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -906,7 +852,7 @@ window.TM_TKTS = {
   "17685": {
    "title": "Six",
    "tdfId": "17685",
-   "last": "2026-12-27"
+   "last": "2026-12-29"
   },
   "18033": {
    "title": "MJ The Musical",
