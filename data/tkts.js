@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T22:11:54.346Z",
+ "checkedAt": "2026-12-30T22:42:05.548Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:51 PM",
+   "updated": "Wednesday, 30 December 2026 05:28 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:51 PM",
+   "updated": "Wednesday, 30 December 2026 05:28 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -126,15 +126,6 @@ window.TM_TKTS = {
      "lo": 37,
      "hi": 67,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Friends! The Musical Parody",
-     "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
-     "tdfId": "18504",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "5:30 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -188,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:51 PM",
+   "updated": "Wednesday, 30 December 2026 05:28 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -206,7 +197,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:51 PM",
+   "updated": "Wednesday, 30 December 2026 05:28 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
