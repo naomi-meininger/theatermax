@@ -2,31 +2,22 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-29T23:55:44.153Z",
+ "checkedAt": "2026-12-30T00:10:55.257Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:35 PM",
+   "updated": "Tuesday, 29 December 2026 07:03 PM",
    "shows": [
     {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 61,
-     "hi": 116,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Blue Man Group: A New Holiday Surprise",
-     "url": "https://www.tdf.org/shows/23551/blue-man-group-a-new-holiday-surprise",
-     "tdfId": "23551",
-     "pct": 20,
-     "lo": 77,
-     "hi": 77,
-     "time": "7:00 PM"
+     "title": "& Juliet",
+     "url": "https://www.tdf.org/shows/19001/and-juliet",
+     "tdfId": "19001",
+     "pct": 40,
+     "lo": 132,
+     "hi": 132,
+     "time": "7:30 PM"
     },
     {
      "title": "DOLLY: A True Original Musical",
@@ -38,24 +29,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 40,
-     "lo": 113,
-     "hi": 113,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 111,
-     "hi": 111,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Now You See Me Live",
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
@@ -63,15 +36,6 @@ window.TM_TKTS = {
      "lo": 80,
      "hi": 185,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
-     "pct": 40,
-     "lo": 148,
-     "hi": 148,
-     "time": "7:00 PM"
     },
     {
      "title": "The Rocky Horror Show",
@@ -89,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:35 PM",
+   "updated": "Tuesday, 29 December 2026 07:03 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -119,15 +83,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
-     "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
-    },
-    {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
      "tdfId": "18504",
@@ -144,15 +99,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "7:00 PM"
     }
    ],
    "day": "2026-12-29"
@@ -161,7 +107,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:35 PM",
+   "updated": "Tuesday, 29 December 2026 07:03 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -296,7 +242,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 06:35 PM",
+   "updated": "Tuesday, 29 December 2026 07:03 PM",
    "shows": [
     {
      "title": "Amaze Magic",
