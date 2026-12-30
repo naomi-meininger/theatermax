@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T22:42:05.548Z",
+ "checkedAt": "2026-12-30T23:12:16.408Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 05:28 PM",
+   "updated": "Wednesday, 30 December 2026 06:03 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -27,15 +27,6 @@ window.TM_TKTS = {
      "lo": 100,
      "hi": 129,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 30,
-     "lo": 129,
-     "hi": 129,
-     "time": "7:00 PM"
     },
     {
      "title": "Its A Wonderful Life: A Live Radio Play",
@@ -72,15 +63,6 @@ window.TM_TKTS = {
      "lo": 86,
      "hi": 101,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 73,
-     "hi": 113,
-     "time": "7:30 PM"
     }
    ],
    "day": "2026-12-30"
@@ -89,17 +71,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 05:28 PM",
+   "updated": "Wednesday, 30 December 2026 06:03 PM",
    "shows": [
-    {
-     "title": "A Christmas Carol the Musical",
-     "url": "https://www.tdf.org/shows/18528/a-christmas-carol-the-musical",
-     "tdfId": "18528",
-     "pct": 50,
-     "lo": 36,
-     "hi": 41,
-     "time": "7:00 PM"
-    },
     {
      "title": "A Kidman Carol",
      "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
@@ -119,13 +92,22 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Divine: Beyond The Flamingos!",
-     "url": "https://www.tdf.org/shows/23456/divine-beyond-the-flamingos",
-     "tdfId": "23456",
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
      "pct": 50,
-     "lo": 37,
-     "hi": 67,
-     "time": "7:30 PM"
+     "lo": 68,
+     "hi": 123,
+     "time": "7:00 PM"
+    },
+    {
+     "title": "Christmas Spectacular w/ the Radio City Rockettes",
+     "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
+     "tdfId": "10181",
+     "pct": 50,
+     "lo": 58,
+     "hi": 108,
+     "time": "10:00 PM"
     },
     {
      "title": "Friends! The Musical Parody",
@@ -135,15 +117,6 @@ window.TM_TKTS = {
      "lo": 49,
      "hi": 57,
      "time": "8:30 PM"
-    },
-    {
-     "title": "Heated Rivalry: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23194/heated-rivalry-the-unauthorized-musical-parody",
-     "tdfId": "23194",
-     "pct": 30,
-     "lo": 90,
-     "hi": 111,
-     "time": "7:00 PM"
     },
     {
      "title": "Perfect Crime",
@@ -179,7 +152,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 05:28 PM",
+   "updated": "Wednesday, 30 December 2026 06:03 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -197,7 +170,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 05:28 PM",
+   "updated": "Wednesday, 30 December 2026 06:03 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -223,7 +196,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 30 December 2026 03:28 PM",
    "shows": [
     {
@@ -304,7 +277,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "off",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 30 December 2026 03:28 PM",
    "shows": [
     {
@@ -376,7 +349,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-broadway",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 30 December 2026 03:28 PM",
    "shows": [
     {
@@ -394,7 +367,7 @@ window.TM_TKTS = {
   {
    "booth": "lincoln-center",
    "kind": "tomorrow-off",
-   "status": "open",
+   "status": "closed",
    "updated": "Wednesday, 30 December 2026 03:28 PM",
    "shows": [
     {
