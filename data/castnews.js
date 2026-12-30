@@ -2,15 +2,6 @@
 // News headlines (headline, date, and link only) from Playbill's public news RSS feed, last 7 days:
 // cast changes, interviews, and show news.
 window.TM_CASTNEWS = {
- "updatedAt": "2026-12-29T07:28:21.507Z",
- "items": [
-  {
-   "title": "Galileo Delays Broadway Closing With 2-Week Extension, Free Educator Tickets",
-   "link": "https://playbill.com/article/galileo-delays-broadway-closing-with-2-week-extension-free-educator-tickets",
-   "source": "Playbill",
-   "slug": "galileo",
-   "kind": "show",
-   "date": "2026-12-22"
-  }
- ]
+ "updatedAt": "2026-12-30T06:53:56.520Z",
+ "items": []
 };
