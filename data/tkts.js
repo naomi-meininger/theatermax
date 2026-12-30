@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T21:41:41.572Z",
+ "checkedAt": "2026-12-30T21:56:47.667Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:27 PM",
+   "updated": "Wednesday, 30 December 2026 04:50 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:27 PM",
+   "updated": "Wednesday, 30 December 2026 04:50 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -188,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:27 PM",
+   "updated": "Wednesday, 30 December 2026 04:50 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -206,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 04:27 PM",
+   "updated": "Wednesday, 30 December 2026 04:50 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
