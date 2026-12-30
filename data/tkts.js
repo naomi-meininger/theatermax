@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T00:10:55.257Z",
+ "checkedAt": "2026-12-30T00:26:02.192Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 07:03 PM",
+   "updated": "Tuesday, 29 December 2026 07:05 PM",
    "shows": [
     {
      "title": "& Juliet",
@@ -53,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 07:03 PM",
+   "updated": "Tuesday, 29 December 2026 07:05 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -107,7 +107,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 07:03 PM",
+   "updated": "Tuesday, 29 December 2026 07:05 PM",
    "shows": [
     {
      "title": "Blue Man Group: A New Holiday Surprise",
@@ -134,15 +134,6 @@ window.TM_TKTS = {
      "pct": 30,
      "lo": 102,
      "hi": 129,
-     "time": "2:00 PM"
-    },
-    {
-     "title": "Downstate",
-     "url": "https://www.tdf.org/shows/23521/downstate",
-     "tdfId": "23521",
-     "pct": 50,
-     "lo": 92,
-     "hi": 102,
      "time": "2:00 PM"
     },
     {
@@ -242,7 +233,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Tuesday, 29 December 2026 07:03 PM",
+   "updated": "Tuesday, 29 December 2026 07:05 PM",
    "shows": [
     {
      "title": "Amaze Magic",
