@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T20:41:20.184Z",
+ "checkedAt": "2026-12-30T21:41:41.572Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 03:29 PM",
+   "updated": "Wednesday, 30 December 2026 04:27 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -89,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 03:29 PM",
+   "updated": "Wednesday, 30 December 2026 04:27 PM",
    "shows": [
     {
      "title": "A Christmas Carol the Musical",
@@ -168,27 +168,9 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/22731/slam-frank",
      "tdfId": "22731",
      "pct": 30,
-     "lo": 70,
-     "hi": 70,
-     "time": "5:00 PM"
-    },
-    {
-     "title": "Slam Frank",
-     "url": "https://www.tdf.org/shows/22731/slam-frank",
-     "tdfId": "22731",
-     "pct": 30,
      "lo": 56,
      "hi": 70,
      "time": "9:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "5:00 PM"
     },
     {
      "title": "Traitorz: The Unauthorized Musical Parody",
@@ -206,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 03:29 PM",
+   "updated": "Wednesday, 30 December 2026 04:27 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -224,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 03:29 PM",
+   "updated": "Wednesday, 30 December 2026 04:27 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
