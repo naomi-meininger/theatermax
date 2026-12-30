@@ -2,6 +2,15 @@
 // News headlines (headline, date, and link only) from Playbill's public news RSS feed, last 7 days:
 // cast changes, interviews, and show news.
 window.TM_CASTNEWS = {
- "updatedAt": "2026-12-30T06:53:56.520Z",
- "items": []
+ "updatedAt": "2026-12-30T17:11:05.952Z",
+ "items": [
+  {
+   "title": "Video: Go Backstage With Derek Klena in Broadway's The Great Gatsby",
+   "link": "https://playbill.com/article/video-go-backstage-with-derek-klena-in-broadways-the-great-gatsby",
+   "source": "Playbill",
+   "slug": "the-great-gatsby",
+   "kind": "interview",
+   "date": "2026-12-30"
+  }
+ ]
 };
