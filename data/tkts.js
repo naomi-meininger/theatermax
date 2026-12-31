@@ -2,32 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-31T00:21:57.188Z",
+ "checkedAt": "2026-12-31T00:52:09.572Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 07:11 PM",
+   "updated": "Wednesday, 30 December 2026 07:45 PM",
    "shows": [
-    {
-     "title": "DOLLY: A True Original Musical",
-     "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
-     "tdfId": "23392",
-     "pct": 30,
-     "lo": 100,
-     "hi": 129,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Operation Mincemeat",
-     "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
-     "tdfId": "22082",
-     "pct": 30,
-     "lo": 184,
-     "hi": 184,
-     "time": "7:30 PM"
-    },
     {
      "title": "The Rocky Horror Show",
      "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
@@ -44,7 +26,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 07:11 PM",
+   "updated": "Wednesday, 30 December 2026 07:45 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
@@ -89,7 +71,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 07:11 PM",
+   "updated": "Wednesday, 30 December 2026 07:45 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -107,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 07:11 PM",
+   "updated": "Wednesday, 30 December 2026 07:45 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
