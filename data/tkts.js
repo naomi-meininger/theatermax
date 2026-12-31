@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-31T00:12:42.324Z",
+ "checkedAt": "2026-12-31T00:21:57.188Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:58 PM",
+   "updated": "Wednesday, 30 December 2026 07:11 PM",
    "shows": [
     {
      "title": "DOLLY: A True Original Musical",
@@ -44,26 +44,8 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:58 PM",
+   "updated": "Wednesday, 30 December 2026 07:11 PM",
    "shows": [
-    {
-     "title": "A Kidman Carol",
-     "url": "https://www.tdf.org/shows/23586/a-kidman-carol",
-     "tdfId": "23586",
-     "pct": 40,
-     "lo": 51,
-     "hi": 75,
-     "time": "8:00 PM"
-    },
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 134,
-     "hi": 134,
-     "time": "8:00 PM"
-    },
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
      "url": "https://www.tdf.org/shows/10181/christmas-spectacular-w-the-radio-city-rockettes",
@@ -99,15 +81,6 @@ window.TM_TKTS = {
      "lo": 56,
      "hi": 70,
      "time": "9:00 PM"
-    },
-    {
-     "title": "Traitorz: The Unauthorized Musical Parody",
-     "url": "https://www.tdf.org/shows/23594/traitorz-the-unauthorized-musical-parody",
-     "tdfId": "23594",
-     "pct": 50,
-     "lo": 59,
-     "hi": 59,
-     "time": "8:00 PM"
     }
    ],
    "day": "2026-12-30"
@@ -116,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:58 PM",
+   "updated": "Wednesday, 30 December 2026 07:11 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -134,7 +107,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:58 PM",
+   "updated": "Wednesday, 30 December 2026 07:11 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
