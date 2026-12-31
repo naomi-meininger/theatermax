@@ -2,23 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2026-12-30T23:57:35.710Z",
+ "checkedAt": "2026-12-31T00:12:42.324Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:39 PM",
+   "updated": "Wednesday, 30 December 2026 06:58 PM",
    "shows": [
-    {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 81,
-     "hi": 106,
-     "time": "7:00 PM"
-    },
     {
      "title": "DOLLY: A True Original Musical",
      "url": "https://www.tdf.org/shows/23392/dolly-a-true-original-musical",
@@ -29,15 +20,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Its A Wonderful Life: A Live Radio Play",
-     "url": "https://www.tdf.org/shows/23562/its-a-wonderful-life-a-live-radio-play",
-     "tdfId": "23562",
-     "pct": 50,
-     "lo": 111,
-     "hi": 111,
-     "time": "7:00 PM"
-    },
-    {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
@@ -45,15 +27,6 @@ window.TM_TKTS = {
      "lo": 184,
      "hi": 184,
      "time": "7:30 PM"
-    },
-    {
-     "title": "The Fantasticks",
-     "url": "https://www.tdf.org/shows/23326/the-fantasticks",
-     "tdfId": "23326",
-     "pct": 40,
-     "lo": 78,
-     "hi": 138,
-     "time": "7:00 PM"
     },
     {
      "title": "The Rocky Horror Show",
@@ -71,7 +44,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:39 PM",
+   "updated": "Wednesday, 30 December 2026 06:58 PM",
    "shows": [
     {
      "title": "A Kidman Carol",
@@ -143,7 +116,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:39 PM",
+   "updated": "Wednesday, 30 December 2026 06:58 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -161,7 +134,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Wednesday, 30 December 2026 06:39 PM",
+   "updated": "Wednesday, 30 December 2026 06:58 PM",
    "shows": [
     {
      "title": "Christmas Spectacular w/ the Radio City Rockettes",
