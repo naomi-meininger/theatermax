@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-01T21:16:06.963Z",
+ "checkedAt": "2027-01-01T21:31:14.024Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 03:48 PM",
+   "updated": "Friday, 01 January 2027 04:13 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -80,7 +80,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 03:48 PM",
+   "updated": "Friday, 01 January 2027 04:13 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -116,7 +116,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 03:48 PM",
+   "updated": "Friday, 01 January 2027 04:13 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -236,6 +236,15 @@ window.TM_TKTS = {
      "time": "2:00 PM"
     },
     {
+     "title": "The Great Gatsby",
+     "url": "https://www.tdf.org/shows/21385/the-great-gatsby",
+     "tdfId": "21385",
+     "pct": 40,
+     "lo": 118,
+     "hi": 177,
+     "time": "2:00 PM"
+    },
+    {
      "title": "The Lost Boys",
      "url": "https://www.tdf.org/shows/22920/the-lost-boys",
      "tdfId": "22920",
@@ -278,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 03:48 PM",
+   "updated": "Friday, 01 January 2027 04:13 PM",
    "shows": [
     {
      "title": "Gazillion Bubble Show",
