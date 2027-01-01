@@ -2,11 +2,11 @@
 // TodayTix prices from TodayTix's official MCP server: per ticket, fees included, for 1, 2 and 4 seats together.
 window.TM_TODAYTIX = {
  "status": "ok",
- "updatedAt": "2026-12-31T18:51:16.549Z",
- "lastAttemptAt": "2026-12-31T18:51:16.549Z",
+ "updatedAt": "2027-01-01T18:53:58.268Z",
+ "lastAttemptAt": "2027-01-01T18:53:58.268Z",
  "window": {
-  "from": "2026-12-31",
-  "to": "2027-01-13"
+  "from": "2027-01-01",
+  "to": "2027-01-14"
  },
  "quantities": [
   1,
@@ -674,61 +674,708 @@ window.TM_TODAYTIX = {
   }
  },
  "shows": {
+  "harry-potter-and-cursed-child-broadway": {
+   "id": 13709,
+   "url": "https://www.todaytix.com/nyc/shows/13709-harry-potter-and-the-cursed-child-on-broadway",
+   "perfs": {
+    "2027-01-05 7:00 PM": {
+     "low": 119,
+     "med": 179,
+     "high": 249,
+     "secs": {
+      "mezz": 119,
+      "orch": 139
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-G7,DRESS_CIRCLE-G5"
+     },
+     "deal": false
+    },
+    "2027-01-06 1:00 PM": {
+     "low": 89,
+     "med": 139,
+     "high": 228,
+     "secs": {
+      "mezz": 89,
+      "balc": 89,
+      "orch": 110
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=DRESS_CIRCLE-L12,DRESS_CIRCLE-L14"
+     },
+     "deal": false
+    },
+    "2027-01-06 7:00 PM": {
+     "low": 89,
+     "med": 139,
+     "high": 228,
+     "secs": {
+      "balc": 89,
+      "orch": 110,
+      "mezz": 110
+     },
+     "best": {
+      "sec": "balc",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-B12,BALCONY-B14"
+     },
+     "deal": false
+    },
+    "2027-01-07 7:00 PM": {
+     "low": 89,
+     "med": 139,
+     "high": 228,
+     "secs": {
+      "balc": 89,
+      "orch": 110,
+      "mezz": 110
+     },
+     "best": {
+      "sec": "balc",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-B15,BALCONY-B13"
+     },
+     "deal": false
+    },
+    "2027-01-08 7:00 PM": {
+     "low": 84,
+     "med": 139,
+     "high": 249,
+     "secs": {
+      "balc": 84,
+      "orch": 101,
+      "mezz": 119
+     },
+     "best": {
+      "sec": "balc",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-G21,BALCONY-G19"
+     },
+     "deal": false
+    },
+    "2027-01-09 2:00 PM": {
+     "low": 223,
+     "med": 313,
+     "high": 313,
+     "secs": {
+      "orch": 223
+     },
+     "best": {
+      "sec": "orch",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-B19,ORCHESTRA-B21"
+     },
+     "deal": false
+    },
+    "2027-01-09 8:00 PM": {
+     "low": 101,
+     "med": 139,
+     "high": 249,
+     "secs": {
+      "balc": 101,
+      "orch": 119,
+      "mezz": 119
+     },
+     "best": {
+      "sec": "balc",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E110,BALCONY-E111"
+     },
+     "deal": false
+    },
+    "2027-01-10 3:00 PM": {
+     "low": 84,
+     "med": 139,
+     "high": 268,
+     "secs": {
+      "balc": 84,
+      "mezz": 101,
+      "orch": 119
+     },
+     "best": {
+      "sec": "balc",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=BALCONY-G14,BALCONY-G12"
+     },
+     "deal": false
+    },
+    "2027-01-12 7:00 PM": {
+     "low": 89,
+     "med": 139,
+     "high": 249,
+     "secs": {
+      "balc": 89,
+      "mezz": 101,
+      "orch": 119
+     },
+     "best": {
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A19,BALCONY-A17"
+     },
+     "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 84,
+     "med": 139,
+     "high": 249,
+     "secs": {
+      "balc": 84,
+      "mezz": 101,
+      "orch": 119
+     },
+     "best": {
+      "sec": "balc",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-14&slot=19:00&showtime_id=2504319&product_type=show&seats=BALCONY-E13,BALCONY-E15"
+     },
+     "deal": false
+    }
+   },
+   "byQty": {
+    "1": {
+     "2027-01-05 7:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=BALCONY-A22"
+      },
+      "deal": false
+     },
+     "2027-01-06 1:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "mezz": 89,
+       "balc": 89,
+       "orch": 110
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=DRESS_CIRCLE-L12"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 71,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 71,
+       "mezz": 110,
+       "orch": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-H107"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 71,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 71,
+       "mezz": 110,
+       "orch": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-G15"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 84,
+      "med": 119,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 101
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-G23"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 84,
+      "med": 119,
+      "high": 313,
+      "secs": {
+       "balc": 84,
+       "orch": 101,
+       "mezz": 101
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=BALCONY-A22"
+      },
+      "deal": false
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E5"
+      },
+      "deal": false
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 268,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=BALCONY-G14"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 89,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A18"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-14&slot=19:00&showtime_id=2504319&product_type=show&seats=BALCONY-E13"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-05 7:00 PM": {
+      "low": 119,
+      "med": 179,
+      "high": 249,
+      "secs": {
+       "mezz": 119,
+       "orch": 139
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-G7,DRESS_CIRCLE-G5"
+      },
+      "deal": false
+     },
+     "2027-01-06 1:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "mezz": 89,
+       "balc": 89,
+       "orch": 110
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=DRESS_CIRCLE-L12,DRESS_CIRCLE-L14"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 89,
+       "orch": 110,
+       "mezz": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-B12,BALCONY-B14"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 89,
+       "orch": 110,
+       "mezz": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-B15,BALCONY-B13"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "orch": 101,
+       "mezz": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-G21,BALCONY-G19"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 223,
+      "med": 313,
+      "high": 313,
+      "secs": {
+       "orch": 223
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-B19,ORCHESTRA-B21"
+      },
+      "deal": false
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 101,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 101,
+       "orch": 119,
+       "mezz": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E110,BALCONY-E111"
+      },
+      "deal": false
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 268,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=BALCONY-G14,BALCONY-G12"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 89,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A19,BALCONY-A17"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 84,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 84,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-14&slot=19:00&showtime_id=2504319&product_type=show&seats=BALCONY-E13,BALCONY-E15"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-05 7:00 PM": {
+      "low": 119,
+      "med": 179,
+      "high": 249,
+      "secs": {
+       "mezz": 119,
+       "orch": 139
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-G7,DRESS_CIRCLE-G5,DRESS_CIRCLE-G9,DRESS_CIRCLE-G11"
+      },
+      "deal": false
+     },
+     "2027-01-06 1:00 PM": {
+      "low": 110,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "mezz": 110,
+       "orch": 110
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=DRESS_CIRCLE-B14,DRESS_CIRCLE-B16,DRESS_CIRCLE-B12,DRESS_CIRCLE-B10"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 89,
+       "orch": 110,
+       "mezz": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-B12,BALCONY-B18,BALCONY-B16,BALCONY-B14"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 228,
+      "secs": {
+       "balc": 89,
+       "orch": 110,
+       "mezz": 110
+      },
+      "best": {
+       "sec": "balc",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-B15,BALCONY-B11,BALCONY-B13,BALCONY-B17"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 101,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "orch": 101,
+       "balc": 101,
+       "mezz": 119
+      },
+      "best": {
+       "sec": "orch",
+       "row": "Y",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=ORCHESTRA-Y33,ORCHESTRA-Y37,ORCHESTRA-Y35,ORCHESTRA-Y31"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 313,
+      "med": 313,
+      "high": 313,
+      "secs": {
+       "orch": 313
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-D11,ORCHESTRA-D15,ORCHESTRA-D13,ORCHESTRA-D9"
+      },
+      "deal": false
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 101,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 101,
+       "mezz": 119,
+       "orch": 139
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E110,BALCONY-E112,BALCONY-E111,BALCONY-E109"
+      },
+      "deal": false
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 119,
+      "med": 139,
+      "high": 268,
+      "secs": {
+       "orch": 119,
+       "mezz": 119
+      },
+      "best": {
+       "sec": "orch",
+       "row": "Y",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=ORCHESTRA-Y20,ORCHESTRA-Y26,ORCHESTRA-Y24,ORCHESTRA-Y22"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 89,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 89,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A20,BALCONY-A22,BALCONY-A18,BALCONY-A16"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 101,
+      "med": 139,
+      "high": 249,
+      "secs": {
+       "balc": 101,
+       "mezz": 101,
+       "orch": 119
+      },
+      "best": {
+       "sec": "balc",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-14&slot=19:00&showtime_id=2504319&product_type=show&seats=BALCONY-C114,BALCONY-C117,BALCONY-C116,BALCONY-C115"
+      },
+      "deal": false
+     }
+    }
+   },
+   "windows": [
+    [
+     "2027-01-01",
+     "2027-01-14"
+    ]
+   ],
+   "farWindow": null
+  },
   "the-lost-boys-a-new-musical": {
    "id": 43812,
    "url": "https://www.todaytix.com/nyc/shows/43812-the-lost-boys-on-broadway",
    "perfs": {
     "2027-01-01 7:00 PM": {
-     "low": 156,
-     "med": 201,
+     "low": 279,
+     "med": 279,
      "high": 279,
      "secs": {
-      "mezz": 156,
-      "orch": 156
+      "orch": 279
      },
      "best": {
-      "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=MEZZ_L-C21,MEZZ_L-C23"
+      "sec": "orch",
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=ORCH_L-H105,ORCH_L-H107"
      },
      "deal": false
     },
     "2027-01-02 2:00 PM": {
-     "low": 72,
+     "low": 179,
      "med": 201,
      "high": 335,
      "secs": {
-      "rmezz": 72,
-      "mezz": 134,
+      "mezz": 179,
       "orch": 179
      },
      "best": {
-      "sec": "rmezz",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=RMEZ_R-M4,RMEZ_R-M2"
+      "sec": "mezz",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=MEZZ_L-E15,MEZZ_L-E13"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
      "low": 62,
-     "med": 156,
+     "med": 201,
      "high": 279,
      "secs": {
       "balc": 62,
-      "mezz": 112,
-      "rmezz": 112,
-      "orch": 134
+      "mezz": 156,
+      "orch": 156
      },
      "best": {
       "sec": "balc",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=BALC_L-C1,BALC_L-C3"
+      "row": "AA",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=BALC_BX_L-AA1,BALC_BX_L-AA2"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
      "low": 62,
-     "med": 156,
+     "med": 179,
      "high": 279,
      "secs": {
       "balc": 62,
@@ -737,8 +1384,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "CC",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_BX_L-CC1,BALC_BX_L-CC2"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_R-G2,BALC_R-G4"
      },
      "deal": false
     },
@@ -769,8 +1416,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-06&slot=14:00&showtime_id=2472007&product_type=show&seats=BALC_L-A17,BALC_L-A19"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-06&slot=14:00&showtime_id=2472007&product_type=show&seats=BALC_R-B4,BALC_R-B2"
      },
      "deal": false
     },
@@ -905,23 +1552,38 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-13&slot=19:00&showtime_id=2472015&product_type=show&seats=MEZZ_L-A27,MEZZ_L-A25"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 62,
+     "med": 134,
+     "high": 252,
+     "secs": {
+      "balc": 62,
+      "mezz": 72,
+      "orch": 72,
+      "rmezz": 72
+     },
+     "best": {
+      "sec": "balc",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-14&slot=19:00&showtime_id=2472016&product_type=show&seats=BALC_C-E108,BALC_C-E107"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 62,
-      "med": 201,
+      "low": 201,
+      "med": 223,
       "high": 279,
       "secs": {
-       "balc": 62,
-       "orch": 72,
-       "mezz": 112
+       "orch": 201
       },
       "best": {
-       "sec": "balc",
+       "sec": "orch",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=BALC_R-G4"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=ORCH_L-G127"
       },
       "deal": false
      },
@@ -931,8 +1593,8 @@ window.TM_TODAYTIX = {
       "high": 335,
       "secs": {
        "balc": 62,
-       "rmezz": 72,
        "mezz": 72,
+       "rmezz": 72,
        "orch": 179
       },
       "best": {
@@ -944,13 +1606,12 @@ window.TM_TODAYTIX = {
      },
      "2027-01-02 7:30 PM": {
       "low": 53,
-      "med": 156,
+      "med": 179,
       "high": 279,
       "secs": {
        "balc": 62,
-       "mezz": 72,
-       "orch": 72,
-       "rmezz": 72
+       "mezz": 112,
+       "orch": 134
       },
       "best": {
        "sec": null,
@@ -971,8 +1632,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "BB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_BX_L-BB2"
+       "row": "GG",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_BX_R-GG2"
       },
       "deal": false
      },
@@ -1139,60 +1800,74 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-13&slot=19:00&showtime_id=2472015&product_type=show&seats=ORCH_L-Z121"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 112,
+      "high": 252,
+      "secs": {
+       "balc": 62,
+       "mezz": 72,
+       "orch": 72,
+       "rmezz": 72
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=1&date=2027-01-14&slot=19:00&showtime_id=2472016&product_type=show&seats=BALC_C-A109"
+      },
+      "deal": false
      }
     },
     "2": {
      "2027-01-01 7:00 PM": {
-      "low": 156,
-      "med": 201,
+      "low": 279,
+      "med": 279,
       "high": 279,
       "secs": {
-       "mezz": 156,
-       "orch": 156
+       "orch": 279
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=MEZZ_L-C21,MEZZ_L-C23"
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=ORCH_L-H105,ORCH_L-H107"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
-      "low": 72,
+      "low": 179,
       "med": 201,
       "high": 335,
       "secs": {
-       "rmezz": 72,
-       "mezz": 134,
+       "mezz": 179,
        "orch": 179
       },
       "best": {
-       "sec": "rmezz",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=RMEZ_R-M4,RMEZ_R-M2"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=MEZZ_L-E15,MEZZ_L-E13"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
       "low": 62,
-      "med": 156,
+      "med": 201,
       "high": 279,
       "secs": {
        "balc": 62,
-       "mezz": 112,
-       "rmezz": 112,
-       "orch": 134
+       "mezz": 156,
+       "orch": 156
       },
       "best": {
        "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=BALC_L-C1,BALC_L-C3"
+       "row": "AA",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=BALC_BX_L-AA1,BALC_BX_L-AA2"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 62,
-      "med": 156,
+      "med": 179,
       "high": 279,
       "secs": {
        "balc": 62,
@@ -1201,8 +1876,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "CC",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_BX_L-CC1,BALC_BX_L-CC2"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-03&slot=15:00&showtime_id=2472005&product_type=show&seats=BALC_R-G2,BALC_R-G4"
       },
       "deal": false
      },
@@ -1233,8 +1908,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-06&slot=14:00&showtime_id=2472007&product_type=show&seats=BALC_L-A17,BALC_L-A19"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-06&slot=14:00&showtime_id=2472007&product_type=show&seats=BALC_R-B4,BALC_R-B2"
       },
       "deal": false
      },
@@ -1369,10 +2044,42 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-13&slot=19:00&showtime_id=2472015&product_type=show&seats=MEZZ_L-A27,MEZZ_L-A25"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 134,
+      "high": 252,
+      "secs": {
+       "balc": 62,
+       "mezz": 72,
+       "orch": 72,
+       "rmezz": 72
+      },
+      "best": {
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=2&date=2027-01-14&slot=19:00&showtime_id=2472016&product_type=show&seats=BALC_C-E108,BALC_C-E107"
+      },
+      "deal": false
      }
     },
     "4": {
-     "2027-01-01 7:00 PM": {
+     "2027-01-02 2:00 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 335,
+      "secs": {
+       "mezz": 179,
+       "orch": 179
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=MEZZ_R-F12,MEZZ_R-F8,MEZZ_R-F10,MEZZ_R-F14"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
       "low": 156,
       "med": 201,
       "high": 279,
@@ -1383,45 +2090,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-01&slot=19:00&showtime_id=2472002&product_type=show&seats=MEZZ_L-D25,MEZZ_L-D19,MEZZ_L-D21,MEZZ_L-D23"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 179,
-      "med": 201,
-      "high": 335,
-      "secs": {
-       "mezz": 179,
-       "orch": 179
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-02&slot=14:00&showtime_id=2472003&product_type=show&seats=MEZZ_R-E12,MEZZ_R-E8,MEZZ_R-E10,MEZZ_R-E14"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 62,
-      "med": 179,
-      "high": 279,
-      "secs": {
-       "balc": 62,
-       "rmezz": 112,
-       "mezz": 156,
-       "orch": 156
-      },
-      "best": {
-       "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=BALC_L-G15,BALC_L-G19,BALC_L-G17,BALC_L-G13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-02&slot=19:30&showtime_id=2472004&product_type=show&seats=MEZZ_L-D25,MEZZ_L-D19,MEZZ_L-D21,MEZZ_L-D23"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 134,
-      "med": 179,
+      "med": 201,
       "high": 279,
       "secs": {
        "mezz": 134,
@@ -1509,8 +2184,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-08&slot=19:00&showtime_id=2472010&product_type=show&seats=BALC_C-F108,BALC_C-F107,BALC_C-F109,BALC_C-F110"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-08&slot=19:00&showtime_id=2472010&product_type=show&seats=BALC_C-G110,BALC_C-G109,BALC_C-G111,BALC_C-G112"
       },
       "deal": false
      },
@@ -1536,15 +2211,15 @@ window.TM_TODAYTIX = {
       "med": 156,
       "high": 279,
       "secs": {
-       "orch": 72,
        "balc": 72,
        "rmezz": 82,
-       "mezz": 112
+       "mezz": 112,
+       "orch": 134
       },
       "best": {
-       "sec": "orch",
-       "row": "Z",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-09&slot=19:30&showtime_id=2472012&product_type=show&seats=ORCH_L-Z121,ORCH_L-Z125,ORCH_L-Z123,ORCH_L-Z119"
+       "sec": "balc",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-09&slot=19:30&showtime_id=2472012&product_type=show&seats=BALC_C-F113,BALC_C-F111,BALC_C-F112,BALC_C-F114"
       },
       "deal": false
      },
@@ -1596,651 +2271,21 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-13&slot=19:00&showtime_id=2472015&product_type=show&seats=ORCH_L-Z121,ORCH_L-Z125,ORCH_L-Z123,ORCH_L-Z119"
       },
       "deal": false
-     }
-    }
-   },
-   "windows": [
-    [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null
-  },
-  "harry-potter-and-cursed-child-broadway": {
-   "id": 13709,
-   "url": "https://www.todaytix.com/nyc/shows/13709-harry-potter-and-the-cursed-child-on-broadway",
-   "perfs": {
-    "2027-01-03 3:00 PM": {
-     "low": 382,
-     "med": 621,
-     "high": 621,
-     "secs": {
-      "mezz": 382,
-      "orch": 621
      },
-     "best": {
-      "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-03&slot=15:00&showtime_id=2504310&product_type=show&seats=DRESS_CIRCLE-L4,DRESS_CIRCLE-L6"
-     },
-     "deal": false
-    },
-    "2027-01-05 7:00 PM": {
-     "low": 101,
-     "med": 139,
-     "high": 249,
-     "secs": {
-      "mezz": 101,
-      "orch": 119
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-L1,DRESS_CIRCLE-L3"
-     },
-     "deal": false
-    },
-    "2027-01-06 1:00 PM": {
-     "low": 89,
-     "med": 139,
-     "high": 228,
-     "secs": {
-      "balc": 89,
-      "mezz": 110,
-      "orch": 139
-     },
-     "best": {
-      "sec": "balc",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=BALCONY-F105,BALCONY-F106"
-     },
-     "deal": false
-    },
-    "2027-01-06 7:00 PM": {
-     "low": 89,
-     "med": 139,
-     "high": 228,
-     "secs": {
-      "balc": 89,
-      "orch": 110,
-      "mezz": 110
-     },
-     "best": {
-      "sec": "balc",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-E111,BALCONY-E112"
-     },
-     "deal": false
-    },
-    "2027-01-07 7:00 PM": {
-     "low": 89,
-     "med": 139,
-     "high": 228,
-     "secs": {
-      "balc": 89,
-      "mezz": 110,
-      "orch": 139
-     },
-     "best": {
-      "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-D113,BALCONY-D114"
-     },
-     "deal": false
-    },
-    "2027-01-08 7:00 PM": {
-     "low": 101,
-     "med": 139,
-     "high": 249,
-     "secs": {
-      "balc": 101,
-      "mezz": 119,
-      "orch": 139
-     },
-     "best": {
-      "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-D105,BALCONY-D106"
-     },
-     "deal": false
-    },
-    "2027-01-09 2:00 PM": {
-     "low": 188,
-     "med": 268,
-     "high": 268,
-     "secs": {
-      "orch": 188
-     },
-     "best": {
-      "sec": "orch",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-B20,ORCHESTRA-B22"
-     },
-     "deal": false
-    },
-    "2027-01-09 8:00 PM": {
-     "low": 101,
-     "med": 139,
-     "high": 249,
-     "secs": {
-      "balc": 101,
-      "orch": 119,
-      "mezz": 119
-     },
-     "best": {
-      "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-D107,BALCONY-D108"
-     },
-     "deal": false
-    },
-    "2027-01-10 3:00 PM": {
-     "low": 101,
-     "med": 139,
-     "high": 249,
-     "secs": {
-      "mezz": 101,
-      "balc": 101,
-      "orch": 119
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=DRESS_CIRCLE-L3,DRESS_CIRCLE-L1"
-     },
-     "deal": false
-    },
-    "2027-01-12 7:00 PM": {
-     "low": 101,
-     "med": 139,
-     "high": 249,
-     "secs": {
-      "balc": 101,
-      "mezz": 101,
-      "orch": 119
-     },
-     "best": {
-      "sec": "balc",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A15,BALCONY-A13"
-     },
-     "deal": false
-    }
-   },
-   "byQty": {
-    "1": {
-     "2027-01-03 3:00 PM": {
-      "low": 382,
-      "med": 382,
-      "high": 621,
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 112,
+      "high": 252,
       "secs": {
-       "orch": 382,
-       "mezz": 382
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-03&slot=15:00&showtime_id=2504310&product_type=show&seats=ORCHESTRA-N31"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "mezz": 101,
-       "balc": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-K14"
-      },
-      "deal": false
-     },
-     "2027-01-06 1:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=BALCONY-A21"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "mezz": 89,
-       "balc": 89,
-       "orch": 110
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=DRESS_CIRCLE-L7"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 110
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-A21"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 84,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 84,
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-H105"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 101,
-      "med": 150,
-      "high": 268,
-      "secs": {
-       "balc": 101,
-       "mezz": 101,
-       "orch": 150
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=BALCONY-A22"
-      },
-      "deal": false
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 84,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 84,
-       "mezz": 101,
-       "orch": 119
+       "balc": 62,
+       "orch": 72,
+       "rmezz": 72,
+       "mezz": 112
       },
       "best": {
        "sec": "balc",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E5"
-      },
-      "deal": false
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 89,
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=BALCONY-C105"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 89,
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=1&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-G104"
-      },
-      "deal": false
-     }
-    },
-    "2": {
-     "2027-01-03 3:00 PM": {
-      "low": 382,
-      "med": 621,
-      "high": 621,
-      "secs": {
-       "mezz": 382,
-       "orch": 621
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-03&slot=15:00&showtime_id=2504310&product_type=show&seats=DRESS_CIRCLE-L4,DRESS_CIRCLE-L6"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-L1,DRESS_CIRCLE-L3"
-      },
-      "deal": false
-     },
-     "2027-01-06 1:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=BALCONY-F105,BALCONY-F106"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "orch": 110,
-       "mezz": 110
-      },
-      "best": {
-       "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-E111,BALCONY-E112"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=BALCONY-D113,BALCONY-D114"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 119,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-D105,BALCONY-D106"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 188,
-      "med": 268,
-      "high": 268,
-      "secs": {
-       "orch": 188
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-B20,ORCHESTRA-B22"
-      },
-      "deal": false
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "orch": 119,
-       "mezz": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-D107,BALCONY-D108"
-      },
-      "deal": false
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "mezz": 101,
-       "balc": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=DRESS_CIRCLE-L3,DRESS_CIRCLE-L1"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=2&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A15,BALCONY-A13"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-03 3:00 PM": {
-      "low": 382,
-      "med": 621,
-      "high": 621,
-      "secs": {
-       "mezz": 382,
-       "orch": 621
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-03&slot=15:00&showtime_id=2504310&product_type=show&seats=DRESS_CIRCLE-L4,DRESS_CIRCLE-L8,DRESS_CIRCLE-L6,DRESS_CIRCLE-L2"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 119,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "mezz": 119,
-       "orch": 139
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-05&slot=19:00&showtime_id=2504311&product_type=show&seats=DRESS_CIRCLE-F11,DRESS_CIRCLE-F9,DRESS_CIRCLE-F13,DRESS_CIRCLE-F15"
-      },
-      "deal": false
-     },
-     "2027-01-06 1:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-06&slot=13:00&showtime_id=2504312&product_type=show&seats=BALCONY-F105,BALCONY-F107,BALCONY-F106,BALCONY-F104"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 89,
-      "med": 139,
-      "high": 228,
-      "secs": {
-       "balc": 89,
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-06&slot=19:00&showtime_id=2504313&product_type=show&seats=BALCONY-E111,BALCONY-E114,BALCONY-E113,BALCONY-E112"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 110,
-      "med": 170,
-      "high": 228,
-      "secs": {
-       "mezz": 110,
-       "orch": 139
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-07&slot=19:00&showtime_id=2504314&product_type=show&seats=DRESS_CIRCLE-D14,DRESS_CIRCLE-D16,DRESS_CIRCLE-D12,DRESS_CIRCLE-D10"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 119,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-08&slot=19:00&showtime_id=2504315&product_type=show&seats=BALCONY-E112,BALCONY-E115,BALCONY-E114,BALCONY-E113"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 268,
-      "med": 268,
-      "high": 268,
-      "secs": {
-       "orch": 268
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-09&slot=14:00&showtime_id=2504316&product_type=show&seats=ORCHESTRA-J14,ORCHESTRA-J16,ORCHESTRA-J12,ORCHESTRA-J10"
-      },
-      "deal": false
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 119,
-       "orch": 139
-      },
-      "best": {
-       "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-09&slot=20:00&showtime_id=2504317&product_type=show&seats=BALCONY-E110,BALCONY-E112,BALCONY-E111,BALCONY-E109"
-      },
-      "deal": false
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 101,
-       "orch": 179
-      },
-      "best": {
-       "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-10&slot=15:00&showtime_id=2504318&product_type=show&seats=BALCONY-E111,BALCONY-E114,BALCONY-E113,BALCONY-E112"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 101,
-      "med": 139,
-      "high": 249,
-      "secs": {
-       "balc": 101,
-       "mezz": 101,
-       "orch": 119
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13709&qt=4&date=2027-01-12&slot=19:00&showtime_id=2603084&product_type=show&seats=BALCONY-A15,BALCONY-A9,BALCONY-A11,BALCONY-A13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43812&qt=4&date=2027-01-14&slot=19:00&showtime_id=2472016&product_type=show&seats=BALC_C-E108,BALC_C-E105,BALC_C-E106,BALC_C-E107"
       },
       "deal": false
      }
@@ -2248,867 +2293,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null
-  },
-  "the-lion-king": {
-   "id": 42,
-   "url": "https://www.todaytix.com/nyc/shows/42-the-lion-king-on-broadway",
-   "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 228,
-     "med": 256,
-     "high": 366,
-     "secs": {
-      "mezz": 228,
-      "orch": 228
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-F142,MEZZ-F141"
-     },
-     "deal": false
-    },
-    "2027-01-02 2:00 PM": {
-     "low": 205,
-     "med": 256,
-     "high": 366,
-     "secs": {
-      "mezz": 205,
-      "orch": 205
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "DD",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=MEZZ-DD10,MEZZ-DD12"
-     },
-     "deal": false
-    },
-    "2027-01-02 7:30 PM": {
-     "low": 183,
-     "med": 232,
-     "high": 312,
-     "secs": {
-      "mezz": 183,
-      "orch": 205
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-H144,MEZZ-H145"
-     },
-     "deal": false
-    },
-    "2027-01-03 3:00 PM": {
-     "low": 162,
-     "med": 205,
-     "high": 312,
-     "secs": {
-      "mezz": 162,
-      "orch": 183
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-F106,MEZZ-F105"
-     },
-     "deal": false
-    },
-    "2027-01-05 7:00 PM": {
-     "low": 112,
-     "med": 180,
-     "high": 245,
-     "secs": {
-      "mezz": 112,
-      "orch": 152
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-J109,MEZZ-J110"
-     },
-     "deal": false
-    },
-    "2027-01-06 7:00 PM": {
-     "low": 101,
-     "med": 152,
-     "high": 205,
-     "secs": {
-      "mezz": 101,
-      "orch": 130
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J140,MEZZ-J141"
-     },
-     "deal": false
-    },
-    "2027-01-07 7:00 PM": {
-     "low": 101,
-     "med": 152,
-     "high": 205,
-     "secs": {
-      "mezz": 101,
-      "orch": 130
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J113"
-     },
-     "deal": false
-    },
-    "2027-01-08 7:00 PM": {
-     "low": 101,
-     "med": 152,
-     "high": 205,
-     "secs": {
-      "mezz": 101,
-      "orch": 130
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J104,MEZZ-J103"
-     },
-     "deal": false
-    },
-    "2027-01-09 2:00 PM": {
-     "low": 130,
-     "med": 173,
-     "high": 256,
-     "secs": {
-      "mezz": 130,
-      "orch": 140
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J113,MEZZ-J112"
-     },
-     "deal": false
-    },
-    "2027-01-09 7:30 PM": {
-     "low": 111,
-     "med": 158,
-     "high": 245,
-     "secs": {
-      "mezz": 111,
-      "orch": 140
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J147"
-     },
-     "deal": false
-    },
-    "2027-01-10 1:00 PM": {
-     "low": 101,
-     "med": 130,
-     "high": 201,
-     "secs": {
-      "mezz": 101,
-      "orch": 112
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G109"
-     },
-     "deal": false
-    },
-    "2027-01-10 6:30 PM": {
-     "low": 101,
-     "med": 130,
-     "high": 201,
-     "secs": {
-      "mezz": 101,
-      "orch": 112
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G135,MEZZ-G136"
-     },
-     "deal": false
-    },
-    "2027-01-12 7:00 PM": {
-     "low": 101,
-     "med": 130,
-     "high": 201,
-     "secs": {
-      "mezz": 101,
-      "orch": 112
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G120"
-     },
-     "deal": false
-    },
-    "2027-01-13 7:00 PM": {
-     "low": 101,
-     "med": 130,
-     "high": 201,
-     "secs": {
-      "mezz": 101,
-      "orch": 112
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G121"
-     },
-     "deal": false
-    }
-   },
-   "byQty": {
-    "1": {
-     "2027-01-01 7:00 PM": {
-      "low": 183,
-      "med": 228,
-      "high": 366,
-      "secs": {
-       "mezz": 183,
-       "orch": 228
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-K113"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 162,
-      "med": 205,
-      "high": 366,
-      "secs": {
-       "mezz": 162,
-       "orch": 183
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=MEZZ-J101"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 183,
-      "med": 232,
-      "high": 312,
-      "secs": {
-       "mezz": 183,
-       "orch": 205
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-G113"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 130,
-      "med": 183,
-      "high": 312,
-      "secs": {
-       "mezz": 130,
-       "orch": 183
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-L114"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 112,
-      "med": 180,
-      "high": 245,
-      "secs": {
-       "mezz": 112,
-       "orch": 152
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-J109"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J115"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J104"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 130,
-      "med": 173,
-      "high": 256,
-      "secs": {
-       "mezz": 130,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J113"
-      },
-      "deal": false
-     },
-     "2027-01-09 7:30 PM": {
-      "low": 101,
-      "med": 158,
-      "high": 245,
-      "secs": {
-       "mezz": 101,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-L147"
-      },
-      "deal": false
-     },
-     "2027-01-10 1:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110"
-      },
-      "deal": false
-     },
-     "2027-01-10 6:30 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G135"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122"
-      },
-      "deal": false
-     }
-    },
-    "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 228,
-      "med": 256,
-      "high": 366,
-      "secs": {
-       "mezz": 228,
-       "orch": 228
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-F142,MEZZ-F141"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 205,
-      "med": 256,
-      "high": 366,
-      "secs": {
-       "mezz": 205,
-       "orch": 205
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "DD",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=MEZZ-DD10,MEZZ-DD12"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 183,
-      "med": 232,
-      "high": 312,
-      "secs": {
-       "mezz": 183,
-       "orch": 205
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-H144,MEZZ-H145"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 162,
-      "med": 205,
-      "high": 312,
-      "secs": {
-       "mezz": 162,
-       "orch": 183
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-F106,MEZZ-F105"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 112,
-      "med": 180,
-      "high": 245,
-      "secs": {
-       "mezz": 112,
-       "orch": 152
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-J109,MEZZ-J110"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J140,MEZZ-J141"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J113"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J104,MEZZ-J103"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 130,
-      "med": 173,
-      "high": 256,
-      "secs": {
-       "mezz": 130,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J113,MEZZ-J112"
-      },
-      "deal": false
-     },
-     "2027-01-09 7:30 PM": {
-      "low": 111,
-      "med": 158,
-      "high": 245,
-      "secs": {
-       "mezz": 111,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J147"
-      },
-      "deal": false
-     },
-     "2027-01-10 1:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G109"
-      },
-      "deal": false
-     },
-     "2027-01-10 6:30 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G135,MEZZ-G136"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G120"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G121"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 366,
-      "med": 366,
-      "high": 366,
-      "secs": {
-       "orch": 366
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=ORCH-G102,ORCH-G101,ORCH-G103,ORCH-G104"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 205,
-      "med": 312,
-      "high": 366,
-      "secs": {
-       "orch": 205
-      },
-      "best": {
-       "sec": "orch",
-       "row": "Z",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=ORCH-Z11,ORCH-Z15,ORCH-Z13,ORCH-Z9"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 183,
-      "med": 232,
-      "high": 312,
-      "secs": {
-       "mezz": 183,
-       "orch": 205
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-H148,MEZZ-H145,MEZZ-H146,MEZZ-H147"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 183,
-      "med": 205,
-      "high": 312,
-      "secs": {
-       "mezz": 183,
-       "orch": 183
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-D106,MEZZ-D105,MEZZ-D107,MEZZ-D108"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 112,
-      "med": 152,
-      "high": 245,
-      "secs": {
-       "mezz": 112,
-       "orch": 152
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-K112,MEZZ-K109,MEZZ-K110,MEZZ-K111"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J109,MEZZ-J106,MEZZ-J107,MEZZ-J108"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J111,MEZZ-J112,MEZZ-J113"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 101,
-      "med": 152,
-      "high": 205,
-      "secs": {
-       "mezz": 101,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J102,MEZZ-J101,MEZZ-J103,MEZZ-J104"
-      },
-      "deal": false
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 130,
-      "med": 173,
-      "high": 256,
-      "secs": {
-       "mezz": 130,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J113,MEZZ-J110,MEZZ-J111,MEZZ-J112"
-      },
-      "deal": false
-     },
-     "2027-01-09 7:30 PM": {
-      "low": 111,
-      "med": 158,
-      "high": 245,
-      "secs": {
-       "mezz": 111,
-       "orch": 140
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J145,MEZZ-J146,MEZZ-J147"
-      },
-      "deal": false
-     },
-     "2027-01-10 1:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G107,MEZZ-G108,MEZZ-G109"
-      },
-      "deal": false
-     },
-     "2027-01-10 6:30 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G135,MEZZ-G136,MEZZ-G137,MEZZ-G138"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G118,MEZZ-G119,MEZZ-G120"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 101,
-      "med": 130,
-      "high": 201,
-      "secs": {
-       "mezz": 101,
-       "orch": 112
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G119,MEZZ-G120,MEZZ-G121"
-      },
-      "deal": false
-     }
-    }
-   },
-   "windows": [
-    [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -3122,30 +2308,29 @@ window.TM_TODAYTIX = {
      "med": 197,
      "high": 272,
      "secs": {
-      "mezz": 130,
       "rmezz": 130,
-      "orch": 152
+      "orch": 162,
+      "mezz": 207
      },
      "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=MMEZZ-F30,MMEZZ-F28"
+      "sec": "rmezz",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=RMEZZ-N13,RMEZZ-N15"
      },
      "deal": false
     },
     "2027-01-02 8:00 PM": {
-     "low": 130,
+     "low": 152,
      "med": 175,
      "high": 272,
      "secs": {
-      "rmezz": 130,
       "mezz": 152,
       "orch": 152
      },
      "best": {
-      "sec": "rmezz",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=RMEZZ-M14,RMEZZ-M16"
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=MMEZZ-G23,MMEZZ-G21"
      },
      "deal": false
     },
@@ -3160,8 +2345,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=MMEZZ-F34,MMEZZ-F32"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=MMEZZ-G27,MMEZZ-G29"
      },
      "deal": false
     },
@@ -3209,9 +2394,9 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "rmezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H30,RMEZZ-H28"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H32,RMEZZ-H30"
      },
-     "deal": true
+     "deal": false
     },
     "2027-01-08 7:00 PM": {
      "low": 112,
@@ -3225,7 +2410,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "W",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W24,ORCHST-W22"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W25,ORCHST-W27"
      },
      "deal": false
     },
@@ -3305,7 +2490,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "W",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W27,ORCHST-W29"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W28,ORCHST-W30"
      },
      "deal": true
     },
@@ -3324,6 +2509,22 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-13&slot=19:00&showtime_id=2475120&product_type=show&seats=ORCHST-W27,ORCHST-W29"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 89,
+     "med": 130,
+     "high": 229,
+     "secs": {
+      "orch": 89,
+      "rmezz": 99,
+      "mezz": 112
+     },
+     "best": {
+      "sec": "orch",
+      "row": "X",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-14&slot=19:00&showtime_id=2475121&product_type=show&seats=ORCHST-X28,ORCHST-X26"
+     },
+     "deal": true
     }
    },
    "byQty": {
@@ -3334,13 +2535,13 @@ window.TM_TODAYTIX = {
       "high": 272,
       "secs": {
        "mezz": 130,
-       "rmezz": 130,
-       "orch": 152
+       "orch": 130,
+       "rmezz": 130
       },
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=MMEZZ-F30"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=MMEZZ-F8"
       },
       "deal": false
      },
@@ -3355,24 +2556,24 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "rmezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=RMEZZ-K15"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=RMEZZ-L29"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 112,
+      "low": 130,
       "med": 152,
       "high": 260,
       "secs": {
-       "rmezz": 112,
        "mezz": 130,
-       "orch": 130
+       "orch": 130,
+       "rmezz": 130
       },
       "best": {
-       "sec": "rmezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=RMEZZ-H24"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=MMEZZ-F25"
       },
       "deal": false
      },
@@ -3409,20 +2610,20 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 89,
+      "low": 99,
       "med": 130,
       "high": 229,
       "secs": {
-       "orch": 89,
        "rmezz": 99,
-       "mezz": 112
+       "mezz": 112,
+       "orch": 118
       },
       "best": {
-       "sec": "orch",
-       "row": "Y",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=ORCHST-Y31"
+       "sec": "rmezz",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H32"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-08 7:00 PM": {
       "low": 112,
@@ -3436,7 +2637,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "W",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W24"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W25"
       },
       "deal": false
      },
@@ -3516,7 +2717,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "W",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W27"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W28"
       },
       "deal": true
      },
@@ -3535,6 +2736,22 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-13&slot=19:00&showtime_id=2475120&product_type=show&seats=ORCHST-W27"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 89,
+      "med": 130,
+      "high": 229,
+      "secs": {
+       "orch": 89,
+       "rmezz": 99,
+       "mezz": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "W",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=1&date=2027-01-14&slot=19:00&showtime_id=2475121&product_type=show&seats=ORCHST-W31"
+      },
+      "deal": true
      }
     },
     "2": {
@@ -3543,30 +2760,29 @@ window.TM_TODAYTIX = {
       "med": 197,
       "high": 272,
       "secs": {
-       "mezz": 130,
        "rmezz": 130,
-       "orch": 152
+       "orch": 162,
+       "mezz": 207
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=MMEZZ-F30,MMEZZ-F28"
+       "sec": "rmezz",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=RMEZZ-N13,RMEZZ-N15"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 130,
+      "low": 152,
       "med": 175,
       "high": 272,
       "secs": {
-       "rmezz": 130,
        "mezz": 152,
        "orch": 152
       },
       "best": {
-       "sec": "rmezz",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=RMEZZ-M14,RMEZZ-M16"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=MMEZZ-G23,MMEZZ-G21"
       },
       "deal": false
      },
@@ -3581,8 +2797,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=MMEZZ-F34,MMEZZ-F32"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-03&slot=14:00&showtime_id=2468213&product_type=show&seats=MMEZZ-G27,MMEZZ-G29"
       },
       "deal": false
      },
@@ -3630,9 +2846,9 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H30,RMEZZ-H28"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H32,RMEZZ-H30"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-08 7:00 PM": {
       "low": 112,
@@ -3646,7 +2862,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "W",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W24,ORCHST-W22"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-08&slot=19:00&showtime_id=2475114&product_type=show&seats=ORCHST-W25,ORCHST-W27"
       },
       "deal": false
      },
@@ -3726,7 +2942,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "W",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W27,ORCHST-W29"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-12&slot=19:00&showtime_id=2475119&product_type=show&seats=ORCHST-W28,ORCHST-W30"
       },
       "deal": true
      },
@@ -3745,22 +2961,37 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-13&slot=19:00&showtime_id=2475120&product_type=show&seats=ORCHST-W27,ORCHST-W29"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 89,
+      "med": 130,
+      "high": 229,
+      "secs": {
+       "orch": 89,
+       "rmezz": 99,
+       "mezz": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "X",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=2&date=2027-01-14&slot=19:00&showtime_id=2475121&product_type=show&seats=ORCHST-X28,ORCHST-X26"
+      },
+      "deal": true
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 130,
-      "med": 197,
+      "low": 162,
+      "med": 207,
       "high": 272,
       "secs": {
-       "mezz": 130,
-       "rmezz": 130,
-       "orch": 152
+       "orch": 162,
+       "mezz": 207
       },
       "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=MMEZZ-G25,MMEZZ-G31,MMEZZ-G29,MMEZZ-G27"
+       "sec": "orch",
+       "row": "T",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-02&slot=14:00&showtime_id=2468211&product_type=show&seats=ORCHST-T29,ORCHST-T35,ORCHST-T33,ORCHST-T31"
       },
       "deal": false
      },
@@ -3769,13 +3000,13 @@ window.TM_TODAYTIX = {
       "med": 175,
       "high": 272,
       "secs": {
-       "mezz": 152,
-       "orch": 152
+       "orch": 152,
+       "mezz": 162
       },
       "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=MMEZZ-G25,MMEZZ-G27,MMEZZ-G23,MMEZZ-G21"
+       "sec": "orch",
+       "row": "W",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-02&slot=20:00&showtime_id=2468212&product_type=show&seats=ORCHST-W29,ORCHST-W35,ORCHST-W33,ORCHST-W31"
       },
       "deal": false
      },
@@ -3839,9 +3070,9 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H21,RMEZZ-H23,RMEZZ-H19,RMEZZ-H17"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-07&slot=19:00&showtime_id=2475113&product_type=show&seats=RMEZZ-H22,RMEZZ-H20,RMEZZ-H24,RMEZZ-H26"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-08 7:00 PM": {
       "low": 112,
@@ -3954,13 +3185,29 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-13&slot=19:00&showtime_id=2475120&product_type=show&seats=ORCHST-W27,ORCHST-W31,ORCHST-W29,ORCHST-W25"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 89,
+      "med": 130,
+      "high": 229,
+      "secs": {
+       "orch": 89,
+       "rmezz": 99,
+       "mezz": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "Y",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1&qt=4&date=2027-01-14&slot=19:00&showtime_id=2475121&product_type=show&seats=ORCHST-Y22,ORCHST-Y18,ORCHST-Y20,ORCHST-Y24"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -3969,45 +3216,45 @@ window.TM_TODAYTIX = {
    "id": 384,
    "url": "https://www.todaytix.com/nyc/shows/384-hamilton-on-broadway",
    "perfs": {
-    "2027-01-02 7:00 PM": {
-     "low": 849,
+    "2027-01-02 1:00 PM": {
+     "low": 699,
      "med": 849,
      "high": 849,
      "secs": {
-      "orch": 849
+      "orch": 699
      },
      "best": {
       "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-02&slot=19:00&showtime_id=2439683&product_type=show&seats=ORCH-E5,ORCH-E7"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-02&slot=13:00&showtime_id=2439682&product_type=show&seats=ORCH-J111,ORCH-J112"
      },
      "deal": false
     },
     "2027-01-03 1:00 PM": {
      "low": 699,
-     "med": 699,
-     "high": 699,
+     "med": 849,
+     "high": 849,
      "secs": {
       "orch": 699
      },
      "best": {
       "sec": "orch",
       "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N5,ORCH-N7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N6,ORCH-N8"
      },
      "deal": false
     },
     "2027-01-05 7:00 PM": {
-     "low": 364,
-     "med": 420,
+     "low": 279,
+     "med": 364,
      "high": 420,
      "secs": {
-      "orch": 364
+      "orch": 279
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-N5,ORCH-N7"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-H18,ORCH-H20"
      },
      "deal": false
     },
@@ -4034,8 +3281,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-N5,ORCH-N7"
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-O4,ORCH-O2"
      },
      "deal": false
     },
@@ -4050,20 +3297,6 @@ window.TM_TODAYTIX = {
       "sec": "orch",
       "row": "N",
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-08&slot=19:00&showtime_id=2523781&product_type=show&seats=ORCH-N4,ORCH-N2"
-     },
-     "deal": false
-    },
-    "2027-01-10 1:00 PM": {
-     "low": 302,
-     "med": 447,
-     "high": 447,
-     "secs": {
-      "orch": 302
-     },
-     "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-10&slot=13:00&showtime_id=2523784&product_type=show&seats=ORCH-D13,ORCH-D15"
      },
      "deal": false
     },
@@ -4110,7 +3343,23 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "rmezz",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G15,RMEZZ-G13"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G26,RMEZZ-G28"
+     },
+     "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 134,
+     "med": 201,
+     "high": 313,
+     "secs": {
+      "rmezz": 134,
+      "orch": 166,
+      "mezz": 166
+     },
+     "best": {
+      "sec": "rmezz",
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-14&slot=19:00&showtime_id=2523788&product_type=show&seats=RMEZZ-M19,RMEZZ-M21"
      },
      "deal": false
     }
@@ -4118,31 +3367,30 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 1:00 PM": {
-      "low": 447,
+      "low": 699,
       "med": 849,
       "high": 849,
       "secs": {
-       "mezz": 447,
-       "orch": 849
+       "orch": 699
       },
       "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-02&slot=13:00&showtime_id=2439682&product_type=show&seats=FMEZZ-E114"
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-02&slot=13:00&showtime_id=2439682&product_type=show&seats=ORCH-J111"
       },
       "deal": false
      },
      "2027-01-02 7:00 PM": {
-      "low": 849,
+      "low": 699,
       "med": 849,
       "high": 849,
       "secs": {
-       "orch": 849
+       "orch": 699
       },
       "best": {
        "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-02&slot=19:00&showtime_id=2439683&product_type=show&seats=ORCH-B8"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-02&slot=19:00&showtime_id=2439683&product_type=show&seats=ORCH-G7"
       },
       "deal": false
      },
@@ -4156,21 +3404,21 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N6"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 364,
-      "med": 420,
+      "low": 279,
+      "med": 364,
       "high": 420,
       "secs": {
-       "orch": 364
+       "orch": 279
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-N5"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-H18"
       },
       "deal": false
      },
@@ -4190,18 +3438,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-07 7:00 PM": {
-      "low": 223,
+      "low": 279,
       "med": 312,
       "high": 420,
       "secs": {
-       "rmezz": 223,
        "orch": 279,
        "mezz": 279
       },
       "best": {
-       "sec": "rmezz",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=RMEZZ-M111"
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-P22"
       },
       "deal": false
      },
@@ -4253,18 +3500,18 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-10 1:00 PM": {
-      "low": 153,
+      "low": 201,
       "med": 335,
       "high": 447,
       "secs": {
-       "rmezz": 153,
+       "rmezz": 201,
        "orch": 279,
        "mezz": 335
       },
       "best": {
        "sec": "rmezz",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-10&slot=13:00&showtime_id=2523784&product_type=show&seats=RMEZZ-N13"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-10&slot=13:00&showtime_id=2523784&product_type=show&seats=RMEZZ-G21"
       },
       "deal": false
      },
@@ -4312,51 +3559,67 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G26"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G27"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 134,
+      "med": 201,
+      "high": 313,
+      "secs": {
+       "rmezz": 134,
+       "orch": 166,
+       "mezz": 166
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=1&date=2027-01-14&slot=19:00&showtime_id=2523788&product_type=show&seats=RMEZZ-M21"
       },
       "deal": false
      }
     },
     "2": {
-     "2027-01-02 7:00 PM": {
-      "low": 849,
+     "2027-01-02 1:00 PM": {
+      "low": 699,
       "med": 849,
       "high": 849,
       "secs": {
-       "orch": 849
+       "orch": 699
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-02&slot=19:00&showtime_id=2439683&product_type=show&seats=ORCH-E5,ORCH-E7"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-02&slot=13:00&showtime_id=2439682&product_type=show&seats=ORCH-J111,ORCH-J112"
       },
       "deal": false
      },
      "2027-01-03 1:00 PM": {
       "low": 699,
-      "med": 699,
-      "high": 699,
+      "med": 849,
+      "high": 849,
       "secs": {
        "orch": 699
       },
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N5,ORCH-N7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N6,ORCH-N8"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 364,
-      "med": 420,
+      "low": 279,
+      "med": 364,
       "high": 420,
       "secs": {
-       "orch": 364
+       "orch": 279
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-N5,ORCH-N7"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-H18,ORCH-H20"
       },
       "deal": false
      },
@@ -4383,8 +3646,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-N5,ORCH-N7"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-O4,ORCH-O2"
       },
       "deal": false
      },
@@ -4399,20 +3662,6 @@ window.TM_TODAYTIX = {
        "sec": "orch",
        "row": "N",
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-08&slot=19:00&showtime_id=2523781&product_type=show&seats=ORCH-N4,ORCH-N2"
-      },
-      "deal": false
-     },
-     "2027-01-10 1:00 PM": {
-      "low": 302,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 302
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-10&slot=13:00&showtime_id=2523784&product_type=show&seats=ORCH-D13,ORCH-D15"
       },
       "deal": false
      },
@@ -4459,65 +3708,81 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G15,RMEZZ-G13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-G26,RMEZZ-G28"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 134,
+      "med": 201,
+      "high": 313,
+      "secs": {
+       "rmezz": 134,
+       "orch": 166,
+       "mezz": 166
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=2&date=2027-01-14&slot=19:00&showtime_id=2523788&product_type=show&seats=RMEZZ-M19,RMEZZ-M21"
       },
       "deal": false
      }
     },
     "4": {
-     "2027-01-03 1:00 PM": {
-      "low": 699,
-      "med": 699,
-      "high": 699,
+     "2027-01-02 1:00 PM": {
+      "low": 849,
+      "med": 849,
+      "high": 849,
       "secs": {
-       "orch": 699
+       "orch": 849
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-03&slot=13:00&showtime_id=2439684&product_type=show&seats=ORCH-N4,ORCH-N2,ORCH-N6,ORCH-N8"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-02&slot=13:00&showtime_id=2439682&product_type=show&seats=ORCH-E102,ORCH-E104,ORCH-E103,ORCH-E101"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 364,
+      "low": 420,
       "med": 420,
       "high": 420,
       "secs": {
-       "orch": 364
+       "orch": 420
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-N5,ORCH-N7,ORCH-N3,ORCH-N1"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-05&slot=19:00&showtime_id=2523778&product_type=show&seats=ORCH-G110,ORCH-G113,ORCH-G112,ORCH-G111"
       },
       "deal": false
      },
      "2027-01-06 7:00 PM": {
-      "low": 364,
+      "low": 420,
       "med": 420,
       "high": 420,
+      "secs": {
+       "orch": 420
+      },
+      "best": {
+       "sec": "orch",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-06&slot=19:00&showtime_id=2523779&product_type=show&seats=ORCH-E4,ORCH-E2,ORCH-E6,ORCH-E8"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 364,
+      "med": 364,
+      "high": 364,
       "secs": {
        "orch": 364
       },
       "best": {
        "sec": "orch",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-06&slot=19:00&showtime_id=2523779&product_type=show&seats=ORCH-O4,ORCH-O2,ORCH-O6,ORCH-O8"
-      },
-      "deal": false
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 364,
-      "med": 420,
-      "high": 420,
-      "secs": {
-       "orch": 364
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-N5,ORCH-N7,ORCH-N3,ORCH-N1"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-07&slot=19:00&showtime_id=2523780&product_type=show&seats=ORCH-O4,ORCH-O2,ORCH-O6,ORCH-O8"
       },
       "deal": false
      },
@@ -4576,8 +3841,24 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "rmezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-H24,RMEZZ-H20,RMEZZ-H22,RMEZZ-H26"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-13&slot=19:00&showtime_id=2523787&product_type=show&seats=RMEZZ-J23,RMEZZ-J27,RMEZZ-J25,RMEZZ-J21"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 153,
+      "med": 201,
+      "high": 291,
+      "secs": {
+       "rmezz": 153,
+       "mezz": 166,
+       "orch": 201
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=384&qt=4&date=2027-01-14&slot=19:00&showtime_id=2523788&product_type=show&seats=RMEZZ-J22,RMEZZ-J18,RMEZZ-J20,RMEZZ-J24"
       },
       "deal": false
      }
@@ -4585,8 +3866,925 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
+    ]
+   ],
+   "farWindow": null
+  },
+  "the-lion-king": {
+   "id": 42,
+   "url": "https://www.todaytix.com/nyc/shows/42-the-lion-king-on-broadway",
+   "perfs": {
+    "2027-01-01 7:00 PM": {
+     "low": 181,
+     "med": 223,
+     "high": 223,
+     "secs": {
+      "mezz": 181,
+      "orch": 223
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-L132,MEZZ-L131"
+     },
+     "deal": false
+    },
+    "2027-01-02 2:00 PM": {
+     "low": 223,
+     "med": 311,
+     "high": 364,
+     "secs": {
+      "orch": 223
+     },
+     "best": {
+      "sec": "orch",
+      "row": "W",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=ORCH-W14,ORCH-W16"
+     },
+     "deal": false
+    },
+    "2027-01-02 7:30 PM": {
+     "low": 179,
+     "med": 201,
+     "high": 266,
+     "secs": {
+      "mezz": 179,
+      "orch": 201
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-K147,MEZZ-K148"
+     },
+     "deal": false
+    },
+    "2027-01-03 3:00 PM": {
+     "low": 179,
+     "med": 223,
+     "high": 311,
+     "secs": {
+      "mezz": 179,
+      "orch": 179
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-E111,MEZZ-E110"
+     },
+     "deal": false
+    },
+    "2027-01-05 7:00 PM": {
+     "low": 112,
+     "med": 180,
+     "high": 245,
+     "secs": {
+      "mezz": 112,
+      "orch": 152
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-K112,MEZZ-K111"
+     },
+     "deal": false
+    },
+    "2027-01-06 7:00 PM": {
+     "low": 101,
+     "med": 152,
+     "high": 205,
+     "secs": {
+      "mezz": 101,
+      "orch": 130
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J109,MEZZ-J108"
+     },
+     "deal": false
+    },
+    "2027-01-07 7:00 PM": {
+     "low": 97,
+     "med": 136,
+     "high": 205,
+     "secs": {
+      "mezz": 97,
+      "orch": 117
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J113"
+     },
+     "deal": false
+    },
+    "2027-01-08 7:00 PM": {
+     "low": 97,
+     "med": 140,
+     "high": 205,
+     "secs": {
+      "mezz": 97,
+      "orch": 122
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J109,MEZZ-J108"
+     },
+     "deal": false
+    },
+    "2027-01-09 2:00 PM": {
+     "low": 130,
+     "med": 173,
+     "high": 256,
+     "secs": {
+      "mezz": 130,
+      "orch": 173
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J136,MEZZ-J137"
+     },
+     "deal": false
+    },
+    "2027-01-09 7:30 PM": {
+     "low": 122,
+     "med": 179,
+     "high": 228,
+     "secs": {
+      "mezz": 122,
+      "orch": 152
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J147"
+     },
+     "deal": false
+    },
+    "2027-01-10 1:00 PM": {
+     "low": 101,
+     "med": 130,
+     "high": 201,
+     "secs": {
+      "mezz": 101,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G109"
+     },
+     "deal": false
+    },
+    "2027-01-10 6:30 PM": {
+     "low": 101,
+     "med": 130,
+     "high": 201,
+     "secs": {
+      "mezz": 101,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G115,MEZZ-G114"
+     },
+     "deal": false
+    },
+    "2027-01-12 7:00 PM": {
+     "low": 101,
+     "med": 130,
+     "high": 201,
+     "secs": {
+      "mezz": 101,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G120"
+     },
+     "deal": false
+    },
+    "2027-01-13 7:00 PM": {
+     "low": 101,
+     "med": 130,
+     "high": 201,
+     "secs": {
+      "mezz": 101,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G121"
+     },
+     "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 101,
+     "med": 130,
+     "high": 201,
+     "secs": {
+      "mezz": 101,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-14&slot=19:00&showtime_id=2552763&product_type=show&seats=MEZZ-G120,MEZZ-G119"
+     },
+     "deal": false
+    }
+   },
+   "byQty": {
+    "1": {
+     "2027-01-01 7:00 PM": {
+      "low": 181,
+      "med": 223,
+      "high": 364,
+      "secs": {
+       "mezz": 181,
+       "orch": 223
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-K145"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 364,
+      "secs": {
+       "mezz": 179,
+       "orch": 201
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=MEZZ-J101"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 311,
+      "secs": {
+       "mezz": 179,
+       "orch": 201
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-G106"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 162,
+      "med": 201,
+      "high": 311,
+      "secs": {
+       "mezz": 162,
+       "orch": 179
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-G107"
+      },
+      "deal": false
+     },
+     "2027-01-05 7:00 PM": {
+      "low": 112,
+      "med": 180,
+      "high": 245,
+      "secs": {
+       "mezz": 112,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-J143"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 101,
+      "med": 152,
+      "high": 205,
+      "secs": {
+       "mezz": 101,
+       "orch": 130
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J115"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 97,
+      "med": 136,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 117
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 97,
+      "med": 140,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 122
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J109"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 130,
+      "med": 173,
+      "high": 256,
+      "secs": {
+       "mezz": 130,
+       "orch": 173
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J136"
+      },
+      "deal": false
+     },
+     "2027-01-09 7:30 PM": {
+      "low": 122,
+      "med": 179,
+      "high": 228,
+      "secs": {
+       "mezz": 122,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J145"
+      },
+      "deal": false
+     },
+     "2027-01-10 1:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110"
+      },
+      "deal": false
+     },
+     "2027-01-10 6:30 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G115"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=1&date=2027-01-14&slot=19:00&showtime_id=2552763&product_type=show&seats=MEZZ-G120"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-01 7:00 PM": {
+      "low": 181,
+      "med": 223,
+      "high": 223,
+      "secs": {
+       "mezz": 181,
+       "orch": 223
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-L132,MEZZ-L131"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 223,
+      "med": 311,
+      "high": 364,
+      "secs": {
+       "orch": 223
+      },
+      "best": {
+       "sec": "orch",
+       "row": "W",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=ORCH-W14,ORCH-W16"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
+      "low": 179,
+      "med": 201,
+      "high": 266,
+      "secs": {
+       "mezz": 179,
+       "orch": 201
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-K147,MEZZ-K148"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 311,
+      "secs": {
+       "mezz": 179,
+       "orch": 179
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-E111,MEZZ-E110"
+      },
+      "deal": false
+     },
+     "2027-01-05 7:00 PM": {
+      "low": 112,
+      "med": 180,
+      "high": 245,
+      "secs": {
+       "mezz": 112,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-K112,MEZZ-K111"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 101,
+      "med": 152,
+      "high": 205,
+      "secs": {
+       "mezz": 101,
+       "orch": 130
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J109,MEZZ-J108"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 97,
+      "med": 136,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 117
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J113"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 97,
+      "med": 140,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 122
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J109,MEZZ-J108"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 130,
+      "med": 173,
+      "high": 256,
+      "secs": {
+       "mezz": 130,
+       "orch": 173
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J136,MEZZ-J137"
+      },
+      "deal": false
+     },
+     "2027-01-09 7:30 PM": {
+      "low": 122,
+      "med": 179,
+      "high": 228,
+      "secs": {
+       "mezz": 122,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J147"
+      },
+      "deal": false
+     },
+     "2027-01-10 1:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G109"
+      },
+      "deal": false
+     },
+     "2027-01-10 6:30 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G115,MEZZ-G114"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G120"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G121"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=2&date=2027-01-14&slot=19:00&showtime_id=2552763&product_type=show&seats=MEZZ-G120,MEZZ-G119"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-01 7:00 PM": {
+      "low": 181,
+      "med": 181,
+      "high": 181,
+      "secs": {
+       "mezz": 181
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-01&slot=19:00&showtime_id=2470243&product_type=show&seats=MEZZ-L132,MEZZ-L130,MEZZ-L131,MEZZ-L133"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 311,
+      "med": 364,
+      "high": 364,
+      "secs": {
+       "orch": 311
+      },
+      "best": {
+       "sec": "orch",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-02&slot=14:00&showtime_id=2470244&product_type=show&seats=ORCH-A5,ORCH-A7,ORCH-A3,ORCH-A1"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
+      "low": 179,
+      "med": 201,
+      "high": 201,
+      "secs": {
+       "mezz": 179,
+       "orch": 201
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-02&slot=19:30&showtime_id=2470245&product_type=show&seats=MEZZ-L143,MEZZ-L144,MEZZ-L145,MEZZ-L146"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 179,
+      "med": 201,
+      "high": 255,
+      "secs": {
+       "mezz": 179,
+       "orch": 179
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-03&slot=15:00&showtime_id=2470246&product_type=show&seats=MEZZ-E108,MEZZ-E105,MEZZ-E106,MEZZ-E107"
+      },
+      "deal": false
+     },
+     "2027-01-05 7:00 PM": {
+      "low": 112,
+      "med": 152,
+      "high": 245,
+      "secs": {
+       "mezz": 112,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-05&slot=19:00&showtime_id=2552753&product_type=show&seats=MEZZ-K112,MEZZ-K109,MEZZ-K110,MEZZ-K111"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 101,
+      "med": 152,
+      "high": 205,
+      "secs": {
+       "mezz": 101,
+       "orch": 130
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-06&slot=19:00&showtime_id=2552754&product_type=show&seats=MEZZ-J109,MEZZ-J106,MEZZ-J107,MEZZ-J108"
+      },
+      "deal": false
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 97,
+      "med": 136,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 117
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-07&slot=19:00&showtime_id=2552755&product_type=show&seats=MEZZ-J114,MEZZ-J111,MEZZ-J112,MEZZ-J113"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 97,
+      "med": 140,
+      "high": 205,
+      "secs": {
+       "mezz": 97,
+       "orch": 122
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-08&slot=19:00&showtime_id=2552756&product_type=show&seats=MEZZ-J105,MEZZ-J102,MEZZ-J103,MEZZ-J104"
+      },
+      "deal": false
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 130,
+      "med": 173,
+      "high": 256,
+      "secs": {
+       "mezz": 130,
+       "orch": 173
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-09&slot=14:00&showtime_id=2552757&product_type=show&seats=MEZZ-J136,MEZZ-J137,MEZZ-J138,MEZZ-J139"
+      },
+      "deal": false
+     },
+     "2027-01-09 7:30 PM": {
+      "low": 122,
+      "med": 179,
+      "high": 228,
+      "secs": {
+       "mezz": 122,
+       "orch": 152
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-09&slot=19:30&showtime_id=2552758&product_type=show&seats=MEZZ-J148,MEZZ-J145,MEZZ-J146,MEZZ-J147"
+      },
+      "deal": false
+     },
+     "2027-01-10 1:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-10&slot=13:00&showtime_id=2552759&product_type=show&seats=MEZZ-G110,MEZZ-G107,MEZZ-G108,MEZZ-G109"
+      },
+      "deal": false
+     },
+     "2027-01-10 6:30 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-10&slot=18:30&showtime_id=2552760&product_type=show&seats=MEZZ-G115,MEZZ-G112,MEZZ-G113,MEZZ-G114"
+      },
+      "deal": false
+     },
+     "2027-01-12 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-12&slot=19:00&showtime_id=2552761&product_type=show&seats=MEZZ-G121,MEZZ-G118,MEZZ-G119,MEZZ-G120"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-13&slot=19:00&showtime_id=2552762&product_type=show&seats=MEZZ-G122,MEZZ-G119,MEZZ-G120,MEZZ-G121"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 101,
+      "med": 130,
+      "high": 201,
+      "secs": {
+       "mezz": 101,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42&qt=4&date=2027-01-14&slot=19:00&showtime_id=2552763&product_type=show&seats=MEZZ-G118,MEZZ-G115,MEZZ-G116,MEZZ-G117"
+      },
+      "deal": false
+     }
+    }
+   },
+   "windows": [
+    [
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -4596,17 +4794,17 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/127-the-book-of-mormon-on-broadway",
    "perfs": {
     "2027-01-02 2:00 PM": {
-     "low": 144,
-     "med": 233,
-     "high": 369,
+     "low": 201,
+     "med": 257,
+     "high": 335,
      "secs": {
-      "orch": 144,
-      "mezz": 189
+      "orch": 201,
+      "mezz": 233
      },
      "best": {
       "sec": "orch",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_RIGHT-P24,ORCHESTRA_RIGHT-P26"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_CENTER-A102,ORCHESTRA_CENTER-A101"
      },
      "deal": false
     },
@@ -4626,17 +4824,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-03 2:00 PM": {
-     "low": 112,
+     "low": 134,
      "med": 189,
      "high": 369,
      "secs": {
-      "mezz": 112,
-      "orch": 134
+      "orch": 134,
+      "mezz": 144
      },
      "best": {
-      "sec": "mezz",
+      "sec": "orch",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=MEZZANINE_LEFT-G125,MEZZANINE_LEFT-G123"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=ORCHESTRA_LEFT-G19,ORCHESTRA_LEFT-G17"
      },
      "deal": false
     },
@@ -4650,27 +4848,12 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-G3,MEZZANINE_LEFT-G1"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-H115,MEZZANINE_LEFT-H117"
      },
      "deal": false
     },
     "2027-01-05 7:00 PM": {
-     "low": 122,
-     "med": 179,
-     "high": 291,
-     "secs": {
-      "mezz": 122,
-      "orch": 134
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=MEZZANINE_LEFT-F119,MEZZANINE_LEFT-F121"
-     },
-     "deal": false
-    },
-    "2027-01-06 7:00 PM": {
      "low": 112,
      "med": 179,
      "high": 291,
@@ -4680,8 +4863,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-06&slot=19:00&showtime_id=2434865&product_type=show&seats=ORCHESTRA_LEFT-Q19,ORCHESTRA_LEFT-Q17"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=ORCHESTRA_LEFT-K21,ORCHESTRA_LEFT-K23"
+     },
+     "deal": false
+    },
+    "2027-01-06 7:00 PM": {
+     "low": 102,
+     "med": 179,
+     "high": 291,
+     "secs": {
+      "mezz": 102,
+      "orch": 134
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-06&slot=19:00&showtime_id=2434865&product_type=show&seats=MEZZANINE_RIGHT-K126,MEZZANINE_RIGHT-K128"
      },
      "deal": false
     },
@@ -4721,7 +4919,7 @@ window.TM_TODAYTIX = {
      "high": 391,
      "secs": {
       "orch": 144,
-      "mezz": 166
+      "mezz": 189
      },
      "best": {
       "sec": "orch",
@@ -4732,7 +4930,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-09 7:00 PM": {
      "low": 112,
-     "med": 211,
+     "med": 233,
      "high": 391,
      "secs": {
       "orch": 112,
@@ -4804,22 +5002,37 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-13&slot=19:00&showtime_id=2507168&product_type=show&seats=MEZZANINE_LEFT-G3,MEZZANINE_LEFT-G1"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 89,
+     "med": 166,
+     "high": 313,
+     "secs": {
+      "mezz": 89,
+      "orch": 89
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-14&slot=19:00&showtime_id=2507169&product_type=show&seats=MEZZANINE_LEFT-K11,MEZZANINE_LEFT-K9"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
-      "low": 112,
+      "low": 134,
       "med": 223,
-      "high": 369,
+      "high": 335,
       "secs": {
-       "mezz": 112,
-       "orch": 144
+       "orch": 134,
+       "mezz": 144
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=MEZZANINE_LEFT-H5"
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_LEFT-M15"
       },
       "deal": false
      },
@@ -4848,8 +5061,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=MEZZANINE_LEFT-G123"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=MEZZANINE_LEFT-H5"
       },
       "deal": false
      },
@@ -4869,17 +5082,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 89,
+      "low": 112,
       "med": 179,
       "high": 291,
       "secs": {
-       "orch": 89,
-       "mezz": 102
+       "orch": 112,
+       "mezz": 122
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=ORCHESTRA_LEFT-Q23"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=ORCHESTRA_LEFT-K21"
       },
       "deal": false
      },
@@ -5017,21 +5230,36 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-13&slot=19:00&showtime_id=2507168&product_type=show&seats=ORCHESTRA_LEFT-Q23"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 89,
+      "med": 166,
+      "high": 313,
+      "secs": {
+       "mezz": 89,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=1&date=2027-01-14&slot=19:00&showtime_id=2507169&product_type=show&seats=MEZZANINE_RIGHT-H6"
+      },
+      "deal": false
      }
     },
     "2": {
      "2027-01-02 2:00 PM": {
-      "low": 144,
-      "med": 233,
-      "high": 369,
+      "low": 201,
+      "med": 257,
+      "high": 335,
       "secs": {
-       "orch": 144,
-       "mezz": 189
+       "orch": 201,
+       "mezz": 233
       },
       "best": {
        "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_RIGHT-P24,ORCHESTRA_RIGHT-P26"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_CENTER-A102,ORCHESTRA_CENTER-A101"
       },
       "deal": false
      },
@@ -5051,17 +5279,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 112,
+      "low": 134,
       "med": 189,
       "high": 369,
       "secs": {
-       "mezz": 112,
-       "orch": 134
+       "orch": 134,
+       "mezz": 144
       },
       "best": {
-       "sec": "mezz",
+       "sec": "orch",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=MEZZANINE_LEFT-G125,MEZZANINE_LEFT-G123"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=ORCHESTRA_LEFT-G19,ORCHESTRA_LEFT-G17"
       },
       "deal": false
      },
@@ -5075,27 +5303,12 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-G3,MEZZANINE_LEFT-G1"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-H115,MEZZANINE_LEFT-H117"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 122,
-      "med": 179,
-      "high": 291,
-      "secs": {
-       "mezz": 122,
-       "orch": 134
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=MEZZANINE_LEFT-F119,MEZZANINE_LEFT-F121"
-      },
-      "deal": false
-     },
-     "2027-01-06 7:00 PM": {
       "low": 112,
       "med": 179,
       "high": 291,
@@ -5105,8 +5318,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-06&slot=19:00&showtime_id=2434865&product_type=show&seats=ORCHESTRA_LEFT-Q19,ORCHESTRA_LEFT-Q17"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=ORCHESTRA_LEFT-K21,ORCHESTRA_LEFT-K23"
+      },
+      "deal": false
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 102,
+      "med": 179,
+      "high": 291,
+      "secs": {
+       "mezz": 102,
+       "orch": 134
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-06&slot=19:00&showtime_id=2434865&product_type=show&seats=MEZZANINE_RIGHT-K126,MEZZANINE_RIGHT-K128"
       },
       "deal": false
      },
@@ -5146,7 +5374,7 @@ window.TM_TODAYTIX = {
       "high": 391,
       "secs": {
        "orch": 144,
-       "mezz": 166
+       "mezz": 189
       },
       "best": {
        "sec": "orch",
@@ -5157,7 +5385,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 7:00 PM": {
       "low": 112,
-      "med": 211,
+      "med": 233,
       "high": 391,
       "secs": {
        "orch": 112,
@@ -5229,30 +5457,44 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-13&slot=19:00&showtime_id=2507168&product_type=show&seats=MEZZANINE_LEFT-G3,MEZZANINE_LEFT-G1"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 89,
+      "med": 166,
+      "high": 313,
+      "secs": {
+       "mezz": 89,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=2&date=2027-01-14&slot=19:00&showtime_id=2507169&product_type=show&seats=MEZZANINE_LEFT-K11,MEZZANINE_LEFT-K9"
+      },
+      "deal": false
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 179,
-      "med": 223,
-      "high": 369,
+      "low": 223,
+      "med": 279,
+      "high": 335,
       "secs": {
-       "orch": 179
+       "orch": 223
       },
       "best": {
        "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_LEFT-P15,ORCHESTRA_LEFT-P9,ORCHESTRA_LEFT-P11,ORCHESTRA_LEFT-P13"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-02&slot=14:00&showtime_id=2434861&product_type=show&seats=ORCHESTRA_RIGHT-B4,ORCHESTRA_RIGHT-B8,ORCHESTRA_RIGHT-B6,ORCHESTRA_RIGHT-B2"
       },
       "deal": false
      },
      "2027-01-02 7:00 PM": {
       "low": 189,
       "med": 233,
-      "high": 369,
+      "high": 347,
       "secs": {
-       "orch": 189,
-       "mezz": 233
+       "orch": 189
       },
       "best": {
        "sec": "orch",
@@ -5271,8 +5513,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=ORCHESTRA_LEFT-L23,ORCHESTRA_LEFT-L17,ORCHESTRA_LEFT-L19,ORCHESTRA_LEFT-L21"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-03&slot=14:00&showtime_id=2434863&product_type=show&seats=ORCHESTRA_LEFT-K19,ORCHESTRA_LEFT-K17,ORCHESTRA_LEFT-K21,ORCHESTRA_LEFT-K23"
       },
       "deal": false
      },
@@ -5287,22 +5529,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-H119,MEZZANINE_LEFT-H113,MEZZANINE_LEFT-H115,MEZZANINE_LEFT-H117"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-03&slot=19:00&showtime_id=2434864&product_type=show&seats=MEZZANINE_LEFT-H119,MEZZANINE_LEFT-H115,MEZZANINE_LEFT-H117,MEZZANINE_LEFT-H121"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 122,
+      "low": 112,
       "med": 179,
       "high": 291,
       "secs": {
-       "mezz": 122,
-       "orch": 134
+       "orch": 112,
+       "mezz": 122
       },
       "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=MEZZANINE_RIGHT-G118,MEZZANINE_RIGHT-G122,MEZZANINE_RIGHT-G120,MEZZANINE_RIGHT-G116"
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-05&slot=19:00&showtime_id=2434016&product_type=show&seats=ORCHESTRA_LEFT-O23,ORCHESTRA_LEFT-O17,ORCHESTRA_LEFT-O19,ORCHESTRA_LEFT-O21"
       },
       "deal": false
      },
@@ -5362,7 +5604,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-09&slot=14:00&showtime_id=2434868&product_type=show&seats=MEZZANINE_LEFT-J119,MEZZANINE_LEFT-J113,MEZZANINE_LEFT-J115,MEZZANINE_LEFT-J117"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-09&slot=14:00&showtime_id=2434868&product_type=show&seats=MEZZANINE_LEFT-J117,MEZZANINE_LEFT-J111,MEZZANINE_LEFT-J113,MEZZANINE_LEFT-J115"
       },
       "deal": false
      },
@@ -5440,13 +5682,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-13&slot=19:00&showtime_id=2507168&product_type=show&seats=MEZZANINE_LEFT-J125,MEZZANINE_LEFT-J119,MEZZANINE_LEFT-J121,MEZZANINE_LEFT-J123"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 144,
+      "med": 189,
+      "high": 313,
+      "secs": {
+       "mezz": 144,
+       "orch": 144
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=127&qt=4&date=2027-01-14&slot=19:00&showtime_id=2507169&product_type=show&seats=MEZZANINE_LEFT-E117,MEZZANINE_LEFT-E111,MEZZANINE_LEFT-E113,MEZZANINE_LEFT-E115"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -5455,25 +5712,25 @@ window.TM_TODAYTIX = {
    "id": 105,
    "url": "https://www.todaytix.com/nyc/shows/105-aladdin-on-broadway",
    "perfs": {
-    "2027-01-02 2:00 PM": {
-     "low": 186,
-     "med": 208,
+    "2027-01-02 7:30 PM": {
+     "low": 198,
+     "med": 264,
      "high": 275,
      "secs": {
-      "balc": 186,
+      "balc": 198,
       "mezz": 208,
-      "orch": 275
+      "orch": 264
      },
      "best": {
       "sec": "balc",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470415&product_type=show&seats=BALC-L22,BALC-L24"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-B29,BALC-B31"
      },
      "deal": false
     },
-    "2027-01-02 7:30 PM": {
+    "2027-01-03 3:00 PM": {
      "low": 186,
-     "med": 246,
+     "med": 264,
      "high": 275,
      "secs": {
       "balc": 186,
@@ -5482,40 +5739,24 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-K19,BALC-K21"
-     },
-     "deal": false
-    },
-    "2027-01-03 3:00 PM": {
-     "low": 186,
-     "med": 246,
-     "high": 275,
-     "secs": {
-      "balc": 186,
-      "mezz": 208,
-      "orch": 224
-     },
-     "best": {
-      "sec": "balc",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-G115,BALC-G116"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-J20,BALC-J18"
      },
      "deal": false
     },
     "2027-01-05 7:00 PM": {
-     "low": 62,
-     "med": 115,
+     "low": 86,
+     "med": 118,
      "high": 144,
      "secs": {
-      "balc": 62,
       "mezz": 86,
+      "balc": 86,
       "orch": 92
      },
      "best": {
-      "sec": "balc",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-05&slot=19:00&showtime_id=2517666&product_type=show&seats=BALC-K19,BALC-K21"
+      "sec": "mezz",
+      "row": "DD",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-05&slot=19:00&showtime_id=2517666&product_type=show&seats=MEZZ-DD28,MEZZ-DD26"
      },
      "deal": true
     },
@@ -5530,8 +5771,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-06&slot=19:00&showtime_id=2517667&product_type=show&seats=BALC-K20,BALC-K18"
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-06&slot=19:00&showtime_id=2517667&product_type=show&seats=BALC-L22,BALC-L24"
      },
      "deal": true
     },
@@ -5594,7 +5835,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-09&slot=19:30&showtime_id=2517671&product_type=show&seats=BALC-K10,BALC-K8"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-09&slot=19:30&showtime_id=2517671&product_type=show&seats=BALC-K18,BALC-K20"
      },
      "deal": true
     },
@@ -5610,7 +5851,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-10&slot=13:00&showtime_id=2517672&product_type=show&seats=BALC-K18,BALC-K20"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-10&slot=13:00&showtime_id=2517672&product_type=show&seats=BALC-K7,BALC-K9"
      },
      "deal": true
     },
@@ -5661,6 +5902,22 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-13&slot=19:00&showtime_id=2517675&product_type=show&seats=BALC-G15,BALC-G17"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 62,
+     "med": 92,
+     "high": 132,
+     "secs": {
+      "balc": 62,
+      "mezz": 86,
+      "orch": 92
+     },
+     "best": {
+      "sec": "balc",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-14&slot=19:00&showtime_id=2517676&product_type=show&seats=BALC-G22,BALC-G20"
+     },
+     "deal": true
     }
    },
    "byQty": {
@@ -5676,8 +5933,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-02&slot=14:00&showtime_id=2470415&product_type=show&seats=BALC-G9"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-02&slot=14:00&showtime_id=2470415&product_type=show&seats=BALC-H9"
       },
       "deal": false
      },
@@ -5709,7 +5966,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-G115"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-G114"
       },
       "deal": false
      },
@@ -5872,28 +6129,44 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-13&slot=19:00&showtime_id=2517675&product_type=show&seats=BALC-G19"
       },
       "deal": true
-     }
-    },
-    "2": {
-     "2027-01-02 2:00 PM": {
-      "low": 186,
-      "med": 208,
-      "high": 275,
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 92,
+      "high": 132,
       "secs": {
-       "balc": 186,
-       "mezz": 208,
-       "orch": 275
+       "balc": 62,
+       "mezz": 86,
+       "orch": 92
       },
       "best": {
        "sec": "balc",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=14:00&showtime_id=2470415&product_type=show&seats=BALC-L22,BALC-L24"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=1&date=2027-01-14&slot=19:00&showtime_id=2517676&product_type=show&seats=BALC-G22"
+      },
+      "deal": true
+     }
+    },
+    "2": {
+     "2027-01-02 7:30 PM": {
+      "low": 198,
+      "med": 264,
+      "high": 275,
+      "secs": {
+       "balc": 198,
+       "mezz": 208,
+       "orch": 264
+      },
+      "best": {
+       "sec": "balc",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-B29,BALC-B31"
       },
       "deal": false
      },
-     "2027-01-02 7:30 PM": {
+     "2027-01-03 3:00 PM": {
       "low": 186,
-      "med": 246,
+      "med": 264,
       "high": 275,
       "secs": {
        "balc": 186,
@@ -5902,40 +6175,24 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-K19,BALC-K21"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 186,
-      "med": 246,
-      "high": 275,
-      "secs": {
-       "balc": 186,
-       "mezz": 208,
-       "orch": 224
-      },
-      "best": {
-       "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-G115,BALC-G116"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-J20,BALC-J18"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 62,
-      "med": 115,
+      "low": 86,
+      "med": 118,
       "high": 144,
       "secs": {
-       "balc": 62,
        "mezz": 86,
+       "balc": 86,
        "orch": 92
       },
       "best": {
-       "sec": "balc",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-05&slot=19:00&showtime_id=2517666&product_type=show&seats=BALC-K19,BALC-K21"
+       "sec": "mezz",
+       "row": "DD",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-05&slot=19:00&showtime_id=2517666&product_type=show&seats=MEZZ-DD28,MEZZ-DD26"
       },
       "deal": true
      },
@@ -5950,8 +6207,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-06&slot=19:00&showtime_id=2517667&product_type=show&seats=BALC-K20,BALC-K18"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-06&slot=19:00&showtime_id=2517667&product_type=show&seats=BALC-L22,BALC-L24"
       },
       "deal": true
      },
@@ -6014,7 +6271,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-09&slot=19:30&showtime_id=2517671&product_type=show&seats=BALC-K10,BALC-K8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-09&slot=19:30&showtime_id=2517671&product_type=show&seats=BALC-K18,BALC-K20"
       },
       "deal": true
      },
@@ -6030,7 +6287,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-10&slot=13:00&showtime_id=2517672&product_type=show&seats=BALC-K18,BALC-K20"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-10&slot=13:00&showtime_id=2517672&product_type=show&seats=BALC-K7,BALC-K9"
       },
       "deal": true
      },
@@ -6081,6 +6338,22 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-13&slot=19:00&showtime_id=2517675&product_type=show&seats=BALC-G15,BALC-G17"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 92,
+      "high": 132,
+      "secs": {
+       "balc": 62,
+       "mezz": 86,
+       "orch": 92
+      },
+      "best": {
+       "sec": "balc",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=2&date=2027-01-14&slot=19:00&showtime_id=2517676&product_type=show&seats=BALC-G22,BALC-G20"
+      },
+      "deal": true
      }
     },
     "4": {
@@ -6095,15 +6368,15 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-C25,BALC-C31,BALC-C29,BALC-C27"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-02&slot=19:30&showtime_id=2470416&product_type=show&seats=BALC-E13,BALC-E19,BALC-E17,BALC-E15"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 198,
-      "med": 264,
-      "high": 275,
+      "med": 246,
+      "high": 264,
       "secs": {
        "balc": 198,
        "mezz": 208,
@@ -6112,7 +6385,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-B19,BALC-B25,BALC-B23,BALC-B21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-03&slot=15:00&showtime_id=2470417&product_type=show&seats=BALC-B23,BALC-B29,BALC-B27,BALC-B25"
       },
       "deal": false
      },
@@ -6180,16 +6453,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 2:00 PM": {
       "low": 86,
-      "med": 86,
+      "med": 118,
       "high": 118,
       "secs": {
-       "mezz": 86,
-       "balc": 86
+       "balc": 86,
+       "mezz": 118
       },
       "best": {
-       "sec": "mezz",
-       "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-09&slot=14:00&showtime_id=2517670&product_type=show&seats=MEZZ-LL15,MEZZ-LL19,MEZZ-LL17,MEZZ-LL13"
+       "sec": "balc",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-09&slot=14:00&showtime_id=2517670&product_type=show&seats=BALC-C21,BALC-C27,BALC-C25,BALC-C23"
       },
       "deal": true
      },
@@ -6272,13 +6545,29 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-13&slot=19:00&showtime_id=2517675&product_type=show&seats=BALC-G14,BALC-G16,BALC-G18,BALC-G20"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 92,
+      "high": 132,
+      "secs": {
+       "balc": 62,
+       "mezz": 86,
+       "orch": 92
+      },
+      "best": {
+       "sec": "balc",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=105&qt=4&date=2027-01-14&slot=19:00&showtime_id=2517676&product_type=show&seats=BALC-H15,BALC-H21,BALC-H19,BALC-H17"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -6287,41 +6576,26 @@ window.TM_TODAYTIX = {
    "id": 14748,
    "url": "https://www.todaytix.com/nyc/shows/14748-hadestown",
    "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 252,
-     "med": 308,
-     "high": 308,
-     "secs": {
-      "orch": 252
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-01&slot=19:00&showtime_id=2449182&product_type=show&seats=ORCHESTRA_FRONT_LEFT-C5,ORCHESTRA_FRONT_LEFT-C7"
-     },
-     "deal": false
-    },
     "2027-01-02 2:00 PM": {
-     "low": 179,
-     "med": 252,
-     "high": 335,
+     "low": 201,
+     "med": 223,
+     "high": 279,
      "secs": {
-      "mezz": 179,
       "orch": 201
      },
      "best": {
-      "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=MEZZANINE_FRONT_RIGHT-A12,MEZZANINE_FRONT_RIGHT-A14"
+      "sec": "orch",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=ORCHESTRA_FRONT_LEFT-G11,ORCHESTRA_FRONT_LEFT-G9"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
-     "low": 223,
-     "med": 252,
-     "high": 308,
+     "low": 201,
+     "med": 223,
+     "high": 279,
      "secs": {
-      "orch": 223
+      "orch": 201
      },
      "best": {
       "sec": "orch",
@@ -6331,17 +6605,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-03 3:00 PM": {
-     "low": 201,
+     "low": 252,
      "med": 252,
      "high": 308,
      "secs": {
-      "orch": 201,
-      "mezz": 252
+      "mezz": 252,
+      "orch": 252
      },
      "best": {
-      "sec": "orch",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=ORCHESTRA_REAR_LEFT-P1,ORCHESTRA_REAR_LEFT-P3"
+      "sec": "mezz",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=MEZZANINE_FRONT_CENTER-B106,MEZZANINE_FRONT_CENTER-B107"
      },
      "deal": false
     },
@@ -6361,7 +6635,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-06 2:00 PM": {
      "low": 156,
-     "med": 179,
+     "med": 201,
      "high": 201,
      "secs": {
       "orch": 156
@@ -6384,7 +6658,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=ORCHESTRA_REAR_LEFT-P1,ORCHESTRA_REAR_LEFT-P3"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=ORCHESTRA_REAR_RIGHT-P2,ORCHESTRA_REAR_RIGHT-P4"
      },
      "deal": false
     },
@@ -6404,17 +6678,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-08 7:00 PM": {
-     "low": 134,
+     "low": 156,
      "med": 179,
      "high": 223,
      "secs": {
-      "orch": 134,
-      "mezz": 156
+      "mezz": 156,
+      "orch": 156
      },
      "best": {
-      "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-08&slot=19:00&showtime_id=2449184&product_type=show&seats=ORCHESTRA_FRONT_LEFT-E11,ORCHESTRA_FRONT_LEFT-E13"
+      "sec": "mezz",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-08&slot=19:00&showtime_id=2449184&product_type=show&seats=MEZZANINE_FRONT_LEFT-C7,MEZZANINE_FRONT_LEFT-C9"
      },
      "deal": false
     },
@@ -6428,8 +6702,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=ORCHESTRA_REAR_RIGHT-M18,ORCHESTRA_REAR_RIGHT-M20"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=ORCHESTRA_FRONT_LEFT-E11,ORCHESTRA_FRONT_LEFT-E13"
      },
      "deal": false
     },
@@ -6443,8 +6717,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_LEFT-C23,MEZZANINE_FRONT_LEFT-C25"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_LEFT-D19,MEZZANINE_FRONT_LEFT-D21"
      },
      "deal": false
     },
@@ -6454,7 +6728,7 @@ window.TM_TODAYTIX = {
      "high": 223,
      "secs": {
       "mezz": 134,
-      "orch": 134
+      "orch": 156
      },
      "best": {
       "sec": "mezz",
@@ -6492,46 +6766,47 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-13&slot=19:00&showtime_id=2448738&product_type=show&seats=ORCHESTRA_REAR_LEFT-R19,ORCHESTRA_REAR_LEFT-R21"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 102,
+     "med": 179,
+     "high": 223,
+     "secs": {
+      "mezz": 102,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-14&slot=19:00&showtime_id=2449185&product_type=show&seats=MEZZANINE_REAR_LEFT-G21,MEZZANINE_REAR_LEFT-G23"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 7:00 PM": {
-      "low": 179,
-      "med": 252,
-      "high": 308,
-      "secs": {
-       "orch": 179
-      },
-      "best": {
-       "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-01&slot=19:00&showtime_id=2449182&product_type=show&seats=ORCHESTRA_FRONT_RIGHT-K18"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
-      "low": 179,
+      "low": 156,
       "med": 201,
-      "high": 335,
+      "high": 279,
       "secs": {
-       "mezz": 179,
-       "orch": 179
+       "mezz": 156,
+       "orch": 156
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=MEZZANINE_FRONT_RIGHT-A12"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=MEZZANINE_FRONT_RIGHT-D18"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 179,
-      "med": 223,
-      "high": 308,
+      "low": 156,
+      "med": 201,
+      "high": 279,
       "secs": {
-       "mezz": 179,
-       "orch": 179
+       "mezz": 156,
+       "orch": 156
       },
       "best": {
        "sec": "mezz",
@@ -6573,7 +6848,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 2:00 PM": {
       "low": 134,
-      "med": 156,
+      "med": 179,
       "high": 201,
       "secs": {
        "mezz": 134,
@@ -6581,23 +6856,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-06&slot=14:00&showtime_id=2448734&product_type=show&seats=MEZZANINE_FRONT_LEFT-A17"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-06&slot=14:00&showtime_id=2448734&product_type=show&seats=MEZZANINE_FRONT_RIGHT-B16"
       },
       "deal": false
      },
      "2027-01-06 7:30 PM": {
-      "low": 92,
+      "low": 112,
       "med": 156,
       "high": 201,
       "secs": {
-       "orch": 92,
-       "mezz": 112
+       "mezz": 112,
+       "orch": 112
       },
       "best": {
-       "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=ORCHESTRA_REAR_LEFT-R21"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=MEZZANINE_FRONT_LEFT-E9"
       },
       "deal": false
      },
@@ -6685,7 +6960,6 @@ window.TM_TODAYTIX = {
       "high": 201,
       "secs": {
        "orch": 72,
-       "balc": 72,
        "mezz": 92
       },
       "best": {
@@ -6709,44 +6983,44 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-13&slot=19:00&showtime_id=2448738&product_type=show&seats=ORCHESTRA_REAR_LEFT-R19"
       },
       "deal": false
-     }
-    },
-    "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 252,
-      "med": 308,
-      "high": 308,
-      "secs": {
-       "orch": 252
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-01&slot=19:00&showtime_id=2449182&product_type=show&seats=ORCHESTRA_FRONT_LEFT-C5,ORCHESTRA_FRONT_LEFT-C7"
-      },
-      "deal": false
      },
-     "2027-01-02 2:00 PM": {
-      "low": 179,
-      "med": 252,
-      "high": 335,
+     "2027-01-14 7:00 PM": {
+      "low": 102,
+      "med": 179,
+      "high": 223,
       "secs": {
-       "mezz": 179,
-       "orch": 201
+       "mezz": 102,
+       "orch": 112
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=MEZZANINE_FRONT_RIGHT-A12,MEZZANINE_FRONT_RIGHT-A14"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=1&date=2027-01-14&slot=19:00&showtime_id=2449185&product_type=show&seats=MEZZANINE_REAR_LEFT-G21"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-02 2:00 PM": {
+      "low": 201,
+      "med": 223,
+      "high": 279,
+      "secs": {
+       "orch": 201
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=ORCHESTRA_FRONT_LEFT-G11,ORCHESTRA_FRONT_LEFT-G9"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 223,
-      "med": 252,
-      "high": 308,
+      "low": 201,
+      "med": 223,
+      "high": 279,
       "secs": {
-       "orch": 223
+       "orch": 201
       },
       "best": {
        "sec": "orch",
@@ -6756,17 +7030,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 201,
+      "low": 252,
       "med": 252,
       "high": 308,
       "secs": {
-       "orch": 201,
-       "mezz": 252
+       "mezz": 252,
+       "orch": 252
       },
       "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=ORCHESTRA_REAR_LEFT-P1,ORCHESTRA_REAR_LEFT-P3"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=MEZZANINE_FRONT_CENTER-B106,MEZZANINE_FRONT_CENTER-B107"
       },
       "deal": false
      },
@@ -6786,7 +7060,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 2:00 PM": {
       "low": 156,
-      "med": 179,
+      "med": 201,
       "high": 201,
       "secs": {
        "orch": 156
@@ -6809,7 +7083,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=ORCHESTRA_REAR_LEFT-P1,ORCHESTRA_REAR_LEFT-P3"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=ORCHESTRA_REAR_RIGHT-P2,ORCHESTRA_REAR_RIGHT-P4"
       },
       "deal": false
      },
@@ -6829,17 +7103,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-08 7:00 PM": {
-      "low": 134,
+      "low": 156,
       "med": 179,
       "high": 223,
       "secs": {
-       "orch": 134,
-       "mezz": 156
+       "mezz": 156,
+       "orch": 156
       },
       "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-08&slot=19:00&showtime_id=2449184&product_type=show&seats=ORCHESTRA_FRONT_LEFT-E11,ORCHESTRA_FRONT_LEFT-E13"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-08&slot=19:00&showtime_id=2449184&product_type=show&seats=MEZZANINE_FRONT_LEFT-C7,MEZZANINE_FRONT_LEFT-C9"
       },
       "deal": false
      },
@@ -6853,8 +7127,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=ORCHESTRA_REAR_RIGHT-M18,ORCHESTRA_REAR_RIGHT-M20"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=ORCHESTRA_FRONT_LEFT-E11,ORCHESTRA_FRONT_LEFT-E13"
       },
       "deal": false
      },
@@ -6868,8 +7142,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_LEFT-C23,MEZZANINE_FRONT_LEFT-C25"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_LEFT-D19,MEZZANINE_FRONT_LEFT-D21"
       },
       "deal": false
      },
@@ -6879,7 +7153,7 @@ window.TM_TODAYTIX = {
       "high": 223,
       "secs": {
        "mezz": 134,
-       "orch": 134
+       "orch": 156
       },
       "best": {
        "sec": "mezz",
@@ -6917,29 +7191,44 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-13&slot=19:00&showtime_id=2448738&product_type=show&seats=ORCHESTRA_REAR_LEFT-R19,ORCHESTRA_REAR_LEFT-R21"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 102,
+      "med": 179,
+      "high": 223,
+      "secs": {
+       "mezz": 102,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=2&date=2027-01-14&slot=19:00&showtime_id=2449185&product_type=show&seats=MEZZANINE_REAR_LEFT-G21,MEZZANINE_REAR_LEFT-G23"
+      },
+      "deal": false
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 252,
-      "med": 252,
-      "high": 335,
+      "low": 223,
+      "med": 223,
+      "high": 279,
       "secs": {
-       "orch": 252
+       "orch": 223
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=ORCHESTRA_FRONT_LEFT-C1,ORCHESTRA_FRONT_LEFT-C7,ORCHESTRA_FRONT_LEFT-C5,ORCHESTRA_FRONT_LEFT-C3"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-02&slot=14:00&showtime_id=2449503&product_type=show&seats=ORCHESTRA_FRONT_CENTER-L102,ORCHESTRA_FRONT_CENTER-L104,ORCHESTRA_FRONT_CENTER-L103,ORCHESTRA_FRONT_CENTER-L101"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 252,
-      "med": 252,
-      "high": 308,
+      "low": 223,
+      "med": 223,
+      "high": 279,
       "secs": {
-       "orch": 252
+       "orch": 223
       },
       "best": {
        "sec": "orch",
@@ -6953,27 +7242,28 @@ window.TM_TODAYTIX = {
       "med": 252,
       "high": 308,
       "secs": {
+       "mezz": 252,
        "orch": 252
       },
       "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=ORCHESTRA_FRONT_LEFT-J3,ORCHESTRA_FRONT_LEFT-J7,ORCHESTRA_FRONT_LEFT-J5,ORCHESTRA_FRONT_LEFT-J1"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-03&slot=15:00&showtime_id=2449505&product_type=show&seats=MEZZANINE_FRONT_CENTER-B106,MEZZANINE_FRONT_CENTER-B108,MEZZANINE_FRONT_CENTER-B107,MEZZANINE_FRONT_CENTER-B105"
       },
       "deal": false
      },
      "2027-01-06 7:30 PM": {
       "low": 156,
       "med": 179,
-      "high": 201,
+      "high": 179,
       "secs": {
        "mezz": 156,
        "orch": 179
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=MEZZANINE_FRONT_LEFT-D3,MEZZANINE_FRONT_LEFT-D7,MEZZANINE_FRONT_LEFT-D5,MEZZANINE_FRONT_LEFT-D1"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-06&slot=19:30&showtime_id=2448735&product_type=show&seats=MEZZANINE_FRONT_RIGHT-C10,MEZZANINE_FRONT_RIGHT-C6,MEZZANINE_FRONT_RIGHT-C8,MEZZANINE_FRONT_RIGHT-C12"
       },
       "deal": false
      },
@@ -6998,7 +7288,7 @@ window.TM_TODAYTIX = {
       "high": 223,
       "secs": {
        "mezz": 156,
-       "orch": 156
+       "orch": 179
       },
       "best": {
        "sec": "mezz",
@@ -7008,23 +7298,22 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-09 2:00 PM": {
-      "low": 156,
+      "low": 252,
       "med": 252,
       "high": 252,
       "secs": {
-       "orch": 156,
        "mezz": 252
       },
       "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=ORCHESTRA_REAR_RIGHT-M18,ORCHESTRA_REAR_RIGHT-M22,ORCHESTRA_REAR_RIGHT-M20,ORCHESTRA_REAR_RIGHT-M16"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-09&slot=14:00&showtime_id=2449506&product_type=show&seats=MEZZANINE_FRONT_CENTER-C104,MEZZANINE_FRONT_CENTER-C106,MEZZANINE_FRONT_CENTER-C105,MEZZANINE_FRONT_CENTER-C103"
       },
       "deal": false
      },
      "2027-01-09 7:30 PM": {
       "low": 201,
-      "med": 201,
+      "med": 223,
       "high": 252,
       "secs": {
        "mezz": 201,
@@ -7033,7 +7322,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_LEFT-C7,MEZZANINE_FRONT_LEFT-C11,MEZZANINE_FRONT_LEFT-C9,MEZZANINE_FRONT_LEFT-C5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-09&slot=19:30&showtime_id=2449507&product_type=show&seats=MEZZANINE_FRONT_RIGHT-C10,MEZZANINE_FRONT_RIGHT-C6,MEZZANINE_FRONT_RIGHT-C8,MEZZANINE_FRONT_RIGHT-C12"
       },
       "deal": false
      },
@@ -7062,23 +7351,38 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-12&slot=19:00&showtime_id=2448736&product_type=show&seats=MEZZANINE_FRONT_LEFT-D21,MEZZANINE_FRONT_LEFT-D25,MEZZANINE_FRONT_LEFT-D23,MEZZANINE_FRONT_LEFT-D19"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-12&slot=19:00&showtime_id=2448736&product_type=show&seats=MEZZANINE_FRONT_LEFT-E13,MEZZANINE_FRONT_LEFT-E19,MEZZANINE_FRONT_LEFT-E17,MEZZANINE_FRONT_LEFT-E15"
       },
       "deal": false
      },
      "2027-01-13 7:00 PM": {
-      "low": 92,
+      "low": 112,
       "med": 156,
       "high": 201,
       "secs": {
-       "mezz": 92,
+       "mezz": 112,
        "orch": 134
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-13&slot=19:00&showtime_id=2448738&product_type=show&seats=MEZZANINE_REAR_LEFT-J19,MEZZANINE_REAR_LEFT-J23,MEZZANINE_REAR_LEFT-J21,MEZZANINE_REAR_LEFT-J17"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-13&slot=19:00&showtime_id=2448738&product_type=show&seats=MEZZANINE_FRONT_LEFT-E17,MEZZANINE_FRONT_LEFT-E21,MEZZANINE_FRONT_LEFT-E19,MEZZANINE_FRONT_LEFT-E15"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 102,
+      "med": 179,
+      "high": 223,
+      "secs": {
+       "mezz": 102,
+       "orch": 156
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14748&qt=4&date=2027-01-14&slot=19:00&showtime_id=2449185&product_type=show&seats=MEZZANINE_REAR_LEFT-G21,MEZZANINE_REAR_LEFT-G25,MEZZANINE_REAR_LEFT-G23,MEZZANINE_REAR_LEFT-G19"
       },
       "deal": false
      }
@@ -7086,8 +7390,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -7097,32 +7401,31 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/34093-the-outsiders",
    "perfs": {
     "2027-01-01 7:00 PM": {
-     "low": 207,
-     "med": 280,
+     "low": 219,
+     "med": 392,
      "high": 448,
      "secs": {
-      "mezz": 207,
       "orch": 219
      },
      "best": {
-      "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=RIGHT_ORCHESTRA-J24,RIGHT_ORCHESTRA-J22"
      },
      "deal": true
     },
     "2027-01-02 2:00 PM": {
-     "low": 207,
+     "low": 97,
      "med": 280,
      "high": 448,
      "secs": {
-      "mezz": 207,
-      "orch": 219
+      "orch": 97,
+      "mezz": 138
      },
      "best": {
-      "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C9"
+      "sec": "orch",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=ORCH_PARTIAL_VIEW-B10,ORCH_PARTIAL_VIEW-B8"
      },
      "deal": true
     },
@@ -7136,18 +7439,18 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C9"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-D7,LEFT_MEZZANINE-D9"
      },
      "deal": true
     },
     "2027-01-03 3:00 PM": {
      "low": 138,
-     "med": 202,
+     "med": 194,
      "high": 367,
      "secs": {
       "orch": 138,
-      "mezz": 182
+      "mezz": 150
      },
      "best": {
       "sec": "orch",
@@ -7188,16 +7491,16 @@ window.TM_TODAYTIX = {
     },
     "2027-01-06 7:30 PM": {
      "low": 87,
-     "med": 150,
+     "med": 182,
      "high": 336,
      "secs": {
       "mezz": 87,
-      "orch": 99
+      "orch": 109
      },
      "best": {
       "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-J13,LEFT_MEZZANINE-J15"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-K19,LEFT_MEZZANINE-K21"
      },
      "deal": true
     },
@@ -7218,7 +7521,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-08 7:00 PM": {
      "low": 128,
-     "med": 194,
+     "med": 172,
      "high": 336,
      "secs": {
       "mezz": 128,
@@ -7232,31 +7535,32 @@ window.TM_TODAYTIX = {
      "deal": true
     },
     "2027-01-09 2:00 PM": {
-     "low": 392,
-     "med": 448,
+     "low": 160,
+     "med": 392,
      "high": 500,
      "secs": {
+      "mezz": 160,
       "orch": 392
      },
      "best": {
-      "sec": "orch",
+      "sec": "mezz",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=RIGHT_MEZZANINE-C16,RIGHT_MEZZANINE-C14"
      },
      "deal": true
     },
     "2027-01-09 8:00 PM": {
-     "low": 128,
+     "low": 150,
      "med": 252,
      "high": 336,
      "secs": {
-      "mezz": 128,
-      "orch": 150
+      "orch": 150,
+      "mezz": 194
      },
      "best": {
-      "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=RIGHT_MEZZANINE-H10,RIGHT_MEZZANINE-H12"
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=LEFT_ORCHESTRA-N23,LEFT_ORCHESTRA-N25"
      },
      "deal": true
     },
@@ -7304,22 +7608,36 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-13&slot=14:00&showtime_id=2440883&product_type=show&seats=LEFT_SIDE_MEZZANINE-K25,LEFT_SIDE_MEZZANINE-K27"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 79,
+     "med": 182,
+     "high": 336,
+     "secs": {
+      "mezz": 79,
+      "orch": 128
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-14&slot=19:00&showtime_id=2440884&product_type=show&seats=LEFT_SIDE_MEZZANINE-K27,LEFT_SIDE_MEZZANINE-K29"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 99,
-      "med": 258,
+      "low": 219,
+      "med": 392,
       "high": 448,
       "secs": {
-       "mezz": 99,
        "orch": 219
       },
       "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=RIGHT_MEZZANINE-K20"
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=RIGHT_ORCHESTRA-J24"
       },
       "deal": true
      },
@@ -7329,27 +7647,27 @@ window.TM_TODAYTIX = {
       "high": 448,
       "secs": {
        "orch": 97,
-       "mezz": 97
+       "mezz": 99
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=LEFT_ORCHESTRA-O21"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=ORCH_PARTIAL_VIEW-B10"
       },
       "deal": true
      },
      "2027-01-02 8:00 PM": {
-      "low": 97,
-      "med": 219,
+      "low": 207,
+      "med": 280,
       "high": 448,
       "secs": {
-       "orch": 97,
-       "mezz": 97
+       "mezz": 207,
+       "orch": 219
       },
       "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_ORCHESTRA-J23"
+       "sec": "mezz",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-D7"
       },
       "deal": true
      },
@@ -7363,8 +7681,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-03&slot=15:00&showtime_id=2440873&product_type=show&seats=LEFT_ORCHESTRA-J23"
+       "row": "I",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-03&slot=15:00&showtime_id=2440873&product_type=show&seats=LEFT_ORCHESTRA-I17"
       },
       "deal": true
      },
@@ -7468,8 +7786,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=LEFT_SIDE_MEZZANINE-J29"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=RIGHT_SIDE_MEZZANINE-K30"
       },
       "deal": true
      },
@@ -7517,36 +7835,50 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-13&slot=14:00&showtime_id=2440883&product_type=show&seats=LEFT_SIDE_MEZZANINE-G29"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 79,
+      "med": 182,
+      "high": 336,
+      "secs": {
+       "mezz": 79,
+       "orch": 99
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=1&date=2027-01-14&slot=19:00&showtime_id=2440884&product_type=show&seats=LEFT_SIDE_MEZZANINE-H29"
+      },
+      "deal": true
      }
     },
     "2": {
      "2027-01-01 7:00 PM": {
-      "low": 207,
-      "med": 280,
+      "low": 219,
+      "med": 392,
       "high": 448,
       "secs": {
-       "mezz": 207,
        "orch": 219
       },
       "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=RIGHT_ORCHESTRA-J24,RIGHT_ORCHESTRA-J22"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
-      "low": 207,
+      "low": 97,
       "med": 280,
       "high": 448,
       "secs": {
-       "mezz": 207,
-       "orch": 219
+       "orch": 97,
+       "mezz": 138
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C9"
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=ORCH_PARTIAL_VIEW-B10,ORCH_PARTIAL_VIEW-B8"
       },
       "deal": true
      },
@@ -7560,18 +7892,18 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C9"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-D7,LEFT_MEZZANINE-D9"
       },
       "deal": true
      },
      "2027-01-03 3:00 PM": {
       "low": 138,
-      "med": 202,
+      "med": 194,
       "high": 367,
       "secs": {
        "orch": 138,
-       "mezz": 182
+       "mezz": 150
       },
       "best": {
        "sec": "orch",
@@ -7612,16 +7944,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 7:30 PM": {
       "low": 87,
-      "med": 150,
+      "med": 182,
       "high": 336,
       "secs": {
        "mezz": 87,
-       "orch": 99
+       "orch": 109
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-J13,LEFT_MEZZANINE-J15"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-K19,LEFT_MEZZANINE-K21"
       },
       "deal": true
      },
@@ -7642,7 +7974,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:00 PM": {
       "low": 128,
-      "med": 194,
+      "med": 172,
       "high": 336,
       "secs": {
        "mezz": 128,
@@ -7656,31 +7988,32 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-09 2:00 PM": {
-      "low": 392,
-      "med": 448,
+      "low": 160,
+      "med": 392,
       "high": 500,
       "secs": {
+       "mezz": 160,
        "orch": 392
       },
       "best": {
-       "sec": "orch",
+       "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=RIGHT_MEZZANINE-C16,RIGHT_MEZZANINE-C14"
       },
       "deal": true
      },
      "2027-01-09 8:00 PM": {
-      "low": 128,
+      "low": 150,
       "med": 252,
       "high": 336,
       "secs": {
-       "mezz": 128,
-       "orch": 150
+       "orch": 150,
+       "mezz": 194
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=RIGHT_MEZZANINE-H10,RIGHT_MEZZANINE-H12"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-09&slot=20:00&showtime_id=2440880&product_type=show&seats=LEFT_ORCHESTRA-N23,LEFT_ORCHESTRA-N25"
       },
       "deal": true
      },
@@ -7728,10 +8061,39 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-13&slot=14:00&showtime_id=2440883&product_type=show&seats=LEFT_SIDE_MEZZANINE-K25,LEFT_SIDE_MEZZANINE-K27"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 79,
+      "med": 182,
+      "high": 336,
+      "secs": {
+       "mezz": 79,
+       "orch": 128
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=2&date=2027-01-14&slot=19:00&showtime_id=2440884&product_type=show&seats=LEFT_SIDE_MEZZANINE-K27,LEFT_SIDE_MEZZANINE-K29"
+      },
+      "deal": true
      }
     },
     "4": {
      "2027-01-01 7:00 PM": {
+      "low": 336,
+      "med": 392,
+      "high": 392,
+      "secs": {
+       "orch": 336
+      },
+      "best": {
+       "sec": "orch",
+       "row": "I",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=LEFT_ORCHESTRA-I3,LEFT_ORCHESTRA-I7,LEFT_ORCHESTRA-I5,LEFT_ORCHESTRA-I1"
+      },
+      "deal": true
+     },
+     "2027-01-02 2:00 PM": {
       "low": 280,
       "med": 336,
       "high": 448,
@@ -7740,23 +8102,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-01&slot=19:00&showtime_id=2440870&product_type=show&seats=CENTER_ORCHESTRA-K110,CENTER_ORCHESTRA-K113,CENTER_ORCHESTRA-K112,CENTER_ORCHESTRA-K111"
-      },
-      "deal": true
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 207,
-      "med": 280,
-      "high": 448,
-      "secs": {
-       "mezz": 207,
-       "orch": 280
-      },
-      "best": {
-       "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C11,LEFT_MEZZANINE-C9,LEFT_MEZZANINE-C5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-02&slot=14:00&showtime_id=2440871&product_type=show&seats=CENTER_ORCHESTRA-C106,CENTER_ORCHESTRA-C108,CENTER_ORCHESTRA-C107,CENTER_ORCHESTRA-C105"
       },
       "deal": true
      },
@@ -7770,18 +8117,18 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-C7,LEFT_MEZZANINE-C11,LEFT_MEZZANINE-C9,LEFT_MEZZANINE-C5"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-02&slot=20:00&showtime_id=2440872&product_type=show&seats=LEFT_MEZZANINE-D7,LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9,LEFT_MEZZANINE-D5"
       },
       "deal": true
      },
      "2027-01-03 3:00 PM": {
       "low": 138,
-      "med": 204,
-      "high": 367,
+      "med": 202,
+      "high": 336,
       "secs": {
        "orch": 138,
-       "mezz": 204
+       "mezz": 150
       },
       "best": {
        "sec": "orch",
@@ -7815,7 +8162,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-06&slot=14:00&showtime_id=2440875&product_type=show&seats=LEFT_ORCHESTRA-P1,LEFT_ORCHESTRA-P7,LEFT_ORCHESTRA-P5,LEFT_ORCHESTRA-P3"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-06&slot=14:00&showtime_id=2440875&product_type=show&seats=LEFT_ORCHESTRA-P3,LEFT_ORCHESTRA-P7,LEFT_ORCHESTRA-P5,LEFT_ORCHESTRA-P1"
       },
       "deal": true
      },
@@ -7830,7 +8177,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-K17,LEFT_MEZZANINE-K23,LEFT_MEZZANINE-K21,LEFT_MEZZANINE-K19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-06&slot=19:30&showtime_id=2440876&product_type=show&seats=LEFT_MEZZANINE-K19,LEFT_MEZZANINE-K23,LEFT_MEZZANINE-K21,LEFT_MEZZANINE-K17"
       },
       "deal": true
      },
@@ -7865,16 +8212,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-09 2:00 PM": {
-      "low": 500,
+      "low": 160,
       "med": 500,
       "high": 500,
       "secs": {
+       "mezz": 160,
        "orch": 500
       },
       "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=CENTER_ORCHESTRA-F111,CENTER_ORCHESTRA-F114,CENTER_ORCHESTRA-F113,CENTER_ORCHESTRA-F112"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-09&slot=14:00&showtime_id=2440879&product_type=show&seats=RIGHT_MEZZANINE-C16,RIGHT_MEZZANINE-C14,RIGHT_MEZZANINE-C18,RIGHT_MEZZANINE-C20"
       },
       "deal": true
      },
@@ -7894,7 +8242,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-10 3:00 PM": {
       "low": 194,
-      "med": 252,
+      "med": 280,
       "high": 336,
       "secs": {
        "orch": 194
@@ -7912,7 +8260,7 @@ window.TM_TODAYTIX = {
       "high": 336,
       "secs": {
        "mezz": 87,
-       "orch": 99
+       "orch": 128
       },
       "best": {
        "sec": "mezz",
@@ -7934,13 +8282,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-13&slot=14:00&showtime_id=2440883&product_type=show&seats=CENTER_ORCHESTRA-F110,CENTER_ORCHESTRA-F113,CENTER_ORCHESTRA-F112,CENTER_ORCHESTRA-F111"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 87,
+      "med": 182,
+      "high": 336,
+      "secs": {
+       "mezz": 87,
+       "orch": 128
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=34093&qt=4&date=2027-01-14&slot=19:00&showtime_id=2440884&product_type=show&seats=LEFT_MEZZANINE-J15,LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J17"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -7949,38 +8312,24 @@ window.TM_TODAYTIX = {
    "id": 38749,
    "url": "https://www.todaytix.com/nyc/shows/38749-the-great-gatsby-on-broadway",
    "perfs": {
-    "2027-01-01 2:00 PM": {
-     "low": 222,
-     "med": 310,
-     "high": 343,
-     "secs": {
-      "orch": 222
-     },
-     "best": {
-      "sec": "orch",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=14:00&showtime_id=2451935&product_type=show&seats=RIGHT_ORCHESTRA-T5,RIGHT_ORCHESTRA-T7"
-     },
-     "deal": true
-    },
     "2027-01-01 8:00 PM": {
-     "low": 254,
+     "low": 143,
      "med": 343,
      "high": 476,
      "secs": {
-      "mezz": 254,
-      "orch": 254
+      "mezz": 143,
+      "orch": 143
      },
      "best": {
       "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CTR%2FRT_FRONT_MEZZ-D121,CTR%2FRT_FRONT_MEZZ-D123"
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CTR%2FRT_REAR_MEZZ-C117,CTR%2FRT_REAR_MEZZ-C119"
      },
      "deal": true
     },
     "2027-01-02 2:00 PM": {
      "low": 178,
-     "med": 310,
+     "med": 255,
      "high": 422,
      "secs": {
       "mezz": 178,
@@ -7988,8 +8337,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=RIGHT_FRONT_MEZZ-C15,RIGHT_FRONT_MEZZ-C17"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=CTR%2FLT_FRONT_MEZZ-E114,CTR%2FLT_FRONT_MEZZ-E116"
      },
      "deal": true
     },
@@ -8003,38 +8352,38 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=LEFT_ORCHESTRA-R14,LEFT_ORCHESTRA-R16"
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=RIGHT_ORCHESTRA-P11,RIGHT_ORCHESTRA-P9"
      },
      "deal": true
     },
     "2027-01-03 3:00 PM": {
-     "low": 178,
+     "low": 200,
      "med": 310,
      "high": 422,
      "secs": {
-      "mezz": 178,
-      "orch": 200
+      "orch": 200,
+      "mezz": 222
      },
      "best": {
-      "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-03&slot=15:00&showtime_id=2451939&product_type=show&seats=LEFT_FRONT_MEZZ-D6,LEFT_FRONT_MEZZ-D8"
+      "sec": "orch",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-03&slot=15:00&showtime_id=2451939&product_type=show&seats=LEFT_ORCHESTRA-E6,LEFT_ORCHESTRA-E8"
      },
      "deal": true
     },
     "2027-01-04 7:00 PM": {
-     "low": 92,
+     "low": 121,
      "med": 188,
      "high": 310,
      "secs": {
-      "mezz": 92,
+      "mezz": 121,
       "orch": 133
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=RIGHT_REAR_MEZZ-G15,RIGHT_REAR_MEZZ-G13"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D118,CTR%2FLT_REAR_MEZZ-D120"
      },
      "deal": true
     },
@@ -8094,7 +8443,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D114,CTR%2FLT_REAR_MEZZ-D116"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D116,CTR%2FLT_REAR_MEZZ-D118"
      },
      "deal": true
     },
@@ -8172,37 +8521,37 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-13&slot=19:00&showtime_id=2558269&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F110,CTR%2FLT_REAR_MEZZ-F112"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 82,
+     "med": 143,
+     "high": 222,
+     "secs": {
+      "mezz": 82,
+      "orch": 92
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-14&slot=19:00&showtime_id=2558270&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F108,CTR%2FLT_REAR_MEZZ-F110"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 2:00 PM": {
-      "low": 143,
-      "med": 222,
-      "high": 343,
-      "secs": {
-       "mezz": 143,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-01&slot=14:00&showtime_id=2451935&product_type=show&seats=CTR%2FLT_FRONT_MEZZ-C120"
-      },
-      "deal": true
-     },
      "2027-01-01 8:00 PM": {
       "low": 143,
       "med": 254,
       "high": 476,
       "secs": {
-       "orch": 143,
-       "mezz": 178
+       "mezz": 143,
+       "orch": 143
       },
       "best": {
-       "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=LEFT_ORCHESTRA-T28"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CTR%2FRT_REAR_MEZZ-C117"
       },
       "deal": true
      },
@@ -8216,23 +8565,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=LEFT_FRONT_MEZZ-F6"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=CTR%2FLT_FRONT_MEZZ-E114"
       },
       "deal": true
      },
      "2027-01-02 8:00 PM": {
-      "low": 178,
-      "med": 255,
+      "low": 200,
+      "med": 310,
       "high": 422,
       "secs": {
-       "mezz": 178,
-       "orch": 200
+       "orch": 200,
+       "mezz": 222
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=RIGHT_FRONT_MEZZ-C13"
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=RIGHT_ORCHESTRA-P11"
       },
       "deal": true
      },
@@ -8253,7 +8602,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-04 7:00 PM": {
       "low": 92,
-      "med": 178,
+      "med": 188,
       "high": 310,
       "secs": {
        "mezz": 92,
@@ -8262,7 +8611,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=RIGHT_REAR_MEZZ-G13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=RIGHT_REAR_MEZZ-G15"
       },
       "deal": true
      },
@@ -8276,8 +8625,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-06&slot=19:00&showtime_id=2558261&product_type=show&seats=LEFT_ORCHESTRA-T26"
+       "row": "Y",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-06&slot=19:00&showtime_id=2558261&product_type=show&seats=LEFT_ORCHESTRA-Y20"
       },
       "deal": true
      },
@@ -8387,54 +8736,55 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-13 7:00 PM": {
-      "low": 59,
+      "low": 82,
       "med": 143,
       "high": 222,
       "secs": {
-       "mezz": 59,
+       "mezz": 82,
        "orch": 92
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-13&slot=19:00&showtime_id=2558269&product_type=show&seats=LEFT_REAR_MEZZ-J10"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-13&slot=19:00&showtime_id=2558269&product_type=show&seats=CTR%2FRT_REAR_MEZZ-F113"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 82,
+      "med": 143,
+      "high": 222,
+      "secs": {
+       "mezz": 82,
+       "orch": 92
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=1&date=2027-01-14&slot=19:00&showtime_id=2558270&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F108"
       },
       "deal": true
      }
     },
     "2": {
-     "2027-01-01 2:00 PM": {
-      "low": 222,
-      "med": 310,
-      "high": 343,
-      "secs": {
-       "orch": 222
-      },
-      "best": {
-       "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=14:00&showtime_id=2451935&product_type=show&seats=RIGHT_ORCHESTRA-T5,RIGHT_ORCHESTRA-T7"
-      },
-      "deal": true
-     },
      "2027-01-01 8:00 PM": {
-      "low": 254,
+      "low": 143,
       "med": 343,
       "high": 476,
       "secs": {
-       "mezz": 254,
-       "orch": 254
+       "mezz": 143,
+       "orch": 143
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CTR%2FRT_FRONT_MEZZ-D121,CTR%2FRT_FRONT_MEZZ-D123"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CTR%2FRT_REAR_MEZZ-C117,CTR%2FRT_REAR_MEZZ-C119"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
       "low": 178,
-      "med": 310,
+      "med": 255,
       "high": 422,
       "secs": {
        "mezz": 178,
@@ -8442,8 +8792,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=RIGHT_FRONT_MEZZ-C15,RIGHT_FRONT_MEZZ-C17"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=14:00&showtime_id=2451937&product_type=show&seats=CTR%2FLT_FRONT_MEZZ-E114,CTR%2FLT_FRONT_MEZZ-E116"
       },
       "deal": true
      },
@@ -8457,38 +8807,38 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=LEFT_ORCHESTRA-R14,LEFT_ORCHESTRA-R16"
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=RIGHT_ORCHESTRA-P11,RIGHT_ORCHESTRA-P9"
       },
       "deal": true
      },
      "2027-01-03 3:00 PM": {
-      "low": 178,
+      "low": 200,
       "med": 310,
       "high": 422,
       "secs": {
-       "mezz": 178,
-       "orch": 200
+       "orch": 200,
+       "mezz": 222
       },
       "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-03&slot=15:00&showtime_id=2451939&product_type=show&seats=LEFT_FRONT_MEZZ-D6,LEFT_FRONT_MEZZ-D8"
+       "sec": "orch",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-03&slot=15:00&showtime_id=2451939&product_type=show&seats=LEFT_ORCHESTRA-E6,LEFT_ORCHESTRA-E8"
       },
       "deal": true
      },
      "2027-01-04 7:00 PM": {
-      "low": 92,
+      "low": 121,
       "med": 188,
       "high": 310,
       "secs": {
-       "mezz": 92,
+       "mezz": 121,
        "orch": 133
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=RIGHT_REAR_MEZZ-G15,RIGHT_REAR_MEZZ-G13"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D118,CTR%2FLT_REAR_MEZZ-D120"
       },
       "deal": true
      },
@@ -8548,7 +8898,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D114,CTR%2FLT_REAR_MEZZ-D116"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D116,CTR%2FLT_REAR_MEZZ-D118"
       },
       "deal": true
      },
@@ -8626,45 +8976,45 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-13&slot=19:00&showtime_id=2558269&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F110,CTR%2FLT_REAR_MEZZ-F112"
       },
       "deal": true
-     }
-    },
-    "4": {
-     "2027-01-01 2:00 PM": {
-      "low": 310,
-      "med": 310,
-      "high": 310,
-      "secs": {
-       "orch": 310
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-01&slot=14:00&showtime_id=2451935&product_type=show&seats=LEFT_ORCHESTRA-G4,LEFT_ORCHESTRA-G2,LEFT_ORCHESTRA-G6,LEFT_ORCHESTRA-G8"
-      },
-      "deal": true
      },
-     "2027-01-01 8:00 PM": {
-      "low": 254,
-      "med": 422,
-      "high": 476,
+     "2027-01-14 7:00 PM": {
+      "low": 82,
+      "med": 143,
+      "high": 222,
       "secs": {
-       "mezz": 254,
-       "orch": 254
+       "mezz": 82,
+       "orch": 92
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=LEFT_FRONT_MEZZ-C4,LEFT_FRONT_MEZZ-C8,LEFT_FRONT_MEZZ-C6,LEFT_FRONT_MEZZ-C2"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=2&date=2027-01-14&slot=19:00&showtime_id=2558270&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F108,CTR%2FLT_REAR_MEZZ-F110"
+      },
+      "deal": true
+     }
+    },
+    "4": {
+     "2027-01-01 8:00 PM": {
+      "low": 343,
+      "med": 343,
+      "high": 422,
+      "secs": {
+       "orch": 343
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-01&slot=20:00&showtime_id=2451936&product_type=show&seats=CENTER_ORCHESTRA-D104,CENTER_ORCHESTRA-D106,CENTER_ORCHESTRA-D105,CENTER_ORCHESTRA-D103"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
-      "low": 222,
-      "med": 310,
+      "low": 178,
+      "med": 255,
       "high": 422,
       "secs": {
-       "mezz": 222,
-       "orch": 255
+       "mezz": 178,
+       "orch": 200
       },
       "best": {
        "sec": "mezz",
@@ -8674,23 +9024,23 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-02 8:00 PM": {
-      "low": 222,
-      "med": 343,
+      "low": 200,
+      "med": 310,
       "high": 422,
       "secs": {
-       "mezz": 222,
-       "orch": 255
+       "orch": 200,
+       "mezz": 222
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=CTR%2FRT_FRONT_MEZZ-F115,CTR%2FRT_FRONT_MEZZ-F119,CTR%2FRT_FRONT_MEZZ-F117,CTR%2FRT_FRONT_MEZZ-F113"
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-02&slot=20:00&showtime_id=2451938&product_type=show&seats=RIGHT_ORCHESTRA-P11,RIGHT_ORCHESTRA-P9,RIGHT_ORCHESTRA-P13,RIGHT_ORCHESTRA-P15"
       },
       "deal": true
      },
      "2027-01-03 3:00 PM": {
       "low": 254,
-      "med": 310,
+      "med": 343,
       "high": 422,
       "secs": {
        "mezz": 254,
@@ -8714,7 +9064,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D114,CTR%2FLT_REAR_MEZZ-D120,CTR%2FLT_REAR_MEZZ-D118,CTR%2FLT_REAR_MEZZ-D116"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-04&slot=19:00&showtime_id=2558260&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D118,CTR%2FLT_REAR_MEZZ-D124,CTR%2FLT_REAR_MEZZ-D122,CTR%2FLT_REAR_MEZZ-D120"
       },
       "deal": true
      },
@@ -8765,16 +9115,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:00 PM": {
       "low": 121,
-      "med": 178,
+      "med": 188,
       "high": 310,
       "secs": {
        "mezz": 121,
-       "orch": 121
+       "orch": 133
       },
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D114,CTR%2FLT_REAR_MEZZ-D120,CTR%2FLT_REAR_MEZZ-D118,CTR%2FLT_REAR_MEZZ-D116"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-08&slot=19:00&showtime_id=2558264&product_type=show&seats=CTR%2FLT_REAR_MEZZ-D116,CTR%2FLT_REAR_MEZZ-D122,CTR%2FLT_REAR_MEZZ-D120,CTR%2FLT_REAR_MEZZ-D118"
       },
       "deal": true
      },
@@ -8799,7 +9149,7 @@ window.TM_TODAYTIX = {
       "high": 310,
       "secs": {
        "mezz": 102,
-       "orch": 133
+       "orch": 143
       },
       "best": {
        "sec": "mezz",
@@ -8852,13 +9202,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-13&slot=19:00&showtime_id=2558269&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F110,CTR%2FLT_REAR_MEZZ-F116,CTR%2FLT_REAR_MEZZ-F114,CTR%2FLT_REAR_MEZZ-F112"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 82,
+      "med": 143,
+      "high": 222,
+      "secs": {
+       "mezz": 82,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=38749&qt=4&date=2027-01-14&slot=19:00&showtime_id=2558270&product_type=show&seats=CTR%2FLT_REAR_MEZZ-F108,CTR%2FLT_REAR_MEZZ-F114,CTR%2FLT_REAR_MEZZ-F112,CTR%2FLT_REAR_MEZZ-F110"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -8873,220 +9238,236 @@ window.TM_TODAYTIX = {
      "high": 400,
      "secs": {
       "orch": 97,
-      "mezz": 138
+      "mezz": 194
      },
      "best": {
       "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=LEFT_ORCHESTRA-G17,LEFT_ORCHESTRA-G15"
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=LEFT_ORCHESTRA-N23,LEFT_ORCHESTRA-N25"
      },
      "deal": true
     },
     "2027-01-02 7:00 PM": {
-     "low": 97,
-     "med": 172,
+     "low": 63,
+     "med": 194,
      "high": 300,
      "secs": {
-      "balc": 97,
-      "orch": 97,
-      "mezz": 116
+      "balc": 63,
+      "mezz": 116,
+      "orch": 172
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=LEFT_BALCONY-D5,LEFT_BALCONY-D3"
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=BALC_PARTIAL_VIEW-C24,BALC_PARTIAL_VIEW-C26"
      },
      "deal": true
     },
     "2027-01-03 2:00 PM": {
-     "low": 77,
+     "low": 63,
      "med": 182,
      "high": 300,
      "secs": {
-      "balc": 77,
+      "balc": 63,
       "orch": 97,
       "mezz": 116
      },
      "best": {
       "sec": "balc",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=LEFT_BALCONY-F15,LEFT_BALCONY-F17"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=BALC_PARTIAL_VIEW-B21,BALC_PARTIAL_VIEW-B19"
      },
      "deal": true
     },
     "2027-01-03 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 172,
      "high": 300,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=LEFT_MEZZANINE-E25,LEFT_MEZZANINE-E27"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
      },
      "deal": true
     },
     "2027-01-05 7:00 PM": {
-     "low": 67,
-     "med": 172,
+     "low": 63,
+     "med": 160,
      "high": 300,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-05&slot=19:00&showtime_id=2503112&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-05&slot=19:00&showtime_id=2503112&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A24"
      },
      "deal": true
     },
     "2027-01-06 2:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 172,
      "high": 400,
      "secs": {
-      "balc": 67,
+      "balc": 63,
       "mezz": 67,
       "orch": 97
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=14:00&showtime_id=2503113&product_type=show&seats=LEFT_BALCONY-D17,LEFT_BALCONY-D19"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=14:00&showtime_id=2503113&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
      },
      "deal": true
     },
     "2027-01-06 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 182,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=BALC_PARTIAL_VIEW-A19,BALC_PARTIAL_VIEW-A21"
      },
      "deal": true
     },
     "2027-01-07 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 194,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A20"
      },
      "deal": true
     },
     "2027-01-08 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 182,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-08&slot=19:00&showtime_id=2503116&product_type=show&seats=RIGHT_MEZZANINE-C26,RIGHT_MEZZANINE-C28"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-08&slot=19:00&showtime_id=2503116&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A24"
      },
      "deal": true
     },
     "2027-01-09 2:00 PM": {
-     "low": 67,
-     "med": 194,
+     "low": 63,
+     "med": 182,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=14:00&showtime_id=2503117&product_type=show&seats=LEFT_MEZZANINE-F25,LEFT_MEZZANINE-F27"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=14:00&showtime_id=2503117&product_type=show&seats=BALC_PARTIAL_VIEW-A20,BALC_PARTIAL_VIEW-A22"
      },
      "deal": true
     },
     "2027-01-09 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 194,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=LEFT_MEZZANINE-F25,LEFT_MEZZANINE-F27"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
      },
      "deal": true
     },
     "2027-01-10 2:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 182,
      "high": 400,
      "secs": {
+      "balc": 63,
       "mezz": 67,
-      "balc": 77,
       "orch": 97
      },
      "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=LEFT_MEZZANINE-E25,LEFT_MEZZANINE-E27"
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=BALC_PARTIAL_VIEW-A19,BALC_PARTIAL_VIEW-A21"
      },
      "deal": true
     },
     "2027-01-12 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 128,
      "high": 400,
      "secs": {
-      "balc": 67,
+      "balc": 63,
       "mezz": 67,
       "orch": 97
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-12&slot=19:00&showtime_id=2503120&product_type=show&seats=LEFT_BALCONY-D3,LEFT_BALCONY-D1"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-12&slot=19:00&showtime_id=2503120&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A20"
      },
      "deal": true
     },
     "2027-01-13 7:00 PM": {
-     "low": 67,
+     "low": 63,
      "med": 138,
      "high": 400,
      "secs": {
-      "balc": 67,
+      "balc": 63,
       "mezz": 67,
       "orch": 97
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=LEFT_BALCONY-D3,LEFT_BALCONY-D1"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=BALC_PARTIAL_VIEW-A16,BALC_PARTIAL_VIEW-A18"
+     },
+     "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 63,
+     "med": 160,
+     "high": 400,
+     "secs": {
+      "balc": 63,
+      "mezz": 67,
+      "orch": 97
+     },
+     "best": {
+      "sec": "balc",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-14&slot=19:00&showtime_id=2503122&product_type=show&seats=BALC_PARTIAL_VIEW-A20,BALC_PARTIAL_VIEW-A22"
      },
      "deal": true
     }
@@ -9095,7 +9476,7 @@ window.TM_TODAYTIX = {
     "1": {
      "2027-01-02 2:00 PM": {
       "low": 63,
-      "med": 172,
+      "med": 194,
       "high": 400,
       "secs": {
        "balc": 63,
@@ -9104,12 +9485,28 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=BALC_PARTIAL_VIEW-A20"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=BALC_PARTIAL_VIEW-B23"
       },
       "deal": true
      },
      "2027-01-02 7:00 PM": {
+      "low": 63,
+      "med": 160,
+      "high": 300,
+      "secs": {
+       "balc": 63,
+       "orch": 97,
+       "mezz": 107
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=BALC_PARTIAL_VIEW-A19"
+      },
+      "deal": true
+     },
+     "2027-01-03 2:00 PM": {
       "low": 63,
       "med": 138,
       "high": 300,
@@ -9121,23 +9518,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=BALC_PARTIAL_VIEW-A21"
-      },
-      "deal": true
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 63,
-      "med": 138,
-      "high": 300,
-      "secs": {
-       "balc": 63,
-       "mezz": 87,
-       "orch": 97
-      },
-      "best": {
-       "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=BALC_PARTIAL_VIEW-A22"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=BALC_PARTIAL_VIEW-A24"
       },
       "deal": true
      },
@@ -9191,7 +9572,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 7:00 PM": {
       "low": 63,
-      "med": 172,
+      "med": 182,
       "high": 400,
       "secs": {
        "balc": 63,
@@ -9281,7 +9662,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=BALC_PARTIAL_VIEW-A20"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=BALC_PARTIAL_VIEW-A19"
       },
       "deal": true
      },
@@ -9316,6 +9697,22 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=BALC_PARTIAL_VIEW-A18"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 160,
+      "high": 400,
+      "secs": {
+       "balc": 63,
+       "mezz": 67,
+       "orch": 97
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=1&date=2027-01-14&slot=19:00&showtime_id=2503122&product_type=show&seats=BALC_PARTIAL_VIEW-A20"
+      },
+      "deal": true
      }
     },
     "2": {
@@ -9325,220 +9722,236 @@ window.TM_TODAYTIX = {
       "high": 400,
       "secs": {
        "orch": 97,
-       "mezz": 138
+       "mezz": 194
       },
       "best": {
        "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=LEFT_ORCHESTRA-G17,LEFT_ORCHESTRA-G15"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=14:00&showtime_id=2503108&product_type=show&seats=LEFT_ORCHESTRA-N23,LEFT_ORCHESTRA-N25"
       },
       "deal": true
      },
      "2027-01-02 7:00 PM": {
-      "low": 97,
-      "med": 172,
+      "low": 63,
+      "med": 194,
       "high": 300,
       "secs": {
-       "balc": 97,
-       "orch": 97,
-       "mezz": 116
+       "balc": 63,
+       "mezz": 116,
+       "orch": 172
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=LEFT_BALCONY-D5,LEFT_BALCONY-D3"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=BALC_PARTIAL_VIEW-C24,BALC_PARTIAL_VIEW-C26"
       },
       "deal": true
      },
      "2027-01-03 2:00 PM": {
-      "low": 77,
+      "low": 63,
       "med": 182,
       "high": 300,
       "secs": {
-       "balc": 77,
+       "balc": 63,
        "orch": 97,
        "mezz": 116
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=LEFT_BALCONY-F15,LEFT_BALCONY-F17"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=BALC_PARTIAL_VIEW-B21,BALC_PARTIAL_VIEW-B19"
       },
       "deal": true
      },
      "2027-01-03 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 172,
       "high": 300,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=LEFT_MEZZANINE-E25,LEFT_MEZZANINE-E27"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
       },
       "deal": true
      },
      "2027-01-05 7:00 PM": {
-      "low": 67,
-      "med": 172,
+      "low": 63,
+      "med": 160,
       "high": 300,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-05&slot=19:00&showtime_id=2503112&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-05&slot=19:00&showtime_id=2503112&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A24"
       },
       "deal": true
      },
      "2027-01-06 2:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 172,
       "high": 400,
       "secs": {
-       "balc": 67,
+       "balc": 63,
        "mezz": 67,
        "orch": 97
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=14:00&showtime_id=2503113&product_type=show&seats=LEFT_BALCONY-D17,LEFT_BALCONY-D19"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=14:00&showtime_id=2503113&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
       },
       "deal": true
      },
      "2027-01-06 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 182,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=BALC_PARTIAL_VIEW-A19,BALC_PARTIAL_VIEW-A21"
       },
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 194,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=LEFT_MEZZANINE-B23,LEFT_MEZZANINE-B25"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A20"
       },
       "deal": true
      },
      "2027-01-08 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 182,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-08&slot=19:00&showtime_id=2503116&product_type=show&seats=RIGHT_MEZZANINE-C26,RIGHT_MEZZANINE-C28"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-08&slot=19:00&showtime_id=2503116&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A24"
       },
       "deal": true
      },
      "2027-01-09 2:00 PM": {
-      "low": 67,
-      "med": 194,
+      "low": 63,
+      "med": 182,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=14:00&showtime_id=2503117&product_type=show&seats=LEFT_MEZZANINE-F25,LEFT_MEZZANINE-F27"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=14:00&showtime_id=2503117&product_type=show&seats=BALC_PARTIAL_VIEW-A20,BALC_PARTIAL_VIEW-A22"
       },
       "deal": true
      },
      "2027-01-09 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 194,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=LEFT_MEZZANINE-F25,LEFT_MEZZANINE-F27"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=BALC_PARTIAL_VIEW-A21,BALC_PARTIAL_VIEW-A19"
       },
       "deal": true
      },
      "2027-01-10 2:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 182,
       "high": 400,
       "secs": {
+       "balc": 63,
        "mezz": 67,
-       "balc": 77,
        "orch": 97
       },
       "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=LEFT_MEZZANINE-E25,LEFT_MEZZANINE-E27"
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-10&slot=14:00&showtime_id=2503119&product_type=show&seats=BALC_PARTIAL_VIEW-A19,BALC_PARTIAL_VIEW-A21"
       },
       "deal": true
      },
      "2027-01-12 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 128,
       "high": 400,
       "secs": {
-       "balc": 67,
+       "balc": 63,
        "mezz": 67,
        "orch": 97
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-12&slot=19:00&showtime_id=2503120&product_type=show&seats=LEFT_BALCONY-D3,LEFT_BALCONY-D1"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-12&slot=19:00&showtime_id=2503120&product_type=show&seats=BALC_PARTIAL_VIEW-A22,BALC_PARTIAL_VIEW-A20"
       },
       "deal": true
      },
      "2027-01-13 7:00 PM": {
-      "low": 67,
+      "low": 63,
       "med": 138,
       "high": 400,
       "secs": {
-       "balc": 67,
+       "balc": 63,
        "mezz": 67,
        "orch": 97
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=LEFT_BALCONY-D3,LEFT_BALCONY-D1"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=BALC_PARTIAL_VIEW-A16,BALC_PARTIAL_VIEW-A18"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 160,
+      "high": 400,
+      "secs": {
+       "balc": 63,
+       "mezz": 67,
+       "orch": 97
+      },
+      "best": {
+       "sec": "balc",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=2&date=2027-01-14&slot=19:00&showtime_id=2503122&product_type=show&seats=BALC_PARTIAL_VIEW-A20,BALC_PARTIAL_VIEW-A22"
       },
       "deal": true
      }
@@ -9560,50 +9973,48 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-02 7:00 PM": {
-      "low": 107,
+      "low": 138,
       "med": 204,
       "high": 300,
       "secs": {
-       "balc": 107,
        "mezz": 138,
        "orch": 226
       },
       "best": {
-       "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=LEFT_BALCONY-C3,LEFT_BALCONY-C1,LEFT_BALCONY-C5,LEFT_BALCONY-C7"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-02&slot=19:00&showtime_id=2503109&product_type=show&seats=LEFT_MEZZANINE-F19,LEFT_MEZZANINE-F17,LEFT_MEZZANINE-F21,LEFT_MEZZANINE-F23"
       },
       "deal": true
      },
      "2027-01-03 2:00 PM": {
-      "low": 77,
-      "med": 194,
+      "low": 138,
+      "med": 204,
       "high": 300,
       "secs": {
-       "balc": 77,
        "mezz": 138,
-       "orch": 160
+       "orch": 194
       },
       "best": {
-       "sec": "balc",
+       "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=LEFT_BALCONY-F17,LEFT_BALCONY-F15,LEFT_BALCONY-F19,LEFT_BALCONY-F21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-03&slot=14:00&showtime_id=2503110&product_type=show&seats=LEFT_MEZZANINE-F19,LEFT_MEZZANINE-F17,LEFT_MEZZANINE-F21,LEFT_MEZZANINE-F23"
       },
       "deal": true
      },
      "2027-01-03 7:00 PM": {
-      "low": 77,
-      "med": 182,
+      "low": 97,
+      "med": 204,
       "high": 300,
       "secs": {
-       "balc": 77,
+       "balc": 97,
        "mezz": 116,
        "orch": 204
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=RIGHT_BALCONY-F4,RIGHT_BALCONY-F2,RIGHT_BALCONY-F6,RIGHT_BALCONY-F8"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-03&slot=19:00&showtime_id=2503111&product_type=show&seats=LEFT_BALCONY-B13,LEFT_BALCONY-B9,LEFT_BALCONY-B11,LEFT_BALCONY-B15"
       },
       "deal": true
      },
@@ -9651,7 +10062,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=LEFT_BALCONY-E13,LEFT_BALCONY-E15,LEFT_BALCONY-E17,LEFT_BALCONY-E19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-06&slot=19:00&showtime_id=2503114&product_type=show&seats=LEFT_BALCONY-E17,LEFT_BALCONY-E13,LEFT_BALCONY-E15,LEFT_BALCONY-E19"
       },
       "deal": true
      },
@@ -9666,8 +10077,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=RIGHT_BALCONY-E4,RIGHT_BALCONY-E2,RIGHT_BALCONY-E6,RIGHT_BALCONY-E8"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-07&slot=19:00&showtime_id=2503115&product_type=show&seats=RIGHT_BALCONY-F4,RIGHT_BALCONY-F2,RIGHT_BALCONY-F6,RIGHT_BALCONY-F8"
       },
       "deal": true
      },
@@ -9704,18 +10115,18 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-09 7:00 PM": {
-      "low": 77,
+      "low": 97,
       "med": 194,
       "high": 400,
       "secs": {
-       "balc": 77,
+       "balc": 97,
        "mezz": 116,
        "orch": 204
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=LEFT_BALCONY-F5,LEFT_BALCONY-F1,LEFT_BALCONY-F3,LEFT_BALCONY-F7"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-09&slot=19:00&showtime_id=2503118&product_type=show&seats=CENTER_BALCONY-C102,CENTER_BALCONY-C101,CENTER_BALCONY-C103,CENTER_BALCONY-C104"
       },
       "deal": true
      },
@@ -9766,13 +10177,29 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-13&slot=19:00&showtime_id=2503121&product_type=show&seats=LEFT_BALCONY-E15,LEFT_BALCONY-E11,LEFT_BALCONY-E13,LEFT_BALCONY-E17"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 77,
+      "med": 182,
+      "high": 400,
+      "secs": {
+       "balc": 77,
+       "mezz": 97,
+       "orch": 116
+      },
+      "best": {
+       "sec": "balc",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41018&qt=4&date=2027-01-14&slot=19:00&showtime_id=2503122&product_type=show&seats=LEFT_BALCONY-C3,LEFT_BALCONY-C1,LEFT_BALCONY-C5,LEFT_BALCONY-C7"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -9793,23 +10220,23 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "rmezz",
       "row": "MM",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-MM6,REAR_MEZZANINE-MM8"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-MM5,REAR_MEZZANINE-MM7"
      },
      "deal": false
     },
     "2027-01-02 8:00 PM": {
-     "low": 82,
+     "low": 112,
      "med": 201,
      "high": 335,
      "secs": {
-      "rmezz": 82,
+      "rmezz": 112,
       "orch": 166,
       "mezz": 201
      },
      "best": {
       "sec": "rmezz",
-      "row": "MM",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-MM4,REAR_MEZZANINE-MM2"
+      "row": "HH",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-HH4,REAR_MEZZANINE-HH2"
      },
      "deal": false
     },
@@ -9840,8 +10267,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "rmezz",
-      "row": "LL",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-LL6,REAR_MEZZANINE-LL8"
+      "row": "MM",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-MM5,REAR_MEZZANINE-MM7"
      },
      "deal": false
     },
@@ -9969,7 +10396,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "rmezz",
       "row": "LL",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL106,REAR_MEZZANINE-LL108"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL109,REAR_MEZZANINE-LL111"
      },
      "deal": false
     },
@@ -10002,6 +10429,22 @@ window.TM_TODAYTIX = {
       "sec": "rmezz",
       "row": "LL",
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-13&slot=19:00&showtime_id=2517022&product_type=show&seats=REAR_MEZZANINE-LL8,REAR_MEZZANINE-LL6"
+     },
+     "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 66,
+     "med": 161,
+     "high": 314,
+     "secs": {
+      "rmezz": 66,
+      "orch": 89,
+      "mezz": 129
+     },
+     "best": {
+      "sec": "rmezz",
+      "row": "LL",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-14&slot=19:00&showtime_id=2517023&product_type=show&seats=REAR_MEZZANINE-LL105,REAR_MEZZANINE-LL107"
      },
      "deal": false
     }
@@ -10067,8 +10510,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "rmezz",
-       "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-LL6"
+       "row": "MM",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-MM8"
       },
       "deal": false
      },
@@ -10196,7 +10639,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL109"
       },
       "deal": false
      },
@@ -10231,6 +10674,22 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-13&slot=19:00&showtime_id=2517022&product_type=show&seats=REAR_MEZZANINE-LL107"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 66,
+      "med": 161,
+      "high": 314,
+      "secs": {
+       "rmezz": 66,
+       "orch": 89,
+       "mezz": 129
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "LL",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=1&date=2027-01-14&slot=19:00&showtime_id=2517023&product_type=show&seats=REAR_MEZZANINE-LL105"
+      },
+      "deal": false
      }
     },
     "2": {
@@ -10246,23 +10705,23 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "MM",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-MM6,REAR_MEZZANINE-MM8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-MM5,REAR_MEZZANINE-MM7"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 82,
+      "low": 112,
       "med": 201,
       "high": 335,
       "secs": {
-       "rmezz": 82,
+       "rmezz": 112,
        "orch": 166,
        "mezz": 201
       },
       "best": {
        "sec": "rmezz",
-       "row": "MM",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-MM4,REAR_MEZZANINE-MM2"
+       "row": "HH",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-HH4,REAR_MEZZANINE-HH2"
       },
       "deal": false
      },
@@ -10293,8 +10752,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "rmezz",
-       "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-LL6,REAR_MEZZANINE-LL8"
+       "row": "MM",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-MM5,REAR_MEZZANINE-MM7"
       },
       "deal": false
      },
@@ -10422,7 +10881,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL106,REAR_MEZZANINE-LL108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL109,REAR_MEZZANINE-LL111"
       },
       "deal": false
      },
@@ -10457,6 +10916,22 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-13&slot=19:00&showtime_id=2517022&product_type=show&seats=REAR_MEZZANINE-LL8,REAR_MEZZANINE-LL6"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 66,
+      "med": 161,
+      "high": 314,
+      "secs": {
+       "rmezz": 66,
+       "orch": 89,
+       "mezz": 129
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "LL",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=2&date=2027-01-14&slot=19:00&showtime_id=2517023&product_type=show&seats=REAR_MEZZANINE-LL105,REAR_MEZZANINE-LL107"
+      },
+      "deal": false
      }
     },
     "4": {
@@ -10471,24 +10946,24 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "rmezz",
-       "row": "HH",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-HH4,REAR_MEZZANINE-HH2,REAR_MEZZANINE-HH6,REAR_MEZZANINE-HH8"
+       "row": "KK",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-02&slot=15:00&showtime_id=2517089&product_type=show&seats=REAR_MEZZANINE-KK109,REAR_MEZZANINE-KK115,REAR_MEZZANINE-KK113,REAR_MEZZANINE-KK111"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 82,
+      "low": 112,
       "med": 166,
       "high": 201,
       "secs": {
-       "rmezz": 82,
+       "rmezz": 112,
        "orch": 166,
        "mezz": 201
       },
       "best": {
        "sec": "rmezz",
-       "row": "MM",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-MM4,REAR_MEZZANINE-MM2,REAR_MEZZANINE-MM6,REAR_MEZZANINE-MM8"
+       "row": "HH",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-02&slot=20:00&showtime_id=2517071&product_type=show&seats=REAR_MEZZANINE-HH4,REAR_MEZZANINE-HH2,REAR_MEZZANINE-HH6,REAR_MEZZANINE-HH8"
       },
       "deal": false
      },
@@ -10509,18 +10984,18 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 7:00 PM": {
-      "low": 99,
+      "low": 66,
       "med": 139,
       "high": 218,
       "secs": {
-       "rmezz": 99,
+       "rmezz": 66,
        "mezz": 139,
        "orch": 139
       },
       "best": {
        "sec": "rmezz",
-       "row": "HH",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-HH4,REAR_MEZZANINE-HH2,REAR_MEZZANINE-HH6,REAR_MEZZANINE-HH8"
+       "row": "MM",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-03&slot=19:00&showtime_id=2517050&product_type=show&seats=REAR_MEZZANINE-MM3,REAR_MEZZANINE-MM7,REAR_MEZZANINE-MM5,REAR_MEZZANINE-MM1"
       },
       "deal": false
      },
@@ -10578,8 +11053,8 @@ window.TM_TODAYTIX = {
       "high": 325,
       "secs": {
        "rmezz": 66,
-       "orch": 99,
-       "mezz": 139
+       "mezz": 139,
+       "orch": 139
       },
       "best": {
        "sec": "rmezz",
@@ -10648,7 +11123,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "rmezz",
        "row": "LL",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL106,REAR_MEZZANINE-LL108,REAR_MEZZANINE-LL110,REAR_MEZZANINE-LL112"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-10&slot=19:00&showtime_id=2517052&product_type=show&seats=REAR_MEZZANINE-LL109,REAR_MEZZANINE-LL115,REAR_MEZZANINE-LL113,REAR_MEZZANINE-LL111"
       },
       "deal": false
      },
@@ -10683,13 +11158,29 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-13&slot=19:00&showtime_id=2517022&product_type=show&seats=REAR_MEZZANINE-LL8,REAR_MEZZANINE-LL2,REAR_MEZZANINE-LL4,REAR_MEZZANINE-LL6"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 66,
+      "med": 161,
+      "high": 314,
+      "secs": {
+       "rmezz": 66,
+       "orch": 89,
+       "mezz": 129
+      },
+      "best": {
+       "sec": "rmezz",
+       "row": "LL",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=43905&qt=4&date=2027-01-14&slot=19:00&showtime_id=2517023&product_type=show&seats=REAR_MEZZANINE-LL105,REAR_MEZZANINE-LL111,REAR_MEZZANINE-LL109,REAR_MEZZANINE-LL107"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -10714,31 +11205,31 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-02 8:00 PM": {
-     "low": 421,
-     "med": 450,
+     "low": 450,
+     "med": 526,
      "high": 526,
      "secs": {
-      "orch": 421,
+      "orch": 450,
       "mezz": 450
      },
      "best": {
       "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-02&slot=20:00&showtime_id=2403171&product_type=show&seats=ORCH-L6,ORCH-L8"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-02&slot=20:00&showtime_id=2403171&product_type=show&seats=ORCH-A6,ORCH-A8"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
-     "low": 366,
+     "low": 421,
      "med": 421,
      "high": 421,
      "secs": {
-      "orch": 366
+      "orch": 421
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-N111,ORCH-N110"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-F5,ORCH-F7"
      },
      "deal": false
     },
@@ -10752,7 +11243,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-05&slot=19:00&showtime_id=2403173&product_type=show&seats=ORCH-P4,ORCH-P2"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-05&slot=19:00&showtime_id=2403173&product_type=show&seats=ORCH-P6,ORCH-P8"
      },
      "deal": false
     },
@@ -10782,7 +11273,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-06&slot=19:00&showtime_id=2403175&product_type=show&seats=FMEZZ-J7,FMEZZ-J5"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-06&slot=19:00&showtime_id=2403175&product_type=show&seats=FMEZZ-J4,FMEZZ-J2"
      },
      "deal": false
     },
@@ -10819,7 +11310,7 @@ window.TM_TODAYTIX = {
     "2027-01-09 8:00 PM": {
      "low": 195,
      "med": 217,
-     "high": 245,
+     "high": 217,
      "secs": {
       "mezz": 195
      },
@@ -10832,16 +11323,16 @@ window.TM_TODAYTIX = {
     },
     "2027-01-10 3:00 PM": {
      "low": 195,
-     "med": 289,
+     "med": 217,
      "high": 366,
      "secs": {
       "mezz": 195,
-      "orch": 289
+      "orch": 366
      },
      "best": {
       "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-10&slot=15:00&showtime_id=2403180&product_type=show&seats=FMEZZ-J5,FMEZZ-J7"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-10&slot=15:00&showtime_id=2403180&product_type=show&seats=FMEZZ-K5,FMEZZ-K7"
      },
      "deal": false
     },
@@ -10871,7 +11362,22 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M12,MEZZ-M10"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M11,MEZZ-M13"
+     },
+     "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 140,
+     "med": 205,
+     "high": 289,
+     "secs": {
+      "mezz": 140,
+      "orch": 140
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-14&slot=19:00&showtime_id=2403183&product_type=show&seats=MEZZ-M113,MEZZ-M114"
      },
      "deal": false
     }
@@ -10899,7 +11405,7 @@ window.TM_TODAYTIX = {
       "high": 526,
       "secs": {
        "mezz": 205,
-       "orch": 267
+       "orch": 289
       },
       "best": {
        "sec": "mezz",
@@ -10909,17 +11415,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 152,
-      "med": 267,
+      "low": 217,
+      "med": 301,
       "high": 421,
       "secs": {
-       "mezz": 152,
-       "orch": 245
+       "mezz": 217,
+       "orch": 267
       },
       "best": {
        "sec": "mezz",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=MEZZ-U7"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=FMEZZ-J116"
       },
       "deal": false
      },
@@ -10985,16 +11491,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:00 PM": {
       "low": 130,
-      "med": 195,
+      "med": 217,
       "high": 312,
       "secs": {
        "mezz": 130,
-       "orch": 152
+       "orch": 173
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-08&slot=19:00&showtime_id=2403177&product_type=show&seats=MEZZ-L7"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-08&slot=19:00&showtime_id=2403177&product_type=show&seats=MEZZ-N16"
       },
       "deal": false
      },
@@ -11059,17 +11565,32 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-13 7:00 PM": {
+      "low": 121,
+      "med": 183,
+      "high": 289,
+      "secs": {
+       "mezz": 121,
+       "orch": 140
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M11"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
       "low": 101,
       "med": 183,
       "high": 289,
       "secs": {
        "mezz": 101,
-       "orch": 140
+       "orch": 101
       },
       "best": {
        "sec": "mezz",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-R15"
+       "row": "T",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=1&date=2027-01-14&slot=19:00&showtime_id=2403183&product_type=show&seats=MEZZ-T5"
       },
       "deal": false
      }
@@ -11091,31 +11612,31 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 421,
-      "med": 450,
+      "low": 450,
+      "med": 526,
       "high": 526,
       "secs": {
-       "orch": 421,
+       "orch": 450,
        "mezz": 450
       },
       "best": {
        "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-02&slot=20:00&showtime_id=2403171&product_type=show&seats=ORCH-L6,ORCH-L8"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-02&slot=20:00&showtime_id=2403171&product_type=show&seats=ORCH-A6,ORCH-A8"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 366,
+      "low": 421,
       "med": 421,
       "high": 421,
       "secs": {
-       "orch": 366
+       "orch": 421
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-N111,ORCH-N110"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-F5,ORCH-F7"
       },
       "deal": false
      },
@@ -11129,7 +11650,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-05&slot=19:00&showtime_id=2403173&product_type=show&seats=ORCH-P4,ORCH-P2"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-05&slot=19:00&showtime_id=2403173&product_type=show&seats=ORCH-P6,ORCH-P8"
       },
       "deal": false
      },
@@ -11159,7 +11680,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-06&slot=19:00&showtime_id=2403175&product_type=show&seats=FMEZZ-J7,FMEZZ-J5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-06&slot=19:00&showtime_id=2403175&product_type=show&seats=FMEZZ-J4,FMEZZ-J2"
       },
       "deal": false
      },
@@ -11196,7 +11717,7 @@ window.TM_TODAYTIX = {
      "2027-01-09 8:00 PM": {
       "low": 195,
       "med": 217,
-      "high": 245,
+      "high": 217,
       "secs": {
        "mezz": 195
       },
@@ -11209,16 +11730,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-10 3:00 PM": {
       "low": 195,
-      "med": 289,
+      "med": 217,
       "high": 366,
       "secs": {
        "mezz": 195,
-       "orch": 289
+       "orch": 366
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-10&slot=15:00&showtime_id=2403180&product_type=show&seats=FMEZZ-J5,FMEZZ-J7"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-10&slot=15:00&showtime_id=2403180&product_type=show&seats=FMEZZ-K5,FMEZZ-K7"
       },
       "deal": false
      },
@@ -11248,24 +11769,38 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M12,MEZZ-M10"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M11,MEZZ-M13"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 140,
+      "med": 205,
+      "high": 289,
+      "secs": {
+       "mezz": 140,
+       "orch": 140
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=2&date=2027-01-14&slot=19:00&showtime_id=2403183&product_type=show&seats=MEZZ-M113,MEZZ-M114"
       },
       "deal": false
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 450,
+      "low": 526,
       "med": 526,
       "high": 526,
       "secs": {
-       "orch": 450,
        "mezz": 526
       },
       "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-02&slot=14:00&showtime_id=2403170&product_type=show&seats=ORCH-M112,ORCH-M110,ORCH-M111,ORCH-M113"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-02&slot=14:00&showtime_id=2403170&product_type=show&seats=FMEZZ-B111,FMEZZ-B110,FMEZZ-B112,FMEZZ-B113"
       },
       "deal": false
      },
@@ -11293,22 +11828,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-F112,ORCH-F111,ORCH-F113,ORCH-F114"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 195,
-      "med": 195,
-      "high": 195,
-      "secs": {
-       "orch": 195
-      },
-      "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-05&slot=19:00&showtime_id=2403173&product_type=show&seats=ORCH-P4,ORCH-P2,ORCH-P6,ORCH-P8"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-03&slot=15:00&showtime_id=2403172&product_type=show&seats=ORCH-J113,ORCH-J111,ORCH-J112,ORCH-J114"
       },
       "deal": false
      },
@@ -11366,8 +11887,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-08&slot=19:00&showtime_id=2403177&product_type=show&seats=MEZZ-O112,MEZZ-O109,MEZZ-O110,MEZZ-O111"
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-08&slot=19:00&showtime_id=2403177&product_type=show&seats=MEZZ-P109,MEZZ-P106,MEZZ-P107,MEZZ-P108"
       },
       "deal": false
      },
@@ -11387,7 +11908,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-12 7:00 PM": {
       "low": 111,
-      "med": 195,
+      "med": 173,
       "high": 312,
       "secs": {
        "mezz": 111,
@@ -11411,7 +11932,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M12,MEZZ-M10,MEZZ-M14,MEZZ-M16"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-13&slot=19:00&showtime_id=2403182&product_type=show&seats=MEZZ-M11,MEZZ-M15,MEZZ-M13,MEZZ-M9"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 140,
+      "med": 183,
+      "high": 289,
+      "secs": {
+       "mezz": 140,
+       "orch": 140
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=23379&qt=4&date=2027-01-14&slot=19:00&showtime_id=2403183&product_type=show&seats=MEZZ-M113,MEZZ-M114,MEZZ-M115,MEZZ-M116"
       },
       "deal": false
      }
@@ -11419,8 +11955,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -11431,16 +11967,15 @@ window.TM_TODAYTIX = {
    "perfs": {
     "2027-01-02 2:00 PM": {
      "low": 138,
-     "med": 194,
+     "med": 227,
      "high": 367,
      "secs": {
-      "mezz": 138,
       "orch": 138
      },
      "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_MEZZANINE-B15,LEFT_MEZZANINE-B17"
+      "sec": "orch",
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_ORCHESTRA-P15,LEFT_ORCHESTRA-P13"
      },
      "deal": false
     },
@@ -11450,29 +11985,29 @@ window.TM_TODAYTIX = {
      "high": 311,
      "secs": {
       "balc": 67,
-      "mezz": 97,
-      "orch": 128
+      "orch": 128,
+      "mezz": 194
      },
      "best": {
       "sec": "balc",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-G114,CENTER_BALCONY-G113"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-H110,CENTER_BALCONY-H111"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
      "low": 67,
-     "med": 172,
+     "med": 194,
      "high": 340,
      "secs": {
       "balc": 67,
-      "mezz": 97,
-      "orch": 116
+      "orch": 116,
+      "mezz": 138
      },
      "best": {
       "sec": "balc",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-G106,CENTER_BALCONY-G107"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-H109,CENTER_BALCONY-H108"
      },
      "deal": false
     },
@@ -11549,19 +12084,19 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-G109,CENTER_BALCONY-G108"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H106"
      },
      "deal": false
     },
     "2027-01-09 2:00 PM": {
      "low": 67,
-     "med": 173,
+     "med": 194,
      "high": 311,
      "secs": {
       "balc": 67,
-      "orch": 138,
-      "mezz": 172
+      "mezz": 172,
+      "orch": 173
      },
      "best": {
       "sec": "balc",
@@ -11588,7 +12123,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-10 3:00 PM": {
      "low": 67,
-     "med": 172,
+     "med": 182,
      "high": 311,
      "secs": {
       "balc": 67,
@@ -11597,8 +12132,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=LEFT_BALCONY-C11,LEFT_BALCONY-C13"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=LEFT_BALCONY-A9,LEFT_BALCONY-A11"
      },
      "deal": true
     },
@@ -11613,8 +12148,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=CENTER_BALCONY-D111,CENTER_BALCONY-D112"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=LEFT_BALCONY-A15,LEFT_BALCONY-A17"
      },
      "deal": true
     },
@@ -11630,7 +12165,23 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D108,CENTER_BALCONY-D107"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D107,CENTER_BALCONY-D106"
+     },
+     "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 63,
+     "med": 138,
+     "high": 284,
+     "secs": {
+      "balc": 63,
+      "mezz": 77,
+      "orch": 97
+     },
+     "best": {
+      "sec": "balc",
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-14&slot=19:00&showtime_id=2502772&product_type=show&seats=CENTER_BALCONY-D106,CENTER_BALCONY-D105"
      },
      "deal": true
     }
@@ -11638,18 +12189,16 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
-      "low": 67,
-      "med": 194,
+      "low": 138,
+      "med": 227,
       "high": 367,
       "secs": {
-       "balc": 67,
-       "mezz": 138,
        "orch": 138
       },
       "best": {
-       "sec": "balc",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=CENTER_BALCONY-H106"
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_ORCHESTRA-O15"
       },
       "deal": false
      },
@@ -11659,13 +12208,13 @@ window.TM_TODAYTIX = {
       "high": 311,
       "secs": {
        "balc": 67,
-       "mezz": 97,
-       "orch": 128
+       "orch": 128,
+       "mezz": 194
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-E107"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-H110"
       },
       "deal": false
      },
@@ -11680,8 +12229,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-G106"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-H109"
       },
       "deal": false
      },
@@ -11751,7 +12300,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:30 PM": {
       "low": 63,
-      "med": 182,
+      "med": 172,
       "high": 284,
       "secs": {
        "balc": 63,
@@ -11760,8 +12309,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=LEFT_BALCONY-A1"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-G106"
       },
       "deal": false
      },
@@ -11772,7 +12321,7 @@ window.TM_TODAYTIX = {
       "secs": {
        "balc": 67,
        "mezz": 97,
-       "orch": 138
+       "orch": 116
       },
       "best": {
        "sec": "balc",
@@ -11783,7 +12332,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 8:00 PM": {
       "low": 67,
-      "med": 173,
+      "med": 172,
       "high": 311,
       "secs": {
        "balc": 67,
@@ -11808,8 +12357,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=CENTER_BALCONY-F114"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=LEFT_BALCONY-A9"
       },
       "deal": true
      },
@@ -11841,7 +12390,23 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D107"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 138,
+      "high": 284,
+      "secs": {
+       "balc": 63,
+       "mezz": 77,
+       "orch": 97
+      },
+      "best": {
+       "sec": "balc",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=1&date=2027-01-14&slot=19:00&showtime_id=2502772&product_type=show&seats=CENTER_BALCONY-D106"
       },
       "deal": true
      }
@@ -11849,16 +12414,15 @@ window.TM_TODAYTIX = {
     "2": {
      "2027-01-02 2:00 PM": {
       "low": 138,
-      "med": 194,
+      "med": 227,
       "high": 367,
       "secs": {
-       "mezz": 138,
        "orch": 138
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_MEZZANINE-B15,LEFT_MEZZANINE-B17"
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_ORCHESTRA-P15,LEFT_ORCHESTRA-P13"
       },
       "deal": false
      },
@@ -11868,29 +12432,29 @@ window.TM_TODAYTIX = {
       "high": 311,
       "secs": {
        "balc": 67,
-       "mezz": 97,
-       "orch": 128
+       "orch": 128,
+       "mezz": 194
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-G114,CENTER_BALCONY-G113"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-H110,CENTER_BALCONY-H111"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 67,
-      "med": 172,
+      "med": 194,
       "high": 340,
       "secs": {
        "balc": 67,
-       "mezz": 97,
-       "orch": 116
+       "orch": 116,
+       "mezz": 138
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-G106,CENTER_BALCONY-G107"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-H109,CENTER_BALCONY-H108"
       },
       "deal": false
      },
@@ -11967,19 +12531,19 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-G109,CENTER_BALCONY-G108"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H106"
       },
       "deal": false
      },
      "2027-01-09 2:00 PM": {
       "low": 67,
-      "med": 173,
+      "med": 194,
       "high": 311,
       "secs": {
        "balc": 67,
-       "orch": 138,
-       "mezz": 172
+       "mezz": 172,
+       "orch": 173
       },
       "best": {
        "sec": "balc",
@@ -12006,7 +12570,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-10 3:00 PM": {
       "low": 67,
-      "med": 172,
+      "med": 182,
       "high": 311,
       "secs": {
        "balc": 67,
@@ -12015,8 +12579,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=LEFT_BALCONY-C11,LEFT_BALCONY-C13"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-10&slot=15:00&showtime_id=2502769&product_type=show&seats=LEFT_BALCONY-A9,LEFT_BALCONY-A11"
       },
       "deal": true
      },
@@ -12031,8 +12595,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=CENTER_BALCONY-D111,CENTER_BALCONY-D112"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=LEFT_BALCONY-A15,LEFT_BALCONY-A17"
       },
       "deal": true
      },
@@ -12048,39 +12612,55 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D108,CENTER_BALCONY-D107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D107,CENTER_BALCONY-D106"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 138,
+      "high": 284,
+      "secs": {
+       "balc": 63,
+       "mezz": 77,
+       "orch": 97
+      },
+      "best": {
+       "sec": "balc",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=2&date=2027-01-14&slot=19:00&showtime_id=2502772&product_type=show&seats=CENTER_BALCONY-D106,CENTER_BALCONY-D105"
       },
       "deal": true
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 172,
+      "low": 227,
       "med": 227,
-      "high": 311,
+      "high": 227,
       "secs": {
-       "orch": 172
+       "orch": 227
       },
       "best": {
        "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=CENTER_ORCHESTRA-P109,CENTER_ORCHESTRA-P108,CENTER_ORCHESTRA-P110,CENTER_ORCHESTRA-P111"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-02&slot=14:00&showtime_id=2502759&product_type=show&seats=LEFT_ORCHESTRA-H3,LEFT_ORCHESTRA-H1,LEFT_ORCHESTRA-H5,LEFT_ORCHESTRA-H7"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
       "low": 67,
       "med": 172,
-      "high": 311,
+      "high": 255,
       "secs": {
        "balc": 67,
-       "mezz": 97,
-       "orch": 128
+       "orch": 128,
+       "mezz": 194
       },
       "best": {
        "sec": "balc",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H104,CENTER_BALCONY-H105,CENTER_BALCONY-H106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-02&slot=20:00&showtime_id=2502760&product_type=show&seats=CENTER_BALCONY-H111,CENTER_BALCONY-H110,CENTER_BALCONY-H112,CENTER_BALCONY-H113"
       },
       "deal": false
      },
@@ -12090,19 +12670,18 @@ window.TM_TODAYTIX = {
       "high": 340,
       "secs": {
        "balc": 67,
-       "orch": 116,
-       "mezz": 138
+       "orch": 138
       },
       "best": {
        "sec": "balc",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-H108,CENTER_BALCONY-H105,CENTER_BALCONY-H106,CENTER_BALCONY-H107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-03&slot=15:00&showtime_id=2502761&product_type=show&seats=CENTER_BALCONY-H109,CENTER_BALCONY-H106,CENTER_BALCONY-H107,CENTER_BALCONY-H108"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
       "low": 63,
-      "med": 138,
+      "med": 150,
       "high": 255,
       "secs": {
        "balc": 63,
@@ -12158,7 +12737,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-07&slot=19:00&showtime_id=2502765&product_type=show&seats=CENTER_MEZZANINE-E107,CENTER_MEZZANINE-E104,CENTER_MEZZANINE-E105,CENTER_MEZZANINE-E106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-07&slot=19:00&showtime_id=2502765&product_type=show&seats=CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E106,CENTER_MEZZANINE-E107,CENTER_MEZZANINE-E108"
       },
       "deal": true
      },
@@ -12168,22 +12747,21 @@ window.TM_TODAYTIX = {
       "high": 284,
       "secs": {
        "balc": 63,
-       "orch": 255
+       "orch": 284
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-G110,CENTER_BALCONY-G108,CENTER_BALCONY-G109,CENTER_BALCONY-G111"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-08&slot=19:30&showtime_id=2502766&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H104,CENTER_BALCONY-H105,CENTER_BALCONY-H106"
       },
       "deal": false
      },
      "2027-01-09 2:00 PM": {
       "low": 67,
-      "med": 172,
+      "med": 67,
       "high": 311,
       "secs": {
        "balc": 67,
-       "mezz": 172,
        "orch": 255
       },
       "best": {
@@ -12195,8 +12773,8 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 8:00 PM": {
       "low": 67,
-      "med": 204,
-      "high": 216,
+      "med": 67,
+      "high": 204,
       "secs": {
        "balc": 67,
        "orch": 204
@@ -12214,7 +12792,7 @@ window.TM_TODAYTIX = {
       "high": 311,
       "secs": {
        "balc": 67,
-       "mezz": 97,
+       "mezz": 182,
        "orch": 311
       },
       "best": {
@@ -12226,7 +12804,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-12 7:00 PM": {
       "low": 63,
-      "med": 107,
+      "med": 97,
       "high": 172,
       "secs": {
        "balc": 63,
@@ -12235,8 +12813,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=CENTER_BALCONY-D112,CENTER_BALCONY-D111,CENTER_BALCONY-D113,CENTER_BALCONY-D114"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-12&slot=19:00&showtime_id=2502770&product_type=show&seats=CENTER_BALCONY-E112,CENTER_BALCONY-E110,CENTER_BALCONY-E111,CENTER_BALCONY-E113"
       },
       "deal": true
      },
@@ -12252,7 +12830,23 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D108,CENTER_BALCONY-D105,CENTER_BALCONY-D106,CENTER_BALCONY-D107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-13&slot=19:30&showtime_id=2502771&product_type=show&seats=CENTER_BALCONY-D107,CENTER_BALCONY-D104,CENTER_BALCONY-D105,CENTER_BALCONY-D106"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 138,
+      "high": 255,
+      "secs": {
+       "balc": 63,
+       "mezz": 77,
+       "orch": 138
+      },
+      "best": {
+       "sec": "balc",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44366&qt=4&date=2027-01-14&slot=19:00&showtime_id=2502772&product_type=show&seats=CENTER_BALCONY-D104,CENTER_BALCONY-D102,CENTER_BALCONY-D103,CENTER_BALCONY-D105"
       },
       "deal": true
      }
@@ -12260,8 +12854,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -12271,32 +12865,31 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/45429-schmigadoon-on-broadway",
    "perfs": {
     "2027-01-02 2:00 PM": {
-     "low": 99,
-     "med": 232,
-     "high": 365,
+     "low": 179,
+     "med": 256,
+     "high": 312,
      "secs": {
-      "mezz": 99,
       "orch": 179
      },
      "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=14:00&showtime_id=2460364&product_type=show&seats=MEZZ-E23,MEZZ-E25"
+      "sec": "orch",
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=14:00&showtime_id=2460364&product_type=show&seats=ORCH_R-Q26,ORCH_R-Q28"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
-     "low": 79,
+     "low": 99,
      "med": 144,
      "high": 256,
      "secs": {
-      "mezz": 79,
-      "orch": 99
+      "mezz": 99,
+      "orch": 122
      },
      "best": {
       "sec": "mezz",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-K5,MEZZ-K7"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-G25,MEZZ-G27"
      },
      "deal": false
     },
@@ -12311,7 +12904,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-K26,MEZZ-K24"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-K28,MEZZ-K30"
      },
      "deal": false
     },
@@ -12326,7 +12919,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-J21,MEZZ-J19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-J28,MEZZ-J26"
      },
      "deal": false
     },
@@ -12386,7 +12979,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O17,MEZZ-O19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O20,MEZZ-O22"
      },
      "deal": false
     },
@@ -12416,7 +13009,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N17,MEZZ-N19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N16,MEZZ-N14"
      },
      "deal": false
     },
@@ -12479,14 +13072,29 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-13&slot=14:00&showtime_id=2538916&product_type=show&seats=MEZZ-J23,MEZZ-J25"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 62,
+     "med": 166,
+     "high": 279,
+     "secs": {
+      "mezz": 62,
+      "orch": 99
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-14&slot=19:00&showtime_id=2538917&product_type=show&seats=MEZZ-N20,MEZZ-N18"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
       "low": 79,
-      "med": 232,
-      "high": 365,
+      "med": 201,
+      "high": 312,
       "secs": {
        "mezz": 79,
        "orch": 179
@@ -12500,7 +13108,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-02 7:30 PM": {
       "low": 69,
-      "med": 122,
+      "med": 144,
       "high": 256,
       "secs": {
        "mezz": 69,
@@ -12508,8 +13116,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-J26"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-N17"
       },
       "deal": false
      },
@@ -12529,17 +13137,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 7:30 PM": {
-      "low": 69,
+      "low": 79,
       "med": 144,
       "high": 312,
       "secs": {
-       "mezz": 69,
+       "mezz": 79,
        "orch": 99
       },
       "best": {
        "sec": "mezz",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-N6"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-J26"
       },
       "deal": false
      },
@@ -12629,7 +13237,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N17"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N16"
       },
       "deal": false
      },
@@ -12692,36 +13300,50 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-13&slot=14:00&showtime_id=2538916&product_type=show&seats=MEZZ-J23"
       },
       "deal": false
-     }
-    },
-    "2": {
-     "2027-01-02 2:00 PM": {
-      "low": 99,
-      "med": 232,
-      "high": 365,
-      "secs": {
-       "mezz": 99,
-       "orch": 179
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=14:00&showtime_id=2460364&product_type=show&seats=MEZZ-E23,MEZZ-E25"
-      },
-      "deal": false
      },
-     "2027-01-02 7:30 PM": {
-      "low": 79,
-      "med": 144,
-      "high": 256,
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 166,
+      "high": 279,
       "secs": {
-       "mezz": 79,
+       "mezz": 62,
        "orch": 99
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-K5,MEZZ-K7"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=1&date=2027-01-14&slot=19:00&showtime_id=2538917&product_type=show&seats=MEZZ-N22"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-02 2:00 PM": {
+      "low": 179,
+      "med": 256,
+      "high": 312,
+      "secs": {
+       "orch": 179
+      },
+      "best": {
+       "sec": "orch",
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=14:00&showtime_id=2460364&product_type=show&seats=ORCH_R-Q26,ORCH_R-Q28"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
+      "low": 99,
+      "med": 144,
+      "high": 256,
+      "secs": {
+       "mezz": 99,
+       "orch": 122
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-G25,MEZZ-G27"
       },
       "deal": false
      },
@@ -12736,7 +13358,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-K26,MEZZ-K24"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-K28,MEZZ-K30"
       },
       "deal": false
      },
@@ -12751,7 +13373,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-J21,MEZZ-J19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-03&slot=19:30&showtime_id=2460367&product_type=show&seats=MEZZ-J28,MEZZ-J26"
       },
       "deal": false
      },
@@ -12811,7 +13433,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O17,MEZZ-O19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O20,MEZZ-O22"
       },
       "deal": false
      },
@@ -12841,7 +13463,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N17,MEZZ-N19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N16,MEZZ-N14"
       },
       "deal": false
      },
@@ -12904,24 +13526,24 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-13&slot=14:00&showtime_id=2538916&product_type=show&seats=MEZZ-J23,MEZZ-J25"
       },
       "deal": false
-     }
-    },
-    "4": {
-     "2027-01-02 2:00 PM": {
-      "low": 99,
-      "med": 256,
-      "high": 312,
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 166,
+      "high": 279,
       "secs": {
-       "mezz": 99,
-       "orch": 201
+       "mezz": 62,
+       "orch": 99
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-02&slot=14:00&showtime_id=2460364&product_type=show&seats=MEZZ-H24,MEZZ-H22,MEZZ-H26,MEZZ-H28"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=2&date=2027-01-14&slot=19:00&showtime_id=2538917&product_type=show&seats=MEZZ-N20,MEZZ-N18"
       },
       "deal": false
-     },
+     }
+    },
+    "4": {
      "2027-01-02 7:30 PM": {
       "low": 99,
       "med": 144,
@@ -12933,7 +13555,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-G22,MEZZ-G16,MEZZ-G18,MEZZ-G20"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-02&slot=19:30&showtime_id=2460365&product_type=show&seats=MEZZ-G25,MEZZ-G29,MEZZ-G27,MEZZ-G23"
       },
       "deal": false
      },
@@ -12947,8 +13569,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-K26,MEZZ-K22,MEZZ-K24,MEZZ-K28"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-03&slot=14:00&showtime_id=2460366&product_type=show&seats=MEZZ-M24,MEZZ-M20,MEZZ-M22,MEZZ-M26"
       },
       "deal": false
      },
@@ -12978,7 +13600,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-05&slot=19:00&showtime_id=2538907&product_type=show&seats=MEZZ-N21,MEZZ-N27,MEZZ-N25,MEZZ-N23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-05&slot=19:00&showtime_id=2538907&product_type=show&seats=MEZZ-N23,MEZZ-N27,MEZZ-N25,MEZZ-N21"
       },
       "deal": false
      },
@@ -13013,17 +13635,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-07 7:00 PM": {
-      "low": 62,
+      "low": 69,
       "med": 166,
       "high": 279,
       "secs": {
-       "mezz": 62,
+       "mezz": 69,
        "orch": 99
       },
       "best": {
        "sec": "mezz",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O17,MEZZ-O21,MEZZ-O19,MEZZ-O15"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-07&slot=19:00&showtime_id=2538910&product_type=show&seats=MEZZ-O4,MEZZ-O2,MEZZ-O6,MEZZ-O8"
       },
       "deal": false
      },
@@ -13053,7 +13675,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N17,MEZZ-N23,MEZZ-N21,MEZZ-N19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-09&slot=14:00&showtime_id=2538912&product_type=show&seats=MEZZ-N16,MEZZ-N10,MEZZ-N12,MEZZ-N14"
       },
       "deal": false
      },
@@ -13116,13 +13738,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-13&slot=14:00&showtime_id=2538916&product_type=show&seats=MEZZ-J23,MEZZ-J29,MEZZ-J27,MEZZ-J25"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 62,
+      "med": 166,
+      "high": 279,
+      "secs": {
+       "mezz": 62,
+       "orch": 99
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=45429&qt=4&date=2027-01-14&slot=19:00&showtime_id=2538917&product_type=show&seats=MEZZ-N20,MEZZ-N16,MEZZ-N18,MEZZ-N22"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -13131,34 +13768,6 @@ window.TM_TODAYTIX = {
    "id": 41212,
    "url": "https://www.todaytix.com/nyc/shows/41212-dolly-an-original-musical-on-broadway",
    "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 179,
-     "med": 179,
-     "high": 179,
-     "secs": {
-      "orch": 179
-     },
-     "best": {
-      "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-01&slot=19:00&showtime_id=2590067&product_type=show&seats=ORCHESTRA_RIGHT-G18,ORCHESTRA_RIGHT-G20"
-     },
-     "deal": false
-    },
-    "2027-01-02 2:00 PM": {
-     "low": 211,
-     "med": 211,
-     "high": 211,
-     "secs": {
-      "mezz": 211
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-02&slot=14:00&showtime_id=2590068&product_type=show&seats=MEZZANINE_LEFT-F5,MEZZANINE_LEFT-F7"
-     },
-     "deal": false
-    },
     "2027-01-02 8:00 PM": {
      "low": 166,
      "med": 189,
@@ -13179,13 +13788,13 @@ window.TM_TODAYTIX = {
      "med": 166,
      "high": 189,
      "secs": {
-      "mezz": 122,
-      "orch": 122
+      "orch": 122,
+      "mezz": 166
      },
      "best": {
-      "sec": "mezz",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=MEZZANINE_LEFT-Q17,MEZZANINE_LEFT-Q19"
+      "sec": "orch",
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=ORCHESTRA_RIGHT-P30,ORCHESTRA_RIGHT-P28"
      },
      "deal": false
     },
@@ -13219,17 +13828,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-06 8:00 PM": {
-     "low": 112,
+     "low": 144,
      "med": 166,
      "high": 189,
      "secs": {
-      "mezz": 112,
-      "orch": 144
+      "orch": 144,
+      "mezz": 156
      },
      "best": {
-      "sec": "mezz",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=MEZZANINE_RIGHT-K10,MEZZANINE_RIGHT-K12"
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=ORCHESTRA_LEFT-N27,ORCHESTRA_LEFT-N25"
      },
      "deal": false
     },
@@ -13258,8 +13867,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-K21,ORCHESTRA_LEFT-K23"
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-N27,ORCHESTRA_LEFT-N29"
      },
      "deal": false
     },
@@ -13334,7 +13943,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O109,MEZZANINE_CENTER-O108"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O110,MEZZANINE_CENTER-O109"
      },
      "deal": false
     }
@@ -13342,32 +13951,32 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 134,
-      "med": 179,
+      "low": 179,
+      "med": 201,
       "high": 201,
       "secs": {
-       "mezz": 134,
-       "orch": 134
+       "orch": 179,
+       "mezz": 201
       },
       "best": {
-       "sec": "mezz",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-01&slot=19:00&showtime_id=2590067&product_type=show&seats=MEZZANINE_LEFT-O35"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-01&slot=19:00&showtime_id=2590067&product_type=show&seats=ORCHESTRA_CENTER-N104"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
-      "low": 112,
+      "low": 179,
       "med": 201,
-      "high": 223,
+      "high": 211,
       "secs": {
-       "orch": 112,
-       "mezz": 179
+       "mezz": 179,
+       "orch": 201
       },
       "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-02&slot=14:00&showtime_id=2590068&product_type=show&seats=ORCHESTRA_RIGHT-G20"
+       "sec": "mezz",
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-02&slot=14:00&showtime_id=2590068&product_type=show&seats=MEZZANINE_LEFT-R35"
       },
       "deal": false
      },
@@ -13396,23 +14005,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=MEZZANINE_LEFT-Q17"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=MEZZANINE_RIGHT-K12"
       },
       "deal": false
      },
      "2027-01-05 8:00 PM": {
-      "low": 112,
+      "low": 144,
       "med": 166,
       "high": 189,
       "secs": {
-       "mezz": 112,
-       "orch": 144
+       "orch": 144,
+       "mezz": 156
       },
       "best": {
-       "sec": "mezz",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-05&slot=20:00&showtime_id=2590071&product_type=show&seats=MEZZANINE_CENTER-O106"
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-05&slot=20:00&showtime_id=2590071&product_type=show&seats=ORCHESTRA_LEFT-L25"
       },
       "deal": false
      },
@@ -13431,17 +14040,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 8:00 PM": {
-      "low": 112,
+      "low": 134,
       "med": 166,
       "high": 189,
       "secs": {
-       "mezz": 112,
+       "mezz": 134,
        "orch": 144
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=MEZZANINE_RIGHT-K10"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=MEZZANINE_CENTER-N103"
       },
       "deal": false
      },
@@ -13470,8 +14079,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-K21"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-N27"
       },
       "deal": false
      },
@@ -13546,40 +14155,26 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O109"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O110"
+      },
+      "deal": false
+     },
+     "2027-01-14 8:00 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 223,
+      "secs": {
+       "mezz": 179
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=1&date=2027-01-14&slot=20:00&showtime_id=2590081&product_type=show&seats=MEZZANINE_RIGHT-O8"
       },
       "deal": false
      }
     },
     "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 179,
-      "med": 179,
-      "high": 179,
-      "secs": {
-       "orch": 179
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-01&slot=19:00&showtime_id=2590067&product_type=show&seats=ORCHESTRA_RIGHT-G18,ORCHESTRA_RIGHT-G20"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 211,
-      "med": 211,
-      "high": 211,
-      "secs": {
-       "mezz": 211
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-02&slot=14:00&showtime_id=2590068&product_type=show&seats=MEZZANINE_LEFT-F5,MEZZANINE_LEFT-F7"
-      },
-      "deal": false
-     },
      "2027-01-02 8:00 PM": {
       "low": 166,
       "med": 189,
@@ -13600,13 +14195,13 @@ window.TM_TODAYTIX = {
       "med": 166,
       "high": 189,
       "secs": {
-       "mezz": 122,
-       "orch": 122
+       "orch": 122,
+       "mezz": 166
       },
       "best": {
-       "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=MEZZANINE_LEFT-Q17,MEZZANINE_LEFT-Q19"
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-04&slot=20:00&showtime_id=2590070&product_type=show&seats=ORCHESTRA_RIGHT-P30,ORCHESTRA_RIGHT-P28"
       },
       "deal": false
      },
@@ -13640,17 +14235,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 8:00 PM": {
-      "low": 112,
+      "low": 144,
       "med": 166,
       "high": 189,
       "secs": {
-       "mezz": 112,
-       "orch": 144
+       "orch": 144,
+       "mezz": 156
       },
       "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=MEZZANINE_RIGHT-K10,MEZZANINE_RIGHT-K12"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-06&slot=20:00&showtime_id=2590073&product_type=show&seats=ORCHESTRA_LEFT-N27,ORCHESTRA_LEFT-N25"
       },
       "deal": false
      },
@@ -13679,8 +14274,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-K21,ORCHESTRA_LEFT-K23"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-08&slot=20:00&showtime_id=2590075&product_type=show&seats=ORCHESTRA_LEFT-N27,ORCHESTRA_LEFT-N29"
       },
       "deal": false
      },
@@ -13755,23 +14350,23 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O109,MEZZANINE_CENTER-O108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=2&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O110,MEZZANINE_CENTER-O109"
       },
       "deal": false
      }
     },
     "4": {
      "2027-01-02 8:00 PM": {
-      "low": 166,
-      "med": 166,
+      "low": 189,
+      "med": 189,
       "high": 189,
       "secs": {
-       "mezz": 166
+       "mezz": 189
       },
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=4&date=2027-01-02&slot=20:00&showtime_id=2590069&product_type=show&seats=MEZZANINE_LEFT-F21,MEZZANINE_LEFT-F17,MEZZANINE_LEFT-F19,MEZZANINE_LEFT-F23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=4&date=2027-01-02&slot=20:00&showtime_id=2590069&product_type=show&seats=MEZZANINE_LEFT-F7,MEZZANINE_LEFT-F5,MEZZANINE_LEFT-F9,MEZZANINE_LEFT-F11"
       },
       "deal": false
      },
@@ -13792,7 +14387,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-05 8:00 PM": {
       "low": 144,
-      "med": 179,
+      "med": 166,
       "high": 189,
       "secs": {
        "orch": 144,
@@ -13934,7 +14529,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=4&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O109,MEZZANINE_CENTER-O106,MEZZANINE_CENTER-O107,MEZZANINE_CENTER-O108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41212&qt=4&date=2027-01-13&slot=20:00&showtime_id=2590080&product_type=show&seats=MEZZANINE_CENTER-O110,MEZZANINE_CENTER-O107,MEZZANINE_CENTER-O108,MEZZANINE_CENTER-O109"
       },
       "deal": false
      }
@@ -13942,8 +14537,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -13953,17 +14548,17 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/22-chicago",
    "perfs": {
     "2027-01-01 8:00 PM": {
-     "low": 145,
-     "med": 211,
+     "low": 201,
+     "med": 246,
      "high": 302,
      "secs": {
-      "mezz": 145,
-      "orch": 189
+      "orch": 201,
+      "mezz": 223
      },
      "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_REAR_MEZZ-B15,LEFT_REAR_MEZZ-B13"
+      "sec": "orch",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_ORCHESTRA-K23,LEFT_ORCHESTRA-K21"
      },
      "deal": true
     },
@@ -13973,12 +14568,12 @@ window.TM_TODAYTIX = {
      "high": 291,
      "secs": {
       "mezz": 129,
-      "orch": 151
+      "orch": 161
      },
      "best": {
       "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_FRONT_MEZZ-B21,LEFT_FRONT_MEZZ-B23"
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_FRONT_MEZZ-C17,LEFT_FRONT_MEZZ-C19"
      },
      "deal": true
     },
@@ -13992,8 +14587,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-C115,LEFT_CNTR_REAR_MEZZ-C117"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=LEFT_REAR_MEZZ-A19,LEFT_REAR_MEZZ-A21"
      },
      "deal": true
     },
@@ -14008,7 +14603,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H105,LEFT_CNTR_REAR_MEZZ-H103"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H107,LEFT_CNTR_REAR_MEZZ-H109"
      },
      "deal": true
     },
@@ -14073,17 +14668,17 @@ window.TM_TODAYTIX = {
      "deal": true
     },
     "2027-01-09 2:30 PM": {
-     "low": 93,
+     "low": 102,
      "med": 156,
      "high": 257,
      "secs": {
-      "mezz": 93,
+      "mezz": 102,
       "orch": 156
      },
      "best": {
       "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=14:30&showtime_id=2450758&product_type=show&seats=RIGHT_REAR_MEZZ-B34,RIGHT_REAR_MEZZ-B32"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=14:30&showtime_id=2450758&product_type=show&seats=LEFT_FRONT_MEZZ-E25,LEFT_FRONT_MEZZ-E23"
      },
      "deal": true
     },
@@ -14098,7 +14693,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B11,LEFT_REAR_MEZZ-B9"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B13,LEFT_REAR_MEZZ-B15"
      },
      "deal": true
     },
@@ -14161,22 +14756,37 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-12&slot=19:00&showtime_id=2450763&product_type=show&seats=CENTER_REAR_MEZZ-G114,CENTER_REAR_MEZZ-G116"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 93,
+     "med": 144,
+     "high": 268,
+     "secs": {
+      "mezz": 93,
+      "orch": 112
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-14&slot=19:00&showtime_id=2450764&product_type=show&seats=LEFT_REAR_MEZZ-A15,LEFT_REAR_MEZZ-A13"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 8:00 PM": {
       "low": 145,
-      "med": 211,
+      "med": 223,
       "high": 302,
       "secs": {
        "mezz": 145,
-       "orch": 189
+       "orch": 201
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=CENTER_REAR_MEZZ-D108"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=RIGHT_REAR_MEZZ-C30"
       },
       "deal": true
      },
@@ -14226,17 +14836,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-04 7:00 PM": {
-      "low": 83,
+      "low": 93,
       "med": 134,
       "high": 268,
       "secs": {
-       "mezz": 83,
+       "mezz": 93,
        "orch": 102
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-04&slot=19:00&showtime_id=2450754&product_type=show&seats=CENTER_REAR_MEZZ-H110"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-04&slot=19:00&showtime_id=2450754&product_type=show&seats=CENTER_REAR_MEZZ-E118"
       },
       "deal": true
      },
@@ -14374,21 +14984,36 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-12&slot=19:00&showtime_id=2450763&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H105"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 73,
+      "med": 134,
+      "high": 268,
+      "secs": {
+       "mezz": 73,
+       "orch": 102
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=1&date=2027-01-14&slot=19:00&showtime_id=2450764&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H105"
+      },
+      "deal": true
      }
     },
     "2": {
      "2027-01-01 8:00 PM": {
-      "low": 145,
-      "med": 211,
+      "low": 201,
+      "med": 246,
       "high": 302,
       "secs": {
-       "mezz": 145,
-       "orch": 189
+       "orch": 201,
+       "mezz": 223
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_REAR_MEZZ-B15,LEFT_REAR_MEZZ-B13"
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_ORCHESTRA-K23,LEFT_ORCHESTRA-K21"
       },
       "deal": true
      },
@@ -14398,12 +15023,12 @@ window.TM_TODAYTIX = {
       "high": 291,
       "secs": {
        "mezz": 129,
-       "orch": 151
+       "orch": 161
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_FRONT_MEZZ-B21,LEFT_FRONT_MEZZ-B23"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_FRONT_MEZZ-C17,LEFT_FRONT_MEZZ-C19"
       },
       "deal": true
      },
@@ -14417,8 +15042,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-C115,LEFT_CNTR_REAR_MEZZ-C117"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=LEFT_REAR_MEZZ-A19,LEFT_REAR_MEZZ-A21"
       },
       "deal": true
      },
@@ -14433,7 +15058,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H105,LEFT_CNTR_REAR_MEZZ-H103"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H107,LEFT_CNTR_REAR_MEZZ-H109"
       },
       "deal": true
      },
@@ -14498,17 +15123,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-09 2:30 PM": {
-      "low": 93,
+      "low": 102,
       "med": 156,
       "high": 257,
       "secs": {
-       "mezz": 93,
+       "mezz": 102,
        "orch": 156
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=14:30&showtime_id=2450758&product_type=show&seats=RIGHT_REAR_MEZZ-B34,RIGHT_REAR_MEZZ-B32"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=14:30&showtime_id=2450758&product_type=show&seats=LEFT_FRONT_MEZZ-E25,LEFT_FRONT_MEZZ-E23"
       },
       "deal": true
      },
@@ -14523,7 +15148,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B11,LEFT_REAR_MEZZ-B9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B13,LEFT_REAR_MEZZ-B15"
       },
       "deal": true
      },
@@ -14586,27 +15211,42 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-12&slot=19:00&showtime_id=2450763&product_type=show&seats=CENTER_REAR_MEZZ-G114,CENTER_REAR_MEZZ-G116"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 93,
+      "med": 144,
+      "high": 268,
+      "secs": {
+       "mezz": 93,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=2&date=2027-01-14&slot=19:00&showtime_id=2450764&product_type=show&seats=LEFT_REAR_MEZZ-A15,LEFT_REAR_MEZZ-A13"
+      },
+      "deal": true
      }
     },
     "4": {
      "2027-01-01 8:00 PM": {
-      "low": 145,
-      "med": 211,
+      "low": 201,
+      "med": 302,
       "high": 302,
       "secs": {
-       "mezz": 145,
-       "orch": 189
+       "orch": 201,
+       "mezz": 223
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_REAR_MEZZ-B15,LEFT_REAR_MEZZ-B13,LEFT_REAR_MEZZ-B17,LEFT_REAR_MEZZ-B19"
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-01&slot=20:00&showtime_id=2450750&product_type=show&seats=LEFT_ORCHESTRA-K23,LEFT_ORCHESTRA-K17,LEFT_ORCHESTRA-K19,LEFT_ORCHESTRA-K21"
       },
       "deal": true
      },
      "2027-01-02 2:30 PM": {
       "low": 135,
-      "med": 179,
+      "med": 184,
       "high": 291,
       "secs": {
        "mezz": 135,
@@ -14614,38 +15254,38 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-E109,LEFT_CNTR_REAR_MEZZ-E107,LEFT_CNTR_REAR_MEZZ-E111,LEFT_CNTR_REAR_MEZZ-E113"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-02&slot=14:30&showtime_id=2450751&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-F113,LEFT_CNTR_REAR_MEZZ-F109,LEFT_CNTR_REAR_MEZZ-F111,LEFT_CNTR_REAR_MEZZ-F115"
       },
       "deal": true
      },
      "2027-01-02 8:00 PM": {
-      "low": 123,
+      "low": 134,
       "med": 189,
       "high": 302,
       "secs": {
-       "mezz": 123,
+       "mezz": 134,
        "orch": 166
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=LEFT_REAR_MEZZ-A17,LEFT_REAR_MEZZ-A15,LEFT_REAR_MEZZ-A19,LEFT_REAR_MEZZ-A21"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-02&slot=20:00&showtime_id=2450752&product_type=show&seats=RIGHT_FRONT_MEZZ-E20,RIGHT_FRONT_MEZZ-E14,RIGHT_FRONT_MEZZ-E16,RIGHT_FRONT_MEZZ-E18"
       },
       "deal": true
      },
      "2027-01-03 7:00 PM": {
-      "low": 123,
+      "low": 134,
       "med": 189,
       "high": 268,
       "secs": {
-       "mezz": 123,
+       "mezz": 134,
        "orch": 166
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_CNTR_REAR_MEZZ-H105,LEFT_CNTR_REAR_MEZZ-H101,LEFT_CNTR_REAR_MEZZ-H103,LEFT_CNTR_REAR_MEZZ-H107"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-03&slot=19:00&showtime_id=2450753&product_type=show&seats=LEFT_FRONT_MEZZ-C21,LEFT_FRONT_MEZZ-C19,LEFT_FRONT_MEZZ-C23,LEFT_FRONT_MEZZ-C25"
       },
       "deal": true
      },
@@ -14705,7 +15345,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-08&slot=20:00&showtime_id=2450757&product_type=show&seats=LEFT_REAR_MEZZ-B11,LEFT_REAR_MEZZ-B5,LEFT_REAR_MEZZ-B7,LEFT_REAR_MEZZ-B9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-08&slot=20:00&showtime_id=2450757&product_type=show&seats=LEFT_REAR_MEZZ-B15,LEFT_REAR_MEZZ-B13,LEFT_REAR_MEZZ-B17,LEFT_REAR_MEZZ-B19"
       },
       "deal": true
      },
@@ -14730,12 +15370,12 @@ window.TM_TODAYTIX = {
       "high": 268,
       "secs": {
        "mezz": 93,
-       "orch": 112
+       "orch": 122
       },
       "best": {
        "sec": "mezz",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B11,LEFT_REAR_MEZZ-B5,LEFT_REAR_MEZZ-B7,LEFT_REAR_MEZZ-B9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-09&slot=20:00&showtime_id=2450759&product_type=show&seats=LEFT_REAR_MEZZ-B15,LEFT_REAR_MEZZ-B13,LEFT_REAR_MEZZ-B17,LEFT_REAR_MEZZ-B19"
       },
       "deal": true
      },
@@ -14798,13 +15438,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-12&slot=19:00&showtime_id=2450763&product_type=show&seats=LEFT_REAR_MEZZ-A17,LEFT_REAR_MEZZ-A13,LEFT_REAR_MEZZ-A15,LEFT_REAR_MEZZ-A19"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 93,
+      "med": 134,
+      "high": 268,
+      "secs": {
+       "mezz": 93,
+       "orch": 112
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=22&qt=4&date=2027-01-14&slot=19:00&showtime_id=2450764&product_type=show&seats=LEFT_REAR_MEZZ-A17,LEFT_REAR_MEZZ-A13,LEFT_REAR_MEZZ-A15,LEFT_REAR_MEZZ-A19"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -14814,34 +15469,32 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/46289-galileo-on-broadway",
    "perfs": {
     "2027-01-01 7:00 PM": {
-     "low": 72,
-     "med": 134,
+     "low": 127,
+     "med": 179,
      "high": 391,
      "secs": {
-      "balc": 72,
-      "mezz": 82,
-      "orch": 97
+      "orch": 127,
+      "mezz": 179
      },
      "best": {
-      "sec": "balc",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=LEFT_BALCONY-B7,LEFT_BALCONY-B5"
+      "sec": "orch",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
      },
      "deal": true
     },
     "2027-01-02 2:00 PM": {
-     "low": 82,
-     "med": 156,
+     "low": 102,
+     "med": 179,
      "high": 391,
      "secs": {
-      "balc": 82,
       "mezz": 102,
       "orch": 112
      },
      "best": {
-      "sec": "balc",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_BALCONY-B19,LEFT_BALCONY-B17"
+      "sec": "mezz",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_MEZZANINE-F23,LEFT_MEZZANINE-F25"
      },
      "deal": true
     },
@@ -14851,13 +15504,13 @@ window.TM_TODAYTIX = {
      "high": 391,
      "secs": {
       "balc": 72,
-      "mezz": 83,
-      "orch": 111
+      "mezz": 102,
+      "orch": 112
      },
      "best": {
       "sec": "balc",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E21,LEFT_BALCONY-E19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E19,LEFT_BALCONY-E17"
      },
      "deal": true
     },
@@ -14867,29 +15520,29 @@ window.TM_TODAYTIX = {
      "high": 391,
      "secs": {
       "balc": 72,
-      "mezz": 102,
+      "mezz": 97,
       "orch": 112
      },
      "best": {
       "sec": "balc",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-E23,LEFT_BALCONY-E21"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-F21,LEFT_BALCONY-F19"
      },
      "deal": true
     },
     "2027-01-06 7:00 PM": {
-     "low": 62,
-     "med": 166,
+     "low": 72,
+     "med": 144,
      "high": 302,
      "secs": {
-      "balc": 62,
-      "orch": 102,
+      "balc": 72,
+      "orch": 97,
       "mezz": 122
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=LEFT_BALCONY-D23,LEFT_BALCONY-D25"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H108"
      },
      "deal": true
     },
@@ -14905,13 +15558,13 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_MEZZANINE-G17,LEFT_MEZZANINE-G15"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_MEZZANINE-G19,LEFT_MEZZANINE-G21"
      },
      "deal": true
     },
     "2027-01-08 7:00 PM": {
      "low": 62,
-     "med": 134,
+     "med": 112,
      "high": 391,
      "secs": {
       "balc": 62,
@@ -14920,14 +15573,14 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-D19,LEFT_BALCONY-D21"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-G11,LEFT_BALCONY-G9"
      },
      "deal": true
     },
     "2027-01-09 2:00 PM": {
      "low": 92,
-     "med": 156,
+     "med": 179,
      "high": 391,
      "secs": {
       "balc": 92,
@@ -14943,7 +15596,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-09 8:00 PM": {
      "low": 62,
-     "med": 112,
+     "med": 111,
      "high": 391,
      "secs": {
       "balc": 62,
@@ -14963,8 +15616,8 @@ window.TM_TODAYTIX = {
      "high": 391,
      "secs": {
       "balc": 72,
-      "mezz": 102,
-      "orch": 112
+      "mezz": 97,
+      "orch": 102
      },
      "best": {
       "sec": "balc",
@@ -14975,7 +15628,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-13 7:00 PM": {
      "low": 62,
-     "med": 127,
+     "med": 134,
      "high": 335,
      "secs": {
       "balc": 62,
@@ -14998,19 +15651,35 @@ window.TM_TODAYTIX = {
       "high": 391,
       "secs": {
        "balc": 62,
-       "orch": 62,
-       "mezz": 82
+       "orch": 97,
+       "mezz": 134
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=CENTER_BALCONY-E114"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=LEFT_BALCONY-H25"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
       "low": 72,
-      "med": 134,
+      "med": 156,
+      "high": 391,
+      "secs": {
+       "balc": 72,
+       "mezz": 102,
+       "orch": 111
+      },
+      "best": {
+       "sec": "balc",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_BALC_PARTIAL-C25"
+      },
+      "deal": true
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 72,
+      "med": 141,
       "high": 391,
       "secs": {
        "balc": 72,
@@ -15019,24 +15688,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=RIGHT_BALCONY-F22"
-      },
-      "deal": true
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 69,
-      "med": 134,
-      "high": 391,
-      "secs": {
-       "balc": 69,
-       "mezz": 83,
-       "orch": 111
-      },
-      "best": {
-       "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=RIGHT_BALCONY-C12"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E19"
       },
       "deal": true
      },
@@ -15051,8 +15704,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-E23"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-F21"
       },
       "deal": true
      },
@@ -15068,7 +15721,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=LEFT_BALCONY-D23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=LEFT_BALCONY-D25"
       },
       "deal": true
      },
@@ -15115,8 +15768,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-09&slot=14:00&showtime_id=2473697&product_type=show&seats=LEFT_BALCONY-H25"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=1&date=2027-01-09&slot=14:00&showtime_id=2473697&product_type=show&seats=CENTER_BALC_PARTIAL-E102"
       },
       "deal": false
      },
@@ -15171,34 +15824,32 @@ window.TM_TODAYTIX = {
     },
     "2": {
      "2027-01-01 7:00 PM": {
-      "low": 72,
-      "med": 134,
+      "low": 127,
+      "med": 179,
       "high": 391,
       "secs": {
-       "balc": 72,
-       "mezz": 82,
-       "orch": 97
+       "orch": 127,
+       "mezz": 179
       },
       "best": {
-       "sec": "balc",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=LEFT_BALCONY-B7,LEFT_BALCONY-B5"
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
-      "low": 82,
-      "med": 156,
+      "low": 102,
+      "med": 179,
       "high": 391,
       "secs": {
-       "balc": 82,
        "mezz": 102,
        "orch": 112
       },
       "best": {
-       "sec": "balc",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_BALCONY-B19,LEFT_BALCONY-B17"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_MEZZANINE-F23,LEFT_MEZZANINE-F25"
       },
       "deal": true
      },
@@ -15208,13 +15859,13 @@ window.TM_TODAYTIX = {
       "high": 391,
       "secs": {
        "balc": 72,
-       "mezz": 83,
-       "orch": 111
+       "mezz": 102,
+       "orch": 112
       },
       "best": {
        "sec": "balc",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E21,LEFT_BALCONY-E19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E19,LEFT_BALCONY-E17"
       },
       "deal": true
      },
@@ -15224,29 +15875,29 @@ window.TM_TODAYTIX = {
       "high": 391,
       "secs": {
        "balc": 72,
-       "mezz": 102,
+       "mezz": 97,
        "orch": 112
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-E23,LEFT_BALCONY-E21"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-03&slot=15:00&showtime_id=2473691&product_type=show&seats=LEFT_BALCONY-F21,LEFT_BALCONY-F19"
       },
       "deal": true
      },
      "2027-01-06 7:00 PM": {
-      "low": 62,
-      "med": 166,
+      "low": 72,
+      "med": 144,
       "high": 302,
       "secs": {
-       "balc": 62,
-       "orch": 102,
+       "balc": 72,
+       "orch": 97,
        "mezz": 122
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=LEFT_BALCONY-D23,LEFT_BALCONY-D25"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=CENTER_BALCONY-H107,CENTER_BALCONY-H108"
       },
       "deal": true
      },
@@ -15262,13 +15913,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_MEZZANINE-G17,LEFT_MEZZANINE-G15"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_MEZZANINE-G19,LEFT_MEZZANINE-G21"
       },
       "deal": true
      },
      "2027-01-08 7:00 PM": {
       "low": 62,
-      "med": 134,
+      "med": 112,
       "high": 391,
       "secs": {
        "balc": 62,
@@ -15277,14 +15928,14 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-D19,LEFT_BALCONY-D21"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=2&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-G11,LEFT_BALCONY-G9"
       },
       "deal": true
      },
      "2027-01-09 2:00 PM": {
       "low": 92,
-      "med": 156,
+      "med": 179,
       "high": 391,
       "secs": {
        "balc": 92,
@@ -15300,7 +15951,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 8:00 PM": {
       "low": 62,
-      "med": 112,
+      "med": 111,
       "high": 391,
       "secs": {
        "balc": 62,
@@ -15320,8 +15971,8 @@ window.TM_TODAYTIX = {
       "high": 391,
       "secs": {
        "balc": 72,
-       "mezz": 102,
-       "orch": 112
+       "mezz": 97,
+       "orch": 102
       },
       "best": {
        "sec": "balc",
@@ -15332,7 +15983,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-13 7:00 PM": {
       "low": 62,
-      "med": 127,
+      "med": 134,
       "high": 335,
       "secs": {
        "balc": 62,
@@ -15349,50 +16000,48 @@ window.TM_TODAYTIX = {
     },
     "4": {
      "2027-01-01 7:00 PM": {
-      "low": 72,
-      "med": 156,
+      "low": 156,
+      "med": 201,
       "high": 391,
       "secs": {
-       "balc": 72,
-       "mezz": 82,
-       "orch": 97
+       "orch": 156,
+       "mezz": 179
       },
       "best": {
-       "sec": "balc",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=LEFT_BALCONY-B7,LEFT_BALCONY-B5,LEFT_BALCONY-B9,LEFT_BALCONY-B11"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-01&slot=19:00&showtime_id=2473688&product_type=show&seats=CENTER_ORCHESTRA-N111,CENTER_ORCHESTRA-N109,CENTER_ORCHESTRA-N110,CENTER_ORCHESTRA-N112"
       },
       "deal": true
      },
      "2027-01-02 2:00 PM": {
-      "low": 82,
-      "med": 201,
+      "low": 156,
+      "med": 257,
       "high": 391,
       "secs": {
-       "balc": 82,
-       "mezz": 102,
-       "orch": 112
+       "orch": 156,
+       "mezz": 201
       },
       "best": {
-       "sec": "balc",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=LEFT_BALCONY-B19,LEFT_BALCONY-B17,LEFT_BALCONY-B21,LEFT_BALCONY-B23"
+       "sec": "orch",
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-02&slot=14:00&showtime_id=2473689&product_type=show&seats=CENTER_ORCHESTRA-R106,CENTER_ORCHESTRA-R105,CENTER_ORCHESTRA-R107,CENTER_ORCHESTRA-R108"
       },
       "deal": true
      },
      "2027-01-02 8:00 PM": {
-      "low": 72,
-      "med": 156,
+      "low": 92,
+      "med": 179,
       "high": 391,
       "secs": {
-       "balc": 72,
+       "balc": 92,
        "mezz": 102,
        "orch": 112
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=LEFT_BALCONY-E21,LEFT_BALCONY-E17,LEFT_BALCONY-E19,LEFT_BALCONY-E23"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-02&slot=20:00&showtime_id=2473690&product_type=show&seats=CENTER_BALCONY-D110,CENTER_BALCONY-D108,CENTER_BALCONY-D109,CENTER_BALCONY-D111"
       },
       "deal": true
      },
@@ -15413,49 +16062,48 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-06 7:00 PM": {
-      "low": 102,
+      "low": 144,
       "med": 189,
       "high": 302,
       "secs": {
-       "orch": 102,
        "mezz": 144
       },
       "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=RIGHT_ORCHESTRA-P12,RIGHT_ORCHESTRA-P10,RIGHT_ORCHESTRA-P14,RIGHT_ORCHESTRA-P16"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-06&slot=19:00&showtime_id=2473694&product_type=show&seats=RIGHT_MEZZANINE-C10,RIGHT_MEZZANINE-C6,RIGHT_MEZZANINE-C8,RIGHT_MEZZANINE-C12"
       },
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 69,
-      "med": 97,
+      "low": 72,
+      "med": 122,
       "high": 302,
       "secs": {
-       "mezz": 69,
        "balc": 72,
+       "mezz": 92,
        "orch": 144
       },
       "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_MEZZANINE-G17,LEFT_MEZZANINE-G13,LEFT_MEZZANINE-G15,LEFT_MEZZANINE-G19"
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-07&slot=19:00&showtime_id=2473695&product_type=show&seats=LEFT_BALCONY-E21,LEFT_BALCONY-E17,LEFT_BALCONY-E19,LEFT_BALCONY-E23"
       },
       "deal": true
      },
      "2027-01-08 7:00 PM": {
-      "low": 62,
+      "low": 72,
       "med": 102,
       "high": 391,
       "secs": {
-       "balc": 62,
+       "balc": 72,
        "mezz": 102,
        "orch": 112
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-G11,LEFT_BALCONY-G7,LEFT_BALCONY-G9,LEFT_BALCONY-G13"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-08&slot=19:00&showtime_id=2473696&product_type=show&seats=LEFT_BALCONY-F21,LEFT_BALCONY-F19,LEFT_BALCONY-F23,LEFT_BALCONY-F25"
       },
       "deal": true
      },
@@ -15470,7 +16118,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-09&slot=14:00&showtime_id=2473697&product_type=show&seats=CENTER_MEZZANINE-H108,CENTER_MEZZANINE-H105,CENTER_MEZZANINE-H106,CENTER_MEZZANINE-H107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46289&qt=4&date=2027-01-09&slot=14:00&showtime_id=2473697&product_type=show&seats=CENTER_MEZZANINE-H110,CENTER_MEZZANINE-H109,CENTER_MEZZANINE-H111,CENTER_MEZZANINE-H112"
       },
       "deal": false
      },
@@ -15526,8 +16174,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -15537,30 +16185,30 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/41967-stranger-things-the-first-shadow-on-broadway",
    "perfs": {
     "2027-01-03 1:00 PM": {
-     "low": 394,
-     "med": 394,
-     "high": 394,
+     "low": 450,
+     "med": 450,
+     "high": 450,
      "secs": {
-      "orch": 394
+      "orch": 450
      },
      "best": {
       "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=ORCHC-C114,ORCHC-C113"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=ORCHC-J104,ORCHC-J105"
      },
      "deal": false
     },
     "2027-01-03 7:00 PM": {
-     "low": 394,
-     "med": 394,
+     "low": 450,
+     "med": 450,
      "high": 450,
      "secs": {
-      "orch": 394
+      "orch": 450
      },
      "best": {
       "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHL-E3,ORCHL-E5"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHC-K118,ORCHC-K119"
      },
      "deal": false
     }
@@ -15568,120 +16216,105 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 1:00 PM": {
-      "low": 313,
-      "med": 313,
-      "high": 313,
+      "low": 233,
+      "med": 233,
+      "high": 233,
       "secs": {
-       "orch": 313
+       "mezz": 233
       },
       "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-02&slot=13:00&showtime_id=2482548&product_type=show&seats=ORCHC-G116"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-02&slot=13:00&showtime_id=2482548&product_type=show&seats=MEZZC-E115"
       },
       "deal": false
      },
      "2027-01-02 7:00 PM": {
-      "low": 313,
-      "med": 313,
-      "high": 313,
+      "low": 450,
+      "med": 450,
+      "high": 450,
       "secs": {
-       "orch": 313
+       "orch": 450
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-02&slot=19:00&showtime_id=2482549&product_type=show&seats=ORCHC-E104"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-02&slot=19:00&showtime_id=2482549&product_type=show&seats=ORCHC-F109"
       },
       "deal": false
      },
      "2027-01-03 1:00 PM": {
       "low": 313,
-      "med": 313,
-      "high": 394,
+      "med": 450,
+      "high": 450,
       "secs": {
        "mezz": 313,
-       "orch": 313
+       "orch": 450
       },
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=MEZZC-C104"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=MEZZC-C113"
       },
       "deal": false
      },
      "2027-01-03 7:00 PM": {
-      "low": 313,
-      "med": 394,
+      "low": 450,
+      "med": 450,
       "high": 450,
       "secs": {
-       "mezz": 313,
-       "orch": 313
+       "orch": 450
       },
       "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=MEZZC-A101"
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=1&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHC-C114"
       },
       "deal": false
      }
     },
     "2": {
      "2027-01-03 1:00 PM": {
-      "low": 394,
-      "med": 394,
-      "high": 394,
+      "low": 450,
+      "med": 450,
+      "high": 450,
       "secs": {
-       "orch": 394
+       "orch": 450
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=ORCHC-C114,ORCHC-C113"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=ORCHC-J104,ORCHC-J105"
       },
       "deal": false
      },
      "2027-01-03 7:00 PM": {
-      "low": 394,
-      "med": 394,
+      "low": 450,
+      "med": 450,
       "high": 450,
       "secs": {
-       "orch": 394
+       "orch": 450
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHL-E3,ORCHL-E5"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=2&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHC-K118,ORCHC-K119"
       },
       "deal": false
      }
     },
     "4": {
-     "2027-01-03 1:00 PM": {
-      "low": 394,
-      "med": 394,
-      "high": 394,
-      "secs": {
-       "orch": 394
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=4&date=2027-01-03&slot=13:00&showtime_id=2482550&product_type=show&seats=ORCHC-H106,ORCHC-H104,ORCHC-H105,ORCHC-H107"
-      },
-      "deal": false
-     },
      "2027-01-03 7:00 PM": {
-      "low": 394,
-      "med": 394,
+      "low": 450,
+      "med": 450,
       "high": 450,
       "secs": {
-       "orch": 394
+       "orch": 450
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=4&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHL-E3,ORCHL-E7,ORCHL-E5,ORCHL-E1"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=41967&qt=4&date=2027-01-03&slot=19:00&showtime_id=2482551&product_type=show&seats=ORCHR-F4,ORCHR-F2,ORCHR-F6,ORCHR-F8"
       },
       "deal": false
      }
@@ -15689,8 +16322,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -15700,21 +16333,6 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/20737-six-on-broadway",
    "perfs": {
     "2027-01-02 3:00 PM": {
-     "low": 257,
-     "med": 391,
-     "high": 476,
-     "secs": {
-      "mezz": 257,
-      "orch": 391
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=FMEZZ-B6,FMEZZ-B8"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
      "low": 391,
      "med": 476,
      "high": 476,
@@ -15723,23 +16341,36 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-B5,ORCH-B7"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=ORCH-D6,ORCH-D8"
+     },
+     "deal": false
+    },
+    "2027-01-02 8:00 PM": {
+     "low": 246,
+     "med": 391,
+     "high": 476,
+     "secs": {
+      "orch": 246
+     },
+     "best": {
+      "sec": "orch",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-K110,ORCH-K109"
      },
      "deal": false
     },
     "2027-01-03 2:00 PM": {
-     "low": 257,
+     "low": 246,
      "med": 391,
      "high": 476,
      "secs": {
-      "mezz": 257,
-      "orch": 391
+      "orch": 246
      },
      "best": {
-      "sec": "mezz",
+      "sec": "orch",
       "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=FMEZZ-B4,FMEZZ-B2"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=ORCH-B5,ORCH-B7"
      },
      "deal": false
     },
@@ -15748,13 +16379,13 @@ window.TM_TODAYTIX = {
      "med": 476,
      "high": 476,
      "secs": {
-      "orch": 391,
-      "mezz": 391
+      "mezz": 391,
+      "orch": 476
      },
      "best": {
-      "sec": "orch",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=ORCH-K5,ORCH-K7"
+      "sec": "mezz",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=FMEZZ-B5,FMEZZ-B7"
      },
      "deal": false
     }
@@ -15778,7 +16409,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-02 8:00 PM": {
       "low": 201,
-      "med": 246,
+      "med": 257,
       "high": 476,
       "secs": {
        "orch": 201,
@@ -15792,17 +16423,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 122,
-      "med": 391,
+      "low": 246,
+      "med": 279,
       "high": 476,
       "secs": {
-       "mezz": 122,
-       "orch": 391
+       "orch": 246,
+       "mezz": 257
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=1&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=MEZZ-H114"
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=1&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=ORCH-B5"
       },
       "deal": false
      },
@@ -15817,28 +16448,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=1&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=ORCH-K5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=1&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=ORCH-K7"
       },
       "deal": false
      }
     },
     "2": {
      "2027-01-02 3:00 PM": {
-      "low": 257,
-      "med": 391,
-      "high": 476,
-      "secs": {
-       "mezz": 257,
-       "orch": 391
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=FMEZZ-B6,FMEZZ-B8"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
       "low": 391,
       "med": 476,
       "high": 476,
@@ -15847,83 +16463,36 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-B5,ORCH-B7"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=ORCH-D6,ORCH-D8"
       },
       "deal": false
      },
-     "2027-01-03 2:00 PM": {
-      "low": 257,
+     "2027-01-02 8:00 PM": {
+      "low": 246,
       "med": 391,
       "high": 476,
       "secs": {
-       "mezz": 257,
-       "orch": 391
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=FMEZZ-B4,FMEZZ-B2"
-      },
-      "deal": false
-     },
-     "2027-01-03 7:00 PM": {
-      "low": 391,
-      "med": 476,
-      "high": 476,
-      "secs": {
-       "orch": 391,
-       "mezz": 391
+       "orch": 246
       },
       "best": {
        "sec": "orch",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=ORCH-K5,ORCH-K7"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-02 3:00 PM": {
-      "low": 476,
-      "med": 476,
-      "high": 476,
-      "secs": {
-       "orch": 476
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=ORCH-E112,ORCH-E111,ORCH-E113,ORCH-E114"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 391,
-      "med": 476,
-      "high": 476,
-      "secs": {
-       "orch": 391
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-B5,ORCH-B7,ORCH-B3,ORCH-B1"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-K110,ORCH-K109"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 257,
+      "low": 246,
       "med": 391,
       "high": 476,
       "secs": {
-       "mezz": 257,
-       "orch": 391
+       "orch": 246
       },
       "best": {
-       "sec": "mezz",
+       "sec": "orch",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=FMEZZ-B4,FMEZZ-B2,FMEZZ-B6,FMEZZ-B8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=ORCH-B5,ORCH-B7"
       },
       "deal": false
      },
@@ -15938,7 +16507,66 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=FMEZZ-B4,FMEZZ-B2,FMEZZ-B6,FMEZZ-B8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=2&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=FMEZZ-B5,FMEZZ-B7"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-02 3:00 PM": {
+      "low": 476,
+      "med": 476,
+      "high": 476,
+      "secs": {
+       "orch": 476
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-02&slot=15:00&showtime_id=2529709&product_type=show&seats=ORCH-G105,ORCH-G102,ORCH-G103,ORCH-G104"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 246,
+      "med": 391,
+      "high": 476,
+      "secs": {
+       "orch": 246
+      },
+      "best": {
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-02&slot=20:00&showtime_id=2529710&product_type=show&seats=ORCH-K110,ORCH-K109,ORCH-K111,ORCH-K112"
+      },
+      "deal": false
+     },
+     "2027-01-03 2:00 PM": {
+      "low": 391,
+      "med": 476,
+      "high": 476,
+      "secs": {
+       "orch": 391
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-03&slot=14:00&showtime_id=2529711&product_type=show&seats=ORCH-G105,ORCH-G102,ORCH-G103,ORCH-G104"
+      },
+      "deal": false
+     },
+     "2027-01-03 7:00 PM": {
+      "low": 391,
+      "med": 476,
+      "high": 476,
+      "secs": {
+       "mezz": 391,
+       "orch": 476
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=20737&qt=4&date=2027-01-03&slot=19:00&showtime_id=2589485&product_type=show&seats=FMEZZ-B3,FMEZZ-B7,FMEZZ-B5,FMEZZ-B1"
       },
       "deal": false
      }
@@ -15946,8 +16574,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -15956,43 +16584,28 @@ window.TM_TODAYTIX = {
    "id": 31351,
    "url": "https://www.todaytix.com/nyc/shows/31351-buena-vista-social-club",
    "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 291,
-     "med": 313,
-     "high": 391,
-     "secs": {
-      "mezz": 291,
-      "orch": 391
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-01&slot=19:00&showtime_id=2456076&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D15"
-     },
-     "deal": false
-    },
     "2027-01-02 2:00 PM": {
-     "low": 279,
+     "low": 324,
      "med": 347,
-     "high": 499,
+     "high": 447,
      "secs": {
-      "mezz": 279,
+      "mezz": 324,
       "orch": 367
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=LEFT_MEZZANINE-G23,LEFT_MEZZANINE-G25"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=LEFT_MEZZANINE-D21,LEFT_MEZZANINE-D23"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
      "low": 257,
-     "med": 291,
-     "high": 477,
+     "med": 311,
+     "high": 423,
      "secs": {
       "mezz": 257,
-      "orch": 268
+      "orch": 311
      },
      "best": {
       "sec": "mezz",
@@ -16002,39 +16615,38 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-03 3:00 PM": {
-     "low": 257,
-     "med": 391,
-     "high": 447,
+     "low": 347,
+     "med": 347,
+     "high": 347,
      "secs": {
-      "orch": 257,
       "mezz": 347
      },
      "best": {
-      "sec": "orch",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-03&slot=15:00&showtime_id=2456079&product_type=show&seats=LEFT_ORCHESTRA-H5,LEFT_ORCHESTRA-H7"
+      "sec": "mezz",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-03&slot=15:00&showtime_id=2456079&product_type=show&seats=CENTER_MEZZANINE-F113,CENTER_MEZZANINE-F114"
      },
      "deal": false
     },
     "2027-01-05 7:00 PM": {
-     "low": 211,
+     "low": 144,
      "med": 257,
      "high": 423,
      "secs": {
-      "orch": 211,
-      "mezz": 233
+      "orch": 144,
+      "mezz": 211
      },
      "best": {
       "sec": "orch",
       "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-R5,LEFT_ORCHESTRA-R7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-R23,LEFT_ORCHESTRA-R25"
      },
      "deal": false
     },
     "2027-01-06 2:00 PM": {
      "low": 279,
      "med": 347,
-     "high": 367,
+     "high": 423,
      "secs": {
       "mezz": 279,
       "orch": 311
@@ -16071,8 +16683,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-07&slot=19:00&showtime_id=2456083&product_type=show&seats=CENTER_MEZZANINE-F101,CENTER_MEZZANINE-F102"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-07&slot=19:00&showtime_id=2456083&product_type=show&seats=CENTER_MEZZANINE-G109,CENTER_MEZZANINE-G110"
      },
      "deal": false
     },
@@ -16092,17 +16704,16 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-09 2:00 PM": {
-     "low": 279,
-     "med": 324,
+     "low": 324,
+     "med": 367,
      "high": 423,
      "secs": {
-      "mezz": 279,
       "orch": 324
      },
      "best": {
-      "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_MEZZANINE-C19,LEFT_MEZZANINE-C21"
+      "sec": "orch",
+      "row": "R",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_ORCHESTRA-R5,LEFT_ORCHESTRA-R7"
      },
      "deal": false
     },
@@ -16117,22 +16728,22 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=19:30&showtime_id=2456086&product_type=show&seats=CENTER_ORCHESTRA-R109,CENTER_ORCHESTRA-R110"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=19:30&showtime_id=2456086&product_type=show&seats=CENTER_ORCHESTRA-R109,CENTER_ORCHESTRA-R108"
      },
      "deal": false
     },
     "2027-01-10 3:00 PM": {
-     "low": 268,
+     "low": 291,
      "med": 313,
      "high": 367,
      "secs": {
-      "orch": 268,
-      "mezz": 291
+      "mezz": 291,
+      "orch": 313
      },
      "best": {
-      "sec": "orch",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-10&slot=15:00&showtime_id=2456087&product_type=show&seats=LEFT_ORCHESTRA-P21,LEFT_ORCHESTRA-P23"
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-10&slot=15:00&showtime_id=2456087&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
      },
      "deal": false
     },
@@ -16157,7 +16768,7 @@ window.TM_TODAYTIX = {
      "high": 423,
      "secs": {
       "mezz": 211,
-      "orch": 211
+      "orch": 233
      },
      "best": {
       "sec": "mezz",
@@ -16165,44 +16776,59 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-13&slot=14:00&showtime_id=2456089&product_type=show&seats=RIGHT_MEZZANINE-G26,RIGHT_MEZZANINE-G24"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 179,
+     "med": 223,
+     "high": 423,
+     "secs": {
+      "mezz": 179,
+      "orch": 223
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-14&slot=19:00&showtime_id=2456090&product_type=show&seats=LEFT_MEZZANINE-D17,LEFT_MEZZANINE-D19"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 211,
-      "med": 313,
-      "high": 391,
+      "low": 233,
+      "med": 291,
+      "high": 335,
       "secs": {
-       "mezz": 211,
-       "orch": 268
+       "mezz": 233,
+       "orch": 291
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-01&slot=19:00&showtime_id=2456076&product_type=show&seats=CENTER_MEZZANINE-K106"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-01&slot=19:00&showtime_id=2456076&product_type=show&seats=CENTER_MEZZANINE-C103"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
-      "low": 257,
+      "low": 279,
       "med": 347,
-      "high": 499,
+      "high": 447,
       "secs": {
-       "mezz": 257,
-       "orch": 279
+       "orch": 279,
+       "mezz": 324
       },
       "best": {
-       "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=CENTER_MEZZANINE-J103"
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=RIGHT_ORCHESTRA-M24"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
       "low": 211,
       "med": 279,
-      "high": 477,
+      "high": 423,
       "secs": {
        "orch": 211,
        "mezz": 211
@@ -16217,7 +16843,7 @@ window.TM_TODAYTIX = {
      "2027-01-03 3:00 PM": {
       "low": 257,
       "med": 324,
-      "high": 447,
+      "high": 391,
       "secs": {
        "orch": 257,
        "mezz": 257
@@ -16230,47 +16856,47 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 166,
+      "low": 144,
       "med": 233,
       "high": 423,
       "secs": {
-       "orch": 166,
+       "orch": 144,
        "mezz": 211
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-K9"
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-R23"
       },
       "deal": false
      },
      "2027-01-06 2:00 PM": {
-      "low": 257,
+      "low": 279,
       "med": 347,
-      "high": 367,
+      "high": 423,
       "secs": {
-       "orch": 257,
-       "mezz": 279
+       "mezz": 279,
+       "orch": 311
       },
       "best": {
-       "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-06&slot=14:00&showtime_id=2456081&product_type=show&seats=LEFT_ORCHESTRA-S19"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-06&slot=14:00&showtime_id=2456081&product_type=show&seats=LEFT_MEZZANINE-G23"
       },
       "deal": true
      },
      "2027-01-06 7:30 PM": {
-      "low": 166,
+      "low": 189,
       "med": 233,
       "high": 367,
       "secs": {
-       "orch": 166,
+       "orch": 189,
        "mezz": 211
       },
       "best": {
        "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-06&slot=19:30&showtime_id=2456082&product_type=show&seats=LEFT_ORCHESTRA-P25"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-06&slot=19:30&showtime_id=2456082&product_type=show&seats=LEFT_ORCHESTRA-D13"
       },
       "deal": false
      },
@@ -16305,17 +16931,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-09 2:00 PM": {
-      "low": 189,
+      "low": 211,
       "med": 324,
       "high": 423,
       "secs": {
-       "mezz": 189,
+       "mezz": 211,
        "orch": 302
       },
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_MEZZANINE-J21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_MEZZANINE-J11"
       },
       "deal": false
      },
@@ -16378,46 +17004,46 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-13&slot=14:00&showtime_id=2456089&product_type=show&seats=RIGHT_MEZZANINE-G26"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 144,
+      "med": 223,
+      "high": 423,
+      "secs": {
+       "orch": 144,
+       "mezz": 156
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=1&date=2027-01-14&slot=19:00&showtime_id=2456090&product_type=show&seats=RIGHT_ORCHESTRA-N26"
+      },
+      "deal": false
      }
     },
     "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 291,
-      "med": 313,
-      "high": 391,
-      "secs": {
-       "mezz": 291,
-       "orch": 391
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-01&slot=19:00&showtime_id=2456076&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D15"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
-      "low": 279,
+      "low": 324,
       "med": 347,
-      "high": 499,
+      "high": 447,
       "secs": {
-       "mezz": 279,
+       "mezz": 324,
        "orch": 367
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=LEFT_MEZZANINE-G23,LEFT_MEZZANINE-G25"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=LEFT_MEZZANINE-D21,LEFT_MEZZANINE-D23"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
       "low": 257,
-      "med": 291,
-      "high": 477,
+      "med": 311,
+      "high": 423,
       "secs": {
        "mezz": 257,
-       "orch": 268
+       "orch": 311
       },
       "best": {
        "sec": "mezz",
@@ -16427,39 +17053,38 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 257,
-      "med": 391,
-      "high": 447,
+      "low": 347,
+      "med": 347,
+      "high": 347,
       "secs": {
-       "orch": 257,
        "mezz": 347
       },
       "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-03&slot=15:00&showtime_id=2456079&product_type=show&seats=LEFT_ORCHESTRA-H5,LEFT_ORCHESTRA-H7"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-03&slot=15:00&showtime_id=2456079&product_type=show&seats=CENTER_MEZZANINE-F113,CENTER_MEZZANINE-F114"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
-      "low": 211,
+      "low": 144,
       "med": 257,
       "high": 423,
       "secs": {
-       "orch": 211,
-       "mezz": 233
+       "orch": 144,
+       "mezz": 211
       },
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-R5,LEFT_ORCHESTRA-R7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-05&slot=19:00&showtime_id=2456080&product_type=show&seats=LEFT_ORCHESTRA-R23,LEFT_ORCHESTRA-R25"
       },
       "deal": false
      },
      "2027-01-06 2:00 PM": {
       "low": 279,
       "med": 347,
-      "high": 367,
+      "high": 423,
       "secs": {
        "mezz": 279,
        "orch": 311
@@ -16496,8 +17121,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-07&slot=19:00&showtime_id=2456083&product_type=show&seats=CENTER_MEZZANINE-F101,CENTER_MEZZANINE-F102"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-07&slot=19:00&showtime_id=2456083&product_type=show&seats=CENTER_MEZZANINE-G109,CENTER_MEZZANINE-G110"
       },
       "deal": false
      },
@@ -16517,17 +17142,16 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-09 2:00 PM": {
-      "low": 279,
-      "med": 324,
+      "low": 324,
+      "med": 367,
       "high": 423,
       "secs": {
-       "mezz": 279,
        "orch": 324
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_MEZZANINE-C19,LEFT_MEZZANINE-C21"
+       "sec": "orch",
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=14:00&showtime_id=2456085&product_type=show&seats=LEFT_ORCHESTRA-R5,LEFT_ORCHESTRA-R7"
       },
       "deal": false
      },
@@ -16542,22 +17166,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=19:30&showtime_id=2456086&product_type=show&seats=CENTER_ORCHESTRA-R109,CENTER_ORCHESTRA-R110"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-09&slot=19:30&showtime_id=2456086&product_type=show&seats=CENTER_ORCHESTRA-R109,CENTER_ORCHESTRA-R108"
       },
       "deal": false
      },
      "2027-01-10 3:00 PM": {
-      "low": 268,
+      "low": 291,
       "med": 313,
       "high": 367,
       "secs": {
-       "orch": 268,
-       "mezz": 291
+       "mezz": 291,
+       "orch": 313
       },
       "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-10&slot=15:00&showtime_id=2456087&product_type=show&seats=LEFT_ORCHESTRA-P21,LEFT_ORCHESTRA-P23"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-10&slot=15:00&showtime_id=2456087&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
       },
       "deal": false
      },
@@ -16582,7 +17206,7 @@ window.TM_TODAYTIX = {
       "high": 423,
       "secs": {
        "mezz": 211,
-       "orch": 211
+       "orch": 233
       },
       "best": {
        "sec": "mezz",
@@ -16590,58 +17214,57 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-13&slot=14:00&showtime_id=2456089&product_type=show&seats=RIGHT_MEZZANINE-G26,RIGHT_MEZZANINE-G24"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 179,
+      "med": 223,
+      "high": 423,
+      "secs": {
+       "mezz": 179,
+       "orch": 223
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=2&date=2027-01-14&slot=19:00&showtime_id=2456090&product_type=show&seats=LEFT_MEZZANINE-D17,LEFT_MEZZANINE-D19"
+      },
+      "deal": false
      }
     },
     "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 313,
-      "med": 391,
-      "high": 391,
+     "2027-01-02 2:00 PM": {
+      "low": 324,
+      "med": 347,
+      "high": 347,
       "secs": {
-       "mezz": 313,
-       "orch": 391
+       "mezz": 324
       },
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-01&slot=19:00&showtime_id=2456076&product_type=show&seats=CENTER_MEZZANINE-F108,CENTER_MEZZANINE-F105,CENTER_MEZZANINE-F106,CENTER_MEZZANINE-F107"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 279,
-      "med": 347,
-      "high": 447,
-      "secs": {
-       "mezz": 279,
-       "orch": 447
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=LEFT_MEZZANINE-G23,LEFT_MEZZANINE-G27,LEFT_MEZZANINE-G25,LEFT_MEZZANINE-G21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-02&slot=14:00&showtime_id=2456077&product_type=show&seats=RIGHT_MEZZANINE-F10,RIGHT_MEZZANINE-F6,RIGHT_MEZZANINE-F8,RIGHT_MEZZANINE-F12"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 257,
-      "med": 279,
-      "high": 477,
+      "low": 279,
+      "med": 423,
+      "high": 423,
       "secs": {
-       "mezz": 257,
-       "orch": 367
+       "mezz": 279,
+       "orch": 423
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-02&slot=19:30&showtime_id=2456078&product_type=show&seats=LEFT_MEZZANINE-F3,LEFT_MEZZANINE-F7,LEFT_MEZZANINE-F5,LEFT_MEZZANINE-F1"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-02&slot=19:30&showtime_id=2456078&product_type=show&seats=CENTER_MEZZANINE-G105,CENTER_MEZZANINE-G102,CENTER_MEZZANINE-G103,CENTER_MEZZANINE-G104"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
       "low": 233,
       "med": 257,
-      "high": 367,
+      "high": 423,
       "secs": {
        "mezz": 233,
        "orch": 257
@@ -16655,29 +17278,30 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 2:00 PM": {
       "low": 311,
-      "med": 347,
-      "high": 367,
+      "med": 367,
+      "high": 423,
       "secs": {
        "orch": 311
       },
       "best": {
        "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-06&slot=14:00&showtime_id=2456081&product_type=show&seats=CENTER_ORCHESTRA-B110,CENTER_ORCHESTRA-B111,CENTER_ORCHESTRA-B112,CENTER_ORCHESTRA-B113"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-06&slot=14:00&showtime_id=2456081&product_type=show&seats=CENTER_ORCHESTRA-G104,CENTER_ORCHESTRA-G101,CENTER_ORCHESTRA-G102,CENTER_ORCHESTRA-G103"
       },
       "deal": true
      },
      "2027-01-06 7:30 PM": {
       "low": 257,
-      "med": 257,
-      "high": 335,
+      "med": 279,
+      "high": 367,
       "secs": {
+       "mezz": 257,
        "orch": 257
       },
       "best": {
-       "sec": "orch",
+       "sec": "mezz",
        "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-06&slot=19:30&showtime_id=2456082&product_type=show&seats=CENTER_ORCHESTRA-A108,CENTER_ORCHESTRA-A105,CENTER_ORCHESTRA-A106,CENTER_ORCHESTRA-A107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-06&slot=19:30&showtime_id=2456082&product_type=show&seats=CENTER_MEZZANINE-A102,CENTER_MEZZANINE-A101,CENTER_MEZZANINE-A103,CENTER_MEZZANINE-A104"
       },
       "deal": false
      },
@@ -16724,20 +17348,6 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-01-10 3:00 PM": {
-      "low": 313,
-      "med": 313,
-      "high": 313,
-      "secs": {
-       "orch": 313
-      },
-      "best": {
-       "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-10&slot=15:00&showtime_id=2456087&product_type=show&seats=LEFT_ORCHESTRA-S3,LEFT_ORCHESTRA-S7,LEFT_ORCHESTRA-S5,LEFT_ORCHESTRA-S1"
-      },
-      "deal": false
-     },
      "2027-01-12 7:00 PM": {
       "low": 179,
       "med": 223,
@@ -16767,13 +17377,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-13&slot=14:00&showtime_id=2456089&product_type=show&seats=LEFT_MEZZANINE-C17,LEFT_MEZZANINE-C21,LEFT_MEZZANINE-C19,LEFT_MEZZANINE-C15"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 201,
+      "med": 257,
+      "high": 367,
+      "secs": {
+       "mezz": 201,
+       "orch": 223
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31351&qt=4&date=2027-01-14&slot=19:00&showtime_id=2456090&product_type=show&seats=CENTER_MEZZANINE-E110,CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E111,CENTER_MEZZANINE-E112"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -16783,45 +17408,45 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/25598-and-juliet-on-broadway",
    "perfs": {
     "2027-01-01 8:00 PM": {
-     "low": 313,
-     "med": 403,
-     "high": 550,
+     "low": 403,
+     "med": 425,
+     "high": 425,
      "secs": {
-      "orch": 313
+      "orch": 403
      },
      "best": {
       "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-G8,ORCHESTRA-G6"
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-C5,ORCHESTRA-C3"
      },
      "deal": false
     },
     "2027-01-02 2:00 PM": {
-     "low": 899,
+     "low": 529,
      "med": 1029,
      "high": 1129,
      "secs": {
-      "orch": 899
-     },
-     "best": {
-      "sec": "orch",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-J114,ORCHESTRA-J113"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
-     "low": 305,
-     "med": 502,
-     "high": 580,
-     "secs": {
-      "orch": 305,
-      "mezz": 322
+      "orch": 529
      },
      "best": {
       "sec": "orch",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-L11,ORCHESTRA-L9"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-L105,ORCHESTRA-L106"
+     },
+     "deal": false
+    },
+    "2027-01-02 8:00 PM": {
+     "low": 502,
+     "med": 550,
+     "high": 580,
+     "secs": {
+      "orch": 502,
+      "mezz": 550
+     },
+     "best": {
+      "sec": "orch",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-B112,ORCHESTRA-B113"
      },
      "deal": false
     },
@@ -16843,17 +17468,16 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-01 8:00 PM": {
-      "low": 313,
-      "med": 369,
-      "high": 550,
+      "low": 403,
+      "med": 425,
+      "high": 425,
       "secs": {
-       "orch": 313,
-       "mezz": 313
+       "orch": 403
       },
       "best": {
        "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-G8"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-C5"
       },
       "deal": false
      },
@@ -16866,23 +17490,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-K111"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-L105"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 231,
-      "med": 322,
+      "low": 322,
+      "med": 550,
       "high": 580,
       "secs": {
-       "orch": 231,
-       "mezz": 288
+       "mezz": 322,
+       "orch": 395
       },
       "best": {
-       "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-R11"
+       "sec": "mezz",
+       "row": "BB",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=MEZZANINE-BB114"
       },
       "deal": false
      },
@@ -16896,52 +17520,52 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-03&slot=15:00&showtime_id=2461794&product_type=show&seats=ORCHESTRA-S104"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=1&date=2027-01-03&slot=15:00&showtime_id=2461794&product_type=show&seats=ORCHESTRA-S105"
       },
       "deal": false
      }
     },
     "2": {
      "2027-01-01 8:00 PM": {
-      "low": 313,
-      "med": 403,
-      "high": 550,
+      "low": 403,
+      "med": 425,
+      "high": 425,
       "secs": {
-       "orch": 313
+       "orch": 403
       },
       "best": {
        "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-G8,ORCHESTRA-G6"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-C5,ORCHESTRA-C3"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
-      "low": 899,
+      "low": 529,
       "med": 1029,
       "high": 1129,
       "secs": {
-       "orch": 899
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-J114,ORCHESTRA-J113"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 305,
-      "med": 502,
-      "high": 580,
-      "secs": {
-       "orch": 305,
-       "mezz": 322
+       "orch": 529
       },
       "best": {
        "sec": "orch",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-L11,ORCHESTRA-L9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=14:00&showtime_id=2461527&product_type=show&seats=ORCHESTRA-L105,ORCHESTRA-L106"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 502,
+      "med": 550,
+      "high": 580,
+      "secs": {
+       "orch": 502,
+       "mezz": 550
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=2&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-B112,ORCHESTRA-B113"
       },
       "deal": false
      },
@@ -16961,20 +17585,6 @@ window.TM_TODAYTIX = {
      }
     },
     "4": {
-     "2027-01-01 8:00 PM": {
-      "low": 313,
-      "med": 403,
-      "high": 425,
-      "secs": {
-       "orch": 313
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=4&date=2027-01-01&slot=20:00&showtime_id=2461522&product_type=show&seats=ORCHESTRA-G8,ORCHESTRA-G6,ORCHESTRA-G10,ORCHESTRA-G12"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
       "low": 1029,
       "med": 1129,
@@ -16998,8 +17608,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=4&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-C103,ORCHESTRA-C101,ORCHESTRA-C102,ORCHESTRA-C104"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=25598&qt=4&date=2027-01-02&slot=20:00&showtime_id=2461783&product_type=show&seats=ORCHESTRA-E105,ORCHESTRA-E103,ORCHESTRA-E104,ORCHESTRA-E106"
       },
       "deal": false
      }
@@ -17007,8 +17617,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -17018,20 +17628,6 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/42905-just-in-time-on-broadway",
    "perfs": {
     "2027-01-02 2:00 PM": {
-     "low": 231,
-     "med": 266,
-     "high": 527,
-     "secs": {
-      "orch": 231
-     },
-     "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-D205,ORCH_AISLE_1-D207"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
      "low": 194,
      "med": 266,
      "high": 527,
@@ -17041,30 +17637,44 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-E212,ORCH_AISLE_3-E210"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-E203,ORCH_AISLE_1-E205"
      },
-     "deal": true
+     "deal": false
     },
-    "2027-01-03 2:00 PM": {
-     "low": 266,
-     "med": 477,
-     "high": 527,
+    "2027-01-02 8:00 PM": {
+     "low": 160,
+     "med": 231,
+     "high": 288,
      "secs": {
-      "orch": 266
+      "orch": 160
      },
      "best": {
       "sec": "orch",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-A235,ORCH_AISLE_1-A237"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-J140,ORCH_AISLE_3-J142"
+     },
+     "deal": false
+    },
+    "2027-01-03 2:00 PM": {
+     "low": 160,
+     "med": 266,
+     "high": 527,
+     "secs": {
+      "orch": 160
+     },
+     "best": {
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-J135,ORCH_AISLE_1-J137"
      },
      "deal": true
     },
     "2027-01-05 7:00 PM": {
-     "low": 172,
+     "low": 97,
      "med": 288,
      "high": 627,
      "secs": {
-      "orch": 172
+      "orch": 97
      },
      "best": {
       "sec": "orch",
@@ -17083,21 +17693,21 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": null,
       "row": "FB",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB211,FLOOR_SEAT_AISLE_1-FB209"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB217,FLOOR_SEAT_AISLE_1-FB219"
      },
      "deal": true
     },
     "2027-01-07 1:00 PM": {
-     "low": 150,
-     "med": 255,
+     "low": 194,
+     "med": 288,
      "high": 627,
      "secs": {
-      "orch": 150
+      "orch": 216
      },
      "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_3-D104,ORCH_AISLE_3-D102"
+      "sec": null,
+      "row": "FB",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB209,FLOOR_SEAT_AISLE_1-FB211"
      },
      "deal": true
     },
@@ -17116,42 +17726,42 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-08 8:00 PM": {
-     "low": 172,
-     "med": 288,
-     "high": 577,
-     "secs": {
-      "orch": 172
-     },
-     "best": {
-      "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_1-E217,ORCH_AISLE_1-E219"
-     },
-     "deal": true
-    },
-    "2027-01-09 2:00 PM": {
-     "low": 311,
-     "med": 477,
-     "high": 627,
-     "secs": {},
-     "best": {
-      "sec": null,
-      "row": "FB",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522810&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB217,FLOOR_SEAT_AISLE_1-FB219"
-     },
-     "deal": false
-    },
-    "2027-01-09 8:00 PM": {
      "low": 216,
-     "med": 311,
+     "med": 288,
      "high": 577,
      "secs": {
       "orch": 216
      },
      "best": {
       "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=20:00&showtime_id=2522811&product_type=show&seats=ORCH_AISLE_1-E237,ORCH_AISLE_1-E239"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_1-D241,ORCH_AISLE_1-D239"
+     },
+     "deal": true
+    },
+    "2027-01-09 2:00 PM": {
+     "low": 477,
+     "med": 477,
+     "high": 477,
+     "secs": {},
+     "best": {
+      "sec": null,
+      "row": "FA",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522810&product_type=show&seats=FLOOR_SEAT_AISLE_1-FA203,FLOOR_SEAT_AISLE_1-FA201"
+     },
+     "deal": false
+    },
+    "2027-01-09 8:00 PM": {
+     "low": 244,
+     "med": 311,
+     "high": 577,
+     "secs": {
+      "orch": 244
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=20:00&showtime_id=2522811&product_type=show&seats=ORCH_AISLE_1-C229,ORCH_AISLE_1-C231"
      },
      "deal": true
     },
@@ -17173,34 +17783,20 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
-      "low": 231,
+      "low": 194,
       "med": 266,
       "high": 527,
       "secs": {
-       "orch": 231
+       "orch": 194
       },
       "best": {
        "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-D205"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-E203"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 128,
-      "med": 231,
-      "high": 527,
-      "secs": {
-       "orch": 128
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-H134"
-      },
-      "deal": true
-     },
-     "2027-01-03 2:00 PM": {
       "low": 150,
       "med": 266,
       "high": 527,
@@ -17209,17 +17805,31 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-F109"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_1-G245"
+      },
+      "deal": false
+     },
+     "2027-01-03 2:00 PM": {
+      "low": 160,
+      "med": 266,
+      "high": 527,
+      "secs": {
+       "orch": 160
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-J135"
       },
       "deal": true
      },
      "2027-01-05 7:00 PM": {
-      "low": 172,
-      "med": 288,
+      "low": 97,
+      "med": 255,
       "high": 627,
       "secs": {
-       "orch": 172
+       "orch": 97
       },
       "best": {
        "sec": "orch",
@@ -17229,65 +17839,65 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 2:00 PM": {
-      "low": 128,
+      "low": 150,
       "med": 288,
       "high": 627,
       "secs": {
-       "orch": 128
+       "orch": 150
       },
       "best": {
        "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=ORCH_AISLE_3-D210"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=ORCH_AISLE_1-B215"
       },
       "deal": true
      },
      "2027-01-07 1:00 PM": {
-      "low": 150,
+      "low": 194,
       "med": 255,
       "high": 627,
       "secs": {
-       "orch": 150
+       "orch": 194
       },
       "best": {
        "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_3-D104"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_1-B101"
       },
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 138,
+      "low": 160,
       "med": 288,
       "high": 827,
       "secs": {
-       "orch": 138
+       "orch": 160
       },
       "best": {
        "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-07&slot=19:00&showtime_id=2522808&product_type=show&seats=ORCH_AISLE_2-J102"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-07&slot=19:00&showtime_id=2522808&product_type=show&seats=ORCH_AISLE_1-G201"
       },
       "deal": false
      },
      "2027-01-08 8:00 PM": {
-      "low": 150,
-      "med": 255,
+      "low": 194,
+      "med": 288,
       "high": 627,
       "secs": {
-       "orch": 150
+       "orch": 194
       },
       "best": {
        "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_1-A211"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=1&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_3-B106"
       },
       "deal": true
      },
      "2027-01-09 2:00 PM": {
       "low": 138,
-      "med": 288,
-      "high": 627,
+      "med": 244,
+      "high": 477,
       "secs": {
        "orch": 138
       },
@@ -17329,20 +17939,6 @@ window.TM_TODAYTIX = {
     },
     "2": {
      "2027-01-02 2:00 PM": {
-      "low": 231,
-      "med": 266,
-      "high": 527,
-      "secs": {
-       "orch": 231
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-D205,ORCH_AISLE_1-D207"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
       "low": 194,
       "med": 266,
       "high": 527,
@@ -17352,30 +17948,44 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-E212,ORCH_AISLE_3-E210"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-E203,ORCH_AISLE_1-E205"
       },
-      "deal": true
+      "deal": false
      },
-     "2027-01-03 2:00 PM": {
-      "low": 266,
-      "med": 477,
-      "high": 527,
+     "2027-01-02 8:00 PM": {
+      "low": 160,
+      "med": 231,
+      "high": 288,
       "secs": {
-       "orch": 266
+       "orch": 160
       },
       "best": {
        "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-A235,ORCH_AISLE_1-A237"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-J140,ORCH_AISLE_3-J142"
+      },
+      "deal": false
+     },
+     "2027-01-03 2:00 PM": {
+      "low": 160,
+      "med": 266,
+      "high": 527,
+      "secs": {
+       "orch": 160
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-J135,ORCH_AISLE_1-J137"
       },
       "deal": true
      },
      "2027-01-05 7:00 PM": {
-      "low": 172,
+      "low": 97,
       "med": 288,
       "high": 627,
       "secs": {
-       "orch": 172
+       "orch": 97
       },
       "best": {
        "sec": "orch",
@@ -17394,21 +18004,21 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": null,
        "row": "FB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB211,FLOOR_SEAT_AISLE_1-FB209"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB217,FLOOR_SEAT_AISLE_1-FB219"
       },
       "deal": true
      },
      "2027-01-07 1:00 PM": {
-      "low": 150,
-      "med": 255,
+      "low": 194,
+      "med": 288,
       "high": 627,
       "secs": {
-       "orch": 150
+       "orch": 216
       },
       "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_3-D104,ORCH_AISLE_3-D102"
+       "sec": null,
+       "row": "FB",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB209,FLOOR_SEAT_AISLE_1-FB211"
       },
       "deal": true
      },
@@ -17427,42 +18037,42 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-08 8:00 PM": {
-      "low": 172,
-      "med": 288,
-      "high": 577,
-      "secs": {
-       "orch": 172
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_1-E217,ORCH_AISLE_1-E219"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 311,
-      "med": 477,
-      "high": 627,
-      "secs": {},
-      "best": {
-       "sec": null,
-       "row": "FB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522810&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB217,FLOOR_SEAT_AISLE_1-FB219"
-      },
-      "deal": false
-     },
-     "2027-01-09 8:00 PM": {
       "low": 216,
-      "med": 311,
+      "med": 288,
       "high": 577,
       "secs": {
        "orch": 216
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=20:00&showtime_id=2522811&product_type=show&seats=ORCH_AISLE_1-E237,ORCH_AISLE_1-E239"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-08&slot=20:00&showtime_id=2522809&product_type=show&seats=ORCH_AISLE_1-D241,ORCH_AISLE_1-D239"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 477,
+      "med": 477,
+      "high": 477,
+      "secs": {},
+      "best": {
+       "sec": null,
+       "row": "FA",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522810&product_type=show&seats=FLOOR_SEAT_AISLE_1-FA203,FLOOR_SEAT_AISLE_1-FA201"
+      },
+      "deal": false
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 244,
+      "med": 311,
+      "high": 577,
+      "secs": {
+       "orch": 244
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=2&date=2027-01-09&slot=20:00&showtime_id=2522811&product_type=show&seats=ORCH_AISLE_1-C229,ORCH_AISLE_1-C231"
       },
       "deal": true
      },
@@ -17483,16 +18093,16 @@ window.TM_TODAYTIX = {
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 266,
-      "med": 288,
-      "high": 288,
+      "low": 194,
+      "med": 266,
+      "high": 266,
       "secs": {
-       "orch": 266
+       "orch": 194
       },
       "best": {
        "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-A233,ORCH_AISLE_1-A239,ORCH_AISLE_1-A237,ORCH_AISLE_1-A235"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-02&slot=14:00&showtime_id=2522802&product_type=show&seats=ORCH_AISLE_1-E203,ORCH_AISLE_1-E207,ORCH_AISLE_1-E205,ORCH_AISLE_1-E201"
       },
       "deal": false
      },
@@ -17506,35 +18116,35 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_3-E208,ORCH_AISLE_3-E212,ORCH_AISLE_3-E210,ORCH_AISLE_3-E206"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-02&slot=20:00&showtime_id=2522803&product_type=show&seats=ORCH_AISLE_1-E203,ORCH_AISLE_1-E207,ORCH_AISLE_1-E205,ORCH_AISLE_1-E201"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-03 2:00 PM": {
       "low": 266,
-      "med": 266,
-      "high": 266,
+      "med": 288,
+      "high": 288,
       "secs": {
        "orch": 266
       },
       "best": {
        "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-A235,ORCH_AISLE_1-A239,ORCH_AISLE_1-A237,ORCH_AISLE_1-A233"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-03&slot=14:00&showtime_id=2522804&product_type=show&seats=ORCH_AISLE_1-B203,ORCH_AISLE_1-B207,ORCH_AISLE_1-B205,ORCH_AISLE_1-B201"
       },
       "deal": true
      },
      "2027-01-05 7:00 PM": {
-      "low": 255,
-      "med": 288,
+      "low": 216,
+      "med": 255,
       "high": 288,
       "secs": {
-       "orch": 255
+       "orch": 216
       },
       "best": {
        "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-05&slot=19:00&showtime_id=2522805&product_type=show&seats=ORCH_AISLE_1-B231,ORCH_AISLE_1-B237,ORCH_AISLE_1-B235,ORCH_AISLE_1-B233"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-05&slot=19:00&showtime_id=2522805&product_type=show&seats=ORCH_AISLE_3-E124,ORCH_AISLE_3-E122,ORCH_AISLE_3-E126,ORCH_AISLE_3-E128"
       },
       "deal": false
      },
@@ -17548,21 +18158,21 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": null,
        "row": "FB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB211,FLOOR_SEAT_AISLE_1-FB209,FLOOR_SEAT_AISLE_1-FB207,FLOOR_SEAT_AISLE_1-FB205"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-06&slot=14:00&showtime_id=2522806&product_type=show&seats=FLOOR_SEAT_AISLE_1-FB217,FLOOR_SEAT_AISLE_1-FB221,FLOOR_SEAT_AISLE_1-FB219,FLOOR_SEAT_AISLE_1-FB215"
       },
       "deal": true
      },
      "2027-01-07 1:00 PM": {
       "low": 216,
-      "med": 255,
+      "med": 288,
       "high": 288,
       "secs": {
        "orch": 216
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_1-C227,ORCH_AISLE_1-C231,ORCH_AISLE_1-C229,ORCH_AISLE_1-C225"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42905&qt=4&date=2027-01-07&slot=13:00&showtime_id=2522807&product_type=show&seats=ORCH_AISLE_3-D236,ORCH_AISLE_3-D240,ORCH_AISLE_3-D238,ORCH_AISLE_3-D234"
       },
       "deal": true
      },
@@ -17608,8 +18218,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -17673,8 +18283,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=LEFT_REAR_MEZZ-F15,LEFT_REAR_MEZZ-F17"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=RIGHT_REAR_MEZZ-E20,RIGHT_REAR_MEZZ-E22"
      },
      "deal": false
     },
@@ -17719,7 +18329,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-24&slot=20:00&showtime_id=2574794&product_type=show&seats=CENTER_REAR_MEZZ-F107,CENTER_REAR_MEZZ-F106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-24&slot=20:00&showtime_id=2574794&product_type=show&seats=CENTER_REAR_MEZZ-F106,CENTER_REAR_MEZZ-F105"
      },
      "deal": false
     },
@@ -18937,22 +19547,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=1&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=LEFT_REAR_MEZZ-F15"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=1&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=LEFT_REAR_MEZZ-F17"
       },
       "deal": false
      },
      "2027-02-23 8:00 PM": {
-      "low": 223,
+      "low": 179,
       "med": 499,
       "high": 827,
       "secs": {
-       "mezz": 223,
+       "mezz": 179,
        "orch": 391
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=1&date=2027-02-23&slot=20:00&showtime_id=2574792&product_type=show&seats=CENTER_REAR_MEZZ-E107"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=1&date=2027-02-23&slot=20:00&showtime_id=2574792&product_type=show&seats=LEFT_REAR_MEZZ-G9"
       },
       "deal": false
      }
@@ -19013,8 +19623,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=LEFT_REAR_MEZZ-F15,LEFT_REAR_MEZZ-F17"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-20&slot=20:00&showtime_id=2574791&product_type=show&seats=RIGHT_REAR_MEZZ-E20,RIGHT_REAR_MEZZ-E22"
       },
       "deal": false
      },
@@ -19059,7 +19669,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-24&slot=20:00&showtime_id=2574794&product_type=show&seats=CENTER_REAR_MEZZ-F107,CENTER_REAR_MEZZ-F106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47977&qt=2&date=2027-02-24&slot=20:00&showtime_id=2574794&product_type=show&seats=CENTER_REAR_MEZZ-F106,CENTER_REAR_MEZZ-F105"
       },
       "deal": false
      },
@@ -20299,8 +20909,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-10",
@@ -20314,54 +20924,24 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-24",
     "to": "2027-05-04",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "the-odd-couple": {
    "id": 48587,
    "url": "https://www.todaytix.com/nyc/shows/48587-the-odd-couple",
    "perfs": {
-    "2027-04-07 7:00 PM": {
-     "low": 630,
-     "med": 630,
-     "high": 630,
-     "secs": {
-      "mezz": 630
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "BB",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-07&slot=19:00&showtime_id=2592284&product_type=show&seats=MEZZANINE-BB107,MEZZANINE-BB108"
-     },
-     "deal": false
-    },
-    "2027-04-21 1:00 PM": {
-     "low": 184,
-     "med": 426,
-     "high": 630,
-     "secs": {
-      "mezz": 184,
-      "orch": 426
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "HH",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=13:00&showtime_id=2592272&product_type=show&seats=MEZZANINE-HH9,MEZZANINE-HH7"
-     },
-     "deal": false
-    },
     "2027-04-21 7:00 PM": {
-     "low": 184,
+     "low": 247,
      "med": 269,
      "high": 426,
      "secs": {
-      "mezz": 184,
-      "orch": 426
+      "mezz": 247
      },
      "best": {
       "sec": "mezz",
-      "row": "JJ",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=19:00&showtime_id=2592286&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+      "row": "FF",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=19:00&showtime_id=2592286&product_type=show&seats=MEZZANINE-FF109,MEZZANINE-FF108"
      },
      "deal": false
     },
@@ -20375,22 +20955,22 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "BB",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-22&slot=19:00&showtime_id=2592301&product_type=show&seats=MEZZANINE-BB110,MEZZANINE-BB109"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-22&slot=19:00&showtime_id=2592301&product_type=show&seats=MEZZANINE-BB107,MEZZANINE-BB108"
      },
      "deal": false
     },
     "2027-04-27 7:00 PM": {
-     "low": 184,
+     "low": 206,
      "med": 269,
      "high": 630,
      "secs": {
-      "mezz": 184,
+      "mezz": 206,
       "orch": 269
      },
      "best": {
       "sec": "mezz",
-      "row": "JJ",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-27&slot=19:00&showtime_id=2592261&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+      "row": "EE",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-27&slot=19:00&showtime_id=2592261&product_type=show&seats=MEZZANINE-EE10,MEZZANINE-EE12"
      },
      "deal": false
     },
@@ -20409,17 +20989,16 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-04-28 7:00 PM": {
-     "low": 184,
-     "med": 247,
+     "low": 206,
+     "med": 426,
      "high": 630,
      "secs": {
-      "mezz": 184,
-      "orch": 224
+      "mezz": 206
      },
      "best": {
       "sec": "mezz",
-      "row": "GG",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-28&slot=19:00&showtime_id=2592287&product_type=show&seats=MEZZANINE-GG11,MEZZANINE-GG9"
+      "row": "EE",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-28&slot=19:00&showtime_id=2592287&product_type=show&seats=MEZZANINE-EE11,MEZZANINE-EE9"
      },
      "deal": false
     },
@@ -20438,27 +21017,13 @@ window.TM_TODAYTIX = {
      },
      "deal": false
     },
-    "2027-04-30 7:00 PM": {
-     "low": 530,
-     "med": 530,
-     "high": 530,
-     "secs": {
-      "mezz": 530
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "BB",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-30&slot=19:00&showtime_id=2592317&product_type=show&seats=MEZZANINE-BB114,MEZZANINE-BB115"
-     },
-     "deal": false
-    },
     "2027-05-04 7:00 PM": {
      "low": 184,
-     "med": 269,
+     "med": 292,
      "high": 630,
      "secs": {
       "mezz": 184,
-      "orch": 224
+      "orch": 269
      },
      "best": {
       "sec": "mezz",
@@ -20508,7 +21073,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "EE",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-06&slot=19:00&showtime_id=2592303&product_type=show&seats=MEZZANINE-EE8,MEZZANINE-EE6"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-06&slot=19:00&showtime_id=2592303&product_type=show&seats=MEZZANINE-EE9,MEZZANINE-EE7"
      },
      "deal": false
     },
@@ -20523,7 +21088,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-07&slot=19:00&showtime_id=2592318&product_type=show&seats=ORCHESTRA-O8,ORCHESTRA-O6"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-07&slot=19:00&showtime_id=2592318&product_type=show&seats=ORCHESTRA-O6,ORCHESTRA-O8"
      },
      "deal": false
     },
@@ -20536,23 +21101,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=13:00&showtime_id=2592332&product_type=show&seats=ORCHESTRA-N116,ORCHESTRA-N117"
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=13:00&showtime_id=2592332&product_type=show&seats=ORCHESTRA-O116,ORCHESTRA-O117"
      },
      "deal": false
     },
     "2027-05-08 7:00 PM": {
      "low": 258,
-     "med": 426,
+     "med": 580,
      "high": 580,
      "secs": {
       "mezz": 258,
-      "orch": 314
+      "orch": 426
      },
      "best": {
       "sec": "mezz",
       "row": "GG",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=19:00&showtime_id=2592347&product_type=show&seats=MEZZANINE-GG12,MEZZANINE-GG10"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=19:00&showtime_id=2592347&product_type=show&seats=MEZZANINE-GG10,MEZZANINE-GG12"
      },
      "deal": false
     },
@@ -20573,11 +21138,11 @@ window.TM_TODAYTIX = {
     },
     "2027-05-12 1:00 PM": {
      "low": 184,
-     "med": 269,
+     "med": 426,
      "high": 630,
      "secs": {
       "mezz": 184,
-      "orch": 224
+      "orch": 426
      },
      "best": {
       "sec": "mezz",
@@ -20617,23 +21182,23 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-05-14 7:00 PM": {
-     "low": 196,
+     "low": 530,
      "med": 530,
      "high": 730,
      "secs": {
-      "mezz": 196,
-      "orch": 530
+      "orch": 530,
+      "mezz": 530
      },
      "best": {
-      "sec": "mezz",
-      "row": "JJ",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-14&slot=19:00&showtime_id=2592319&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+      "sec": "orch",
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-14&slot=19:00&showtime_id=2592319&product_type=show&seats=ORCHESTRA-M105,ORCHESTRA-M106"
      },
      "deal": false
     },
     "2027-05-15 1:00 PM": {
      "low": 258,
-     "med": 426,
+     "med": 580,
      "high": 780,
      "secs": {
       "mezz": 258,
@@ -20716,8 +21281,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "GG",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-20&slot=19:00&showtime_id=2592305&product_type=show&seats=MEZZANINE-GG17,MEZZANINE-GG19"
+      "row": "HH",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-20&slot=19:00&showtime_id=2592305&product_type=show&seats=MEZZANINE-HH15,MEZZANINE-HH13"
      },
      "deal": false
     },
@@ -20777,7 +21342,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "GG",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-25&slot=19:00&showtime_id=2592265&product_type=show&seats=MEZZANINE-GG103,MEZZANINE-GG104"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-25&slot=19:00&showtime_id=2592265&product_type=show&seats=MEZZANINE-GG12,MEZZANINE-GG10"
      },
      "deal": false
     }
@@ -20817,8 +21382,7 @@ window.TM_TODAYTIX = {
       "med": 530,
       "high": 530,
       "secs": {
-       "orch": 530,
-       "mezz": 530
+       "orch": 530
       },
       "best": {
        "sec": "orch",
@@ -20841,62 +21405,46 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-03-07 3:00 PM": {
-      "low": 580,
-      "med": 580,
-      "high": 580,
-      "secs": {
-       "mezz": 580
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "BB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-07&slot=15:00&showtime_id=2592353&product_type=show&seats=MEZZANINE-BB108"
-      },
-      "deal": false
-     },
      "2027-03-10 7:30 PM": {
-      "low": 426,
+      "low": 630,
       "med": 630,
       "high": 630,
       "secs": {
-       "orch": 426,
        "mezz": 630
       },
       "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-10&slot=19:30&showtime_id=2592280&product_type=show&seats=ORCHESTRA-N8"
+       "sec": "mezz",
+       "row": "AA",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-10&slot=19:30&showtime_id=2592280&product_type=show&seats=MEZZANINE-AA107"
       },
       "deal": false
      },
      "2027-03-11 7:30 PM": {
-      "low": 348,
+      "low": 530,
       "med": 730,
       "high": 730,
       "secs": {
-       "orch": 348,
-       "mezz": 530
+       "mezz": 530,
+       "orch": 730
       },
       "best": {
-       "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-11&slot=19:30&showtime_id=2592295&product_type=show&seats=ORCHESTRA-Q18"
+       "sec": "mezz",
+       "row": "BB",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-11&slot=19:30&showtime_id=2592295&product_type=show&seats=MEZZANINE-BB107"
       },
       "deal": false
      },
      "2027-03-12 7:30 PM": {
-      "low": 348,
-      "med": 530,
+      "low": 530,
+      "med": 730,
       "high": 730,
       "secs": {
-       "orch": 348,
        "mezz": 530
       },
       "best": {
-       "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-12&slot=19:30&showtime_id=2592310&product_type=show&seats=ORCHESTRA-R17"
+       "sec": "mezz",
+       "row": "BB",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-12&slot=19:30&showtime_id=2592310&product_type=show&seats=MEZZANINE-BB105"
       },
       "deal": false
      },
@@ -20931,63 +21479,33 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-03-16 7:30 PM": {
-      "low": 269,
+      "low": 292,
       "med": 314,
       "high": 630,
       "secs": {
-       "mezz": 269,
+       "mezz": 292,
        "orch": 314
       },
       "best": {
        "sec": "mezz",
-       "row": "FF",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-16&slot=19:30&showtime_id=2592256&product_type=show&seats=MEZZANINE-FF108"
+       "row": "CC",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=1&date=2027-03-16&slot=19:30&showtime_id=2592256&product_type=show&seats=MEZZANINE-CC8"
       },
       "deal": false
      }
     },
     "2": {
-     "2027-04-07 7:00 PM": {
-      "low": 630,
-      "med": 630,
-      "high": 630,
-      "secs": {
-       "mezz": 630
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "BB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-07&slot=19:00&showtime_id=2592284&product_type=show&seats=MEZZANINE-BB107,MEZZANINE-BB108"
-      },
-      "deal": false
-     },
-     "2027-04-21 1:00 PM": {
-      "low": 184,
-      "med": 426,
-      "high": 630,
-      "secs": {
-       "mezz": 184,
-       "orch": 426
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "HH",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=13:00&showtime_id=2592272&product_type=show&seats=MEZZANINE-HH9,MEZZANINE-HH7"
-      },
-      "deal": false
-     },
      "2027-04-21 7:00 PM": {
-      "low": 184,
+      "low": 247,
       "med": 269,
       "high": 426,
       "secs": {
-       "mezz": 184,
-       "orch": 426
+       "mezz": 247
       },
       "best": {
        "sec": "mezz",
-       "row": "JJ",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=19:00&showtime_id=2592286&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+       "row": "FF",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-21&slot=19:00&showtime_id=2592286&product_type=show&seats=MEZZANINE-FF109,MEZZANINE-FF108"
       },
       "deal": false
      },
@@ -21001,22 +21519,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "BB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-22&slot=19:00&showtime_id=2592301&product_type=show&seats=MEZZANINE-BB110,MEZZANINE-BB109"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-22&slot=19:00&showtime_id=2592301&product_type=show&seats=MEZZANINE-BB107,MEZZANINE-BB108"
       },
       "deal": false
      },
      "2027-04-27 7:00 PM": {
-      "low": 184,
+      "low": 206,
       "med": 269,
       "high": 630,
       "secs": {
-       "mezz": 184,
+       "mezz": 206,
        "orch": 269
       },
       "best": {
        "sec": "mezz",
-       "row": "JJ",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-27&slot=19:00&showtime_id=2592261&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+       "row": "EE",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-27&slot=19:00&showtime_id=2592261&product_type=show&seats=MEZZANINE-EE10,MEZZANINE-EE12"
       },
       "deal": false
      },
@@ -21035,17 +21553,16 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-28 7:00 PM": {
-      "low": 184,
-      "med": 247,
+      "low": 206,
+      "med": 426,
       "high": 630,
       "secs": {
-       "mezz": 184,
-       "orch": 224
+       "mezz": 206
       },
       "best": {
        "sec": "mezz",
-       "row": "GG",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-28&slot=19:00&showtime_id=2592287&product_type=show&seats=MEZZANINE-GG11,MEZZANINE-GG9"
+       "row": "EE",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-28&slot=19:00&showtime_id=2592287&product_type=show&seats=MEZZANINE-EE11,MEZZANINE-EE9"
       },
       "deal": false
      },
@@ -21064,27 +21581,13 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-04-30 7:00 PM": {
-      "low": 530,
-      "med": 530,
-      "high": 530,
-      "secs": {
-       "mezz": 530
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "BB",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-04-30&slot=19:00&showtime_id=2592317&product_type=show&seats=MEZZANINE-BB114,MEZZANINE-BB115"
-      },
-      "deal": false
-     },
      "2027-05-04 7:00 PM": {
       "low": 184,
-      "med": 269,
+      "med": 292,
       "high": 630,
       "secs": {
        "mezz": 184,
-       "orch": 224
+       "orch": 269
       },
       "best": {
        "sec": "mezz",
@@ -21134,7 +21637,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "EE",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-06&slot=19:00&showtime_id=2592303&product_type=show&seats=MEZZANINE-EE8,MEZZANINE-EE6"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-06&slot=19:00&showtime_id=2592303&product_type=show&seats=MEZZANINE-EE9,MEZZANINE-EE7"
       },
       "deal": false
      },
@@ -21149,7 +21652,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-07&slot=19:00&showtime_id=2592318&product_type=show&seats=ORCHESTRA-O8,ORCHESTRA-O6"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-07&slot=19:00&showtime_id=2592318&product_type=show&seats=ORCHESTRA-O6,ORCHESTRA-O8"
       },
       "deal": false
      },
@@ -21162,23 +21665,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=13:00&showtime_id=2592332&product_type=show&seats=ORCHESTRA-N116,ORCHESTRA-N117"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=13:00&showtime_id=2592332&product_type=show&seats=ORCHESTRA-O116,ORCHESTRA-O117"
       },
       "deal": false
      },
      "2027-05-08 7:00 PM": {
       "low": 258,
-      "med": 426,
+      "med": 580,
       "high": 580,
       "secs": {
        "mezz": 258,
-       "orch": 314
+       "orch": 426
       },
       "best": {
        "sec": "mezz",
        "row": "GG",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=19:00&showtime_id=2592347&product_type=show&seats=MEZZANINE-GG12,MEZZANINE-GG10"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-08&slot=19:00&showtime_id=2592347&product_type=show&seats=MEZZANINE-GG10,MEZZANINE-GG12"
       },
       "deal": false
      },
@@ -21199,11 +21702,11 @@ window.TM_TODAYTIX = {
      },
      "2027-05-12 1:00 PM": {
       "low": 184,
-      "med": 269,
+      "med": 426,
       "high": 630,
       "secs": {
        "mezz": 184,
-       "orch": 224
+       "orch": 426
       },
       "best": {
        "sec": "mezz",
@@ -21243,23 +21746,23 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-05-14 7:00 PM": {
-      "low": 196,
+      "low": 530,
       "med": 530,
       "high": 730,
       "secs": {
-       "mezz": 196,
-       "orch": 530
+       "orch": 530,
+       "mezz": 530
       },
       "best": {
-       "sec": "mezz",
-       "row": "JJ",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-14&slot=19:00&showtime_id=2592319&product_type=show&seats=MEZZANINE-JJ6,MEZZANINE-JJ8"
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-14&slot=19:00&showtime_id=2592319&product_type=show&seats=ORCHESTRA-M105,ORCHESTRA-M106"
       },
       "deal": false
      },
      "2027-05-15 1:00 PM": {
       "low": 258,
-      "med": 426,
+      "med": 580,
       "high": 780,
       "secs": {
        "mezz": 258,
@@ -21342,8 +21845,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "GG",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-20&slot=19:00&showtime_id=2592305&product_type=show&seats=MEZZANINE-GG17,MEZZANINE-GG19"
+       "row": "HH",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-20&slot=19:00&showtime_id=2592305&product_type=show&seats=MEZZANINE-HH15,MEZZANINE-HH13"
       },
       "deal": false
      },
@@ -21403,7 +21906,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "GG",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-25&slot=19:00&showtime_id=2592265&product_type=show&seats=MEZZANINE-GG103,MEZZANINE-GG104"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48587&qt=2&date=2027-05-25&slot=19:00&showtime_id=2592265&product_type=show&seats=MEZZANINE-GG12,MEZZANINE-GG10"
       },
       "deal": false
      }
@@ -21411,8 +21914,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-03",
@@ -21426,41 +21929,25 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-17",
     "to": "2027-05-25",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "other-desert-cities": {
    "id": 47066,
    "url": "https://www.todaytix.com/nyc/shows/47066-other-desert-cities",
    "perfs": {
-    "2027-01-02 8:00 PM": {
-     "low": 391,
-     "med": 447,
-     "high": 447,
-     "secs": {
-      "mezz": 391,
-      "orch": 447
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-02&slot=20:00&showtime_id=2612311&product_type=show&seats=DRESS_CIRCLE-C15,DRESS_CIRCLE-C13"
-     },
-     "deal": false
-    },
     "2027-01-05 7:00 PM": {
-     "low": 257,
-     "med": 335,
+     "low": 335,
+     "med": 391,
      "high": 391,
      "secs": {
-      "balc": 257,
-      "mezz": 291,
-      "orch": 335
+      "orch": 335,
+      "mezz": 335
      },
      "best": {
-      "sec": "balc",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=BALCONY-F8,BALCONY-F6"
+      "sec": "orch",
+      "row": "S",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=ORCHESTRA-S108,ORCHESTRA-S107"
      },
      "deal": false
     },
@@ -21481,17 +21968,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-06 7:00 PM": {
-     "low": 291,
+     "low": 335,
      "med": 391,
      "high": 447,
      "secs": {
-      "orch": 291,
+      "orch": 335,
       "mezz": 391
      },
      "best": {
       "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-O11,ORCHESTRA-O13"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-Q113,ORCHESTRA-Q112"
      },
      "deal": false
     },
@@ -21526,22 +22013,22 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-09 2:00 PM": {
-     "low": 492,
+     "low": 559,
      "med": 559,
      "high": 559,
      "secs": {
-      "orch": 492
+      "orch": 559
      },
      "best": {
       "sec": "orch",
-      "row": "U",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-09&slot=14:00&showtime_id=2612319&product_type=show&seats=ORCHESTRA-U108,ORCHESTRA-U109"
+      "row": "T",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-09&slot=14:00&showtime_id=2612319&product_type=show&seats=ORCHESTRA-T106,ORCHESTRA-T105"
      },
      "deal": false
     },
     "2027-01-09 8:00 PM": {
      "low": 291,
-     "med": 447,
+     "med": 391,
      "high": 492,
      "secs": {
       "balc": 291,
@@ -21614,36 +22101,50 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-13&slot=19:00&showtime_id=2612324&product_type=show&seats=BALCONY-F8,BALCONY-F6"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 447,
+     "med": 447,
+     "high": 447,
+     "secs": {
+      "mezz": 447
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-14&slot=19:00&showtime_id=2612325&product_type=show&seats=DRESS_CIRCLE-E11,DRESS_CIRCLE-E13"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
-      "low": 335,
-      "med": 391,
+      "low": 447,
+      "med": 447,
       "high": 447,
       "secs": {
-       "orch": 335
+       "orch": 447
       },
       "best": {
        "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-02&slot=14:00&showtime_id=2612310&product_type=show&seats=ORCHESTRA-T110"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-02&slot=14:00&showtime_id=2612310&product_type=show&seats=ORCHESTRA-N112"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 291,
+      "low": 335,
       "med": 391,
       "high": 447,
       "secs": {
-       "mezz": 291,
-       "orch": 335
+       "orch": 335,
+       "mezz": 335
       },
       "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-02&slot=20:00&showtime_id=2612311&product_type=show&seats=DRESS_CIRCLE-B18"
+       "sec": "orch",
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-02&slot=20:00&showtime_id=2612311&product_type=show&seats=ORCHESTRA-R11"
       },
       "deal": false
      },
@@ -21670,7 +22171,7 @@ window.TM_TODAYTIX = {
       "secs": {
        "orch": 257,
        "balc": 257,
-       "mezz": 291
+       "mezz": 335
       },
       "best": {
        "sec": "orch",
@@ -21681,8 +22182,8 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 1:00 PM": {
       "low": 257,
-      "med": 335,
-      "high": 447,
+      "med": 291,
+      "high": 391,
       "secs": {
        "orch": 257,
        "balc": 257,
@@ -21707,7 +22208,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=BALCONY-A17"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=BALCONY-A18"
       },
       "deal": false
      },
@@ -21777,8 +22278,7 @@ window.TM_TODAYTIX = {
       "med": 492,
       "high": 559,
       "secs": {
-       "orch": 447,
-       "mezz": 492
+       "orch": 447
       },
       "best": {
        "sec": "orch",
@@ -21832,37 +22332,36 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-13&slot=19:00&showtime_id=2612324&product_type=show&seats=BALCONY-F8"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 335,
+      "med": 391,
+      "high": 447,
+      "secs": {
+       "orch": 335,
+       "mezz": 391
+      },
+      "best": {
+       "sec": "orch",
+       "row": "S",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=1&date=2027-01-14&slot=19:00&showtime_id=2612325&product_type=show&seats=ORCHESTRA-S9"
+      },
+      "deal": false
      }
     },
     "2": {
-     "2027-01-02 8:00 PM": {
-      "low": 391,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "mezz": 391,
-       "orch": 447
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-02&slot=20:00&showtime_id=2612311&product_type=show&seats=DRESS_CIRCLE-C15,DRESS_CIRCLE-C13"
-      },
-      "deal": false
-     },
      "2027-01-05 7:00 PM": {
-      "low": 257,
-      "med": 335,
+      "low": 335,
+      "med": 391,
       "high": 391,
       "secs": {
-       "balc": 257,
-       "mezz": 291,
-       "orch": 335
+       "orch": 335,
+       "mezz": 335
       },
       "best": {
-       "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=BALCONY-F8,BALCONY-F6"
+       "sec": "orch",
+       "row": "S",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=ORCHESTRA-S108,ORCHESTRA-S107"
       },
       "deal": false
      },
@@ -21883,17 +22382,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 7:00 PM": {
-      "low": 291,
+      "low": 335,
       "med": 391,
       "high": 447,
       "secs": {
-       "orch": 291,
+       "orch": 335,
        "mezz": 391
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-O11,ORCHESTRA-O13"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-Q113,ORCHESTRA-Q112"
       },
       "deal": false
      },
@@ -21928,22 +22427,22 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-09 2:00 PM": {
-      "low": 492,
+      "low": 559,
       "med": 559,
       "high": 559,
       "secs": {
-       "orch": 492
+       "orch": 559
       },
       "best": {
        "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-09&slot=14:00&showtime_id=2612319&product_type=show&seats=ORCHESTRA-U108,ORCHESTRA-U109"
+       "row": "T",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-09&slot=14:00&showtime_id=2612319&product_type=show&seats=ORCHESTRA-T106,ORCHESTRA-T105"
       },
       "deal": false
      },
      "2027-01-09 8:00 PM": {
       "low": 291,
-      "med": 447,
+      "med": 391,
       "high": 492,
       "secs": {
        "balc": 291,
@@ -22016,21 +22515,34 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-13&slot=19:00&showtime_id=2612324&product_type=show&seats=BALCONY-F8,BALCONY-F6"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 447,
+      "med": 447,
+      "high": 447,
+      "secs": {
+       "mezz": 447
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=2&date=2027-01-14&slot=19:00&showtime_id=2612325&product_type=show&seats=DRESS_CIRCLE-E11,DRESS_CIRCLE-E13"
+      },
+      "deal": false
      }
     },
     "4": {
      "2027-01-05 7:00 PM": {
       "low": 335,
-      "med": 335,
+      "med": 391,
       "high": 391,
       "secs": {
-       "orch": 335,
-       "mezz": 335
+       "orch": 335
       },
       "best": {
        "sec": "orch",
        "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=ORCHESTRA-S109,ORCHESTRA-S106,ORCHESTRA-S107,ORCHESTRA-S108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-05&slot=19:00&showtime_id=2612314&product_type=show&seats=ORCHESTRA-S106,ORCHESTRA-S103,ORCHESTRA-S104,ORCHESTRA-S105"
       },
       "deal": false
      },
@@ -22059,17 +22571,16 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-Q112,ORCHESTRA-Q109,ORCHESTRA-Q110,ORCHESTRA-Q111"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-06&slot=19:00&showtime_id=2612316&product_type=show&seats=ORCHESTRA-Q113,ORCHESTRA-Q112,ORCHESTRA-Q114,ORCHESTRA-Q115"
       },
       "deal": false
      },
      "2027-01-07 7:00 PM": {
       "low": 391,
-      "med": 447,
-      "high": 447,
+      "med": 391,
+      "high": 391,
       "secs": {
-       "mezz": 391,
-       "orch": 447
+       "mezz": 391
       },
       "best": {
        "sec": "mezz",
@@ -22150,17 +22661,16 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-13 1:00 PM": {
-      "low": 257,
-      "med": 291,
+      "low": 291,
+      "med": 335,
       "high": 335,
       "secs": {
-       "mezz": 257,
        "orch": 291
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-13&slot=13:00&showtime_id=2612323&product_type=show&seats=DRESS_CIRCLE-F7,DRESS_CIRCLE-F5,DRESS_CIRCLE-F9,DRESS_CIRCLE-F11"
+       "sec": "orch",
+       "row": "T",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47066&qt=4&date=2027-01-13&slot=13:00&showtime_id=2612323&product_type=show&seats=ORCHESTRA-T105,ORCHESTRA-T103,ORCHESTRA-T104,ORCHESTRA-T106"
       },
       "deal": false
      },
@@ -22182,8 +22692,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -22193,16 +22703,16 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/37743-oh-mary",
    "perfs": {
     "2027-01-02 5:00 PM": {
-     "low": 284,
+     "low": 340,
      "med": 467,
      "high": 627,
      "secs": {
-      "orch": 284
+      "orch": 340
      },
      "best": {
       "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C5"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=CENTER_ORCHESTRA-F112,CENTER_ORCHESTRA-F113"
      },
      "deal": false
     },
@@ -22221,32 +22731,30 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-03 3:00 PM": {
-     "low": 183,
+     "low": 239,
      "med": 284,
      "high": 627,
      "secs": {
-      "mezz": 183,
       "orch": 239
      },
      "best": {
-      "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=RIGHT_MEZZANINE-H2,RIGHT_MEZZANINE-H4"
+      "sec": "orch",
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=LEFT_ORCHESTRA-O3,LEFT_ORCHESTRA-O5"
      },
      "deal": false
     },
     "2027-01-03 6:30 PM": {
-     "low": 183,
+     "low": 239,
      "med": 284,
      "high": 627,
      "secs": {
-      "mezz": 183,
       "orch": 239
      },
      "best": {
-      "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=RIGHT_MEZZANINE-H2,RIGHT_MEZZANINE-H4"
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=LEFT_ORCHESTRA-J5,LEFT_ORCHESTRA-J7"
      },
      "deal": false
     },
@@ -22255,8 +22763,7 @@ window.TM_TODAYTIX = {
      "med": 284,
      "high": 627,
      "secs": {
-      "orch": 239,
-      "mezz": 527
+      "orch": 239
      },
      "best": {
       "sec": "orch",
@@ -22266,44 +22773,44 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-06 7:30 PM": {
-     "low": 239,
+     "low": 284,
      "med": 284,
      "high": 627,
      "secs": {
-      "orch": 239
+      "orch": 284
      },
      "best": {
       "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-06&slot=19:30&showtime_id=2519967&product_type=show&seats=LEFT_ORCHESTRA-L5,LEFT_ORCHESTRA-L7"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-06&slot=19:30&showtime_id=2519967&product_type=show&seats=CENTER_ORCHESTRA-A102,CENTER_ORCHESTRA-A103"
      },
      "deal": false
     },
     "2027-01-07 7:30 PM": {
-     "low": 239,
+     "low": 284,
      "med": 284,
      "high": 627,
      "secs": {
-      "orch": 239
+      "orch": 284
      },
      "best": {
       "sec": "orch",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=LEFT_ORCHESTRA-M5,LEFT_ORCHESTRA-M7"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=CENTER_ORCHESTRA-A106,CENTER_ORCHESTRA-A107"
      },
      "deal": false
     },
     "2027-01-08 7:30 PM": {
-     "low": 527,
+     "low": 627,
      "med": 627,
      "high": 627,
      "secs": {
-      "orch": 527
+      "orch": 627
      },
      "best": {
       "sec": "orch",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-K109,CENTER_ORCHESTRA-K110"
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-A109,CENTER_ORCHESTRA-A110"
      },
      "deal": false
     },
@@ -22353,7 +22860,7 @@ window.TM_TODAYTIX = {
     },
     "2027-01-10 6:30 PM": {
      "low": 87,
-     "med": 160,
+     "med": 150,
      "high": 194,
      "secs": {
       "balc": 87,
@@ -22396,22 +22903,35 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-13&slot=19:30&showtime_id=2519975&product_type=show&seats=CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L109"
      },
      "deal": false
+    },
+    "2027-01-14 7:30 PM": {
+     "low": 467,
+     "med": 527,
+     "high": 627,
+     "secs": {
+      "orch": 467
+     },
+     "best": {
+      "sec": "orch",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-14&slot=19:30&showtime_id=2519976&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-02 5:00 PM": {
-      "low": 194,
-      "med": 250,
+      "low": 250,
+      "med": 340,
       "high": 627,
       "secs": {
-       "orch": 194,
-       "mezz": 217
+       "orch": 250
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=LEFT_ORCHESTRA-O5"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=CENTER_ORCHESTRA-A103"
       },
       "deal": false
      },
@@ -22431,32 +22951,31 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 183,
-      "med": 250,
+      "low": 239,
+      "med": 284,
       "high": 627,
       "secs": {
-       "mezz": 183,
        "orch": 239
       },
       "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=CENTER_MEZZANINE-G112"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=LEFT_ORCHESTRA-N7"
       },
       "deal": false
      },
      "2027-01-03 6:30 PM": {
-      "low": 183,
+      "low": 194,
       "med": 250,
       "high": 627,
       "secs": {
-       "mezz": 183,
-       "orch": 194
+       "orch": 194,
+       "mezz": 217
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=CENTER_MEZZANINE-H110"
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=LEFT_ORCHESTRA-N13"
       },
       "deal": false
      },
@@ -22465,8 +22984,7 @@ window.TM_TODAYTIX = {
       "med": 284,
       "high": 627,
       "secs": {
-       "orch": 228,
-       "mezz": 250
+       "orch": 228
       },
       "best": {
        "sec": "orch",
@@ -22491,61 +23009,60 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-07 7:30 PM": {
-      "low": 173,
+      "low": 228,
       "med": 284,
       "high": 627,
       "secs": {
-       "mezz": 173,
        "orch": 228
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=RIGHT_MEZZANINE-H16"
-      },
-      "deal": false
-     },
-     "2027-01-08 7:30 PM": {
-      "low": 284,
-      "med": 627,
-      "high": 627,
-      "secs": {
-       "orch": 284
-      },
-      "best": {
-       "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-A103"
-      },
-      "deal": false
-     },
-     "2027-01-09 5:00 PM": {
-      "low": 239,
-      "med": 627,
-      "high": 627,
-      "secs": {
-       "orch": 239,
-       "mezz": 250
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-09&slot=17:00&showtime_id=2519970&product_type=show&seats=LEFT_ORCHESTRA-L7"
-      },
-      "deal": false
-     },
-     "2027-01-09 8:30 PM": {
-      "low": 239,
-      "med": 284,
-      "high": 627,
-      "secs": {
-       "orch": 239,
-       "mezz": 284
       },
       "best": {
        "sec": "orch",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-09&slot=20:30&showtime_id=2519971&product_type=show&seats=LEFT_ORCHESTRA-M7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=LEFT_ORCHESTRA-M13"
+      },
+      "deal": false
+     },
+     "2027-01-08 7:30 PM": {
+      "low": 627,
+      "med": 627,
+      "high": 627,
+      "secs": {
+       "orch": 627
+      },
+      "best": {
+       "sec": "orch",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-A109"
+      },
+      "deal": false
+     },
+     "2027-01-09 5:00 PM": {
+      "low": 250,
+      "med": 627,
+      "high": 627,
+      "secs": {
+       "mezz": 250,
+       "orch": 627
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-09&slot=17:00&showtime_id=2519970&product_type=show&seats=LEFT_MEZZANINE-E7"
+      },
+      "deal": false
+     },
+     "2027-01-09 8:30 PM": {
+      "low": 228,
+      "med": 284,
+      "high": 627,
+      "secs": {
+       "orch": 228,
+       "mezz": 284
+      },
+      "best": {
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-09&slot=20:30&showtime_id=2519971&product_type=show&seats=RIGHT_ORCHESTRA-K16"
       },
       "deal": false
      },
@@ -22597,33 +23114,48 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-13 7:30 PM": {
-      "low": 228,
-      "med": 467,
+      "low": 239,
+      "med": 527,
       "high": 627,
       "secs": {
-       "orch": 228,
-       "mezz": 250
+       "orch": 239,
+       "mezz": 527
       },
       "best": {
        "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-13&slot=19:30&showtime_id=2519975&product_type=show&seats=LEFT_ORCHESTRA-M17"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-13&slot=19:30&showtime_id=2519975&product_type=show&seats=LEFT_ORCHESTRA-N13"
+      },
+      "deal": false
+     },
+     "2027-01-14 7:30 PM": {
+      "low": 250,
+      "med": 527,
+      "high": 627,
+      "secs": {
+       "mezz": 250,
+       "orch": 284
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=1&date=2027-01-14&slot=19:30&showtime_id=2519976&product_type=show&seats=CENTER_MEZZANINE-F105"
       },
       "deal": false
      }
     },
     "2": {
      "2027-01-02 5:00 PM": {
-      "low": 284,
+      "low": 340,
       "med": 467,
       "high": 627,
       "secs": {
-       "orch": 284
+       "orch": 340
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C5"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=CENTER_ORCHESTRA-F112,CENTER_ORCHESTRA-F113"
       },
       "deal": false
      },
@@ -22642,32 +23174,30 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 183,
+      "low": 239,
       "med": 284,
       "high": 627,
       "secs": {
-       "mezz": 183,
        "orch": 239
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=RIGHT_MEZZANINE-H2,RIGHT_MEZZANINE-H4"
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=LEFT_ORCHESTRA-O3,LEFT_ORCHESTRA-O5"
       },
       "deal": false
      },
      "2027-01-03 6:30 PM": {
-      "low": 183,
+      "low": 239,
       "med": 284,
       "high": 627,
       "secs": {
-       "mezz": 183,
        "orch": 239
       },
       "best": {
-       "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=RIGHT_MEZZANINE-H2,RIGHT_MEZZANINE-H4"
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=LEFT_ORCHESTRA-J5,LEFT_ORCHESTRA-J7"
       },
       "deal": false
      },
@@ -22676,8 +23206,7 @@ window.TM_TODAYTIX = {
       "med": 284,
       "high": 627,
       "secs": {
-       "orch": 239,
-       "mezz": 527
+       "orch": 239
       },
       "best": {
        "sec": "orch",
@@ -22687,44 +23216,44 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 7:30 PM": {
-      "low": 239,
+      "low": 284,
       "med": 284,
       "high": 627,
       "secs": {
-       "orch": 239
+       "orch": 284
       },
       "best": {
        "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-06&slot=19:30&showtime_id=2519967&product_type=show&seats=LEFT_ORCHESTRA-L5,LEFT_ORCHESTRA-L7"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-06&slot=19:30&showtime_id=2519967&product_type=show&seats=CENTER_ORCHESTRA-A102,CENTER_ORCHESTRA-A103"
       },
       "deal": false
      },
      "2027-01-07 7:30 PM": {
-      "low": 239,
+      "low": 284,
       "med": 284,
       "high": 627,
       "secs": {
-       "orch": 239
+       "orch": 284
       },
       "best": {
        "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=LEFT_ORCHESTRA-M5,LEFT_ORCHESTRA-M7"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-07&slot=19:30&showtime_id=2519968&product_type=show&seats=CENTER_ORCHESTRA-A106,CENTER_ORCHESTRA-A107"
       },
       "deal": false
      },
      "2027-01-08 7:30 PM": {
-      "low": 527,
+      "low": 627,
       "med": 627,
       "high": 627,
       "secs": {
-       "orch": 527
+       "orch": 627
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-K109,CENTER_ORCHESTRA-K110"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-08&slot=19:30&showtime_id=2519969&product_type=show&seats=CENTER_ORCHESTRA-A109,CENTER_ORCHESTRA-A110"
       },
       "deal": false
      },
@@ -22774,7 +23303,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-10 6:30 PM": {
       "low": 87,
-      "med": 160,
+      "med": 150,
       "high": 194,
       "secs": {
        "balc": 87,
@@ -22817,26 +23346,40 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-13&slot=19:30&showtime_id=2519975&product_type=show&seats=CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L109"
       },
       "deal": false
+     },
+     "2027-01-14 7:30 PM": {
+      "low": 467,
+      "med": 527,
+      "high": 627,
+      "secs": {
+       "orch": 467
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=2&date=2027-01-14&slot=19:30&showtime_id=2519976&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
+      },
+      "deal": false
      }
     },
     "4": {
      "2027-01-02 5:00 PM": {
-      "low": 284,
+      "low": 340,
       "med": 467,
       "high": 627,
       "secs": {
-       "orch": 284
+       "orch": 340
       },
       "best": {
        "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C7,LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C1"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-02&slot=17:00&showtime_id=2433649&product_type=show&seats=CENTER_ORCHESTRA-F112,CENTER_ORCHESTRA-F114,CENTER_ORCHESTRA-F113,CENTER_ORCHESTRA-F111"
       },
       "deal": false
      },
      "2027-01-02 8:30 PM": {
       "low": 239,
-      "med": 284,
+      "med": 340,
       "high": 627,
       "secs": {
        "orch": 239
@@ -22849,30 +23392,30 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 239,
-      "med": 284,
+      "low": 284,
+      "med": 467,
       "high": 627,
       "secs": {
-       "orch": 239
+       "orch": 284
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=RIGHT_ORCHESTRA-N4,RIGHT_ORCHESTRA-N2,RIGHT_ORCHESTRA-N6,RIGHT_ORCHESTRA-N8"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-03&slot=15:00&showtime_id=2433651&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C7,LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C1"
       },
       "deal": false
      },
      "2027-01-03 6:30 PM": {
-      "low": 239,
-      "med": 284,
+      "low": 284,
+      "med": 340,
       "high": 627,
       "secs": {
-       "orch": 239
+       "orch": 284
       },
       "best": {
        "sec": "orch",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=LEFT_ORCHESTRA-J3,LEFT_ORCHESTRA-J7,LEFT_ORCHESTRA-J5,LEFT_ORCHESTRA-J1"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-03&slot=18:30&showtime_id=2433652&product_type=show&seats=CENTER_ORCHESTRA-J104,CENTER_ORCHESTRA-J103,CENTER_ORCHESTRA-J102,CENTER_ORCHESTRA-J101"
       },
       "deal": false
      },
@@ -22885,8 +23428,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-05&slot=19:30&showtime_id=2519966&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B104,CENTER_ORCHESTRA-B103,CENTER_ORCHESTRA-B102"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-05&slot=19:30&showtime_id=2519966&product_type=show&seats=CENTER_ORCHESTRA-M106,CENTER_ORCHESTRA-M109,CENTER_ORCHESTRA-M108,CENTER_ORCHESTRA-M107"
       },
       "deal": false
      },
@@ -22942,18 +23485,18 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-09&slot=20:30&showtime_id=2519971&product_type=show&seats=CENTER_ORCHESTRA-B106,CENTER_ORCHESTRA-B109,CENTER_ORCHESTRA-B108,CENTER_ORCHESTRA-B107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-09&slot=20:30&showtime_id=2519971&product_type=show&seats=CENTER_ORCHESTRA-B108,CENTER_ORCHESTRA-B111,CENTER_ORCHESTRA-B110,CENTER_ORCHESTRA-B109"
       },
       "deal": false
      },
      "2027-01-10 2:00 PM": {
       "low": 117,
-      "med": 150,
+      "med": 194,
       "high": 227,
       "secs": {
        "balc": 117,
        "mezz": 138,
-       "orch": 150
+       "orch": 194
       },
       "best": {
        "sec": "balc",
@@ -22983,8 +23526,7 @@ window.TM_TODAYTIX = {
       "med": 527,
       "high": 627,
       "secs": {
-       "orch": 467,
-       "mezz": 527
+       "orch": 467
       },
       "best": {
        "sec": "orch",
@@ -23007,13 +23549,27 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-13&slot=19:30&showtime_id=2519975&product_type=show&seats=CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L111,CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L109"
       },
       "deal": false
+     },
+     "2027-01-14 7:30 PM": {
+      "low": 467,
+      "med": 527,
+      "high": 627,
+      "secs": {
+       "orch": 467
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=37743&qt=4&date=2027-01-14&slot=19:30&showtime_id=2519976&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L112,CENTER_ORCHESTRA-L111,CENTER_ORCHESTRA-L110"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -23022,54 +23578,39 @@ window.TM_TODAYTIX = {
    "id": 46347,
    "url": "https://www.todaytix.com/nyc/shows/46347-much-ado-about-nothing-on-broadway",
    "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 166,
-     "med": 211,
-     "high": 391,
-     "secs": {
-      "mezz": 166,
-      "orch": 172
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-01&slot=19:00&showtime_id=2466416&product_type=show&seats=RIGHT_MEZZANINE-E24,RIGHT_MEZZANINE-E22"
-     },
-     "deal": false
-    },
     "2027-01-02 2:00 PM": {
-     "low": 180,
-     "med": 269,
+     "low": 201,
+     "med": 279,
      "high": 649,
      "secs": {
-      "orch": 180,
-      "mezz": 223
+      "orch": 201,
+      "mezz": 224
      },
      "best": {
       "sec": "orch",
-      "row": "U",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_ORCHESTRA-U15,LEFT_ORCHESTRA-U13"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_ORCHESTRA-M33,LEFT_ORCHESTRA-M35"
      },
      "deal": false
     },
     "2027-01-02 8:00 PM": {
-     "low": 161,
+     "low": 189,
      "med": 279,
-     "high": 649,
+     "high": 549,
      "secs": {
-      "orch": 161,
-      "mezz": 189
+      "mezz": 189,
+      "orch": 201
      },
      "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=LEFT_ORCHESTRA-O37,LEFT_ORCHESTRA-O35"
+      "sec": "mezz",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=RIGHT_MEZZANINE-F24,RIGHT_MEZZANINE-F22"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
      "low": 179,
-     "med": 279,
+     "med": 269,
      "high": 649,
      "secs": {
       "orch": 179,
@@ -23077,8 +23618,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=RIGHT_ORCHESTRA-T40,RIGHT_ORCHESTRA-T42"
+      "row": "U",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=RIGHT_ORCHESTRA-U36,RIGHT_ORCHESTRA-U34"
      },
      "deal": false
     },
@@ -23100,7 +23641,7 @@ window.TM_TODAYTIX = {
     "2027-01-06 2:00 PM": {
      "low": 189,
      "med": 268,
-     "high": 477,
+     "high": 423,
      "secs": {
       "mezz": 189,
       "orch": 211
@@ -23113,32 +23654,32 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-06 7:30 PM": {
-     "low": 189,
+     "low": 211,
      "med": 268,
      "high": 477,
      "secs": {
-      "mezz": 189,
+      "mezz": 211,
       "orch": 211
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=LEFT_MEZZANINE-C55,LEFT_MEZZANINE-C57"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=RIGHT_MEZZANINE-E24,RIGHT_MEZZANINE-E22"
      },
      "deal": false
     },
     "2027-01-07 7:00 PM": {
      "low": 179,
-     "med": 291,
+     "med": 257,
      "high": 423,
      "secs": {
       "orch": 179,
-      "mezz": 189
+      "mezz": 423
      },
      "best": {
       "sec": "orch",
-      "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-R40,RIGHT_ORCHESTRA-R42"
+      "row": "T",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-T40,RIGHT_ORCHESTRA-T42"
      },
      "deal": false
     },
@@ -23165,8 +23706,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q9"
+      "row": "S",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=LEFT_ORCHESTRA-S13,LEFT_ORCHESTRA-S15"
      },
      "deal": false
     },
@@ -23203,62 +23744,61 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 166,
-      "med": 211,
-      "high": 391,
+      "low": 189,
+      "med": 189,
+      "high": 189,
       "secs": {
-       "mezz": 166,
-       "orch": 172
+       "mezz": 189
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-01&slot=19:00&showtime_id=2466416&product_type=show&seats=RIGHT_MEZZANINE-E24"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-01&slot=19:00&showtime_id=2466416&product_type=show&seats=CTR%2FRT_MEZZANINE-F115"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
-      "low": 161,
-      "med": 224,
+      "low": 180,
+      "med": 269,
       "high": 649,
       "secs": {
-       "orch": 161,
-       "mezz": 180
+       "mezz": 180,
+       "orch": 180
       },
       "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=RIGHT_ORCHESTRA-P40"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=CT%2FLT_MEZZANINE-F5"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 143,
-      "med": 224,
+      "low": 166,
+      "med": 279,
       "high": 649,
       "secs": {
-       "orch": 143,
-       "mezz": 166
+       "mezz": 166,
+       "orch": 201
       },
       "best": {
-       "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=RIGHT_ORCHESTRA-U42"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=LEFT_MEZZANINE-F47"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 143,
+      "low": 153,
       "med": 224,
       "high": 649,
       "secs": {
-       "orch": 143,
-       "mezz": 153
+       "mezz": 153,
+       "orch": 161
       },
       "best": {
-       "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=RIGHT_ORCHESTRA-U38"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=LEFT_MEZZANINE-G33"
       },
       "deal": false
      },
@@ -23272,8 +23812,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-05&slot=19:00&showtime_id=2466420&product_type=show&seats=RIGHT_MEZZANINE-B36"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-05&slot=19:00&showtime_id=2466420&product_type=show&seats=RIGHT_MEZZANINE-E42"
       },
       "deal": false
      },
@@ -23302,23 +23842,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=RIGHT_MEZZANINE-C42"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=LEFT_MEZZANINE-D53"
       },
       "deal": false
      },
      "2027-01-07 7:00 PM": {
       "low": 179,
       "med": 291,
-      "high": 477,
+      "high": 423,
       "secs": {
        "orch": 179,
-       "mezz": 189
+       "mezz": 279
       },
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-R40"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=1&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-R42"
       },
       "deal": false
      },
@@ -23354,7 +23894,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 8:00 PM": {
       "low": 211,
-      "med": 313,
+      "med": 335,
       "high": 499,
       "secs": {
        "mezz": 211,
@@ -23384,54 +23924,39 @@ window.TM_TODAYTIX = {
      }
     },
     "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 166,
-      "med": 211,
-      "high": 391,
-      "secs": {
-       "mezz": 166,
-       "orch": 172
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-01&slot=19:00&showtime_id=2466416&product_type=show&seats=RIGHT_MEZZANINE-E24,RIGHT_MEZZANINE-E22"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
-      "low": 180,
-      "med": 269,
+      "low": 201,
+      "med": 279,
       "high": 649,
       "secs": {
-       "orch": 180,
-       "mezz": 223
+       "orch": 201,
+       "mezz": 224
       },
       "best": {
        "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_ORCHESTRA-U15,LEFT_ORCHESTRA-U13"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_ORCHESTRA-M33,LEFT_ORCHESTRA-M35"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 161,
+      "low": 189,
       "med": 279,
-      "high": 649,
+      "high": 549,
       "secs": {
-       "orch": 161,
-       "mezz": 189
+       "mezz": 189,
+       "orch": 201
       },
       "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=LEFT_ORCHESTRA-O37,LEFT_ORCHESTRA-O35"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-02&slot=20:00&showtime_id=2466418&product_type=show&seats=RIGHT_MEZZANINE-F24,RIGHT_MEZZANINE-F22"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 179,
-      "med": 279,
+      "med": 269,
       "high": 649,
       "secs": {
        "orch": 179,
@@ -23439,8 +23964,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=RIGHT_ORCHESTRA-T40,RIGHT_ORCHESTRA-T42"
+       "row": "U",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=RIGHT_ORCHESTRA-U36,RIGHT_ORCHESTRA-U34"
       },
       "deal": false
      },
@@ -23462,7 +23987,7 @@ window.TM_TODAYTIX = {
      "2027-01-06 2:00 PM": {
       "low": 189,
       "med": 268,
-      "high": 477,
+      "high": 423,
       "secs": {
        "mezz": 189,
        "orch": 211
@@ -23475,32 +24000,32 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-06 7:30 PM": {
-      "low": 189,
+      "low": 211,
       "med": 268,
       "high": 477,
       "secs": {
-       "mezz": 189,
+       "mezz": 211,
        "orch": 211
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=LEFT_MEZZANINE-C55,LEFT_MEZZANINE-C57"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-06&slot=19:30&showtime_id=2466422&product_type=show&seats=RIGHT_MEZZANINE-E24,RIGHT_MEZZANINE-E22"
       },
       "deal": false
      },
      "2027-01-07 7:00 PM": {
       "low": 179,
-      "med": 291,
+      "med": 257,
       "high": 423,
       "secs": {
        "orch": 179,
-       "mezz": 189
+       "mezz": 423
       },
       "best": {
        "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-R40,RIGHT_ORCHESTRA-R42"
+       "row": "T",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-07&slot=19:00&showtime_id=2466423&product_type=show&seats=RIGHT_ORCHESTRA-T40,RIGHT_ORCHESTRA-T42"
       },
       "deal": false
      },
@@ -23527,8 +24052,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q9"
+       "row": "S",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=2&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=LEFT_ORCHESTRA-S13,LEFT_ORCHESTRA-S15"
       },
       "deal": false
      },
@@ -23563,40 +24088,25 @@ window.TM_TODAYTIX = {
      }
     },
     "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 166,
-      "med": 206,
-      "high": 257,
+     "2027-01-02 2:00 PM": {
+      "low": 224,
+      "med": 335,
+      "high": 649,
       "secs": {
-       "mezz": 166,
-       "orch": 179
+       "mezz": 224,
+       "orch": 224
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-01&slot=19:00&showtime_id=2466416&product_type=show&seats=RIGHT_MEZZANINE-E24,RIGHT_MEZZANINE-E20,RIGHT_MEZZANINE-E22,RIGHT_MEZZANINE-E26"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 180,
-      "med": 279,
-      "high": 649,
-      "secs": {
-       "orch": 180,
-       "mezz": 224
-      },
-      "best": {
-       "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_ORCHESTRA-U15,LEFT_ORCHESTRA-U13,LEFT_ORCHESTRA-U17,LEFT_ORCHESTRA-U19"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-02&slot=14:00&showtime_id=2466417&product_type=show&seats=LEFT_MEZZANINE-D23,LEFT_MEZZANINE-D21,LEFT_MEZZANINE-D25,LEFT_MEZZANINE-D27"
       },
       "deal": false
      },
      "2027-01-02 8:00 PM": {
       "low": 189,
       "med": 279,
-      "high": 649,
+      "high": 549,
       "secs": {
        "mezz": 189,
        "orch": 223
@@ -23609,17 +24119,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 223,
-      "med": 269,
-      "high": 335,
+      "low": 180,
+      "med": 279,
+      "high": 649,
       "secs": {
-       "orch": 223,
+       "orch": 180,
        "mezz": 224
       },
       "best": {
        "sec": "orch",
-       "row": "V",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=CENTER_ORCHESTRA-V103,CENTER_ORCHESTRA-V101,CENTER_ORCHESTRA-V102,CENTER_ORCHESTRA-V104"
+       "row": "U",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-03&slot=15:00&showtime_id=2466419&product_type=show&seats=LEFT_ORCHESTRA-U15,LEFT_ORCHESTRA-U11,LEFT_ORCHESTRA-U13,LEFT_ORCHESTRA-U17"
       },
       "deal": false
      },
@@ -23692,7 +24202,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-08&slot=19:00&showtime_id=2466424&product_type=show&seats=CENTER_ORCHESTRA-R104,CENTER_ORCHESTRA-R101,CENTER_ORCHESTRA-R102,CENTER_ORCHESTRA-R103"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-08&slot=19:00&showtime_id=2466424&product_type=show&seats=CENTER_ORCHESTRA-R105,CENTER_ORCHESTRA-R103,CENTER_ORCHESTRA-R104,CENTER_ORCHESTRA-R106"
       },
       "deal": false
      },
@@ -23705,14 +24215,14 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q9,LEFT_ORCHESTRA-Q13,LEFT_ORCHESTRA-Q15"
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-09&slot=14:00&showtime_id=2466425&product_type=show&seats=RIGHT_ORCHESTRA-R14,RIGHT_ORCHESTRA-R10,RIGHT_ORCHESTRA-R12,RIGHT_ORCHESTRA-R16"
       },
       "deal": false
      },
      "2027-01-10 3:00 PM": {
       "low": 257,
-      "med": 324,
+      "med": 347,
       "high": 727,
       "secs": {
        "mezz": 257,
@@ -23720,8 +24230,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-10&slot=15:00&showtime_id=2466427&product_type=show&seats=LEFT_MEZZANINE-D51,LEFT_MEZZANINE-D49,LEFT_MEZZANINE-D53,LEFT_MEZZANINE-D55"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46347&qt=4&date=2027-01-10&slot=15:00&showtime_id=2466427&product_type=show&seats=RIGHT_MEZZANINE-F36,RIGHT_MEZZANINE-F30,RIGHT_MEZZANINE-F32,RIGHT_MEZZANINE-F34"
       },
       "deal": false
      }
@@ -23729,8 +24239,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -23739,39 +24249,24 @@ window.TM_TODAYTIX = {
    "id": 46971,
    "url": "https://www.todaytix.com/nyc/shows/46971-paranormal-activity",
    "perfs": {
-    "2027-01-01 8:00 PM": {
-     "low": 156,
-     "med": 223,
-     "high": 279,
-     "secs": {
-      "orch": 156,
-      "mezz": 179
-     },
-     "best": {
-      "sec": "orch",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-01&slot=20:00&showtime_id=2462584&product_type=show&seats=ORCHESTRA_LEFT-J5,ORCHESTRA_LEFT-J7"
-     },
-     "deal": false
-    },
     "2027-01-02 2:00 PM": {
-     "low": 99,
-     "med": 156,
+     "low": 134,
+     "med": 189,
      "high": 279,
      "secs": {
-      "orch": 99,
-      "mezz": 122
+      "orch": 134,
+      "mezz": 144
      },
      "best": {
       "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=ORCHESTRA_LEFT-F13,ORCHESTRA_LEFT-F15"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=ORCHESTRA_RIGHT-Q14,ORCHESTRA_RIGHT-Q12"
      },
      "deal": false
     },
     "2027-01-03 2:00 PM": {
      "low": 99,
-     "med": 166,
+     "med": 156,
      "high": 279,
      "secs": {
       "orch": 99,
@@ -23794,8 +24289,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P110"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-Q115,MEZZANINE_CENTER-Q114"
      },
      "deal": false
     },
@@ -23809,8 +24304,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=MEZZANINE_LEFT-B17,MEZZANINE_LEFT-B19"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=MEZZANINE_LEFT-D19,MEZZANINE_LEFT-D17"
      },
      "deal": false
     },
@@ -23824,8 +24319,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_CENTER-Q112,MEZZANINE_CENTER-Q111"
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_LEFT-N17,MEZZANINE_LEFT-N19"
      },
      "deal": false
     },
@@ -23869,8 +24364,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_CENTER-Q107,MEZZANINE_CENTER-Q106"
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_LEFT-O11,MEZZANINE_LEFT-O9"
      },
      "deal": false
     },
@@ -23914,8 +24409,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P112"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-Q106,MEZZANINE_CENTER-Q105"
      },
      "deal": false
     },
@@ -23933,28 +24428,42 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-13&slot=19:00&showtime_id=2544497&product_type=show&seats=MEZZANINE_CENTER-Q108,MEZZANINE_CENTER-Q107"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 57,
+     "med": 112,
+     "high": 257,
+     "secs": {
+      "mezz": 57,
+      "orch": 89
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-14&slot=19:00&showtime_id=2544498&product_type=show&seats=MEZZANINE_CENTER-P112,MEZZANINE_CENTER-P111"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 8:00 PM": {
-      "low": 99,
-      "med": 134,
-      "high": 279,
+      "low": 122,
+      "med": 122,
+      "high": 144,
       "secs": {
-       "orch": 99,
        "mezz": 122
       },
       "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-01&slot=20:00&showtime_id=2462584&product_type=show&seats=ORCHESTRA_LEFT-E15"
+       "sec": "mezz",
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-01&slot=20:00&showtime_id=2462584&product_type=show&seats=MEZZANINE_CENTER-Q105"
       },
       "deal": false
      },
      "2027-01-02 2:00 PM": {
       "low": 99,
-      "med": 144,
+      "med": 156,
       "high": 279,
       "secs": {
        "mezz": 99,
@@ -23992,8 +24501,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-P111"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-Q115"
       },
       "deal": false
      },
@@ -24113,7 +24622,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-P111"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-P102"
       },
       "deal": false
      },
@@ -24131,42 +24640,42 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-13&slot=19:00&showtime_id=2544497&product_type=show&seats=MEZZANINE_CENTER-Q108"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 57,
+      "med": 112,
+      "high": 257,
+      "secs": {
+       "mezz": 57,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=1&date=2027-01-14&slot=19:00&showtime_id=2544498&product_type=show&seats=MEZZANINE_CENTER-P112"
+      },
+      "deal": false
      }
     },
     "2": {
-     "2027-01-01 8:00 PM": {
-      "low": 156,
-      "med": 223,
-      "high": 279,
-      "secs": {
-       "orch": 156,
-       "mezz": 179
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-01&slot=20:00&showtime_id=2462584&product_type=show&seats=ORCHESTRA_LEFT-J5,ORCHESTRA_LEFT-J7"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
-      "low": 99,
-      "med": 156,
+      "low": 134,
+      "med": 189,
       "high": 279,
       "secs": {
-       "orch": 99,
-       "mezz": 122
+       "orch": 134,
+       "mezz": 144
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=ORCHESTRA_LEFT-F13,ORCHESTRA_LEFT-F15"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=ORCHESTRA_RIGHT-Q14,ORCHESTRA_RIGHT-Q12"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
       "low": 99,
-      "med": 166,
+      "med": 156,
       "high": 279,
       "secs": {
        "orch": 99,
@@ -24189,8 +24698,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P110"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-Q115,MEZZANINE_CENTER-Q114"
       },
       "deal": false
      },
@@ -24204,8 +24713,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=MEZZANINE_LEFT-B17,MEZZANINE_LEFT-B19"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=MEZZANINE_LEFT-D19,MEZZANINE_LEFT-D17"
       },
       "deal": false
      },
@@ -24219,8 +24728,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_CENTER-Q112,MEZZANINE_CENTER-Q111"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_LEFT-N17,MEZZANINE_LEFT-N19"
       },
       "deal": false
      },
@@ -24264,8 +24773,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_CENTER-Q107,MEZZANINE_CENTER-Q106"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_LEFT-O11,MEZZANINE_LEFT-O9"
       },
       "deal": false
      },
@@ -24309,8 +24818,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P112"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-Q106,MEZZANINE_CENTER-Q105"
       },
       "deal": false
      },
@@ -24328,43 +24837,57 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-13&slot=19:00&showtime_id=2544497&product_type=show&seats=MEZZANINE_CENTER-Q108,MEZZANINE_CENTER-Q107"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 57,
+      "med": 112,
+      "high": 257,
+      "secs": {
+       "mezz": 57,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=2&date=2027-01-14&slot=19:00&showtime_id=2544498&product_type=show&seats=MEZZANINE_CENTER-P112,MEZZANINE_CENTER-P111"
+      },
+      "deal": false
      }
     },
     "4": {
      "2027-01-02 2:00 PM": {
-      "low": 112,
-      "med": 156,
+      "low": 144,
+      "med": 179,
       "high": 223,
       "secs": {
-       "orch": 112,
        "mezz": 144
       },
       "best": {
-       "sec": "orch",
-       "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=ORCHESTRA_LEFT-U11,ORCHESTRA_LEFT-U15,ORCHESTRA_LEFT-U13,ORCHESTRA_LEFT-U9"
+       "sec": "mezz",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-02&slot=14:00&showtime_id=2462585&product_type=show&seats=MEZZANINE_LEFT-D19,MEZZANINE_LEFT-D13,MEZZANINE_LEFT-D15,MEZZANINE_LEFT-D17"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 122,
-      "med": 156,
+      "low": 156,
+      "med": 179,
       "high": 279,
       "secs": {
-       "orch": 122,
-       "mezz": 156
+       "mezz": 156,
+       "orch": 279
       },
       "best": {
-       "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-03&slot=14:00&showtime_id=2462587&product_type=show&seats=ORCHESTRA_RIGHT-S14,ORCHESTRA_RIGHT-S12,ORCHESTRA_RIGHT-S16,ORCHESTRA_RIGHT-S18"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-03&slot=14:00&showtime_id=2462587&product_type=show&seats=MEZZANINE_CENTER-G110,MEZZANINE_CENTER-G109,MEZZANINE_CENTER-G111,MEZZANINE_CENTER-G112"
       },
       "deal": false
      },
      "2027-01-05 7:00 PM": {
       "low": 59,
       "med": 89,
-      "high": 144,
+      "high": 130,
       "secs": {
        "mezz": 59,
        "orch": 79
@@ -24372,7 +24895,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P110,MEZZANINE_CENTER-P112,MEZZANINE_CENTER-P113"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-05&slot=19:00&showtime_id=2544488&product_type=show&seats=MEZZANINE_LEFT-P13,MEZZANINE_LEFT-P9,MEZZANINE_LEFT-P11,MEZZANINE_LEFT-P15"
       },
       "deal": false
      },
@@ -24381,13 +24904,13 @@ window.TM_TODAYTIX = {
       "med": 144,
       "high": 233,
       "secs": {
-       "mezz": 79,
-       "orch": 79
+       "orch": 79,
+       "mezz": 112
       },
       "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=MEZZANINE_LEFT-K7,MEZZANINE_LEFT-K5,MEZZANINE_LEFT-K9,MEZZANINE_LEFT-K11"
+       "sec": "orch",
+       "row": "U",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-06&slot=19:00&showtime_id=2544489&product_type=show&seats=ORCHESTRA_LEFT-U11,ORCHESTRA_LEFT-U15,ORCHESTRA_LEFT-U13,ORCHESTRA_LEFT-U9"
       },
       "deal": false
      },
@@ -24401,14 +24924,14 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_CENTER-Q112,MEZZANINE_CENTER-Q110,MEZZANINE_CENTER-Q111,MEZZANINE_CENTER-Q113"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-07&slot=19:00&showtime_id=2544490&product_type=show&seats=MEZZANINE_LEFT-O13,MEZZANINE_LEFT-O9,MEZZANINE_LEFT-O11,MEZZANINE_LEFT-O15"
       },
       "deal": false
      },
      "2027-01-08 8:00 PM": {
       "low": 72,
-      "med": 122,
+      "med": 134,
       "high": 279,
       "secs": {
        "mezz": 72,
@@ -24438,7 +24961,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-09 8:00 PM": {
       "low": 72,
-      "med": 122,
+      "med": 134,
       "high": 279,
       "secs": {
        "mezz": 72,
@@ -24447,7 +24970,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_CENTER-Q107,MEZZANINE_CENTER-Q104,MEZZANINE_CENTER-Q105,MEZZANINE_CENTER-Q106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-09&slot=20:00&showtime_id=2544493&product_type=show&seats=MEZZANINE_RIGHT-Q10,MEZZANINE_RIGHT-Q6,MEZZANINE_RIGHT-Q8,MEZZANINE_RIGHT-Q12"
       },
       "deal": false
      },
@@ -24491,8 +25014,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_CENTER-Q115,MEZZANINE_CENTER-Q112,MEZZANINE_CENTER-Q113,MEZZANINE_CENTER-Q114"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-12&slot=19:00&showtime_id=2544496&product_type=show&seats=MEZZANINE_LEFT-N19,MEZZANINE_LEFT-N13,MEZZANINE_LEFT-N15,MEZZANINE_LEFT-N17"
       },
       "deal": false
      },
@@ -24510,13 +25033,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-13&slot=19:00&showtime_id=2544497&product_type=show&seats=MEZZANINE_LEFT-O15,MEZZANINE_LEFT-O11,MEZZANINE_LEFT-O13,MEZZANINE_LEFT-O17"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 57,
+      "med": 112,
+      "high": 257,
+      "secs": {
+       "mezz": 57,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46971&qt=4&date=2027-01-14&slot=19:00&showtime_id=2544498&product_type=show&seats=MEZZANINE_CENTER-P112,MEZZANINE_CENTER-P110,MEZZANINE_CENTER-P111,MEZZANINE_CENTER-P113"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -24525,7 +25063,7 @@ window.TM_TODAYTIX = {
    "id": 47264,
    "url": "https://www.todaytix.com/nyc/shows/47264-a-few-good-men",
    "perfs": {
-    "2027-01-02 2:00 PM": {
+    "2027-01-03 3:00 PM": {
      "low": 447,
      "med": 447,
      "high": 447,
@@ -24534,36 +25072,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546087&product_type=show&seats=CENTER_ORCHESTRA-G303,CENTER_ORCHESTRA-G304"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
-     "low": 335,
-     "med": 447,
-     "high": 447,
-     "secs": {
-      "orch": 335
-     },
-     "best": {
-      "sec": "orch",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546088&product_type=show&seats=CTR%2FLT_ORCHESTRA-H202,CTR%2FLT_ORCHESTRA-H201"
-     },
-     "deal": false
-    },
-    "2027-01-03 3:00 PM": {
-     "low": 335,
-     "med": 447,
-     "high": 447,
-     "secs": {
-      "orch": 335
-     },
-     "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=LEFT_SIDE_ORCH-O103,LEFT_SIDE_ORCH-O104"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=CENTER_ORCHESTRA-K302,CENTER_ORCHESTRA-K303"
      },
      "deal": false
     },
@@ -24577,7 +25087,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=CENTER_ORCHESTRA-M304,CENTER_ORCHESTRA-M303"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=CENTER_ORCHESTRA-M303,CENTER_ORCHESTRA-M304"
      },
      "deal": false
     },
@@ -24591,28 +25101,28 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L202,CTR%2FLT_ORCHESTRA-L201"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L203,CTR%2FLT_ORCHESTRA-L204"
      },
      "deal": false
     },
     "2027-01-06 8:00 PM": {
-     "low": 335,
-     "med": 335,
+     "low": 447,
+     "med": 447,
      "high": 447,
      "secs": {
-      "orch": 335
+      "orch": 447
      },
      "best": {
       "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=20:00&showtime_id=2546092&product_type=show&seats=CENTER_ORCHESTRA-L310,CENTER_ORCHESTRA-L311"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=20:00&showtime_id=2546092&product_type=show&seats=CENTER_ORCHESTRA-K309,CENTER_ORCHESTRA-K310"
      },
      "deal": false
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 7:00 PM": {
+     "2027-01-03 3:00 PM": {
       "low": 447,
       "med": 447,
       "high": 447,
@@ -24621,50 +25131,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-01&slot=19:00&showtime_id=2546086&product_type=show&seats=CENTER_ORCHESTRA-F308"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-02&slot=14:00&showtime_id=2546087&product_type=show&seats=CENTER_ORCHESTRA-L304"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-02&slot=20:00&showtime_id=2546088&product_type=show&seats=CTR%2FLT_ORCHESTRA-H202"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 335,
-      "med": 335,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=LEFT_SIDE_ORCH-O103"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=CENTER_ORCHESTRA-G308"
       },
       "deal": false
      },
@@ -24692,13 +25160,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L202"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L203"
       },
       "deal": false
      },
      "2027-01-06 8:00 PM": {
       "low": 335,
-      "med": 335,
+      "med": 447,
       "high": 447,
       "secs": {
        "orch": 335
@@ -24733,113 +25201,13 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-08&slot=19:00&showtime_id=2546094&product_type=show&seats=CTR%2FLT_ORCHESTRA-E202"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=1&date=2027-01-08&slot=19:00&showtime_id=2546094&product_type=show&seats=CTR%2FLT_ORCHESTRA-O205"
       },
       "deal": false
      }
     },
     "2": {
-     "2027-01-02 2:00 PM": {
-      "low": 447,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 447
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546087&product_type=show&seats=CENTER_ORCHESTRA-G303,CENTER_ORCHESTRA-G304"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546088&product_type=show&seats=CTR%2FLT_ORCHESTRA-H202,CTR%2FLT_ORCHESTRA-H201"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=LEFT_SIDE_ORCH-O103,LEFT_SIDE_ORCH-O104"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 335,
-      "med": 335,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=CENTER_ORCHESTRA-M304,CENTER_ORCHESTRA-M303"
-      },
-      "deal": false
-     },
-     "2027-01-06 2:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L202,CTR%2FLT_ORCHESTRA-L201"
-      },
-      "deal": false
-     },
-     "2027-01-06 8:00 PM": {
-      "low": 335,
-      "med": 335,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=20:00&showtime_id=2546092&product_type=show&seats=CENTER_ORCHESTRA-L310,CENTER_ORCHESTRA-L311"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-02 8:00 PM": {
-      "low": 335,
-      "med": 447,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-02&slot=20:00&showtime_id=2546088&product_type=show&seats=CTR%2FLT_ORCHESTRA-H202,CTR%2FLT_ORCHESTRA-H201,CTR%2FLT_ORCHESTRA-H203,CTR%2FLT_ORCHESTRA-H204"
-      },
-      "deal": false
-     },
      "2027-01-03 3:00 PM": {
       "low": 447,
       "med": 447,
@@ -24850,7 +25218,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=CTR%2FLT_ORCHESTRA-K204,CTR%2FLT_ORCHESTRA-K201,CTR%2FLT_ORCHESTRA-K202,CTR%2FLT_ORCHESTRA-K203"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=CENTER_ORCHESTRA-K302,CENTER_ORCHESTRA-K303"
       },
       "deal": false
      },
@@ -24864,25 +25232,11 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=CENTER_ORCHESTRA-M302,CENTER_ORCHESTRA-M304,CENTER_ORCHESTRA-M303,CENTER_ORCHESTRA-M301"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=CENTER_ORCHESTRA-M303,CENTER_ORCHESTRA-M304"
       },
       "deal": false
      },
      "2027-01-06 2:00 PM": {
-      "low": 335,
-      "med": 335,
-      "high": 447,
-      "secs": {
-       "orch": 335
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L202,CTR%2FLT_ORCHESTRA-L201,CTR%2FLT_ORCHESTRA-L203,CTR%2FLT_ORCHESTRA-L204"
-      },
-      "deal": false
-     },
-     "2027-01-06 8:00 PM": {
       "low": 335,
       "med": 447,
       "high": 447,
@@ -24891,8 +25245,66 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-06&slot=20:00&showtime_id=2546092&product_type=show&seats=CENTER_ORCHESTRA-M304,CENTER_ORCHESTRA-M303,CENTER_ORCHESTRA-M302,CENTER_ORCHESTRA-M301"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FLT_ORCHESTRA-L203,CTR%2FLT_ORCHESTRA-L204"
+      },
+      "deal": false
+     },
+     "2027-01-06 8:00 PM": {
+      "low": 447,
+      "med": 447,
+      "high": 447,
+      "secs": {
+       "orch": 447
+      },
+      "best": {
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=2&date=2027-01-06&slot=20:00&showtime_id=2546092&product_type=show&seats=CENTER_ORCHESTRA-K309,CENTER_ORCHESTRA-K310"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-03 3:00 PM": {
+      "low": 447,
+      "med": 447,
+      "high": 447,
+      "secs": {
+       "orch": 447
+      },
+      "best": {
+       "sec": "orch",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-03&slot=15:00&showtime_id=2546089&product_type=show&seats=CTR%2FLT_ORCHESTRA-K207,CTR%2FLT_ORCHESTRA-K206,CTR%2FLT_ORCHESTRA-K208,CTR%2FLT_ORCHESTRA-K209"
+      },
+      "deal": false
+     },
+     "2027-01-05 7:00 PM": {
+      "low": 335,
+      "med": 335,
+      "high": 447,
+      "secs": {
+       "orch": 335
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-05&slot=19:00&showtime_id=2546090&product_type=show&seats=LEFT_SIDE_ORCH-O104,LEFT_SIDE_ORCH-O102,LEFT_SIDE_ORCH-O103,LEFT_SIDE_ORCH-O105"
+      },
+      "deal": false
+     },
+     "2027-01-06 2:00 PM": {
+      "low": 335,
+      "med": 447,
+      "high": 447,
+      "secs": {
+       "orch": 335
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47264&qt=4&date=2027-01-06&slot=14:00&showtime_id=2546091&product_type=show&seats=CTR%2FRT_ORCHESTRA-L404,CTR%2FRT_ORCHESTRA-L406,CTR%2FRT_ORCHESTRA-L405,CTR%2FRT_ORCHESTRA-L403"
       },
       "deal": false
      }
@@ -24900,8 +25312,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -24912,7 +25324,7 @@ window.TM_TODAYTIX = {
    "perfs": {
     "2027-03-15 7:30 PM": {
      "low": 116,
-     "med": 160,
+     "med": 138,
      "high": 311,
      "secs": {
       "mezz": 116
@@ -25097,7 +25509,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-03-30&slot=19:30&showtime_id=2549921&product_type=show&seats=CTR%2FLT_REAR_MEZZ-E113,CTR%2FLT_REAR_MEZZ-E115"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-03-30&slot=19:30&showtime_id=2549921&product_type=show&seats=CTR%2FLT_REAR_MEZZ-E115,CTR%2FLT_REAR_MEZZ-E117"
      },
      "deal": false
     },
@@ -25107,7 +25519,7 @@ window.TM_TODAYTIX = {
      "high": 423,
      "secs": {
       "mezz": 97,
-      "orch": 160
+      "orch": 423
      },
      "best": {
       "sec": "mezz",
@@ -25435,8 +25847,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-23&slot=19:00&showtime_id=2549946&product_type=show&seats=LEFT_REAR_MEZZ-L7,LEFT_REAR_MEZZ-L9"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-23&slot=19:00&showtime_id=2549946&product_type=show&seats=RIGHT_REAR_MEZZ-K12,RIGHT_REAR_MEZZ-K10"
      },
      "deal": false
     },
@@ -25470,17 +25882,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-04-25 3:00 PM": {
-     "low": 77,
+     "low": 97,
      "med": 182,
      "high": 423,
      "secs": {
-      "mezz": 77,
+      "mezz": 97,
       "orch": 182
      },
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-25&slot=15:00&showtime_id=2549949&product_type=show&seats=RIGHT_REAR_MEZZ-L10,RIGHT_REAR_MEZZ-L8"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-25&slot=15:00&showtime_id=2549949&product_type=show&seats=CTR%2FRT_REAR_MEZZ-L118,CTR%2FRT_REAR_MEZZ-L116"
      },
      "deal": false
     },
@@ -25495,7 +25907,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-27&slot=19:00&showtime_id=2549950&product_type=show&seats=CTR%2FLT_REAR_MEZZ-J115,CTR%2FLT_REAR_MEZZ-J117"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-27&slot=19:00&showtime_id=2549950&product_type=show&seats=CTR%2FLT_REAR_MEZZ-J113,CTR%2FLT_REAR_MEZZ-J115"
      },
      "deal": false
     },
@@ -25910,7 +26322,7 @@ window.TM_TODAYTIX = {
      "high": 423,
      "secs": {
       "mezz": 97,
-      "orch": 311
+      "orch": 423
      },
      "best": {
       "sec": "mezz",
@@ -26134,11 +26546,11 @@ window.TM_TODAYTIX = {
     "1": {
      "2027-03-15 7:30 PM": {
       "low": 97,
-      "med": 182,
+      "med": 204,
       "high": 423,
       "secs": {
        "mezz": 97,
-       "orch": 182
+       "orch": 204
       },
       "best": {
        "sec": "mezz",
@@ -26194,7 +26606,7 @@ window.TM_TODAYTIX = {
      },
      "2027-03-19 7:30 PM": {
       "low": 97,
-      "med": 160,
+      "med": 182,
       "high": 423,
       "secs": {
        "mezz": 97,
@@ -26223,17 +26635,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-03-20 8:00 PM": {
-      "low": 97,
-      "med": 311,
+      "low": 116,
+      "med": 423,
       "high": 423,
       "secs": {
-       "mezz": 97,
+       "mezz": 116,
        "orch": 311
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=1&date=2027-03-20&slot=20:00&showtime_id=2549912&product_type=show&seats=RIGHT_REAR_MEZZ-G14"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=1&date=2027-03-20&slot=20:00&showtime_id=2549912&product_type=show&seats=LEFT_REAR_MEZZ-D9"
       },
       "deal": false
      },
@@ -26301,7 +26713,7 @@ window.TM_TODAYTIX = {
     "2": {
      "2027-03-15 7:30 PM": {
       "low": 116,
-      "med": 160,
+      "med": 138,
       "high": 311,
       "secs": {
        "mezz": 116
@@ -26486,7 +26898,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-03-30&slot=19:30&showtime_id=2549921&product_type=show&seats=CTR%2FLT_REAR_MEZZ-E113,CTR%2FLT_REAR_MEZZ-E115"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-03-30&slot=19:30&showtime_id=2549921&product_type=show&seats=CTR%2FLT_REAR_MEZZ-E115,CTR%2FLT_REAR_MEZZ-E117"
       },
       "deal": false
      },
@@ -26496,7 +26908,7 @@ window.TM_TODAYTIX = {
       "high": 423,
       "secs": {
        "mezz": 97,
-       "orch": 160
+       "orch": 423
       },
       "best": {
        "sec": "mezz",
@@ -26824,8 +27236,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-23&slot=19:00&showtime_id=2549946&product_type=show&seats=LEFT_REAR_MEZZ-L7,LEFT_REAR_MEZZ-L9"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-23&slot=19:00&showtime_id=2549946&product_type=show&seats=RIGHT_REAR_MEZZ-K12,RIGHT_REAR_MEZZ-K10"
       },
       "deal": false
      },
@@ -26859,17 +27271,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-25 3:00 PM": {
-      "low": 77,
+      "low": 97,
       "med": 182,
       "high": 423,
       "secs": {
-       "mezz": 77,
+       "mezz": 97,
        "orch": 182
       },
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-25&slot=15:00&showtime_id=2549949&product_type=show&seats=RIGHT_REAR_MEZZ-L10,RIGHT_REAR_MEZZ-L8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-25&slot=15:00&showtime_id=2549949&product_type=show&seats=CTR%2FRT_REAR_MEZZ-L118,CTR%2FRT_REAR_MEZZ-L116"
       },
       "deal": false
      },
@@ -26884,7 +27296,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-27&slot=19:00&showtime_id=2549950&product_type=show&seats=CTR%2FLT_REAR_MEZZ-J115,CTR%2FLT_REAR_MEZZ-J117"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47481&qt=2&date=2027-04-27&slot=19:00&showtime_id=2549950&product_type=show&seats=CTR%2FLT_REAR_MEZZ-J113,CTR%2FLT_REAR_MEZZ-J115"
       },
       "deal": false
      },
@@ -27299,7 +27711,7 @@ window.TM_TODAYTIX = {
       "high": 423,
       "secs": {
        "mezz": 97,
-       "orch": 311
+       "orch": 423
       },
       "best": {
        "sec": "mezz",
@@ -27567,7 +27979,7 @@ window.TM_TODAYTIX = {
      "2027-03-18 7:30 PM": {
       "low": 77,
       "med": 97,
-      "high": 311,
+      "high": 160,
       "secs": {
        "mezz": 77
       },
@@ -27640,8 +28052,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-12",
@@ -27655,7 +28067,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-26",
     "to": "2027-06-03",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "now-you-see-me-live": {
@@ -27663,23 +28075,23 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/48040-now-you-see-me-live",
    "perfs": {
     "2027-01-01 7:00 PM": {
-     "low": 89,
-     "med": 140,
+     "low": 140,
+     "med": 175,
      "high": 257,
      "secs": {
-      "mezz": 89,
-      "orch": 99
+      "mezz": 140,
+      "orch": 257
      },
      "best": {
       "sec": "mezz",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_RIGHT-O24,MEZZANINE_RIGHT-O22"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_LEFT-J5,MEZZANINE_LEFT-J7"
      },
      "deal": false
     },
     "2027-01-02 11:00 AM": {
      "low": 69,
-     "med": 130,
+     "med": 112,
      "high": 257,
      "secs": {
       "mezz": 69,
@@ -27687,44 +28099,44 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_RIGHT-J20,MEZZANINE_RIGHT-J18"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_LEFT-M19,MEZZANINE_LEFT-M17"
      },
      "deal": false
     },
     "2027-01-02 3:00 PM": {
-     "low": 89,
+     "low": 112,
      "med": 179,
      "high": 297,
      "secs": {
-      "mezz": 89,
+      "mezz": 112,
       "orch": 112
      },
      "best": {
       "sec": "mezz",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-T1,MEZZANINE_LEFT-T3"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-Q19,MEZZANINE_LEFT-Q17"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
-     "low": 79,
+     "low": 112,
      "med": 162,
      "high": 291,
      "secs": {
-      "mezz": 79,
+      "mezz": 112,
       "orch": 140
      },
      "best": {
       "sec": "mezz",
-      "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-S21,MEZZANINE_LEFT-S19"
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-N19,MEZZANINE_LEFT-N17"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
      "low": 99,
-     "med": 152,
+     "med": 185,
      "high": 335,
      "secs": {
       "mezz": 99,
@@ -27732,8 +28144,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-03&slot=15:00&showtime_id=2549901&product_type=show&seats=MEZZANINE_LEFT-N23,MEZZANINE_LEFT-N25"
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-03&slot=15:00&showtime_id=2549901&product_type=show&seats=MEZZANINE_LEFT-O17,MEZZANINE_LEFT-O19"
      },
      "deal": false
     }
@@ -27741,17 +28153,17 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 89,
-      "med": 140,
+      "low": 140,
+      "med": 175,
       "high": 257,
       "secs": {
-       "mezz": 89,
-       "orch": 99
+       "mezz": 140,
+       "orch": 257
       },
       "best": {
        "sec": "mezz",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_CENTER-O110"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_LEFT-B17"
       },
       "deal": false
      },
@@ -27765,38 +28177,38 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_RIGHT-J20"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_LEFT-M19"
       },
       "deal": false
      },
      "2027-01-02 3:00 PM": {
-      "low": 89,
-      "med": 156,
+      "low": 112,
+      "med": 179,
       "high": 297,
       "secs": {
-       "mezz": 89,
+       "mezz": 112,
        "orch": 112
       },
       "best": {
        "sec": "mezz",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-T1"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-O17"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 69,
+      "low": 79,
       "med": 140,
       "high": 291,
       "secs": {
-       "orch": 69,
-       "mezz": 79
+       "mezz": 79,
+       "orch": 99
       },
       "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=ORCHESTRA_RIGHT-J26"
+       "sec": "mezz",
+       "row": "S",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=1&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_RIGHT-S22"
       },
       "deal": false
      },
@@ -27818,23 +28230,23 @@ window.TM_TODAYTIX = {
     },
     "2": {
      "2027-01-01 7:00 PM": {
-      "low": 89,
-      "med": 140,
+      "low": 140,
+      "med": 175,
       "high": 257,
       "secs": {
-       "mezz": 89,
-       "orch": 99
+       "mezz": 140,
+       "orch": 257
       },
       "best": {
        "sec": "mezz",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_RIGHT-O24,MEZZANINE_RIGHT-O22"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_LEFT-J5,MEZZANINE_LEFT-J7"
       },
       "deal": false
      },
      "2027-01-02 11:00 AM": {
       "low": 69,
-      "med": 130,
+      "med": 112,
       "high": 257,
       "secs": {
        "mezz": 69,
@@ -27842,44 +28254,44 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_RIGHT-J20,MEZZANINE_RIGHT-J18"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_LEFT-M19,MEZZANINE_LEFT-M17"
       },
       "deal": false
      },
      "2027-01-02 3:00 PM": {
-      "low": 89,
+      "low": 112,
       "med": 179,
       "high": 297,
       "secs": {
-       "mezz": 89,
+       "mezz": 112,
        "orch": 112
       },
       "best": {
        "sec": "mezz",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-T1,MEZZANINE_LEFT-T3"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-Q19,MEZZANINE_LEFT-Q17"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 79,
+      "low": 112,
       "med": 162,
       "high": 291,
       "secs": {
-       "mezz": 79,
+       "mezz": 112,
        "orch": 140
       },
       "best": {
        "sec": "mezz",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-S21,MEZZANINE_LEFT-S19"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-N19,MEZZANINE_LEFT-N17"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 99,
-      "med": 152,
+      "med": 185,
       "high": 335,
       "secs": {
        "mezz": 99,
@@ -27887,76 +28299,61 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-03&slot=15:00&showtime_id=2549901&product_type=show&seats=MEZZANINE_LEFT-N23,MEZZANINE_LEFT-N25"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=2&date=2027-01-03&slot=15:00&showtime_id=2549901&product_type=show&seats=MEZZANINE_LEFT-O17,MEZZANINE_LEFT-O19"
       },
       "deal": false
      }
     },
     "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 112,
-      "med": 152,
-      "high": 257,
-      "secs": {
-       "mezz": 112,
-       "orch": 130
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-01&slot=19:00&showtime_id=2549897&product_type=show&seats=MEZZANINE_CENTER-N104,MEZZANINE_CENTER-N101,MEZZANINE_CENTER-N102,MEZZANINE_CENTER-N103"
-      },
-      "deal": false
-     },
      "2027-01-02 11:00 AM": {
       "low": 69,
-      "med": 130,
-      "high": 175,
+      "med": 112,
+      "high": 130,
       "secs": {
        "mezz": 69,
        "orch": 112
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_LEFT-K17,MEZZANINE_LEFT-K13,MEZZANINE_LEFT-K15,MEZZANINE_LEFT-K19"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=11:00&showtime_id=2549898&product_type=show&seats=MEZZANINE_LEFT-M19,MEZZANINE_LEFT-M13,MEZZANINE_LEFT-M15,MEZZANINE_LEFT-M17"
       },
       "deal": false
      },
      "2027-01-02 3:00 PM": {
-      "low": 130,
-      "med": 185,
+      "low": 112,
+      "med": 179,
       "high": 297,
       "secs": {
-       "mezz": 130,
+       "mezz": 112,
        "orch": 179
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_RIGHT-K18,MEZZANINE_RIGHT-K14,MEZZANINE_RIGHT-K16,MEZZANINE_RIGHT-K20"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=15:00&showtime_id=2549899&product_type=show&seats=MEZZANINE_LEFT-Q19,MEZZANINE_LEFT-Q13,MEZZANINE_LEFT-Q15,MEZZANINE_LEFT-Q17"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 79,
+      "low": 112,
       "med": 162,
       "high": 291,
       "secs": {
-       "mezz": 79,
+       "mezz": 112,
        "orch": 140
       },
       "best": {
        "sec": "mezz",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-S21,MEZZANINE_LEFT-S19,MEZZANINE_LEFT-S23,MEZZANINE_LEFT-S25"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48040&qt=4&date=2027-01-02&slot=19:30&showtime_id=2549900&product_type=show&seats=MEZZANINE_LEFT-N19,MEZZANINE_LEFT-N13,MEZZANINE_LEFT-N15,MEZZANINE_LEFT-N17"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
       "low": 99,
-      "med": 152,
+      "med": 185,
       "high": 335,
       "secs": {
        "mezz": 99,
@@ -27973,8 +28370,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -27984,17 +28381,17 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/48284-its-a-wonderful-life-the-live-radio-play",
    "perfs": {
     "2027-01-02 1:00 PM": {
-     "low": 86,
+     "low": 112,
      "med": 189,
      "high": 335,
      "secs": {
-      "mezz": 86,
+      "mezz": 112,
       "orch": 122
      },
      "best": {
       "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=2&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=LEFT_MEZZANINE-H13,LEFT_MEZZANINE-H15"
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=2&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=CENTER_MEZZANINE-L104,CENTER_MEZZANINE-L105"
      },
      "deal": true
     },
@@ -28033,7 +28430,7 @@ window.TM_TODAYTIX = {
     "1": {
      "2027-01-02 1:00 PM": {
       "low": 86,
-      "med": 166,
+      "med": 172,
       "high": 335,
       "secs": {
        "mezz": 86,
@@ -28063,33 +28460,33 @@ window.TM_TODAYTIX = {
      },
      "2027-01-03 1:00 PM": {
       "low": 97,
-      "med": 172,
+      "med": 189,
       "high": 335,
       "secs": {
-       "orch": 97,
-       "mezz": 97
+       "mezz": 97,
+       "orch": 172
       },
       "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=1&date=2027-01-03&slot=13:00&showtime_id=2555595&product_type=show&seats=RIGHT_ORCHESTRA-H16"
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=1&date=2027-01-03&slot=13:00&showtime_id=2555595&product_type=show&seats=LEFT_MEZZANINE-F13"
       },
       "deal": true
      }
     },
     "2": {
      "2027-01-02 1:00 PM": {
-      "low": 86,
+      "low": 112,
       "med": 189,
       "high": 335,
       "secs": {
-       "mezz": 86,
+       "mezz": 112,
        "orch": 122
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=2&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=LEFT_MEZZANINE-H13,LEFT_MEZZANINE-H15"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=2&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=CENTER_MEZZANINE-L104,CENTER_MEZZANINE-L105"
       },
       "deal": true
      },
@@ -28136,7 +28533,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=4&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R5,LEFT_ORCHESTRA-R7,LEFT_ORCHESTRA-R9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=4&date=2027-01-02&slot=13:00&showtime_id=2555593&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R9,LEFT_ORCHESTRA-R13,LEFT_ORCHESTRA-R15"
       },
       "deal": true
      },
@@ -28156,17 +28553,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-03 1:00 PM": {
-      "low": 112,
+      "low": 122,
       "med": 189,
       "high": 335,
       "secs": {
-       "mezz": 112,
+       "mezz": 122,
        "orch": 172
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=4&date=2027-01-03&slot=13:00&showtime_id=2555595&product_type=show&seats=RIGHT_MEZZANINE-L12,RIGHT_MEZZANINE-L8,RIGHT_MEZZANINE-L10,RIGHT_MEZZANINE-L14"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48284&qt=4&date=2027-01-03&slot=13:00&showtime_id=2555595&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D5,LEFT_MEZZANINE-D7,LEFT_MEZZANINE-D9"
       },
       "deal": true
      }
@@ -28174,8 +28571,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -28185,47 +28582,47 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/46738-inter-alia-on-broadway",
    "perfs": {
     "2027-01-02 1:00 PM": {
-     "low": 67,
+     "low": 82,
      "med": 134,
      "high": 380,
      "secs": {
-      "mezz": 67,
+      "mezz": 82,
       "orch": 97
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=CENTER_MEZZANINE-L111,CENTER_MEZZANINE-L112"
-     },
-     "deal": true
-    },
-    "2027-01-02 7:00 PM": {
-     "low": 67,
-     "med": 134,
-     "high": 447,
-     "secs": {
-      "mezz": 67,
-      "orch": 134
      },
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=LEFT_MEZZANINE-H11,LEFT_MEZZANINE-H9"
+     },
+     "deal": true
+    },
+    "2027-01-02 7:00 PM": {
+     "low": 87,
+     "med": 156,
+     "high": 447,
+     "secs": {
+      "mezz": 87,
+      "orch": 134
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=CENTER_MEZZANINE-K112,CENTER_MEZZANINE-K113"
      },
      "deal": true
     },
     "2027-01-03 1:00 PM": {
-     "low": 63,
-     "med": 134,
+     "low": 87,
+     "med": 156,
      "high": 380,
      "secs": {
-      "mezz": 63,
-      "orch": 97
+      "mezz": 87,
+      "orch": 134
      },
      "best": {
       "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=LEFT_MEZZANINE-L13,LEFT_MEZZANINE-L15"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=LEFT_MEZZANINE-E17,LEFT_MEZZANINE-E15"
      },
      "deal": true
     },
@@ -28240,7 +28637,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J17"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19"
      },
      "deal": true
     },
@@ -28255,13 +28652,13 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L103,CENTER_MEZZANINE-L102"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L104,CENTER_MEZZANINE-L103"
      },
      "deal": true
     },
     "2027-01-06 1:00 PM": {
      "low": 67,
-     "med": 134,
+     "med": 156,
      "high": 479,
      "secs": {
       "mezz": 67,
@@ -28300,13 +28697,13 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=LEFT_MEZZANINE-H25,LEFT_MEZZANINE-H23"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=LEFT_MEZZANINE-H25,LEFT_MEZZANINE-H27"
      },
      "deal": true
     },
     "2027-01-08 7:00 PM": {
      "low": 67,
-     "med": 134,
+     "med": 156,
      "high": 479,
      "secs": {
       "mezz": 67,
@@ -28329,8 +28726,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-K15,LEFT_MEZZANINE-K13"
      },
      "deal": true
     },
@@ -28408,22 +28805,37 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-13&slot=19:00&showtime_id=2457782&product_type=show&seats=LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H17"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 63,
+     "med": 134,
+     "high": 447,
+     "secs": {
+      "mezz": 63,
+      "orch": 134
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-14&slot=19:00&showtime_id=2457783&product_type=show&seats=RIGHT_MEZZANINE-L24,RIGHT_MEZZANINE-L22"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
      "2027-01-02 1:00 PM": {
-      "low": 63,
-      "med": 134,
+      "low": 82,
+      "med": 156,
       "high": 380,
       "secs": {
-       "mezz": 63,
+       "mezz": 82,
        "orch": 97
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=LEFT_MEZZANINE-K21"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=LEFT_MEZZANINE-H11"
       },
       "deal": true
      },
@@ -28453,7 +28865,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=LEFT_MEZZANINE-L13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=RIGHT_MEZZANINE-L16"
       },
       "deal": true
      },
@@ -28463,12 +28875,12 @@ window.TM_TODAYTIX = {
       "high": 447,
       "secs": {
        "mezz": 63,
-       "orch": 97
+       "orch": 134
       },
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J21"
       },
       "deal": true
      },
@@ -28483,7 +28895,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L104"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L105"
       },
       "deal": true
      },
@@ -28534,7 +28946,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:00 PM": {
       "low": 67,
-      "med": 134,
+      "med": 156,
       "high": 479,
       "secs": {
        "mezz": 67,
@@ -28573,7 +28985,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-09&slot=19:00&showtime_id=2457778&product_type=show&seats=RIGHT_MEZZANINE-L22"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-09&slot=19:00&showtime_id=2457778&product_type=show&seats=LEFT_MEZZANINE-L17"
       },
       "deal": true
      },
@@ -28618,7 +29030,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-13&slot=13:00&showtime_id=2457781&product_type=show&seats=LEFT_MEZZANINE-H25"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-13&slot=13:00&showtime_id=2457781&product_type=show&seats=LEFT_MEZZANINE-H23"
       },
       "deal": true
      },
@@ -28628,7 +29040,7 @@ window.TM_TODAYTIX = {
       "high": 447,
       "secs": {
        "mezz": 63,
-       "orch": 134
+       "orch": 156
       },
       "best": {
        "sec": "mezz",
@@ -28636,51 +29048,66 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-13&slot=19:00&showtime_id=2457782&product_type=show&seats=LEFT_MEZZANINE-L17"
       },
       "deal": true
-     }
-    },
-    "2": {
-     "2027-01-02 1:00 PM": {
-      "low": 67,
-      "med": 134,
-      "high": 380,
-      "secs": {
-       "mezz": 67,
-       "orch": 97
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=CENTER_MEZZANINE-L111,CENTER_MEZZANINE-L112"
-      },
-      "deal": true
      },
-     "2027-01-02 7:00 PM": {
-      "low": 67,
+     "2027-01-14 7:00 PM": {
+      "low": 63,
       "med": 134,
       "high": 447,
       "secs": {
-       "mezz": 67,
+       "mezz": 63,
        "orch": 134
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H19"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=1&date=2027-01-14&slot=19:00&showtime_id=2457783&product_type=show&seats=LEFT_MEZZANINE-L17"
       },
       "deal": true
-     },
-     "2027-01-03 1:00 PM": {
-      "low": 63,
+     }
+    },
+    "2": {
+     "2027-01-02 1:00 PM": {
+      "low": 82,
       "med": 134,
       "high": 380,
       "secs": {
-       "mezz": 63,
+       "mezz": 82,
        "orch": 97
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=LEFT_MEZZANINE-L13,LEFT_MEZZANINE-L15"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=LEFT_MEZZANINE-H11,LEFT_MEZZANINE-H9"
+      },
+      "deal": true
+     },
+     "2027-01-02 7:00 PM": {
+      "low": 87,
+      "med": 156,
+      "high": 447,
+      "secs": {
+       "mezz": 87,
+       "orch": 134
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=CENTER_MEZZANINE-K112,CENTER_MEZZANINE-K113"
+      },
+      "deal": true
+     },
+     "2027-01-03 1:00 PM": {
+      "low": 87,
+      "med": 156,
+      "high": 380,
+      "secs": {
+       "mezz": 87,
+       "orch": 134
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=13:00&showtime_id=2457770&product_type=show&seats=LEFT_MEZZANINE-E17,LEFT_MEZZANINE-E15"
       },
       "deal": true
      },
@@ -28695,7 +29122,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J17"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19"
       },
       "deal": true
      },
@@ -28710,13 +29137,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L103,CENTER_MEZZANINE-L102"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L104,CENTER_MEZZANINE-L103"
       },
       "deal": true
      },
      "2027-01-06 1:00 PM": {
       "low": 67,
-      "med": 134,
+      "med": 156,
       "high": 479,
       "secs": {
        "mezz": 67,
@@ -28755,13 +29182,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=LEFT_MEZZANINE-H25,LEFT_MEZZANINE-H23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=LEFT_MEZZANINE-H25,LEFT_MEZZANINE-H27"
       },
       "deal": true
      },
      "2027-01-08 7:00 PM": {
       "low": 67,
-      "med": 134,
+      "med": 156,
       "high": 479,
       "secs": {
        "mezz": 67,
@@ -28784,8 +29211,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-K15,LEFT_MEZZANINE-K13"
       },
       "deal": true
      },
@@ -28863,21 +29290,36 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-13&slot=19:00&showtime_id=2457782&product_type=show&seats=LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H17"
       },
       "deal": true
-     }
-    },
-    "4": {
-     "2027-01-02 1:00 PM": {
-      "low": 82,
-      "med": 179,
-      "high": 380,
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 134,
+      "high": 447,
       "secs": {
-       "mezz": 82,
+       "mezz": 63,
        "orch": 134
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=LEFT_MEZZANINE-H7,LEFT_MEZZANINE-H5,LEFT_MEZZANINE-H9,LEFT_MEZZANINE-H11"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=2&date=2027-01-14&slot=19:00&showtime_id=2457783&product_type=show&seats=RIGHT_MEZZANINE-L24,RIGHT_MEZZANINE-L22"
+      },
+      "deal": true
+     }
+    },
+    "4": {
+     "2027-01-02 1:00 PM": {
+      "low": 122,
+      "med": 179,
+      "high": 380,
+      "secs": {
+       "mezz": 122,
+       "orch": 134
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-02&slot=13:00&showtime_id=2457768&product_type=show&seats=CENTER_MEZZANINE-F110,CENTER_MEZZANINE-F109,CENTER_MEZZANINE-F111,CENTER_MEZZANINE-F112"
       },
       "deal": true
      },
@@ -28891,8 +29333,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=CENTER_MEZZANINE-J112,CENTER_MEZZANINE-J111,CENTER_MEZZANINE-J113,CENTER_MEZZANINE-J114"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-02&slot=19:00&showtime_id=2457769&product_type=show&seats=RIGHT_MEZZANINE-G16,RIGHT_MEZZANINE-G14,RIGHT_MEZZANINE-G18,RIGHT_MEZZANINE-G20"
       },
       "deal": true
      },
@@ -28922,7 +29364,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J15,LEFT_MEZZANINE-J17,LEFT_MEZZANINE-J21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-03&slot=19:00&showtime_id=2457771&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J23,LEFT_MEZZANINE-J25"
       },
       "deal": true
      },
@@ -28936,14 +29378,14 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=CENTER_MEZZANINE-L103,CENTER_MEZZANINE-L101,CENTER_MEZZANINE-L102,CENTER_MEZZANINE-L104"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-05&slot=19:00&showtime_id=2457772&product_type=show&seats=LEFT_MEZZANINE-H23,LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H25"
       },
       "deal": true
      },
      "2027-01-06 1:00 PM": {
       "low": 67,
-      "med": 134,
+      "med": 156,
       "high": 479,
       "secs": {
        "mezz": 67,
@@ -28959,7 +29401,7 @@ window.TM_TODAYTIX = {
      "2027-01-06 7:00 PM": {
       "low": 67,
       "med": 134,
-      "high": 324,
+      "high": 201,
       "secs": {
        "mezz": 67,
        "orch": 134
@@ -28967,7 +29409,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-06&slot=19:00&showtime_id=2457774&product_type=show&seats=LEFT_MEZZANINE-H23,LEFT_MEZZANINE-H17,LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-06&slot=19:00&showtime_id=2457774&product_type=show&seats=LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H17,LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H23"
       },
       "deal": true
      },
@@ -28982,7 +29424,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=LEFT_MEZZANINE-K21,LEFT_MEZZANINE-K17,LEFT_MEZZANINE-K19,LEFT_MEZZANINE-K23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-07&slot=19:00&showtime_id=2457775&product_type=show&seats=RIGHT_MEZZANINE-K24,RIGHT_MEZZANINE-K20,RIGHT_MEZZANINE-K22,RIGHT_MEZZANINE-K26"
       },
       "deal": true
      },
@@ -29011,8 +29453,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-J21,LEFT_MEZZANINE-J17,LEFT_MEZZANINE-J19,LEFT_MEZZANINE-J23"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-09&slot=13:00&showtime_id=2457777&product_type=show&seats=LEFT_MEZZANINE-K15,LEFT_MEZZANINE-K9,LEFT_MEZZANINE-K11,LEFT_MEZZANINE-K13"
       },
       "deal": true
      },
@@ -29064,7 +29506,7 @@ window.TM_TODAYTIX = {
      "2027-01-13 1:00 PM": {
       "low": 67,
       "med": 122,
-      "high": 324,
+      "high": 201,
       "secs": {
        "mezz": 67,
        "orch": 134
@@ -29090,13 +29532,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-13&slot=19:00&showtime_id=2457782&product_type=show&seats=LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H17,LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H23"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 67,
+      "med": 156,
+      "high": 201,
+      "secs": {
+       "mezz": 67,
+       "orch": 156
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46738&qt=4&date=2027-01-14&slot=19:00&showtime_id=2457783&product_type=show&seats=LEFT_MEZZANINE-H21,LEFT_MEZZANINE-H17,LEFT_MEZZANINE-H19,LEFT_MEZZANINE-H23"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -29129,23 +29586,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-H12,MEZZ-H10"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-J12,MEZZ-J10"
      },
      "deal": false
     },
     "2027-02-17 8:00 PM": {
-     "low": 82,
-     "med": 140,
+     "low": 140,
+     "med": 189,
      "high": 189,
      "secs": {
-      "mezz": 82,
+      "mezz": 140,
       "orch": 140
      },
      "best": {
       "sec": "mezz",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-L11,MEZZ-L13"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-H14,MEZZ-H12"
      },
      "deal": false
     },
@@ -29188,8 +29645,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-20&slot=20:00&showtime_id=2600064&product_type=show&seats=MEZZ-H8,MEZZ-H6"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-20&slot=20:00&showtime_id=2600064&product_type=show&seats=MEZZ-J7,MEZZ-J9"
      },
      "deal": false
     },
@@ -29279,7 +29736,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-02&slot=19:00&showtime_id=2600074&product_type=show&seats=MEZZ-M12,MEZZ-M10"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-02&slot=19:00&showtime_id=2600074&product_type=show&seats=MEZZ-M13,MEZZ-M15"
      },
      "deal": false
     },
@@ -29324,7 +29781,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-04&slot=19:00&showtime_id=2600077&product_type=show&seats=MEZZ-M13,MEZZ-M15"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-04&slot=19:00&showtime_id=2600077&product_type=show&seats=MEZZ-M14,MEZZ-M12"
      },
      "deal": false
     },
@@ -29397,7 +29854,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-09&slot=19:00&showtime_id=2600082&product_type=show&seats=MEZZ-K10,MEZZ-K12"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-09&slot=19:00&showtime_id=2600082&product_type=show&seats=MEZZ-K12,MEZZ-K10"
      },
      "deal": false
     },
@@ -29471,8 +29928,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-13&slot=14:00&showtime_id=2600087&product_type=show&seats=ORCH-J16,ORCH-J18"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-13&slot=14:00&showtime_id=2600087&product_type=show&seats=ORCH-K15,ORCH-K17"
      },
      "deal": false
     },
@@ -29502,7 +29959,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-14&slot=15:00&showtime_id=2610802&product_type=show&seats=MEZZ-K120,MEZZ-K121"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-14&slot=15:00&showtime_id=2610802&product_type=show&seats=MEZZ-K112,MEZZ-K111"
      },
      "deal": false
     },
@@ -29692,7 +30149,7 @@ window.TM_TODAYTIX = {
      "high": 338,
      "secs": {
       "mezz": 141,
-      "orch": 179
+      "orch": 201
      },
      "best": {
       "sec": "mezz",
@@ -29842,7 +30299,7 @@ window.TM_TODAYTIX = {
      "high": 312,
      "secs": {
       "mezz": 126,
-      "orch": 158
+      "orch": 189
      },
      "best": {
       "sec": "mezz",
@@ -30326,8 +30783,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-02&slot=15:00&showtime_id=2600144&product_type=show&seats=MEZZ-K11,MEZZ-K13"
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-02&slot=15:00&showtime_id=2600144&product_type=show&seats=MEZZ-L7,MEZZ-L9"
      },
      "deal": false
     },
@@ -30342,7 +30799,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-04&slot=19:00&showtime_id=2600145&product_type=show&seats=MEZZ-K7,MEZZ-K9"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-04&slot=19:00&showtime_id=2600145&product_type=show&seats=MEZZ-K8,MEZZ-K6"
      },
      "deal": false
     },
@@ -30395,32 +30852,31 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-02-12 8:00 PM": {
-      "low": 126,
-      "med": 189,
+      "low": 189,
+      "med": 312,
       "high": 312,
       "secs": {
-       "mezz": 126,
        "orch": 189
       },
       "best": {
-       "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-12&slot=20:00&showtime_id=2600055&product_type=show&seats=MEZZ-K102"
+       "sec": "orch",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-12&slot=20:00&showtime_id=2600055&product_type=show&seats=ORCH-F17"
       },
       "deal": false
      },
      "2027-02-13 2:00 PM": {
-      "low": 126,
+      "low": 158,
       "med": 189,
       "high": 338,
       "secs": {
-       "orch": 126,
+       "orch": 158,
        "mezz": 189
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-13&slot=14:00&showtime_id=2600056&product_type=show&seats=ORCH-N20"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-13&slot=14:00&showtime_id=2600056&product_type=show&seats=ORCH-M13"
       },
       "deal": false
      },
@@ -30480,13 +30936,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-L11"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-L7"
       },
       "deal": false
      },
      "2027-02-18 8:00 PM": {
       "low": 82,
-      "med": 140,
+      "med": 189,
       "high": 205,
       "secs": {
        "mezz": 82,
@@ -30614,8 +31070,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-25&slot=20:00&showtime_id=2600069&product_type=show&seats=ORCH-N17"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=1&date=2027-02-25&slot=20:00&showtime_id=2600069&product_type=show&seats=ORCH-O26"
       },
       "deal": false
      }
@@ -30645,23 +31101,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-H12,MEZZ-H10"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-J12,MEZZ-J10"
       },
       "deal": false
      },
      "2027-02-17 8:00 PM": {
-      "low": 82,
-      "med": 140,
+      "low": 140,
+      "med": 189,
       "high": 189,
       "secs": {
-       "mezz": 82,
+       "mezz": 140,
        "orch": 140
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-L11,MEZZ-L13"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-H14,MEZZ-H12"
       },
       "deal": false
      },
@@ -30704,8 +31160,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-20&slot=20:00&showtime_id=2600064&product_type=show&seats=MEZZ-H8,MEZZ-H6"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-02-20&slot=20:00&showtime_id=2600064&product_type=show&seats=MEZZ-J7,MEZZ-J9"
       },
       "deal": false
      },
@@ -30795,7 +31251,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-02&slot=19:00&showtime_id=2600074&product_type=show&seats=MEZZ-M12,MEZZ-M10"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-02&slot=19:00&showtime_id=2600074&product_type=show&seats=MEZZ-M13,MEZZ-M15"
       },
       "deal": false
      },
@@ -30840,7 +31296,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-04&slot=19:00&showtime_id=2600077&product_type=show&seats=MEZZ-M13,MEZZ-M15"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-04&slot=19:00&showtime_id=2600077&product_type=show&seats=MEZZ-M14,MEZZ-M12"
       },
       "deal": false
      },
@@ -30913,7 +31369,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-09&slot=19:00&showtime_id=2600082&product_type=show&seats=MEZZ-K10,MEZZ-K12"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-09&slot=19:00&showtime_id=2600082&product_type=show&seats=MEZZ-K12,MEZZ-K10"
       },
       "deal": false
      },
@@ -30987,8 +31443,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-13&slot=14:00&showtime_id=2600087&product_type=show&seats=ORCH-J16,ORCH-J18"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-13&slot=14:00&showtime_id=2600087&product_type=show&seats=ORCH-K15,ORCH-K17"
       },
       "deal": false
      },
@@ -31018,7 +31474,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-14&slot=15:00&showtime_id=2610802&product_type=show&seats=MEZZ-K120,MEZZ-K121"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-03-14&slot=15:00&showtime_id=2610802&product_type=show&seats=MEZZ-K112,MEZZ-K111"
       },
       "deal": false
      },
@@ -31208,7 +31664,7 @@ window.TM_TODAYTIX = {
       "high": 338,
       "secs": {
        "mezz": 141,
-       "orch": 179
+       "orch": 201
       },
       "best": {
        "sec": "mezz",
@@ -31358,7 +31814,7 @@ window.TM_TODAYTIX = {
       "high": 312,
       "secs": {
        "mezz": 126,
-       "orch": 158
+       "orch": 189
       },
       "best": {
        "sec": "mezz",
@@ -31842,8 +32298,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-02&slot=15:00&showtime_id=2600144&product_type=show&seats=MEZZ-K11,MEZZ-K13"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-02&slot=15:00&showtime_id=2600144&product_type=show&seats=MEZZ-L7,MEZZ-L9"
       },
       "deal": false
      },
@@ -31858,7 +32314,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-04&slot=19:00&showtime_id=2600145&product_type=show&seats=MEZZ-K7,MEZZ-K9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=2&date=2027-05-04&slot=19:00&showtime_id=2600145&product_type=show&seats=MEZZ-K8,MEZZ-K6"
       },
       "deal": false
      },
@@ -31934,21 +32390,21 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=4&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-J10,MEZZ-J6,MEZZ-J8,MEZZ-J12"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=4&date=2027-02-17&slot=14:00&showtime_id=2600059&product_type=show&seats=MEZZ-J8,MEZZ-J6,MEZZ-J10,MEZZ-J12"
       },
       "deal": false
      },
      "2027-02-17 8:00 PM": {
-      "low": 82,
+      "low": 140,
       "med": 189,
       "high": 189,
       "secs": {
-       "mezz": 82
+       "mezz": 140
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=4&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-L11,MEZZ-L13,MEZZ-L9,MEZZ-L7"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48329&qt=4&date=2027-02-17&slot=20:00&showtime_id=2600060&product_type=show&seats=MEZZ-H14,MEZZ-H8,MEZZ-H10,MEZZ-H12"
       },
       "deal": false
      },
@@ -32044,8 +32500,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-12",
@@ -32059,7 +32515,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-26",
     "to": "2027-05-06",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "warriors": {
@@ -32080,20 +32536,6 @@ window.TM_TODAYTIX = {
      },
      "deal": false
     },
-    "2027-03-13 8:00 PM": {
-     "low": 599,
-     "med": 599,
-     "high": 599,
-     "secs": {
-      "mezz": 599
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-13&slot=20:00&showtime_id=2573894&product_type=show&seats=FMEZZL-B5,FMEZZL-B7"
-     },
-     "deal": false
-    },
     "2027-03-16 8:00 PM": {
      "low": 394,
      "med": 502,
@@ -32104,7 +32546,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-16&slot=20:00&showtime_id=2573895&product_type=show&seats=FMEZZC-C108,FMEZZC-C107"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-16&slot=20:00&showtime_id=2573895&product_type=show&seats=FMEZZC-C106,FMEZZC-C105"
      },
      "deal": false
     },
@@ -32132,21 +32574,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-18&slot=20:00&showtime_id=2573897&product_type=show&seats=FMEZZC-A104,FMEZZC-A103"
-     },
-     "deal": false
-    },
-    "2027-03-19 8:00 PM": {
-     "low": 549,
-     "med": 549,
-     "high": 549,
-     "secs": {
-      "mezz": 549
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-19&slot=20:00&showtime_id=2573898&product_type=show&seats=FMEZZL-B5,FMEZZL-B7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-18&slot=20:00&showtime_id=2573897&product_type=show&seats=FMEZZC-A105,FMEZZC-A106"
      },
      "deal": false
     },
@@ -32181,7 +32609,7 @@ window.TM_TODAYTIX = {
     "2027-03-23 8:00 PM": {
      "low": 394,
      "med": 394,
-     "high": 502,
+     "high": 394,
      "secs": {
       "orch": 394,
       "mezz": 394
@@ -32190,20 +32618,6 @@ window.TM_TODAYTIX = {
       "sec": "orch",
       "row": "N",
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-23&slot=20:00&showtime_id=2573901&product_type=show&seats=ORCHC-N105,ORCHC-N106"
-     },
-     "deal": false
-    },
-    "2027-03-24 2:00 PM": {
-     "low": 366,
-     "med": 366,
-     "high": 366,
-     "secs": {
-      "orch": 366
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-24&slot=14:00&showtime_id=2573902&product_type=show&seats=ORCHL-N5,ORCHL-N7"
      },
      "deal": false
     },
@@ -32260,7 +32674,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=14:00&showtime_id=2573906&product_type=show&seats=FMEZZC-C106,FMEZZC-C105"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=14:00&showtime_id=2573906&product_type=show&seats=FMEZZC-C107,FMEZZC-C106"
      },
      "deal": false
     },
@@ -32274,7 +32688,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=20:00&showtime_id=2573907&product_type=show&seats=FMEZZC-C108,FMEZZC-C107"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=20:00&showtime_id=2573907&product_type=show&seats=FMEZZC-C107,FMEZZC-C106"
      },
      "deal": false
     },
@@ -32309,17 +32723,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-03-31 8:00 PM": {
-     "low": 189,
+     "low": 267,
      "med": 366,
      "high": 476,
      "secs": {
-      "mezz": 189,
+      "mezz": 267,
       "orch": 366
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-31&slot=20:00&showtime_id=2573910&product_type=show&seats=MMEZZL-F117,MMEZZL-F115"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-31&slot=20:00&showtime_id=2573910&product_type=show&seats=FMEZZL-D15,FMEZZL-D13"
      },
      "deal": false
     },
@@ -32384,27 +32798,26 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-04-04 3:00 PM": {
-     "low": 450,
+     "low": 201,
      "med": 450,
      "high": 549,
      "secs": {
-      "orch": 450,
+      "orch": 201,
       "mezz": 450
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-04&slot=15:00&showtime_id=2573915&product_type=show&seats=ORCHC-N108,ORCHC-N107"
+      "row": "X",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-04&slot=15:00&showtime_id=2573915&product_type=show&seats=ORCHR-X16,ORCHR-X18"
      },
      "deal": false
     },
     "2027-04-06 7:00 PM": {
      "low": 189,
-     "med": 278,
+     "med": 394,
      "high": 502,
      "secs": {
-      "mezz": 189,
-      "orch": 256
+      "mezz": 189
      },
      "best": {
       "sec": "mezz",
@@ -32483,7 +32896,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-11&slot=15:00&showtime_id=2573921&product_type=show&seats=ORCHC-N107,ORCHC-N106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-11&slot=15:00&showtime_id=2573921&product_type=show&seats=ORCHL-N5,ORCHL-N3"
      },
      "deal": false
     },
@@ -32760,7 +33173,7 @@ window.TM_TODAYTIX = {
     },
     "2027-04-29 7:00 PM": {
      "low": 189,
-     "med": 278,
+     "med": 394,
      "high": 502,
      "secs": {
       "mezz": 189,
@@ -33375,20 +33788,6 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-03-13 8:00 PM": {
-      "low": 599,
-      "med": 599,
-      "high": 599,
-      "secs": {
-       "mezz": 599
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=1&date=2027-03-13&slot=20:00&showtime_id=2573894&product_type=show&seats=FMEZZL-B5"
-      },
-      "deal": false
-     },
      "2027-03-16 8:00 PM": {
       "low": 394,
       "med": 394,
@@ -33509,20 +33908,6 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-03-13 8:00 PM": {
-      "low": 599,
-      "med": 599,
-      "high": 599,
-      "secs": {
-       "mezz": 599
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-13&slot=20:00&showtime_id=2573894&product_type=show&seats=FMEZZL-B5,FMEZZL-B7"
-      },
-      "deal": false
-     },
      "2027-03-16 8:00 PM": {
       "low": 394,
       "med": 502,
@@ -33533,7 +33918,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-16&slot=20:00&showtime_id=2573895&product_type=show&seats=FMEZZC-C108,FMEZZC-C107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-16&slot=20:00&showtime_id=2573895&product_type=show&seats=FMEZZC-C106,FMEZZC-C105"
       },
       "deal": false
      },
@@ -33561,21 +33946,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-18&slot=20:00&showtime_id=2573897&product_type=show&seats=FMEZZC-A104,FMEZZC-A103"
-      },
-      "deal": false
-     },
-     "2027-03-19 8:00 PM": {
-      "low": 549,
-      "med": 549,
-      "high": 549,
-      "secs": {
-       "mezz": 549
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-19&slot=20:00&showtime_id=2573898&product_type=show&seats=FMEZZL-B5,FMEZZL-B7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-18&slot=20:00&showtime_id=2573897&product_type=show&seats=FMEZZC-A105,FMEZZC-A106"
       },
       "deal": false
      },
@@ -33610,7 +33981,7 @@ window.TM_TODAYTIX = {
      "2027-03-23 8:00 PM": {
       "low": 394,
       "med": 394,
-      "high": 502,
+      "high": 394,
       "secs": {
        "orch": 394,
        "mezz": 394
@@ -33619,20 +33990,6 @@ window.TM_TODAYTIX = {
        "sec": "orch",
        "row": "N",
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-23&slot=20:00&showtime_id=2573901&product_type=show&seats=ORCHC-N105,ORCHC-N106"
-      },
-      "deal": false
-     },
-     "2027-03-24 2:00 PM": {
-      "low": 366,
-      "med": 366,
-      "high": 366,
-      "secs": {
-       "orch": 366
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-24&slot=14:00&showtime_id=2573902&product_type=show&seats=ORCHL-N5,ORCHL-N7"
       },
       "deal": false
      },
@@ -33689,7 +34046,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=14:00&showtime_id=2573906&product_type=show&seats=FMEZZC-C106,FMEZZC-C105"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=14:00&showtime_id=2573906&product_type=show&seats=FMEZZC-C107,FMEZZC-C106"
       },
       "deal": false
      },
@@ -33703,7 +34060,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=20:00&showtime_id=2573907&product_type=show&seats=FMEZZC-C108,FMEZZC-C107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-27&slot=20:00&showtime_id=2573907&product_type=show&seats=FMEZZC-C107,FMEZZC-C106"
       },
       "deal": false
      },
@@ -33738,17 +34095,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-03-31 8:00 PM": {
-      "low": 189,
+      "low": 267,
       "med": 366,
       "high": 476,
       "secs": {
-       "mezz": 189,
+       "mezz": 267,
        "orch": 366
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-31&slot=20:00&showtime_id=2573910&product_type=show&seats=MMEZZL-F117,MMEZZL-F115"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-03-31&slot=20:00&showtime_id=2573910&product_type=show&seats=FMEZZL-D15,FMEZZL-D13"
       },
       "deal": false
      },
@@ -33813,27 +34170,26 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-04 3:00 PM": {
-      "low": 450,
+      "low": 201,
       "med": 450,
       "high": 549,
       "secs": {
-       "orch": 450,
+       "orch": 201,
        "mezz": 450
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-04&slot=15:00&showtime_id=2573915&product_type=show&seats=ORCHC-N108,ORCHC-N107"
+       "row": "X",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-04&slot=15:00&showtime_id=2573915&product_type=show&seats=ORCHR-X16,ORCHR-X18"
       },
       "deal": false
      },
      "2027-04-06 7:00 PM": {
       "low": 189,
-      "med": 278,
+      "med": 394,
       "high": 502,
       "secs": {
-       "mezz": 189,
-       "orch": 256
+       "mezz": 189
       },
       "best": {
        "sec": "mezz",
@@ -33912,7 +34268,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-11&slot=15:00&showtime_id=2573921&product_type=show&seats=ORCHC-N107,ORCHC-N106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=2&date=2027-04-11&slot=15:00&showtime_id=2573921&product_type=show&seats=ORCHL-N5,ORCHL-N3"
       },
       "deal": false
      },
@@ -34189,7 +34545,7 @@ window.TM_TODAYTIX = {
      },
      "2027-04-29 7:00 PM": {
       "low": 189,
-      "med": 278,
+      "med": 394,
       "high": 502,
       "secs": {
        "mezz": 189,
@@ -34803,34 +35159,6 @@ window.TM_TODAYTIX = {
       },
       "deal": false
      },
-     "2027-03-16 8:00 PM": {
-      "low": 394,
-      "med": 394,
-      "high": 394,
-      "secs": {
-       "mezz": 394
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=4&date=2027-03-16&slot=20:00&showtime_id=2573895&product_type=show&seats=FMEZZC-C108,FMEZZC-C105,FMEZZC-C106,FMEZZC-C107"
-      },
-      "deal": false
-     },
-     "2027-03-18 8:00 PM": {
-      "low": 502,
-      "med": 502,
-      "high": 502,
-      "secs": {
-       "mezz": 502
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47283&qt=4&date=2027-03-18&slot=20:00&showtime_id=2573897&product_type=show&seats=FMEZZC-A104,FMEZZC-A103,FMEZZC-A105,FMEZZC-A106"
-      },
-      "deal": false
-     },
      "2027-03-20 2:00 PM": {
       "low": 476,
       "med": 476,
@@ -34877,8 +35205,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-10",
@@ -34892,7 +35220,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-24",
     "to": "2027-06-01",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "evita": {
@@ -35319,7 +35647,7 @@ window.TM_TODAYTIX = {
     },
     "2027-04-01 2:00 PM": {
      "low": 134,
-     "med": 211,
+     "med": 302,
      "high": 447,
      "secs": {
       "orch": 134,
@@ -35343,7 +35671,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "U",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-01&slot=19:30&showtime_id=2474838&product_type=show&seats=LEFT_ORCHESTRA-U25,LEFT_ORCHESTRA-U23"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-01&slot=19:30&showtime_id=2474838&product_type=show&seats=LEFT_ORCHESTRA-U23,LEFT_ORCHESTRA-U21"
      },
      "deal": false
     },
@@ -35453,24 +35781,24 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-04-09 7:00 PM": {
-     "low": 134,
+     "low": 179,
      "med": 335,
      "high": 476,
      "secs": {
-      "mezz": 134,
+      "mezz": 179,
       "orch": 189
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-09&slot=19:00&showtime_id=2474846&product_type=show&seats=LEFT_MEZZANINE-G31,LEFT_MEZZANINE-G29"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-09&slot=19:00&showtime_id=2474846&product_type=show&seats=CTR%2FRT_MEZZANINE-E116,CTR%2FRT_MEZZANINE-E115"
      },
      "deal": false
     },
     "2027-04-10 2:00 PM": {
      "low": 179,
      "med": 335,
-     "high": 476,
+     "high": 420,
      "secs": {
       "mezz": 179,
       "orch": 189
@@ -35583,7 +35911,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-16&slot=19:00&showtime_id=2474854&product_type=show&seats=LEFT_ORCHESTRA-Q29,LEFT_ORCHESTRA-Q27"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-16&slot=19:00&showtime_id=2474854&product_type=show&seats=LEFT_ORCHESTRA-Q31,LEFT_ORCHESTRA-Q33"
      },
      "deal": false
     },
@@ -35688,7 +36016,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-22&slot=19:30&showtime_id=2474861&product_type=show&seats=RIGHT_MEZZANINE-J16,RIGHT_MEZZANINE-J14"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-22&slot=19:30&showtime_id=2474861&product_type=show&seats=RIGHT_MEZZANINE-J24,RIGHT_MEZZANINE-J22"
      },
      "deal": false
     },
@@ -35988,7 +36316,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-05-09&slot=15:00&showtime_id=2474882&product_type=show&seats=LEFT_MEZZANINE-E47,LEFT_MEZZANINE-E45"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-05-09&slot=15:00&showtime_id=2474882&product_type=show&seats=LEFT_MEZZANINE-E49,LEFT_MEZZANINE-E51"
      },
      "deal": false
     },
@@ -36777,7 +37105,7 @@ window.TM_TODAYTIX = {
      },
      "2027-04-01 2:00 PM": {
       "low": 134,
-      "med": 211,
+      "med": 302,
       "high": 447,
       "secs": {
        "orch": 134,
@@ -36801,7 +37129,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-01&slot=19:30&showtime_id=2474838&product_type=show&seats=LEFT_ORCHESTRA-U25,LEFT_ORCHESTRA-U23"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-01&slot=19:30&showtime_id=2474838&product_type=show&seats=LEFT_ORCHESTRA-U23,LEFT_ORCHESTRA-U21"
       },
       "deal": false
      },
@@ -36911,24 +37239,24 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-09 7:00 PM": {
-      "low": 134,
+      "low": 179,
       "med": 335,
       "high": 476,
       "secs": {
-       "mezz": 134,
+       "mezz": 179,
        "orch": 189
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-09&slot=19:00&showtime_id=2474846&product_type=show&seats=LEFT_MEZZANINE-G31,LEFT_MEZZANINE-G29"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-09&slot=19:00&showtime_id=2474846&product_type=show&seats=CTR%2FRT_MEZZANINE-E116,CTR%2FRT_MEZZANINE-E115"
       },
       "deal": false
      },
      "2027-04-10 2:00 PM": {
       "low": 179,
       "med": 335,
-      "high": 476,
+      "high": 420,
       "secs": {
        "mezz": 179,
        "orch": 189
@@ -37041,7 +37369,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-16&slot=19:00&showtime_id=2474854&product_type=show&seats=LEFT_ORCHESTRA-Q29,LEFT_ORCHESTRA-Q27"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-16&slot=19:00&showtime_id=2474854&product_type=show&seats=LEFT_ORCHESTRA-Q31,LEFT_ORCHESTRA-Q33"
       },
       "deal": false
      },
@@ -37146,7 +37474,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-22&slot=19:30&showtime_id=2474861&product_type=show&seats=RIGHT_MEZZANINE-J16,RIGHT_MEZZANINE-J14"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-04-22&slot=19:30&showtime_id=2474861&product_type=show&seats=RIGHT_MEZZANINE-J24,RIGHT_MEZZANINE-J22"
       },
       "deal": false
      },
@@ -37446,7 +37774,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-05-09&slot=15:00&showtime_id=2474882&product_type=show&seats=LEFT_MEZZANINE-E47,LEFT_MEZZANINE-E45"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=2&date=2027-05-09&slot=15:00&showtime_id=2474882&product_type=show&seats=LEFT_MEZZANINE-E49,LEFT_MEZZANINE-E51"
       },
       "deal": false
      },
@@ -37732,7 +38060,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=4&date=2027-03-08&slot=20:00&showtime_id=2474814&product_type=show&seats=CTR%2FRT_MEZZANINE-E115,CTR%2FRT_MEZZANINE-E113,CTR%2FRT_MEZZANINE-E114,CTR%2FRT_MEZZANINE-E116"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=4&date=2027-03-08&slot=20:00&showtime_id=2474814&product_type=show&seats=CTR%2FRT_MEZZANINE-E114,CTR%2FRT_MEZZANINE-E113,CTR%2FRT_MEZZANINE-E115,CTR%2FRT_MEZZANINE-E116"
       },
       "deal": false
      },
@@ -37769,7 +38097,7 @@ window.TM_TODAYTIX = {
      "2027-03-11 8:00 PM": {
       "low": 166,
       "med": 211,
-      "high": 447,
+      "high": 391,
       "secs": {
        "mezz": 166,
        "orch": 179
@@ -37791,8 +38119,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=4&date=2027-03-12&slot=20:00&showtime_id=2474818&product_type=show&seats=LEFT_ORCHESTRA-O29,LEFT_ORCHESTRA-O25,LEFT_ORCHESTRA-O27,LEFT_ORCHESTRA-O31"
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=19071&qt=4&date=2027-03-12&slot=20:00&showtime_id=2474818&product_type=show&seats=LEFT_ORCHESTRA-P29,LEFT_ORCHESTRA-P25,LEFT_ORCHESTRA-P27,LEFT_ORCHESTRA-P31"
       },
       "deal": false
      }
@@ -37800,8 +38128,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-27",
@@ -37815,7 +38143,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-13",
     "to": "2027-05-21",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "here-there-are-blueberries": {
@@ -37823,30 +38151,31 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/47840-here-there-are-blueberries",
    "perfs": {
     "2027-01-02 7:00 PM": {
-     "low": 156,
-     "med": 252,
-     "high": 279,
+     "low": 92,
+     "med": 92,
+     "high": 92,
      "secs": {
-      "orch": 156
+      "mezz": 92
      },
      "best": {
-      "sec": "orch",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_ORCHESTRA-M24,RIGHT_ORCHESTRA-M22"
+      "sec": "mezz",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_FRONT_MEZZ-E18,RIGHT_FRONT_MEZZ-E20"
      },
      "deal": false
     },
     "2027-01-03 3:00 PM": {
-     "low": 364,
-     "med": 447,
+     "low": 201,
+     "med": 364,
      "high": 447,
      "secs": {
+      "mezz": 201,
       "orch": 364
      },
      "best": {
-      "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=LEFT_ORCHESTRA-E5,LEFT_ORCHESTRA-E7"
+      "sec": "mezz",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=RIGHT_FRONT_MEZZ-C6,RIGHT_FRONT_MEZZ-C8"
      },
      "deal": false
     },
@@ -37902,38 +38231,38 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-09&slot=19:00&showtime_id=2538864&product_type=show&seats=CENTER_FRONT_MEZZ-A104,CENTER_FRONT_MEZZ-A103"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-09&slot=19:00&showtime_id=2538864&product_type=show&seats=CENTER_FRONT_MEZZ-B106,CENTER_FRONT_MEZZ-B105"
      },
      "deal": false
     },
     "2027-01-10 2:00 PM": {
-     "low": 252,
+     "low": 447,
      "med": 447,
      "high": 447,
      "secs": {
-      "orch": 252,
-      "mezz": 447
+      "mezz": 447,
+      "orch": 447
      },
      "best": {
-      "sec": "orch",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=14:00&showtime_id=2538865&product_type=show&seats=RIGHT_ORCHESTRA-Q10,RIGHT_ORCHESTRA-Q12"
+      "sec": "mezz",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=14:00&showtime_id=2538865&product_type=show&seats=CENTER_FRONT_MEZZ-B106,CENTER_FRONT_MEZZ-B105"
      },
      "deal": false
     },
     "2027-01-10 7:00 PM": {
-     "low": 156,
+     "low": 179,
      "med": 279,
      "high": 391,
      "secs": {
-      "mezz": 156,
+      "mezz": 179,
       "orch": 201
      },
      "best": {
       "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-E15,LEFT_FRONT_MEZZ-E17"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-B19,LEFT_FRONT_MEZZ-B21"
      },
      "deal": false
     }
@@ -37941,45 +38270,46 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 2:00 PM": {
-      "low": 62,
+      "low": 134,
       "med": 279,
       "high": 335,
       "secs": {
-       "mezz": 62,
-       "orch": 279
+       "orch": 134
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-02&slot=14:00&showtime_id=2538855&product_type=show&seats=LEFT_REAR_MEZZ-C23"
+       "sec": "orch",
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-02&slot=14:00&showtime_id=2538855&product_type=show&seats=LEFT_ORCHESTRA-Q3"
       },
       "deal": false
      },
      "2027-01-02 7:00 PM": {
-      "low": 156,
-      "med": 252,
+      "low": 92,
+      "med": 279,
       "high": 279,
       "secs": {
-       "orch": 156
+       "mezz": 92,
+       "orch": 279
       },
       "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_ORCHESTRA-M24"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_FRONT_MEZZ-E18"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 364,
-      "med": 447,
+      "low": 201,
+      "med": 364,
       "high": 447,
       "secs": {
+       "mezz": 201,
        "orch": 364
       },
       "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=LEFT_ORCHESTRA-E5"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=RIGHT_FRONT_MEZZ-C6"
       },
       "deal": false
      },
@@ -38013,7 +38343,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-06 7:00 PM": {
       "low": 179,
-      "med": 201,
+      "med": 447,
       "high": 447,
       "secs": {
        "mezz": 179,
@@ -38028,16 +38358,16 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:00 PM": {
       "low": 179,
-      "med": 201,
+      "med": 252,
       "high": 447,
       "secs": {
-       "orch": 179,
-       "mezz": 179
+       "mezz": 179,
+       "orch": 201
       },
       "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-08&slot=19:00&showtime_id=2538862&product_type=show&seats=LEFT_ORCHESTRA-M21"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-08&slot=19:00&showtime_id=2538862&product_type=show&seats=RIGHT_FRONT_MEZZ-C22"
       },
       "deal": false
      },
@@ -38077,7 +38407,7 @@ window.TM_TODAYTIX = {
       "high": 447,
       "secs": {
        "mezz": 223,
-       "orch": 252
+       "orch": 279
       },
       "best": {
        "sec": "mezz",
@@ -38087,47 +38417,48 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-10 7:00 PM": {
-      "low": 112,
-      "med": 252,
+      "low": 156,
+      "med": 279,
       "high": 391,
       "secs": {
-       "mezz": 112,
+       "mezz": 156,
        "orch": 201
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_REAR_MEZZ-C15"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=1&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=RIGHT_FRONT_MEZZ-D22"
       },
       "deal": false
      }
     },
     "2": {
      "2027-01-02 7:00 PM": {
-      "low": 156,
-      "med": 252,
-      "high": 279,
+      "low": 92,
+      "med": 92,
+      "high": 92,
       "secs": {
-       "orch": 156
+       "mezz": 92
       },
       "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_ORCHESTRA-M24,RIGHT_ORCHESTRA-M22"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-02&slot=19:00&showtime_id=2538856&product_type=show&seats=RIGHT_FRONT_MEZZ-E18,RIGHT_FRONT_MEZZ-E20"
       },
       "deal": false
      },
      "2027-01-03 3:00 PM": {
-      "low": 364,
-      "med": 447,
+      "low": 201,
+      "med": 364,
       "high": 447,
       "secs": {
+       "mezz": 201,
        "orch": 364
       },
       "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=LEFT_ORCHESTRA-E5,LEFT_ORCHESTRA-E7"
+       "sec": "mezz",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=RIGHT_FRONT_MEZZ-C6,RIGHT_FRONT_MEZZ-C8"
       },
       "deal": false
      },
@@ -38183,38 +38514,38 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-09&slot=19:00&showtime_id=2538864&product_type=show&seats=CENTER_FRONT_MEZZ-A104,CENTER_FRONT_MEZZ-A103"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-09&slot=19:00&showtime_id=2538864&product_type=show&seats=CENTER_FRONT_MEZZ-B106,CENTER_FRONT_MEZZ-B105"
       },
       "deal": false
      },
      "2027-01-10 2:00 PM": {
-      "low": 252,
+      "low": 447,
       "med": 447,
       "high": 447,
       "secs": {
-       "orch": 252,
-       "mezz": 447
+       "mezz": 447,
+       "orch": 447
       },
       "best": {
-       "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=14:00&showtime_id=2538865&product_type=show&seats=RIGHT_ORCHESTRA-Q10,RIGHT_ORCHESTRA-Q12"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=14:00&showtime_id=2538865&product_type=show&seats=CENTER_FRONT_MEZZ-B106,CENTER_FRONT_MEZZ-B105"
       },
       "deal": false
      },
      "2027-01-10 7:00 PM": {
-      "low": 156,
+      "low": 179,
       "med": 279,
       "high": 391,
       "secs": {
-       "mezz": 156,
+       "mezz": 179,
        "orch": 201
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-E15,LEFT_FRONT_MEZZ-E17"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=2&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-B19,LEFT_FRONT_MEZZ-B21"
       },
       "deal": false
      }
@@ -38229,8 +38560,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=4&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=CENTER_ORCHESTRA-F102,CENTER_ORCHESTRA-F101,CENTER_ORCHESTRA-F103,CENTER_ORCHESTRA-F104"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=4&date=2027-01-03&slot=15:00&showtime_id=2538857&product_type=show&seats=CENTER_ORCHESTRA-G102,CENTER_ORCHESTRA-G101,CENTER_ORCHESTRA-G103,CENTER_ORCHESTRA-G104"
       },
       "deal": false
      },
@@ -38278,17 +38609,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-10 7:00 PM": {
-      "low": 156,
+      "low": 179,
       "med": 223,
       "high": 391,
       "secs": {
-       "mezz": 156,
+       "mezz": 179,
        "orch": 201
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=4&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-E15,LEFT_FRONT_MEZZ-E19,LEFT_FRONT_MEZZ-E17,LEFT_FRONT_MEZZ-E13"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47840&qt=4&date=2027-01-10&slot=19:00&showtime_id=2538866&product_type=show&seats=LEFT_FRONT_MEZZ-C17,LEFT_FRONT_MEZZ-C23,LEFT_FRONT_MEZZ-C21,LEFT_FRONT_MEZZ-C19"
       },
       "deal": false
      }
@@ -38296,8 +38627,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -38307,23 +38638,23 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/47209-paddington-the-musical",
    "perfs": {
     "2027-03-31 7:30 PM": {
-     "low": 121,
+     "low": 181,
      "med": 181,
      "high": 216,
      "secs": {
-      "mezz": 121
+      "mezz": 181
      },
      "best": {
       "sec": "mezz",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_RIGHT-P20,MEZZANINE_RIGHT-P22"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_LEFT-M13,MEZZANINE_LEFT-M15"
      },
      "deal": false
     },
     "2027-04-01 7:30 PM": {
      "low": 121,
      "med": 181,
-     "high": 250,
+     "high": 181,
      "secs": {
       "mezz": 121
      },
@@ -38335,16 +38666,16 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-04-02 7:30 PM": {
-     "low": 121,
+     "low": 181,
      "med": 181,
-     "high": 250,
+     "high": 216,
      "secs": {
-      "mezz": 121
+      "mezz": 181
      },
      "best": {
       "sec": "mezz",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-02&slot=19:30&showtime_id=2500232&product_type=show&seats=MEZZANINE_RIGHT-Q20,MEZZANINE_RIGHT-Q22"
+      "row": "K",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-02&slot=19:30&showtime_id=2500232&product_type=show&seats=MEZZANINE_CENTER-K112,MEZZANINE_CENTER-K113"
      },
      "deal": false
     },
@@ -38426,10 +38757,9 @@ window.TM_TODAYTIX = {
     "2027-04-10 7:00 PM": {
      "low": 121,
      "med": 181,
-     "high": 250,
+     "high": 216,
      "secs": {
-      "mezz": 121,
-      "orch": 250
+      "mezz": 121
      },
      "best": {
       "sec": "mezz",
@@ -38504,7 +38834,7 @@ window.TM_TODAYTIX = {
      "high": 250,
      "secs": {
       "mezz": 121,
-      "orch": 121
+      "orch": 181
      },
      "best": {
       "sec": "mezz",
@@ -38613,8 +38943,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-24&slot=13:00&showtime_id=2500254&product_type=show&seats=MEZZANINE_LEFT-T13,MEZZANINE_LEFT-T11"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-24&slot=13:00&showtime_id=2500254&product_type=show&seats=MEZZANINE_RIGHT-Q20,MEZZANINE_RIGHT-Q18"
      },
      "deal": false
     },
@@ -38689,7 +39019,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-28&slot=19:00&showtime_id=2500259&product_type=show&seats=MEZZANINE_CENTER-S108,MEZZANINE_CENTER-S107"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-28&slot=19:00&showtime_id=2500259&product_type=show&seats=MEZZANINE_CENTER-S109,MEZZANINE_CENTER-S110"
      },
      "deal": false
     },
@@ -38789,7 +39119,7 @@ window.TM_TODAYTIX = {
      "high": 290,
      "secs": {
       "mezz": 93,
-      "orch": 107
+      "orch": 136
      },
      "best": {
       "sec": "mezz",
@@ -38994,17 +39324,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-05-16 2:00 PM": {
-     "low": 102,
+     "low": 132,
      "med": 230,
      "high": 311,
      "secs": {
-      "mezz": 102,
+      "mezz": 132,
       "orch": 156
      },
      "best": {
       "sec": "mezz",
-      "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-16&slot=14:00&showtime_id=2500280&product_type=show&seats=MEZZANINE_RIGHT-S24,MEZZANINE_RIGHT-S22"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-16&slot=14:00&showtime_id=2500280&product_type=show&seats=MEZZANINE_CENTER-Q110,MEZZANINE_CENTER-Q111"
      },
      "deal": false
     },
@@ -39214,7 +39544,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-29&slot=19:00&showtime_id=2500295&product_type=show&seats=MEZZANINE_CENTER-S109,MEZZANINE_CENTER-S110"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-29&slot=19:00&showtime_id=2500295&product_type=show&seats=MEZZANINE_CENTER-S111,MEZZANINE_CENTER-S112"
      },
      "deal": false
     },
@@ -39590,15 +39920,15 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=1&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_RIGHT-P20"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=1&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_RIGHT-Q18"
       },
       "deal": false
      },
      "2027-04-01 7:30 PM": {
       "low": 121,
       "med": 181,
-      "high": 250,
+      "high": 216,
       "secs": {
        "mezz": 121,
        "orch": 181
@@ -39677,8 +40007,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=1&date=2027-04-06&slot=19:30&showtime_id=2500236&product_type=show&seats=MEZZANINE_CENTER-Q103"
+       "row": "R",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=1&date=2027-04-06&slot=19:30&showtime_id=2500236&product_type=show&seats=MEZZANINE_CENTER-R106"
       },
       "deal": false
      },
@@ -39730,7 +40060,7 @@ window.TM_TODAYTIX = {
      "2027-04-10 7:00 PM": {
       "low": 121,
       "med": 181,
-      "high": 250,
+      "high": 216,
       "secs": {
        "mezz": 121,
        "orch": 145
@@ -39745,23 +40075,23 @@ window.TM_TODAYTIX = {
     },
     "2": {
      "2027-03-31 7:30 PM": {
-      "low": 121,
+      "low": 181,
       "med": 181,
       "high": 216,
       "secs": {
-       "mezz": 121
+       "mezz": 181
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_RIGHT-P20,MEZZANINE_RIGHT-P22"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-03-31&slot=19:30&showtime_id=2500230&product_type=show&seats=MEZZANINE_LEFT-M13,MEZZANINE_LEFT-M15"
       },
       "deal": false
      },
      "2027-04-01 7:30 PM": {
       "low": 121,
       "med": 181,
-      "high": 250,
+      "high": 181,
       "secs": {
        "mezz": 121
       },
@@ -39773,16 +40103,16 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-02 7:30 PM": {
-      "low": 121,
+      "low": 181,
       "med": 181,
-      "high": 250,
+      "high": 216,
       "secs": {
-       "mezz": 121
+       "mezz": 181
       },
       "best": {
        "sec": "mezz",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-02&slot=19:30&showtime_id=2500232&product_type=show&seats=MEZZANINE_RIGHT-Q20,MEZZANINE_RIGHT-Q22"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-02&slot=19:30&showtime_id=2500232&product_type=show&seats=MEZZANINE_CENTER-K112,MEZZANINE_CENTER-K113"
       },
       "deal": false
      },
@@ -39864,10 +40194,9 @@ window.TM_TODAYTIX = {
      "2027-04-10 7:00 PM": {
       "low": 121,
       "med": 181,
-      "high": 250,
+      "high": 216,
       "secs": {
-       "mezz": 121,
-       "orch": 250
+       "mezz": 121
       },
       "best": {
        "sec": "mezz",
@@ -39942,7 +40271,7 @@ window.TM_TODAYTIX = {
       "high": 250,
       "secs": {
        "mezz": 121,
-       "orch": 121
+       "orch": 181
       },
       "best": {
        "sec": "mezz",
@@ -40051,8 +40380,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-24&slot=13:00&showtime_id=2500254&product_type=show&seats=MEZZANINE_LEFT-T13,MEZZANINE_LEFT-T11"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-24&slot=13:00&showtime_id=2500254&product_type=show&seats=MEZZANINE_RIGHT-Q20,MEZZANINE_RIGHT-Q18"
       },
       "deal": false
      },
@@ -40127,7 +40456,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-28&slot=19:00&showtime_id=2500259&product_type=show&seats=MEZZANINE_CENTER-S108,MEZZANINE_CENTER-S107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-04-28&slot=19:00&showtime_id=2500259&product_type=show&seats=MEZZANINE_CENTER-S109,MEZZANINE_CENTER-S110"
       },
       "deal": false
      },
@@ -40227,7 +40556,7 @@ window.TM_TODAYTIX = {
       "high": 290,
       "secs": {
        "mezz": 93,
-       "orch": 107
+       "orch": 136
       },
       "best": {
        "sec": "mezz",
@@ -40432,17 +40761,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-05-16 2:00 PM": {
-      "low": 102,
+      "low": 132,
       "med": 230,
       "high": 311,
       "secs": {
-       "mezz": 102,
+       "mezz": 132,
        "orch": 156
       },
       "best": {
        "sec": "mezz",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-16&slot=14:00&showtime_id=2500280&product_type=show&seats=MEZZANINE_RIGHT-S24,MEZZANINE_RIGHT-S22"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-16&slot=14:00&showtime_id=2500280&product_type=show&seats=MEZZANINE_CENTER-Q110,MEZZANINE_CENTER-Q111"
       },
       "deal": false
      },
@@ -40652,7 +40981,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-29&slot=19:00&showtime_id=2500295&product_type=show&seats=MEZZANINE_CENTER-S109,MEZZANINE_CENTER-S110"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=2&date=2027-05-29&slot=19:00&showtime_id=2500295&product_type=show&seats=MEZZANINE_CENTER-S111,MEZZANINE_CENTER-S112"
       },
       "deal": false
      },
@@ -41034,15 +41363,15 @@ window.TM_TODAYTIX = {
      },
      "2027-04-01 7:30 PM": {
       "low": 121,
-      "med": 181,
-      "high": 181,
+      "med": 121,
+      "high": 121,
       "secs": {
        "mezz": 121
       },
       "best": {
        "sec": "mezz",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=4&date=2027-04-01&slot=19:30&showtime_id=2500231&product_type=show&seats=MEZZANINE_RIGHT-P18,MEZZANINE_RIGHT-P16,MEZZANINE_RIGHT-P20,MEZZANINE_RIGHT-P22"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47209&qt=4&date=2027-04-01&slot=19:30&showtime_id=2500231&product_type=show&seats=MEZZANINE_RIGHT-Q18,MEZZANINE_RIGHT-Q16,MEZZANINE_RIGHT-Q20,MEZZANINE_RIGHT-Q22"
       },
       "deal": false
      },
@@ -41137,8 +41466,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-30",
@@ -41152,7 +41481,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-04-13",
     "to": "2027-06-21",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "operation-mincemeat": {
@@ -41160,17 +41489,17 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/42735-operation-mincemeat-on-broadway",
    "perfs": {
     "2027-01-01 7:30 PM": {
-     "low": 160,
+     "low": 128,
      "med": 204,
-     "high": 527,
+     "high": 311,
      "secs": {
-      "mezz": 160,
-      "orch": 172
+      "mezz": 128,
+      "orch": 204
      },
      "best": {
       "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=LEFT_REAR_MEZZ-A121,LEFT_REAR_MEZZ-A119"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=RIGHT_REAR_MEZZ-B110,RIGHT_REAR_MEZZ-B112"
      },
      "deal": false
     },
@@ -41184,23 +41513,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_ORCHESTRA-O11,LEFT_ORCHESTRA-O9"
+      "row": "Q",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q9"
      },
      "deal": false
     },
     "2027-01-02 7:30 PM": {
-     "low": 87,
+     "low": 97,
      "med": 160,
      "high": 527,
      "secs": {
-      "mezz": 87,
-      "orch": 97
+      "orch": 97,
+      "mezz": 107
      },
      "best": {
-      "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_REAR_MEZZ-F121,LEFT_REAR_MEZZ-F119"
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_ORCHESTRA-J11,LEFT_ORCHESTRA-J9"
      },
      "deal": false
     },
@@ -41280,17 +41609,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-08 7:30 PM": {
-     "low": 63,
+     "low": 77,
      "med": 172,
      "high": 423,
      "secs": {
-      "mezz": 63,
+      "mezz": 77,
       "orch": 150
      },
      "best": {
       "sec": "mezz",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-08&slot=19:30&showtime_id=2441058&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-G132,RIGHT_SIDE_REAR_MEZZ-G130"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-08&slot=19:30&showtime_id=2441058&product_type=show&seats=LEFT_REAR_MEZZ-G121,LEFT_REAR_MEZZ-G119"
      },
      "deal": false
     },
@@ -41304,8 +41633,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=14:00&showtime_id=2441059&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-G132,RIGHT_SIDE_REAR_MEZZ-G130"
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=14:00&showtime_id=2441059&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-H134,RIGHT_SIDE_REAR_MEZZ-H132"
      },
      "deal": false
     },
@@ -41320,7 +41649,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=19:30&showtime_id=2441060&product_type=show&seats=LEFT_REAR_MEZZ-H117,LEFT_REAR_MEZZ-H119"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=19:30&showtime_id=2441060&product_type=show&seats=RIGHT_REAR_MEZZ-H120,RIGHT_REAR_MEZZ-H118"
      },
      "deal": false
     },
@@ -41335,7 +41664,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-10&slot=14:00&showtime_id=2441061&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-H131,LEFT_SIDE_REAR_MEZZ-H133"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-10&slot=14:00&showtime_id=2441061&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-H129,LEFT_SIDE_REAR_MEZZ-H131"
      },
      "deal": false
     },
@@ -41383,58 +41712,73 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-13&slot=14:00&showtime_id=2441064&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-F129,LEFT_SIDE_REAR_MEZZ-F131"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 63,
+     "med": 138,
+     "high": 311,
+     "secs": {
+      "mezz": 63,
+      "orch": 97
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-14&slot=19:00&showtime_id=2441235&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-G131,LEFT_SIDE_REAR_MEZZ-G133"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 7:30 PM": {
-      "low": 53,
-      "med": 172,
+      "low": 128,
+      "med": 204,
+      "high": 311,
+      "secs": {
+       "mezz": 128,
+       "orch": 160
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=RIGHT_REAR_MEZZ-B110"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 97,
+      "med": 160,
       "high": 527,
       "secs": {
-       "mezz": 53,
+       "orch": 97,
+       "mezz": 107
+      },
+      "best": {
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_ORCHESTRA-M11"
+      },
+      "deal": false
+     },
+     "2027-01-02 7:30 PM": {
+      "low": 77,
+      "med": 160,
+      "high": 527,
+      "secs": {
+       "mezz": 77,
        "orch": 97
       },
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-E131"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 87,
-      "med": 160,
-      "high": 527,
-      "secs": {
-       "mezz": 87,
-       "orch": 97
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_REAR_MEZZ-F113"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 63,
-      "med": 160,
-      "high": 527,
-      "secs": {
-       "mezz": 63,
-       "orch": 97
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-G133"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-E132"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
       "low": 63,
-      "med": 128,
+      "med": 138,
       "high": 423,
       "secs": {
        "mezz": 63,
@@ -41443,7 +41787,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-03&slot=14:00&showtime_id=2441053&product_type=show&seats=RIGHT_REAR_MEZZ-H118"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-03&slot=14:00&showtime_id=2441053&product_type=show&seats=RIGHT_REAR_MEZZ-H120"
       },
       "deal": false
      },
@@ -41494,7 +41838,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-07 7:00 PM": {
       "low": 63,
-      "med": 138,
+      "med": 150,
       "high": 311,
       "secs": {
        "mezz": 63,
@@ -41611,21 +41955,36 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-13&slot=14:00&showtime_id=2441064&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-E131"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 138,
+      "high": 311,
+      "secs": {
+       "mezz": 63,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=1&date=2027-01-14&slot=19:00&showtime_id=2441235&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-F131"
+      },
+      "deal": false
      }
     },
     "2": {
      "2027-01-01 7:30 PM": {
-      "low": 160,
+      "low": 128,
       "med": 204,
-      "high": 527,
+      "high": 311,
       "secs": {
-       "mezz": 160,
-       "orch": 172
+       "mezz": 128,
+       "orch": 204
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=LEFT_REAR_MEZZ-A121,LEFT_REAR_MEZZ-A119"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=RIGHT_REAR_MEZZ-B110,RIGHT_REAR_MEZZ-B112"
       },
       "deal": false
      },
@@ -41639,23 +41998,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_ORCHESTRA-O11,LEFT_ORCHESTRA-O9"
+       "row": "Q",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q9"
       },
       "deal": false
      },
      "2027-01-02 7:30 PM": {
-      "low": 87,
+      "low": 97,
       "med": 160,
       "high": 527,
       "secs": {
-       "mezz": 87,
-       "orch": 97
+       "orch": 97,
+       "mezz": 107
       },
       "best": {
-       "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_REAR_MEZZ-F121,LEFT_REAR_MEZZ-F119"
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_ORCHESTRA-J11,LEFT_ORCHESTRA-J9"
       },
       "deal": false
      },
@@ -41735,17 +42094,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-08 7:30 PM": {
-      "low": 63,
+      "low": 77,
       "med": 172,
       "high": 423,
       "secs": {
-       "mezz": 63,
+       "mezz": 77,
        "orch": 150
       },
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-08&slot=19:30&showtime_id=2441058&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-G132,RIGHT_SIDE_REAR_MEZZ-G130"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-08&slot=19:30&showtime_id=2441058&product_type=show&seats=LEFT_REAR_MEZZ-G121,LEFT_REAR_MEZZ-G119"
       },
       "deal": false
      },
@@ -41759,8 +42118,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=14:00&showtime_id=2441059&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-G132,RIGHT_SIDE_REAR_MEZZ-G130"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=14:00&showtime_id=2441059&product_type=show&seats=RIGHT_SIDE_REAR_MEZZ-H134,RIGHT_SIDE_REAR_MEZZ-H132"
       },
       "deal": false
      },
@@ -41775,7 +42134,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=19:30&showtime_id=2441060&product_type=show&seats=LEFT_REAR_MEZZ-H117,LEFT_REAR_MEZZ-H119"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-09&slot=19:30&showtime_id=2441060&product_type=show&seats=RIGHT_REAR_MEZZ-H120,RIGHT_REAR_MEZZ-H118"
       },
       "deal": false
      },
@@ -41790,7 +42149,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-10&slot=14:00&showtime_id=2441061&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-H131,LEFT_SIDE_REAR_MEZZ-H133"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-10&slot=14:00&showtime_id=2441061&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-H129,LEFT_SIDE_REAR_MEZZ-H131"
       },
       "deal": false
      },
@@ -41838,27 +42197,27 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-13&slot=14:00&showtime_id=2441064&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-F129,LEFT_SIDE_REAR_MEZZ-F131"
       },
       "deal": false
-     }
-    },
-    "4": {
-     "2027-01-01 7:30 PM": {
-      "low": 160,
-      "med": 231,
-      "high": 527,
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 63,
+      "med": 138,
+      "high": 311,
       "secs": {
-       "mezz": 160,
-       "orch": 231
+       "mezz": 63,
+       "orch": 97
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-01&slot=19:30&showtime_id=2441050&product_type=show&seats=RIGHT_REAR_MEZZ-B112,RIGHT_REAR_MEZZ-B106,RIGHT_REAR_MEZZ-B108,RIGHT_REAR_MEZZ-B110"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=2&date=2027-01-14&slot=19:00&showtime_id=2441235&product_type=show&seats=LEFT_SIDE_REAR_MEZZ-G131,LEFT_SIDE_REAR_MEZZ-G133"
       },
       "deal": false
-     },
+     }
+    },
+    "4": {
      "2027-01-02 2:00 PM": {
       "low": 160,
-      "med": 204,
+      "med": 244,
       "high": 527,
       "secs": {
        "mezz": 160,
@@ -41866,8 +42225,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=LEFT_REAR_MEZZ-A119,LEFT_REAR_MEZZ-A117,LEFT_REAR_MEZZ-A121,LEFT_REAR_MEZZ-A123"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-02&slot=14:00&showtime_id=2441051&product_type=show&seats=RIGHT_REAR_MEZZ-B120,RIGHT_REAR_MEZZ-B118,RIGHT_REAR_MEZZ-B122,RIGHT_REAR_MEZZ-B124"
       },
       "deal": false
      },
@@ -41882,22 +42241,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_REAR_MEZZ-D115,LEFT_REAR_MEZZ-D109,LEFT_REAR_MEZZ-D111,LEFT_REAR_MEZZ-D113"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-02&slot=19:30&showtime_id=2441052&product_type=show&seats=LEFT_REAR_MEZZ-D119,LEFT_REAR_MEZZ-D117,LEFT_REAR_MEZZ-D121,LEFT_REAR_MEZZ-D123"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 63,
-      "med": 150,
+      "low": 87,
+      "med": 160,
       "high": 423,
       "secs": {
-       "mezz": 63,
+       "mezz": 87,
        "orch": 116
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-03&slot=14:00&showtime_id=2441053&product_type=show&seats=LEFT_REAR_MEZZ-H119,LEFT_REAR_MEZZ-H113,LEFT_REAR_MEZZ-H115,LEFT_REAR_MEZZ-H117"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-03&slot=14:00&showtime_id=2441053&product_type=show&seats=LEFT_REAR_MEZZ-F117,LEFT_REAR_MEZZ-F111,LEFT_REAR_MEZZ-F113,LEFT_REAR_MEZZ-F115"
       },
       "deal": false
      },
@@ -41948,7 +42307,7 @@ window.TM_TODAYTIX = {
      },
      "2027-01-07 7:00 PM": {
       "low": 77,
-      "med": 128,
+      "med": 150,
       "high": 311,
       "secs": {
        "mezz": 77,
@@ -42064,13 +42423,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-13&slot=14:00&showtime_id=2441064&product_type=show&seats=LEFT_REAR_MEZZ-F111,LEFT_REAR_MEZZ-F105,LEFT_REAR_MEZZ-F107,LEFT_REAR_MEZZ-F109"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 77,
+      "med": 150,
+      "high": 311,
+      "secs": {
+       "mezz": 77,
+       "orch": 116
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=42735&qt=4&date=2027-01-14&slot=19:00&showtime_id=2441235&product_type=show&seats=RIGHT_REAR_MEZZ-G118,RIGHT_REAR_MEZZ-G112,RIGHT_REAR_MEZZ-G114,RIGHT_REAR_MEZZ-G116"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -42079,92 +42453,77 @@ window.TM_TODAYTIX = {
    "id": 47978,
    "url": "https://www.todaytix.com/nyc/shows/47978-downstate-on-broadway",
    "perfs": {
-    "2027-01-01 3:00 PM": {
-     "low": 244,
-     "med": 244,
-     "high": 244,
-     "secs": {
-      "orch": 244
-     },
-     "best": {
-      "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-01&slot=15:00&showtime_id=2546443&product_type=show&seats=RIGHT_ORCHESTRA-F6,RIGHT_ORCHESTRA-F8"
-     },
-     "deal": false
-    },
     "2027-01-02 2:00 PM": {
-     "low": 138,
+     "low": 204,
      "med": 204,
-     "high": 277,
+     "high": 204,
      "secs": {
-      "mezz": 138,
-      "orch": 150
+      "mezz": 204
      },
      "best": {
       "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E108"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-B104,CENTER_MEZZANINE-B103"
      },
-     "deal": true
+     "deal": false
     },
     "2027-01-02 8:00 PM": {
-     "low": 116,
+     "low": 128,
      "med": 160,
      "high": 255,
      "secs": {
-      "mezz": 116,
+      "mezz": 128,
       "orch": 128
      },
      "best": {
       "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=RIGHT_MEZZANINE-E8,RIGHT_MEZZANINE-E6"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=CENTER_MEZZANINE-F110,CENTER_MEZZANINE-F109"
      },
      "deal": true
     },
     "2027-01-04 7:00 PM": {
-     "low": 116,
+     "low": 138,
      "med": 165,
      "high": 266,
-     "secs": {
-      "mezz": 116,
-      "orch": 165
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=LEFT_MEZZANINE-E15,LEFT_MEZZANINE-E13"
-     },
-     "deal": true
-    },
-    "2027-01-05 7:00 PM": {
-     "low": 116,
-     "med": 150,
-     "high": 222,
-     "secs": {
-      "mezz": 116,
-      "orch": 150
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=RIGHT_MEZZANINE-E16,RIGHT_MEZZANINE-E14"
-     },
-     "deal": true
-    },
-    "2027-01-07 7:00 PM": {
-     "low": 138,
-     "med": 150,
-     "high": 222,
      "secs": {
       "mezz": 138,
       "orch": 165
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=RIGHT_MEZZANINE-C14,RIGHT_MEZZANINE-C12"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=CENTER_MEZZANINE-D109,CENTER_MEZZANINE-D108"
+     },
+     "deal": true
+    },
+    "2027-01-05 7:00 PM": {
+     "low": 138,
+     "med": 150,
+     "high": 222,
+     "secs": {
+      "mezz": 138,
+      "orch": 150
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=CENTER_MEZZANINE-E111,CENTER_MEZZANINE-E112"
+     },
+     "deal": true
+    },
+    "2027-01-07 7:00 PM": {
+     "low": 150,
+     "med": 165,
+     "high": 222,
+     "secs": {
+      "mezz": 150,
+      "orch": 165
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=CENTER_MEZZANINE-F108,CENTER_MEZZANINE-F107"
      },
      "deal": true
     },
@@ -42178,23 +42537,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=LEFT_MEZZANINE-E11,LEFT_MEZZANINE-E13"
      },
      "deal": true
     },
     "2027-01-09 2:00 PM": {
-     "low": 116,
+     "low": 138,
      "med": 182,
      "high": 311,
      "secs": {
-      "mezz": 116,
+      "mezz": 138,
       "orch": 182
      },
      "best": {
       "sec": "mezz",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D13"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=CENTER_MEZZANINE-E108,CENTER_MEZZANINE-E107"
      },
      "deal": true
     },
@@ -42203,13 +42562,13 @@ window.TM_TODAYTIX = {
      "med": 138,
      "high": 231,
      "secs": {
-      "orch": 116,
-      "mezz": 116
+      "mezz": 116,
+      "orch": 116
      },
      "best": {
-      "sec": "orch",
-      "row": "K",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=LEFT_ORCHESTRA-K13,LEFT_ORCHESTRA-K15"
+      "sec": "mezz",
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
      },
      "deal": true
     },
@@ -42239,55 +42598,40 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D11"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D15,LEFT_MEZZANINE-D13"
      },
      "deal": true
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 3:00 PM": {
-      "low": 182,
+     "2027-01-02 2:00 PM": {
+      "low": 150,
       "med": 204,
-      "high": 244,
+      "high": 204,
       "secs": {
-       "mezz": 182,
-       "orch": 204
+       "orch": 150,
+       "mezz": 204
       },
       "best": {
-       "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-01&slot=15:00&showtime_id=2546443&product_type=show&seats=CENTER_MEZZANINE-D103"
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=RIGHT_ORCHESTRA-M16"
       },
       "deal": false
      },
-     "2027-01-02 2:00 PM": {
-      "low": 138,
-      "med": 204,
-      "high": 277,
-      "secs": {
-       "mezz": 138,
-       "orch": 150
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-E109"
-      },
-      "deal": true
-     },
      "2027-01-02 8:00 PM": {
-      "low": 97,
+      "low": 128,
       "med": 160,
       "high": 255,
       "secs": {
-       "mezz": 97,
-       "orch": 116
+       "mezz": 128,
+       "orch": 128
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=LEFT_MEZZANINE-H15"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=CENTER_MEZZANINE-F110"
       },
       "deal": true
      },
@@ -42301,23 +42645,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=LEFT_ORCHESTRA-K15"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=LEFT_ORCHESTRA-L15"
       },
       "deal": true
      },
      "2027-01-05 7:00 PM": {
-      "low": 55,
+      "low": 138,
       "med": 150,
       "high": 222,
       "secs": {
-       "orch": 55,
-       "mezz": 116
+       "mezz": 138,
+       "orch": 150
       },
       "best": {
-       "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=RIGHT_ORCHESTRA-Q10"
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=CENTER_MEZZANINE-E111"
       },
       "deal": true
      },
@@ -42331,8 +42675,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=LEFT_MEZZANINE-B11"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=RIGHT_MEZZANINE-C16"
       },
       "deal": true
      },
@@ -42357,12 +42701,12 @@ window.TM_TODAYTIX = {
       "high": 311,
       "secs": {
        "mezz": 116,
-       "orch": 116
+       "orch": 182
       },
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=RIGHT_MEZZANINE-E14"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=LEFT_MEZZANINE-E9"
       },
       "deal": true
      },
@@ -42377,7 +42721,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=RIGHT_ORCHESTRA-J14"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=RIGHT_ORCHESTRA-J16"
       },
       "deal": true
      },
@@ -42401,104 +42745,89 @@ window.TM_TODAYTIX = {
       "med": 138,
       "high": 277,
       "secs": {
-       "orch": 116,
-       "mezz": 116
+       "mezz": 116,
+       "orch": 116
       },
       "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_ORCHESTRA-J13"
+       "sec": "mezz",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=1&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D15"
       },
       "deal": true
      }
     },
     "2": {
-     "2027-01-01 3:00 PM": {
-      "low": 244,
-      "med": 244,
-      "high": 244,
-      "secs": {
-       "orch": 244
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-01&slot=15:00&showtime_id=2546443&product_type=show&seats=RIGHT_ORCHESTRA-F6,RIGHT_ORCHESTRA-F8"
-      },
-      "deal": false
-     },
      "2027-01-02 2:00 PM": {
-      "low": 138,
+      "low": 204,
       "med": 204,
-      "high": 277,
+      "high": 204,
       "secs": {
-       "mezz": 138,
-       "orch": 150
+       "mezz": 204
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E108"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-B104,CENTER_MEZZANINE-B103"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 116,
+      "low": 128,
       "med": 160,
       "high": 255,
       "secs": {
-       "mezz": 116,
+       "mezz": 128,
        "orch": 128
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=RIGHT_MEZZANINE-E8,RIGHT_MEZZANINE-E6"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-02&slot=20:00&showtime_id=2546445&product_type=show&seats=CENTER_MEZZANINE-F110,CENTER_MEZZANINE-F109"
       },
       "deal": true
      },
      "2027-01-04 7:00 PM": {
-      "low": 116,
+      "low": 138,
       "med": 165,
       "high": 266,
-      "secs": {
-       "mezz": 116,
-       "orch": 165
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=LEFT_MEZZANINE-E15,LEFT_MEZZANINE-E13"
-      },
-      "deal": true
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 116,
-      "med": 150,
-      "high": 222,
-      "secs": {
-       "mezz": 116,
-       "orch": 150
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=RIGHT_MEZZANINE-E16,RIGHT_MEZZANINE-E14"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 138,
-      "med": 150,
-      "high": 222,
       "secs": {
        "mezz": 138,
        "orch": 165
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=RIGHT_MEZZANINE-C14,RIGHT_MEZZANINE-C12"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-04&slot=19:00&showtime_id=2546446&product_type=show&seats=CENTER_MEZZANINE-D109,CENTER_MEZZANINE-D108"
+      },
+      "deal": true
+     },
+     "2027-01-05 7:00 PM": {
+      "low": 138,
+      "med": 150,
+      "high": 222,
+      "secs": {
+       "mezz": 138,
+       "orch": 150
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=CENTER_MEZZANINE-E111,CENTER_MEZZANINE-E112"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 150,
+      "med": 165,
+      "high": 222,
+      "secs": {
+       "mezz": 150,
+       "orch": 165
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-07&slot=19:00&showtime_id=2546448&product_type=show&seats=CENTER_MEZZANINE-F108,CENTER_MEZZANINE-F107"
       },
       "deal": true
      },
@@ -42512,23 +42841,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=LEFT_MEZZANINE-E11,LEFT_MEZZANINE-E13"
       },
       "deal": true
      },
      "2027-01-09 2:00 PM": {
-      "low": 116,
+      "low": 138,
       "med": 182,
       "high": 311,
       "secs": {
-       "mezz": 116,
+       "mezz": 138,
        "orch": 182
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D13"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=CENTER_MEZZANINE-E108,CENTER_MEZZANINE-E107"
       },
       "deal": true
      },
@@ -42537,13 +42866,13 @@ window.TM_TODAYTIX = {
       "med": 138,
       "high": 231,
       "secs": {
-       "orch": 116,
-       "mezz": 116
+       "mezz": 116,
+       "orch": 116
       },
       "best": {
-       "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=LEFT_ORCHESTRA-K13,LEFT_ORCHESTRA-K15"
+       "sec": "mezz",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-09&slot=20:00&showtime_id=2546451&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9"
       },
       "deal": true
      },
@@ -42573,33 +42902,19 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D11"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=2&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D15,LEFT_MEZZANINE-D13"
       },
       "deal": true
      }
     },
     "4": {
-     "2027-01-02 2:00 PM": {
-      "low": 138,
-      "med": 150,
-      "high": 150,
-      "secs": {
-       "mezz": 138
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-02&slot=14:00&showtime_id=2546444&product_type=show&seats=CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E106,CENTER_MEZZANINE-E107,CENTER_MEZZANINE-E108"
-      },
-      "deal": true
-     },
      "2027-01-02 8:00 PM": {
       "low": 128,
-      "med": 182,
+      "med": 160,
       "high": 255,
       "secs": {
        "mezz": 128,
-       "orch": 128
+       "orch": 160
       },
       "best": {
        "sec": "mezz",
@@ -42633,7 +42948,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=LEFT_MEZZANINE-C13,LEFT_MEZZANINE-C11,LEFT_MEZZANINE-C15,LEFT_MEZZANINE-C17"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-05&slot=19:00&showtime_id=2546447&product_type=show&seats=RIGHT_MEZZANINE-C14,RIGHT_MEZZANINE-C12,RIGHT_MEZZANINE-C16,RIGHT_MEZZANINE-C18"
       },
       "deal": true
      },
@@ -42652,17 +42967,16 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-08 7:00 PM": {
-      "low": 116,
+      "low": 128,
       "med": 138,
-      "high": 160,
+      "high": 138,
       "secs": {
-       "mezz": 116,
-       "orch": 160
+       "mezz": 128
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D9,LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D15"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-08&slot=19:00&showtime_id=2546449&product_type=show&seats=CENTER_MEZZANINE-F110,CENTER_MEZZANINE-F109,CENTER_MEZZANINE-F111,CENTER_MEZZANINE-F112"
       },
       "deal": true
      },
@@ -42677,7 +42991,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=CENTER_MEZZANINE-E107,CENTER_MEZZANINE-E104,CENTER_MEZZANINE-E105,CENTER_MEZZANINE-E106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-09&slot=14:00&showtime_id=2546450&product_type=show&seats=CENTER_MEZZANINE-E108,CENTER_MEZZANINE-E107,CENTER_MEZZANINE-E109,CENTER_MEZZANINE-E110"
       },
       "deal": true
      },
@@ -42707,7 +43021,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-10&slot=13:00&showtime_id=2546452&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D9,LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D15"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-10&slot=13:00&showtime_id=2546452&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D15,LEFT_MEZZANINE-D17"
       },
       "deal": true
      },
@@ -42721,8 +43035,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-D13,LEFT_MEZZANINE-D9,LEFT_MEZZANINE-D11,LEFT_MEZZANINE-D15"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47978&qt=4&date=2027-01-10&slot=18:30&showtime_id=2546453&product_type=show&seats=LEFT_MEZZANINE-E13,LEFT_MEZZANINE-E9,LEFT_MEZZANINE-E11,LEFT_MEZZANINE-E15"
       },
       "deal": true
      }
@@ -42730,8 +43044,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -42826,7 +43140,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-03-30&slot=20:00&showtime_id=2551602&product_type=show&seats=MEZZC-L110,MEZZC-L109"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-03-30&slot=20:00&showtime_id=2551602&product_type=show&seats=MEZZC-L110,MEZZC-L111"
      },
      "deal": false
     },
@@ -42871,7 +43185,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZR-L24,MEZZR-L22"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZR-L22,MEZZR-L24"
      },
      "deal": false
     },
@@ -43125,7 +43439,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-17&slot=20:00&showtime_id=2551622&product_type=show&seats=MEZZL-L17,MEZZL-L19"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-17&slot=20:00&showtime_id=2551622&product_type=show&seats=MEZZL-L19,MEZZL-L21"
      },
      "deal": false
     },
@@ -43184,8 +43498,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-24&slot=14:00&showtime_id=2551626&product_type=show&seats=ORCHL-T25,ORCHL-T27"
+      "row": "V",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-24&slot=14:00&showtime_id=2551626&product_type=show&seats=ORCHL-V23,ORCHL-V25"
      },
      "deal": false
     },
@@ -43305,7 +43619,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-30&slot=19:00&showtime_id=2551634&product_type=show&seats=MEZZC-L104,MEZZC-L103"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-30&slot=19:00&showtime_id=2551634&product_type=show&seats=MEZZL-L17,MEZZL-L19"
      },
      "deal": false
     },
@@ -43455,7 +43769,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-08&slot=20:00&showtime_id=2551644&product_type=show&seats=MEZZR-L18,MEZZR-L16"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-08&slot=20:00&showtime_id=2551644&product_type=show&seats=MEZZR-L20,MEZZR-L18"
      },
      "deal": false
     },
@@ -43620,7 +43934,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-19&slot=13:00&showtime_id=2551655&product_type=show&seats=MEZZC-L109,MEZZC-L110"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-19&slot=13:00&showtime_id=2551655&product_type=show&seats=MEZZC-L111,MEZZC-L110"
      },
      "deal": false
     },
@@ -44025,7 +44339,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-06-11&slot=19:00&showtime_id=2551682&product_type=show&seats=MEZZC-L108,MEZZC-L107"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-06-11&slot=19:00&showtime_id=2551682&product_type=show&seats=MEZZC-L109,MEZZC-L110"
      },
      "deal": false
     },
@@ -44345,7 +44659,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-03-30&slot=20:00&showtime_id=2551602&product_type=show&seats=MEZZC-L110,MEZZC-L109"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-03-30&slot=20:00&showtime_id=2551602&product_type=show&seats=MEZZC-L110,MEZZC-L111"
       },
       "deal": false
      },
@@ -44390,7 +44704,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZR-L24,MEZZR-L22"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZR-L22,MEZZR-L24"
       },
       "deal": false
      },
@@ -44644,7 +44958,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-17&slot=20:00&showtime_id=2551622&product_type=show&seats=MEZZL-L17,MEZZL-L19"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-17&slot=20:00&showtime_id=2551622&product_type=show&seats=MEZZL-L19,MEZZL-L21"
       },
       "deal": false
      },
@@ -44703,8 +45017,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-24&slot=14:00&showtime_id=2551626&product_type=show&seats=ORCHL-T25,ORCHL-T27"
+       "row": "V",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-24&slot=14:00&showtime_id=2551626&product_type=show&seats=ORCHL-V23,ORCHL-V25"
       },
       "deal": false
      },
@@ -44824,7 +45138,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-30&slot=19:00&showtime_id=2551634&product_type=show&seats=MEZZC-L104,MEZZC-L103"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-04-30&slot=19:00&showtime_id=2551634&product_type=show&seats=MEZZL-L17,MEZZL-L19"
       },
       "deal": false
      },
@@ -44974,7 +45288,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-08&slot=20:00&showtime_id=2551644&product_type=show&seats=MEZZR-L18,MEZZR-L16"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-08&slot=20:00&showtime_id=2551644&product_type=show&seats=MEZZR-L20,MEZZR-L18"
       },
       "deal": false
      },
@@ -45139,7 +45453,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-19&slot=13:00&showtime_id=2551655&product_type=show&seats=MEZZC-L109,MEZZC-L110"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-05-19&slot=13:00&showtime_id=2551655&product_type=show&seats=MEZZC-L111,MEZZC-L110"
       },
       "deal": false
      },
@@ -45544,7 +45858,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-06-11&slot=19:00&showtime_id=2551682&product_type=show&seats=MEZZC-L108,MEZZC-L107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=2&date=2027-06-11&slot=19:00&showtime_id=2551682&product_type=show&seats=MEZZC-L109,MEZZC-L110"
       },
       "deal": false
      },
@@ -45701,17 +46015,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-04-02 8:00 PM": {
-      "low": 92,
+      "low": 122,
       "med": 166,
       "high": 233,
       "secs": {
-       "mezz": 92,
+       "mezz": 122,
        "orch": 134
       },
       "best": {
        "sec": "mezz",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=4&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZR-L24,MEZZR-L22,MEZZR-L26,MEZZR-L28"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48253&qt=4&date=2027-04-02&slot=20:00&showtime_id=2551605&product_type=show&seats=MEZZL-H21,MEZZL-H27,MEZZL-H25,MEZZL-H23"
       },
       "deal": false
      },
@@ -45778,8 +46092,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-24",
@@ -45793,7 +46107,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-04-07",
     "to": "2027-06-15",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "the-amish-project": {
@@ -45915,8 +46229,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=2&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-F23,LEFT_MEZZANINE-F25"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=2&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-G23,LEFT_MEZZANINE-G21"
      },
      "deal": false
     },
@@ -46342,7 +46656,7 @@ window.TM_TODAYTIX = {
     },
     "2027-03-25 7:00 PM": {
      "low": 67,
-     "med": 150,
+     "med": 138,
      "high": 311,
      "secs": {
       "mezz": 67,
@@ -47133,8 +47447,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=1&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-F23"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=1&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-G21"
       },
       "deal": false
      },
@@ -47285,8 +47599,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=2&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-F23,LEFT_MEZZANINE-F25"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48447&qt=2&date=2027-02-20&slot=14:00&showtime_id=2588213&product_type=show&seats=LEFT_MEZZANINE-G23,LEFT_MEZZANINE-G21"
       },
       "deal": false
      },
@@ -47712,7 +48026,7 @@ window.TM_TODAYTIX = {
      },
      "2027-03-25 7:00 PM": {
       "low": 67,
-      "med": 150,
+      "med": 138,
       "high": 311,
       "secs": {
        "mezz": 67,
@@ -48541,8 +48855,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-10",
@@ -48556,7 +48870,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-24",
     "to": "2027-05-04",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "three-days-of-rain": {
@@ -48653,8 +48967,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-05&slot=20:00&showtime_id=2586612&product_type=show&seats=LEFT_MEZZANINE-C20,LEFT_MEZZANINE-C22"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-05&slot=20:00&showtime_id=2586612&product_type=show&seats=LEFT_MEZZANINE-D22,LEFT_MEZZANINE-D24"
      },
      "deal": true
     },
@@ -48669,8 +48983,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-06&slot=14:00&showtime_id=2586613&product_type=show&seats=LEFT_MEZZANINE-C20,LEFT_MEZZANINE-C22"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-06&slot=14:00&showtime_id=2586613&product_type=show&seats=LEFT_MEZZANINE-D22,LEFT_MEZZANINE-D24"
      },
      "deal": true
     },
@@ -48681,7 +48995,7 @@ window.TM_TODAYTIX = {
      "secs": {
       "mezz": 87,
       "balc": 97,
-      "orch": 150
+      "orch": 204
      },
      "best": {
       "sec": "mezz",
@@ -48787,18 +49101,18 @@ window.TM_TODAYTIX = {
      "deal": true
     },
     "2027-02-13 2:00 PM": {
-     "low": 53,
+     "low": 77,
      "med": 128,
      "high": 423,
      "secs": {
-      "balc": 53,
+      "balc": 77,
       "mezz": 87,
       "orch": 150
      },
      "best": {
       "sec": "balc",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=14:00&showtime_id=2586621&product_type=show&seats=RIGHT_BALCONY-E19,RIGHT_BALCONY-E21"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=14:00&showtime_id=2586621&product_type=show&seats=LEFT_BALCONY-E10,LEFT_BALCONY-E8"
      },
      "deal": true
     },
@@ -48814,7 +49128,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=20:00&showtime_id=2586622&product_type=show&seats=LEFT_BALCONY-E20,LEFT_BALCONY-E22"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=20:00&showtime_id=2586622&product_type=show&seats=LEFT_BALCONY-E18,LEFT_BALCONY-E20"
      },
      "deal": true
     },
@@ -48845,8 +49159,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-17&slot=14:00&showtime_id=2586624&product_type=show&seats=LEFT_BALCONY-C24,LEFT_BALCONY-C26"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-17&slot=14:00&showtime_id=2586624&product_type=show&seats=LEFT_BALCONY-D20,LEFT_BALCONY-D22"
      },
      "deal": true
     },
@@ -48900,7 +49214,7 @@ window.TM_TODAYTIX = {
     },
     "2027-02-20 2:00 PM": {
      "low": 53,
-     "med": 116,
+     "med": 107,
      "high": 423,
      "secs": {
       "balc": 53,
@@ -48909,8 +49223,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-20&slot=14:00&showtime_id=2586628&product_type=show&seats=LEFT_BALCONY-D24,LEFT_BALCONY-D22"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-20&slot=14:00&showtime_id=2586628&product_type=show&seats=LEFT_BALCONY-E16,LEFT_BALCONY-E18"
      },
      "deal": true
     },
@@ -48942,7 +49256,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-21&slot=15:00&showtime_id=2586630&product_type=show&seats=LEFT_BALCONY-D24,LEFT_BALCONY-D26"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-21&slot=15:00&showtime_id=2586630&product_type=show&seats=LEFT_BALCONY-D22,LEFT_BALCONY-D24"
      },
      "deal": true
     },
@@ -49134,7 +49448,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-05&slot=19:00&showtime_id=2586642&product_type=show&seats=LEFT_BALCONY-C12,LEFT_BALCONY-C10"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-05&slot=19:00&showtime_id=2586642&product_type=show&seats=LEFT_BALCONY-C24,LEFT_BALCONY-C26"
      },
      "deal": true
     },
@@ -49229,8 +49543,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-10&slot=19:30&showtime_id=2586648&product_type=show&seats=LEFT_BALCONY-B20,LEFT_BALCONY-B22"
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-10&slot=19:30&showtime_id=2586648&product_type=show&seats=LEFT_BALCONY-C12,LEFT_BALCONY-C10"
      },
      "deal": true
     },
@@ -50038,17 +50352,18 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-30 8:00 PM": {
-      "low": 204,
-      "med": 423,
+      "low": 49,
+      "med": 311,
       "high": 423,
       "secs": {
+       "balc": 49,
        "mezz": 204,
        "orch": 423
       },
       "best": {
-       "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=1&date=2027-01-30&slot=20:00&showtime_id=2586607&product_type=show&seats=RIGHT_MEZZANINE-C11"
+       "sec": "balc",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=1&date=2027-01-30&slot=20:00&showtime_id=2586607&product_type=show&seats=CENTER_BALCONY-D104"
       },
       "deal": false
      },
@@ -50155,7 +50470,7 @@ window.TM_TODAYTIX = {
       "secs": {
        "balc": 53,
        "mezz": 87,
-       "orch": 87
+       "orch": 204
       },
       "best": {
        "sec": "balc",
@@ -50352,8 +50667,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-05&slot=20:00&showtime_id=2586612&product_type=show&seats=LEFT_MEZZANINE-C20,LEFT_MEZZANINE-C22"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-05&slot=20:00&showtime_id=2586612&product_type=show&seats=LEFT_MEZZANINE-D22,LEFT_MEZZANINE-D24"
       },
       "deal": true
      },
@@ -50368,8 +50683,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-06&slot=14:00&showtime_id=2586613&product_type=show&seats=LEFT_MEZZANINE-C20,LEFT_MEZZANINE-C22"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-06&slot=14:00&showtime_id=2586613&product_type=show&seats=LEFT_MEZZANINE-D22,LEFT_MEZZANINE-D24"
       },
       "deal": true
      },
@@ -50380,7 +50695,7 @@ window.TM_TODAYTIX = {
       "secs": {
        "mezz": 87,
        "balc": 97,
-       "orch": 150
+       "orch": 204
       },
       "best": {
        "sec": "mezz",
@@ -50486,18 +50801,18 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-02-13 2:00 PM": {
-      "low": 53,
+      "low": 77,
       "med": 128,
       "high": 423,
       "secs": {
-       "balc": 53,
+       "balc": 77,
        "mezz": 87,
        "orch": 150
       },
       "best": {
        "sec": "balc",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=14:00&showtime_id=2586621&product_type=show&seats=RIGHT_BALCONY-E19,RIGHT_BALCONY-E21"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=14:00&showtime_id=2586621&product_type=show&seats=LEFT_BALCONY-E10,LEFT_BALCONY-E8"
       },
       "deal": true
      },
@@ -50513,7 +50828,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=20:00&showtime_id=2586622&product_type=show&seats=LEFT_BALCONY-E20,LEFT_BALCONY-E22"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-13&slot=20:00&showtime_id=2586622&product_type=show&seats=LEFT_BALCONY-E18,LEFT_BALCONY-E20"
       },
       "deal": true
      },
@@ -50544,8 +50859,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-17&slot=14:00&showtime_id=2586624&product_type=show&seats=LEFT_BALCONY-C24,LEFT_BALCONY-C26"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-17&slot=14:00&showtime_id=2586624&product_type=show&seats=LEFT_BALCONY-D20,LEFT_BALCONY-D22"
       },
       "deal": true
      },
@@ -50599,7 +50914,7 @@ window.TM_TODAYTIX = {
      },
      "2027-02-20 2:00 PM": {
       "low": 53,
-      "med": 116,
+      "med": 107,
       "high": 423,
       "secs": {
        "balc": 53,
@@ -50608,8 +50923,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-20&slot=14:00&showtime_id=2586628&product_type=show&seats=LEFT_BALCONY-D24,LEFT_BALCONY-D22"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-20&slot=14:00&showtime_id=2586628&product_type=show&seats=LEFT_BALCONY-E16,LEFT_BALCONY-E18"
       },
       "deal": true
      },
@@ -50641,7 +50956,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-21&slot=15:00&showtime_id=2586630&product_type=show&seats=LEFT_BALCONY-D24,LEFT_BALCONY-D26"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-02-21&slot=15:00&showtime_id=2586630&product_type=show&seats=LEFT_BALCONY-D22,LEFT_BALCONY-D24"
       },
       "deal": true
      },
@@ -50833,7 +51148,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-05&slot=19:00&showtime_id=2586642&product_type=show&seats=LEFT_BALCONY-C12,LEFT_BALCONY-C10"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-05&slot=19:00&showtime_id=2586642&product_type=show&seats=LEFT_BALCONY-C24,LEFT_BALCONY-C26"
       },
       "deal": true
      },
@@ -50928,8 +51243,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-10&slot=19:30&showtime_id=2586648&product_type=show&seats=LEFT_BALCONY-B20,LEFT_BALCONY-B22"
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=2&date=2027-03-10&slot=19:30&showtime_id=2586648&product_type=show&seats=LEFT_BALCONY-C12,LEFT_BALCONY-C10"
       },
       "deal": true
      },
@@ -51736,17 +52051,17 @@ window.TM_TODAYTIX = {
     },
     "4": {
      "2027-01-30 8:00 PM": {
-      "low": 311,
+      "low": 423,
       "med": 423,
       "high": 423,
       "secs": {
-       "mezz": 311,
+       "mezz": 423,
        "orch": 423
       },
       "best": {
        "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-01-30&slot=20:00&showtime_id=2586607&product_type=show&seats=CENTER_MEZZANINE-B105,CENTER_MEZZANINE-B107,CENTER_MEZZANINE-B106,CENTER_MEZZANINE-B104"
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-01-30&slot=20:00&showtime_id=2586607&product_type=show&seats=CENTER_MEZZANINE-A111,CENTER_MEZZANINE-A113,CENTER_MEZZANINE-A112,CENTER_MEZZANINE-A110"
       },
       "deal": false
      },
@@ -51761,8 +52076,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-01&slot=20:00&showtime_id=2586608&product_type=show&seats=LEFT_MEZZANINE-E10,LEFT_MEZZANINE-E12,LEFT_MEZZANINE-E8,LEFT_MEZZANINE-E6"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-01&slot=20:00&showtime_id=2586608&product_type=show&seats=LEFT_MEZZANINE-F10,LEFT_MEZZANINE-F12,LEFT_MEZZANINE-F8,LEFT_MEZZANINE-F6"
       },
       "deal": true
      },
@@ -51778,7 +52093,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-02&slot=20:00&showtime_id=2586609&product_type=show&seats=LEFT_BALCONY-F22,LEFT_BALCONY-F26,LEFT_BALCONY-F24,LEFT_BALCONY-F20"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-02&slot=20:00&showtime_id=2586609&product_type=show&seats=LEFT_BALCONY-F20,LEFT_BALCONY-F24,LEFT_BALCONY-F22,LEFT_BALCONY-F18"
       },
       "deal": true
      },
@@ -51794,13 +52109,13 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-03&slot=20:00&showtime_id=2586610&product_type=show&seats=LEFT_BALCONY-F22,LEFT_BALCONY-F26,LEFT_BALCONY-F24,LEFT_BALCONY-F20"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-03&slot=20:00&showtime_id=2586610&product_type=show&seats=LEFT_BALCONY-F20,LEFT_BALCONY-F24,LEFT_BALCONY-F22,LEFT_BALCONY-F18"
       },
       "deal": true
      },
      "2027-02-04 8:00 PM": {
       "low": 53,
-      "med": 116,
+      "med": 128,
       "high": 423,
       "secs": {
        "balc": 53,
@@ -51945,7 +52260,7 @@ window.TM_TODAYTIX = {
      "2027-02-12 8:00 PM": {
       "low": 53,
       "med": 116,
-      "high": 423,
+      "high": 311,
       "secs": {
        "balc": 53,
        "mezz": 87,
@@ -51953,8 +52268,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-12&slot=20:00&showtime_id=2586620&product_type=show&seats=LEFT_BALCONY-E24,LEFT_BALCONY-E26,LEFT_BALCONY-E22,LEFT_BALCONY-E20"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47295&qt=4&date=2027-02-12&slot=20:00&showtime_id=2586620&product_type=show&seats=LEFT_BALCONY-F20,LEFT_BALCONY-F24,LEFT_BALCONY-F22,LEFT_BALCONY-F18"
       },
       "deal": true
      }
@@ -51962,8 +52277,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-01-30",
@@ -51977,7 +52292,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-13",
     "to": "2027-04-23",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "blue-man-group-a-new-holiday-surprise": {
@@ -51995,22 +52310,22 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F110,MMEZZR-F108"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F114,MMEZZR-F112"
      },
      "deal": false
     },
     "2027-01-02 3:00 PM": {
-     "low": 78,
+     "low": 97,
      "med": 148,
      "high": 228,
      "secs": {
-      "orch": 78,
-      "mezz": 97
+      "mezz": 97,
+      "orch": 148
      },
      "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=ORCHR-C6,ORCHR-C8"
+      "sec": "mezz",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=MMEZZL-B5,MMEZZL-B7"
      },
      "deal": false
     },
@@ -52019,13 +52334,13 @@ window.TM_TODAYTIX = {
      "med": 148,
      "high": 251,
      "secs": {
-      "orch": 97,
-      "mezz": 97
+      "mezz": 97,
+      "orch": 97
      },
      "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=ORCHR-O18,ORCHR-O20"
+      "sec": "mezz",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=MMEZZL-A1,MMEZZL-A3"
      },
      "deal": false
     }
@@ -52068,12 +52383,12 @@ window.TM_TODAYTIX = {
       "high": 251,
       "secs": {
        "mezz": 62,
-       "orch": 62
+       "orch": 97
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=1&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=MMEZZL-H7"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=1&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=MMEZZL-J7"
       },
       "deal": false
      }
@@ -52090,22 +52405,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F110,MMEZZR-F108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F114,MMEZZR-F112"
       },
       "deal": false
      },
      "2027-01-02 3:00 PM": {
-      "low": 78,
+      "low": 97,
       "med": 148,
       "high": 228,
       "secs": {
-       "orch": 78,
-       "mezz": 97
+       "mezz": 97,
+       "orch": 148
       },
       "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=ORCHR-C6,ORCHR-C8"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=MMEZZL-B5,MMEZZL-B7"
       },
       "deal": false
      },
@@ -52114,13 +52429,13 @@ window.TM_TODAYTIX = {
       "med": 148,
       "high": 251,
       "secs": {
-       "orch": 97,
-       "mezz": 97
+       "mezz": 97,
+       "orch": 97
       },
       "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=ORCHR-O18,ORCHR-O20"
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=2&date=2027-01-03&slot=11:00&showtime_id=2560590&product_type=show&seats=MMEZZL-A1,MMEZZL-A3"
       },
       "deal": false
      }
@@ -52137,14 +52452,14 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=4&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F110,MMEZZR-F104,MMEZZR-F106,MMEZZR-F108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=4&date=2027-01-02&slot=11:00&showtime_id=2560587&product_type=show&seats=MMEZZR-F114,MMEZZR-F110,MMEZZR-F112,MMEZZR-F116"
       },
       "deal": false
      },
      "2027-01-02 3:00 PM": {
       "low": 97,
       "med": 148,
-      "high": 228,
+      "high": 148,
       "secs": {
        "mezz": 97,
        "orch": 148
@@ -52152,7 +52467,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=4&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=MMEZZL-D113,MMEZZL-D115,MMEZZL-D117,MMEZZL-D119"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48213&qt=4&date=2027-01-02&slot=15:00&showtime_id=2560588&product_type=show&seats=MMEZZL-D119,MMEZZL-D121,MMEZZL-D123,MMEZZL-D125"
       },
       "deal": false
      },
@@ -52175,8 +52490,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -52186,17 +52501,16 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/47137-the-fantasticks-on-broadway",
    "perfs": {
     "2027-01-01 7:00 PM": {
-     "low": 89,
-     "med": 151,
+     "low": 175,
+     "med": 257,
      "high": 308,
      "secs": {
-      "orch": 89,
-      "mezz": 99
+      "orch": 175
      },
      "best": {
       "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=ORCHESTRA-N5,ORCHESTRA-N7"
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=ORCHESTRA-O108,ORCHESTRA-O109"
      },
      "deal": true
     },
@@ -52210,23 +52524,23 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "mezz",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=14:00&showtime_id=2508521&product_type=show&seats=MEZZANINE-F104,MEZZANINE-F105"
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=14:00&showtime_id=2508521&product_type=show&seats=MEZZANINE-G107,MEZZANINE-G108"
      },
      "deal": true
     },
     "2027-01-02 7:00 PM": {
-     "low": 59,
-     "med": 99,
+     "low": 79,
+     "med": 151,
      "high": 308,
      "secs": {
-      "mezz": 59,
+      "mezz": 79,
       "orch": 89
      },
      "best": {
       "sec": "mezz",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-G108,MEZZANINE-G109"
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-E11,MEZZANINE-E13"
      },
      "deal": true
     },
@@ -52241,7 +52555,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F8,MEZZANINE-F6"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F9,MEZZANINE-F11"
      },
      "deal": true
     },
@@ -52261,17 +52575,17 @@ window.TM_TODAYTIX = {
      "deal": true
     },
     "2027-01-06 2:00 PM": {
-     "low": 59,
+     "low": 79,
      "med": 151,
      "high": 308,
      "secs": {
-      "mezz": 59,
+      "mezz": 79,
       "orch": 99
      },
      "best": {
       "sec": "mezz",
-      "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-H5,MEZZANINE-H7"
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-D12,MEZZANINE-D10"
      },
      "deal": true
     },
@@ -52352,8 +52666,8 @@ window.TM_TODAYTIX = {
     },
     "2027-01-10 2:00 PM": {
      "low": 79,
-     "med": 151,
-     "high": 308,
+     "med": 99,
+     "high": 257,
      "secs": {
       "mezz": 79,
       "orch": 89
@@ -52408,22 +52722,37 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-13&slot=19:00&showtime_id=2508534&product_type=show&seats=MEZZANINE-G5,MEZZANINE-G7"
      },
      "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 59,
+     "med": 99,
+     "high": 308,
+     "secs": {
+      "mezz": 59,
+      "orch": 89
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-14&slot=19:00&showtime_id=2508535&product_type=show&seats=MEZZANINE-G7,MEZZANINE-G9"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
      "2027-01-01 7:00 PM": {
-      "low": 59,
-      "med": 99,
+      "low": 79,
+      "med": 151,
       "high": 308,
       "secs": {
-       "mezz": 59,
+       "mezz": 79,
        "orch": 89
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=MEZZANINE-G5"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=MEZZANINE-F11"
       },
       "deal": true
      },
@@ -52452,8 +52781,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-F6"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-G110"
       },
       "deal": true
      },
@@ -52468,7 +52797,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F9"
       },
       "deal": true
      },
@@ -52488,17 +52817,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-06 2:00 PM": {
-      "low": 59,
+      "low": 79,
       "med": 151,
       "high": 308,
       "secs": {
-       "mezz": 59,
+       "mezz": 79,
        "orch": 99
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-H5"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-D11"
       },
       "deal": true
      },
@@ -52528,7 +52857,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-07&slot=19:00&showtime_id=2508527&product_type=show&seats=MEZZANINE-G5"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-07&slot=19:00&showtime_id=2508527&product_type=show&seats=MEZZANINE-G6"
       },
       "deal": true
      },
@@ -52635,21 +52964,35 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-13&slot=19:00&showtime_id=2508534&product_type=show&seats=MEZZANINE-G7"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 59,
+      "med": 99,
+      "high": 308,
+      "secs": {
+       "mezz": 59,
+       "orch": 89
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=1&date=2027-01-14&slot=19:00&showtime_id=2508535&product_type=show&seats=MEZZANINE-G7"
+      },
+      "deal": true
      }
     },
     "2": {
      "2027-01-01 7:00 PM": {
-      "low": 89,
-      "med": 151,
+      "low": 175,
+      "med": 257,
       "high": 308,
       "secs": {
-       "orch": 89,
-       "mezz": 99
+       "orch": 175
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=ORCHESTRA-N5,ORCHESTRA-N7"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=ORCHESTRA-O108,ORCHESTRA-O109"
       },
       "deal": true
      },
@@ -52663,23 +53006,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "mezz",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=14:00&showtime_id=2508521&product_type=show&seats=MEZZANINE-F104,MEZZANINE-F105"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=14:00&showtime_id=2508521&product_type=show&seats=MEZZANINE-G107,MEZZANINE-G108"
       },
       "deal": true
      },
      "2027-01-02 7:00 PM": {
-      "low": 59,
-      "med": 99,
+      "low": 79,
+      "med": 151,
       "high": 308,
       "secs": {
-       "mezz": 59,
+       "mezz": 79,
        "orch": 89
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-G108,MEZZANINE-G109"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-E11,MEZZANINE-E13"
       },
       "deal": true
      },
@@ -52694,7 +53037,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F8,MEZZANINE-F6"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-03&slot=14:00&showtime_id=2508523&product_type=show&seats=MEZZANINE-F9,MEZZANINE-F11"
       },
       "deal": true
      },
@@ -52714,17 +53057,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-06 2:00 PM": {
-      "low": 59,
+      "low": 79,
       "med": 151,
       "high": 308,
       "secs": {
-       "mezz": 59,
+       "mezz": 79,
        "orch": 99
       },
       "best": {
        "sec": "mezz",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-H5,MEZZANINE-H7"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-D12,MEZZANINE-D10"
       },
       "deal": true
      },
@@ -52805,8 +53148,8 @@ window.TM_TODAYTIX = {
      },
      "2027-01-10 2:00 PM": {
       "low": 79,
-      "med": 151,
-      "high": 308,
+      "med": 99,
+      "high": 257,
       "secs": {
        "mezz": 79,
        "orch": 89
@@ -52861,26 +53204,27 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-13&slot=19:00&showtime_id=2508534&product_type=show&seats=MEZZANINE-G5,MEZZANINE-G7"
       },
       "deal": true
-     }
-    },
-    "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 89,
-      "med": 175,
-      "high": 257,
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 59,
+      "med": 99,
+      "high": 308,
       "secs": {
+       "mezz": 59,
        "orch": 89
       },
       "best": {
-       "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-01&slot=19:00&showtime_id=2508520&product_type=show&seats=ORCHESTRA-Q7,ORCHESTRA-Q3,ORCHESTRA-Q5,ORCHESTRA-Q9"
+       "sec": "mezz",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=2&date=2027-01-14&slot=19:00&showtime_id=2508535&product_type=show&seats=MEZZANINE-G7,MEZZANINE-G9"
       },
       "deal": true
-     },
+     }
+    },
+    "4": {
      "2027-01-02 2:00 PM": {
       "low": 79,
-      "med": 151,
+      "med": 99,
       "high": 308,
       "secs": {
        "mezz": 79,
@@ -52894,17 +53238,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-02 7:00 PM": {
-      "low": 59,
-      "med": 151,
+      "low": 79,
+      "med": 175,
       "high": 308,
       "secs": {
-       "mezz": 59,
-       "orch": 99
+       "mezz": 79,
+       "orch": 175
       },
       "best": {
        "sec": "mezz",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-G110,MEZZANINE-G112,MEZZANINE-G111,MEZZANINE-G109"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-02&slot=19:00&showtime_id=2508522&product_type=show&seats=MEZZANINE-E10,MEZZANINE-E8,MEZZANINE-E12,MEZZANINE-E14"
       },
       "deal": true
      },
@@ -52949,22 +53293,22 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-E8,MEZZANINE-E6,MEZZANINE-E10,MEZZANINE-E12"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-06&slot=14:00&showtime_id=2508525&product_type=show&seats=MEZZANINE-E9,MEZZANINE-E3,MEZZANINE-E5,MEZZANINE-E7"
       },
       "deal": true
      },
      "2027-01-06 7:00 PM": {
-      "low": 79,
-      "med": 151,
+      "low": 59,
+      "med": 99,
       "high": 308,
       "secs": {
-       "mezz": 79,
+       "mezz": 59,
        "orch": 89
       },
       "best": {
        "sec": "mezz",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-06&slot=19:00&showtime_id=2508526&product_type=show&seats=MEZZANINE-E10,MEZZANINE-E6,MEZZANINE-E8,MEZZANINE-E12"
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-06&slot=19:00&showtime_id=2508526&product_type=show&seats=MEZZANINE-H3,MEZZANINE-H7,MEZZANINE-H5,MEZZANINE-H1"
       },
       "deal": true
      },
@@ -53014,17 +53358,17 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-09 7:00 PM": {
-      "low": 89,
-      "med": 99,
+      "low": 99,
+      "med": 151,
       "high": 175,
       "secs": {
-       "orch": 89,
+       "orch": 99,
        "mezz": 99
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-09&slot=19:00&showtime_id=2508530&product_type=show&seats=ORCHESTRA-Q10,ORCHESTRA-Q6,ORCHESTRA-Q8,ORCHESTRA-Q12"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-09&slot=19:00&showtime_id=2508530&product_type=show&seats=ORCHESTRA-L10,ORCHESTRA-L6,ORCHESTRA-L8,ORCHESTRA-L12"
       },
       "deal": true
      },
@@ -53086,13 +53430,28 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-13&slot=19:00&showtime_id=2508534&product_type=show&seats=MEZZANINE-G5,MEZZANINE-G9,MEZZANINE-G7,MEZZANINE-G3"
       },
       "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 79,
+      "med": 151,
+      "high": 308,
+      "secs": {
+       "mezz": 79,
+       "orch": 99
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47137&qt=4&date=2027-01-14&slot=19:00&showtime_id=2508535&product_type=show&seats=MEZZANINE-E14,MEZZANINE-E8,MEZZANINE-E10,MEZZANINE-E12"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -53727,7 +54086,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-06&slot=19:00&showtime_id=2588904&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-06&slot=19:00&showtime_id=2588904&product_type=show&seats=RIGHT_MEZZANINE-G12,RIGHT_MEZZANINE-G10"
      },
      "deal": false
     },
@@ -54087,7 +54446,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-27&slot=19:00&showtime_id=2588928&product_type=show&seats=LEFT_MEZZANINE-G9,LEFT_MEZZANINE-G7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-27&slot=19:00&showtime_id=2588928&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
      },
      "deal": false
     },
@@ -55367,7 +55726,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-06&slot=19:00&showtime_id=2588904&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-06&slot=19:00&showtime_id=2588904&product_type=show&seats=RIGHT_MEZZANINE-G12,RIGHT_MEZZANINE-G10"
       },
       "deal": false
      },
@@ -55727,7 +56086,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-27&slot=19:00&showtime_id=2588928&product_type=show&seats=LEFT_MEZZANINE-G9,LEFT_MEZZANINE-G7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48597&qt=2&date=2027-05-27&slot=19:00&showtime_id=2588928&product_type=show&seats=LEFT_MEZZANINE-G11,LEFT_MEZZANINE-G9"
       },
       "deal": false
      },
@@ -56382,8 +56741,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-29",
@@ -56397,7 +56756,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-04-12",
     "to": "2027-06-20",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "the-comedy-about-spies": {
@@ -59565,8 +59924,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-27",
@@ -59580,7 +59939,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-04-10",
     "to": "2027-06-18",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "birthright": {
@@ -62782,8 +63141,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-23",
@@ -62797,7 +63156,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-09",
     "to": "2027-05-17",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "gloria": {
@@ -62815,7 +63174,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F12,MEZZANINE-F10"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F101,MEZZANINE-F102"
      },
      "deal": false
     },
@@ -63085,7 +63444,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-04-03&slot=20:00&showtime_id=2600344&product_type=show&seats=MEZZANINE-H105,MEZZANINE-H106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-04-03&slot=20:00&showtime_id=2600344&product_type=show&seats=MEZZANINE-H104,MEZZANINE-H105"
      },
      "deal": false
     },
@@ -63984,7 +64343,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "mezz",
       "row": "H",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-05-27&slot=19:00&showtime_id=2600404&product_type=show&seats=MEZZANINE-H101,MEZZANINE-H102"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-05-27&slot=19:00&showtime_id=2600404&product_type=show&seats=MEZZANINE-H106,MEZZANINE-H107"
      },
      "deal": false
     },
@@ -64187,17 +64546,17 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-03-17 8:00 PM": {
-      "low": 57,
-      "med": 151,
+      "low": 97,
+      "med": 196,
       "high": 244,
       "secs": {
-       "mezz": 57,
+       "mezz": 97,
        "orch": 151
       },
       "best": {
        "sec": "mezz",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=1&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-J108"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=1&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F101"
       },
       "deal": false
      },
@@ -64394,7 +64753,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F12,MEZZANINE-F10"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F101,MEZZANINE-F102"
       },
       "deal": false
      },
@@ -64664,7 +65023,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-04-03&slot=20:00&showtime_id=2600344&product_type=show&seats=MEZZANINE-H105,MEZZANINE-H106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-04-03&slot=20:00&showtime_id=2600344&product_type=show&seats=MEZZANINE-H104,MEZZANINE-H105"
       },
       "deal": false
      },
@@ -65563,7 +65922,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-05-27&slot=19:00&showtime_id=2600404&product_type=show&seats=MEZZANINE-H101,MEZZANINE-H102"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=2&date=2027-05-27&slot=19:00&showtime_id=2600404&product_type=show&seats=MEZZANINE-H106,MEZZANINE-H107"
       },
       "deal": false
      },
@@ -65775,7 +66134,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F101,MEZZANINE-F104,MEZZANINE-F103,MEZZANINE-F102"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-17&slot=20:00&showtime_id=2600327&product_type=show&seats=MEZZANINE-F105,MEZZANINE-F104,MEZZANINE-F103,MEZZANINE-F102"
       },
       "deal": false
      },
@@ -65850,7 +66209,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-23&slot=20:00&showtime_id=2600332&product_type=show&seats=MEZZANINE-F101,MEZZANINE-F104,MEZZANINE-F103,MEZZANINE-F102"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-23&slot=20:00&showtime_id=2600332&product_type=show&seats=MEZZANINE-F102,MEZZANINE-F105,MEZZANINE-F104,MEZZANINE-F103"
       },
       "deal": false
      },
@@ -65880,7 +66239,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "mezz",
        "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-25&slot=20:00&showtime_id=2600334&product_type=show&seats=MEZZANINE-H102,MEZZANINE-H105,MEZZANINE-H104,MEZZANINE-H103"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47144&qt=4&date=2027-03-25&slot=20:00&showtime_id=2600334&product_type=show&seats=MEZZANINE-H104,MEZZANINE-H106,MEZZANINE-H105,MEZZANINE-H103"
       },
       "deal": false
      },
@@ -65963,8 +66322,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-17",
@@ -65978,7 +66337,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-31",
     "to": "2027-06-08",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "mix-and-master": {
@@ -66001,17 +66360,17 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-01-07 8:00 PM": {
-     "low": 53,
+     "low": 87,
      "med": 134,
-     "high": 139,
+     "high": 240,
      "secs": {
-      "balc": 53,
+      "balc": 87,
       "orch": 134
      },
      "best": {
       "sec": "balc",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-G10,BALCONY-G12"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-B104,BALCONY-B103"
      },
      "deal": false
     },
@@ -66025,15 +66384,15 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "balc",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-E103,BALCONY-E104"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-F16,BALCONY-F14"
      },
      "deal": false
     },
     "2027-01-09 8:00 PM": {
      "low": 53,
-     "med": 137,
-     "high": 166,
+     "med": 154,
+     "high": 246,
      "secs": {
       "balc": 53,
       "orch": 156
@@ -66071,7 +66430,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D138,BALCONY-D139"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D139,BALCONY-D140"
      },
      "deal": false
     },
@@ -66086,7 +66445,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G10,BALCONY-G8"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G14,BALCONY-G12"
      },
      "deal": false
     },
@@ -66130,7 +66489,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-16&slot=14:00&showtime_id=2564914&product_type=show&seats=BALCONY-C105,BALCONY-C106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-16&slot=14:00&showtime_id=2564914&product_type=show&seats=BALCONY-C106,BALCONY-C107"
      },
      "deal": false
     },
@@ -66205,7 +66564,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "balc",
       "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-21&slot=20:00&showtime_id=2564901&product_type=show&seats=BALCONY-D103,BALCONY-D104"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-21&slot=20:00&showtime_id=2564901&product_type=show&seats=BALCONY-D102,BALCONY-D103"
      },
      "deal": false
     },
@@ -66242,7 +66601,7 @@ window.TM_TODAYTIX = {
     "2027-01-23 8:00 PM": {
      "low": 53,
      "med": 134,
-     "high": 233,
+     "high": 149,
      "secs": {
       "balc": 53,
       "orch": 83
@@ -66541,8 +66900,8 @@ window.TM_TODAYTIX = {
     },
     "2027-02-14 3:00 PM": {
      "low": 63,
-     "med": 144,
-     "high": 296,
+     "med": 99,
+     "high": 233,
      "secs": {
       "balc": 63,
       "orch": 95
@@ -66813,17 +67172,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-07 8:00 PM": {
-      "low": 53,
+      "low": 83,
       "med": 134,
       "high": 240,
       "secs": {
-       "balc": 53,
+       "balc": 83,
        "orch": 83
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-D101"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-E115"
       },
       "deal": false
      },
@@ -66837,15 +67196,15 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-E103"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-F16"
       },
       "deal": false
      },
      "2027-01-09 8:00 PM": {
       "low": 53,
       "med": 137,
-      "high": 166,
+      "high": 246,
       "secs": {
        "balc": 53,
        "orch": 83
@@ -66860,7 +67219,7 @@ window.TM_TODAYTIX = {
      "2027-01-10 3:00 PM": {
       "low": 53,
       "med": 154,
-      "high": 233,
+      "high": 164,
       "secs": {
        "balc": 53,
        "orch": 83
@@ -66883,7 +67242,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D138"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D139"
       },
       "deal": false
      },
@@ -66897,8 +67256,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-F17"
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G12"
+      },
+      "deal": false
+     },
+     "2027-01-14 8:00 PM": {
+      "low": 53,
+      "med": 129,
+      "high": 154,
+      "secs": {
+       "balc": 53,
+       "orch": 83
+      },
+      "best": {
+       "sec": "balc",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=1&date=2027-01-14&slot=20:00&showtime_id=2564902&product_type=show&seats=BALCONY-D138"
       },
       "deal": false
      }
@@ -66920,17 +67294,17 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-07 8:00 PM": {
-      "low": 53,
+      "low": 87,
       "med": 134,
-      "high": 139,
+      "high": 240,
       "secs": {
-       "balc": 53,
+       "balc": 87,
        "orch": 134
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-G10,BALCONY-G12"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-07&slot=20:00&showtime_id=2564903&product_type=show&seats=BALCONY-B104,BALCONY-B103"
       },
       "deal": false
      },
@@ -66944,15 +67318,15 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-E103,BALCONY-E104"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-08&slot=20:00&showtime_id=2564909&product_type=show&seats=BALCONY-F16,BALCONY-F14"
       },
       "deal": false
      },
      "2027-01-09 8:00 PM": {
       "low": 53,
-      "med": 137,
-      "high": 166,
+      "med": 154,
+      "high": 246,
       "secs": {
        "balc": 53,
        "orch": 156
@@ -66990,7 +67364,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D138,BALCONY-D139"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D139,BALCONY-D140"
       },
       "deal": false
      },
@@ -67005,7 +67379,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G10,BALCONY-G8"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G14,BALCONY-G12"
       },
       "deal": false
      },
@@ -67049,7 +67423,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-16&slot=14:00&showtime_id=2564914&product_type=show&seats=BALCONY-C105,BALCONY-C106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-16&slot=14:00&showtime_id=2564914&product_type=show&seats=BALCONY-C106,BALCONY-C107"
       },
       "deal": false
      },
@@ -67124,7 +67498,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "balc",
        "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-21&slot=20:00&showtime_id=2564901&product_type=show&seats=BALCONY-D103,BALCONY-D104"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=2&date=2027-01-21&slot=20:00&showtime_id=2564901&product_type=show&seats=BALCONY-D102,BALCONY-D103"
       },
       "deal": false
      },
@@ -67161,7 +67535,7 @@ window.TM_TODAYTIX = {
      "2027-01-23 8:00 PM": {
       "low": 53,
       "med": 134,
-      "high": 233,
+      "high": 149,
       "secs": {
        "balc": 53,
        "orch": 83
@@ -67460,8 +67834,8 @@ window.TM_TODAYTIX = {
      },
      "2027-02-14 3:00 PM": {
       "low": 63,
-      "med": 144,
-      "high": 296,
+      "med": 99,
+      "high": 233,
       "secs": {
        "balc": 63,
        "orch": 95
@@ -67782,22 +68156,23 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=4&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-D138,BALCONY-D140,BALCONY-D139,BALCONY-D137"
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=4&date=2027-01-12&slot=20:00&showtime_id=2564885&product_type=show&seats=BALCONY-F14,BALCONY-F8,BALCONY-F10,BALCONY-F12"
       },
       "deal": false
      },
-     "2027-01-13 8:00 PM": {
+     "2027-01-14 8:00 PM": {
       "low": 53,
-      "med": 53,
-      "high": 53,
+      "med": 129,
+      "high": 142,
       "secs": {
-       "balc": 53
+       "balc": 53,
+       "orch": 142
       },
       "best": {
        "sec": "balc",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=4&date=2027-01-13&slot=20:00&showtime_id=2564896&product_type=show&seats=BALCONY-G10,BALCONY-G6,BALCONY-G8,BALCONY-G12"
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46813&qt=4&date=2027-01-14&slot=20:00&showtime_id=2564902&product_type=show&seats=BALCONY-E105,BALCONY-E108,BALCONY-E107,BALCONY-E106"
       },
       "deal": false
      }
@@ -67805,19 +68180,1834 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
-     "2027-01-14",
-     "2027-03-24"
+     "2027-01-15",
+     "2027-03-25"
     ]
    ],
    "farWindow": {
-    "from": "2027-01-14",
-    "to": "2027-03-24",
-    "checked": "2026-12-31"
+    "from": "2027-01-15",
+    "to": "2027-03-25",
+    "checked": "2027-01-01"
    }
+  },
+  "jamie-allans-amaze": {
+   "id": 44453,
+   "url": "https://www.todaytix.com/nyc/shows/44453-amaze-magic",
+   "perfs": {
+    "2027-01-01 8:00 PM": {
+     "low": 265,
+     "med": 265,
+     "high": 265,
+     "secs": {
+      "orch": 265
+     },
+     "best": {
+      "sec": "orch",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_ORCHESTRA-F4,CENTER_ORCHESTRA-F5"
+     },
+     "deal": false
+    },
+    "2027-01-02 2:00 PM": {
+     "low": 96,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 96
+     },
+     "best": {
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_ORCHESTRA-J16,CENTER_ORCHESTRA-J17"
+     },
+     "deal": false
+    },
+    "2027-01-02 8:00 PM": {
+     "low": 200,
+     "med": 200,
+     "high": 200,
+     "secs": {
+      "mezz": 200,
+      "orch": 200
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A1,CENTER_MEZZANINE-A2"
+     },
+     "deal": false
+    },
+    "2027-01-03 12:00 PM": {
+     "low": 200,
+     "med": 265,
+     "high": 265,
+     "secs": {
+      "orch": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-C8,CENTER_ORCHESTRA-C7"
+     },
+     "deal": false
+    },
+    "2027-01-03 3:00 PM": {
+     "low": 96,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 96,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J6"
+     },
+     "deal": false
+    },
+    "2027-01-04 8:00 PM": {
+     "low": 58,
+     "med": 155,
+     "high": 200,
+     "secs": {
+      "orch": 58,
+      "mezz": 96
+     },
+     "best": {
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J1,CENTER_ORCHESTRA-J2"
+     },
+     "deal": true
+    },
+    "2027-01-06 7:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16"
+     },
+     "deal": true
+    },
+    "2027-01-07 2:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
+     },
+     "deal": true
+    },
+    "2027-01-07 7:00 PM": {
+     "low": 96,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "mezz": 96,
+      "orch": 155
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-A11,CENTER_MEZZANINE-A10"
+     },
+     "deal": true
+    },
+    "2027-01-08 7:00 PM": {
+     "low": 58,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 58,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J8"
+     },
+     "deal": true
+    },
+    "2027-01-09 2:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2"
+     },
+     "deal": true
+    },
+    "2027-01-09 8:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D17"
+     },
+     "deal": true
+    },
+    "2027-01-10 12:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 200,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "E",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-E4,CENTER_ORCHESTRA-E3"
+     },
+     "deal": true
+    },
+    "2027-01-10 3:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155
+     },
+     "best": {
+      "sec": "orch",
+      "row": "G",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G5,CENTER_ORCHESTRA-G4"
+     },
+     "deal": true
+    },
+    "2027-01-11 7:00 PM": {
+     "low": 77,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 77,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-F18,CENTER_ORCHESTRA-F19"
+     },
+     "deal": true
+    },
+    "2027-01-14 2:00 PM": {
+     "low": 58,
+     "med": 155,
+     "high": 265,
+     "secs": {
+      "mezz": 58,
+      "orch": 77
+     },
+     "best": {
+      "sec": "mezz",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-14&slot=14:00&showtime_id=2464119&product_type=show&seats=CENTER_MEZZANINE-B7,CENTER_MEZZANINE-B8"
+     },
+     "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 155,
+     "med": 200,
+     "high": 265,
+     "secs": {
+      "orch": 155,
+      "mezz": 200
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-14&slot=19:00&showtime_id=2464120&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
+     },
+     "deal": true
+    }
+   },
+   "byQty": {
+    "1": {
+     "2027-01-01 8:00 PM": {
+      "low": 265,
+      "med": 265,
+      "high": 265,
+      "secs": {
+       "orch": 265
+      },
+      "best": {
+       "sec": "orch",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_ORCHESTRA-E7"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "mezz": 96,
+       "orch": 96
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_MEZZANINE-A10"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 96,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_ORCHESTRA-H18"
+      },
+      "deal": false
+     },
+     "2027-01-03 12:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "mezz": 96,
+       "orch": 96
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_MEZZANINE-A3"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 96,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7"
+      },
+      "deal": false
+     },
+     "2027-01-04 8:00 PM": {
+      "low": 58,
+      "med": 96,
+      "high": 200,
+      "secs": {
+       "orch": 58,
+       "mezz": 96
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J1"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "orch": 58,
+       "mezz": 96
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-J6"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 77,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 77,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-H6"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-B5"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "orch": 58,
+       "mezz": 96
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-J7"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 58,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 155
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_MEZZANINE-B11"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 96
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_MEZZANINE-B9"
+      },
+      "deal": true
+     },
+     "2027-01-10 12:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-C19"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G5"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_MEZZANINE-B9"
+      },
+      "deal": true
+     },
+     "2027-01-14 2:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-14&slot=14:00&showtime_id=2464119&product_type=show&seats=CENTER_MEZZANINE-B7"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 58
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-14&slot=19:00&showtime_id=2464120&product_type=show&seats=CENTER_MEZZANINE-B7"
+      },
+      "deal": true
+     }
+    },
+    "2": {
+     "2027-01-01 8:00 PM": {
+      "low": 265,
+      "med": 265,
+      "high": 265,
+      "secs": {
+       "orch": 265
+      },
+      "best": {
+       "sec": "orch",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_ORCHESTRA-F4,CENTER_ORCHESTRA-F5"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 96
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_ORCHESTRA-J16,CENTER_ORCHESTRA-J17"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 200,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "mezz": 200,
+       "orch": 200
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A1,CENTER_MEZZANINE-A2"
+      },
+      "deal": false
+     },
+     "2027-01-03 12:00 PM": {
+      "low": 200,
+      "med": 265,
+      "high": 265,
+      "secs": {
+       "orch": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-C8,CENTER_ORCHESTRA-C7"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 96,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J6"
+      },
+      "deal": false
+     },
+     "2027-01-04 8:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 200,
+      "secs": {
+       "orch": 58,
+       "mezz": 96
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J1,CENTER_ORCHESTRA-J2"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 96,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "mezz": 96,
+       "orch": 155
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-A11,CENTER_MEZZANINE-A10"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 58,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 58,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J8"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D17"
+      },
+      "deal": true
+     },
+     "2027-01-10 12:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-E4,CENTER_ORCHESTRA-E3"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G5,CENTER_ORCHESTRA-G4"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 77,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 77,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-F18,CENTER_ORCHESTRA-F19"
+      },
+      "deal": true
+     },
+     "2027-01-14 2:00 PM": {
+      "low": 58,
+      "med": 155,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-14&slot=14:00&showtime_id=2464119&product_type=show&seats=CENTER_MEZZANINE-B7,CENTER_MEZZANINE-B8"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-14&slot=19:00&showtime_id=2464120&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
+      },
+      "deal": true
+     }
+    },
+    "4": {
+     "2027-01-03 12:00 PM": {
+      "low": 200,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-C8,CENTER_ORCHESTRA-C5,CENTER_ORCHESTRA-C6,CENTER_ORCHESTRA-C7"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 200,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "mezz": 200,
+       "orch": 200
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A3,CENTER_MEZZANINE-A4,CENTER_MEZZANINE-A5"
+      },
+      "deal": false
+     },
+     "2027-01-04 8:00 PM": {
+      "low": 96,
+      "med": 155,
+      "high": 200,
+      "secs": {
+       "mezz": 96,
+       "orch": 155
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A3,CENTER_MEZZANINE-A4,CENTER_MEZZANINE-A5"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16,CENTER_ORCHESTRA-C18,CENTER_ORCHESTRA-C19"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C2,CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C3,CENTER_ORCHESTRA-C4"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2,CENTER_ORCHESTRA-C3"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-D17,CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D18,CENTER_ORCHESTRA-D19"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D17,CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D18,CENTER_ORCHESTRA-D19"
+      },
+      "deal": true
+     },
+     "2027-01-10 12:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-E4,CENTER_ORCHESTRA-E1,CENTER_ORCHESTRA-E2,CENTER_ORCHESTRA-E3"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 200,
+      "secs": {
+       "orch": 155
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G5,CENTER_ORCHESTRA-G2,CENTER_ORCHESTRA-G3,CENTER_ORCHESTRA-G4"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 77,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 77,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "G",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-G5,CENTER_ORCHESTRA-G2,CENTER_ORCHESTRA-G3,CENTER_ORCHESTRA-G4"
+      },
+      "deal": true
+     },
+     "2027-01-14 2:00 PM": {
+      "low": 58,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "mezz": 58,
+       "orch": 77
+      },
+      "best": {
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-14&slot=14:00&showtime_id=2464119&product_type=show&seats=CENTER_MEZZANINE-B7,CENTER_MEZZANINE-B8,CENTER_MEZZANINE-B9,CENTER_MEZZANINE-B10"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 155,
+      "med": 200,
+      "high": 265,
+      "secs": {
+       "orch": 155,
+       "mezz": 200
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-14&slot=19:00&showtime_id=2464120&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2,CENTER_ORCHESTRA-C3"
+      },
+      "deal": true
+     }
+    }
+   },
+   "windows": [
+    [
+     "2027-01-01",
+     "2027-01-14"
+    ]
+   ],
+   "farWindow": null
+  },
+  "play-goes-wrong-beginning-february-11-2019": {
+   "id": 14790,
+   "url": "https://www.todaytix.com/nyc/shows/14790-the-play-that-goes-wrong",
+   "perfs": {
+    "2027-01-01 7:00 PM": {
+     "low": 188,
+     "med": 188,
+     "high": 188,
+     "secs": {
+      "orch": 188
+     },
+     "best": {
+      "sec": "orch",
+      "row": "H",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=CENTER_ORCHESTRA-H102,CENTER_ORCHESTRA-H101"
+     },
+     "deal": false
+    },
+    "2027-01-02 2:00 PM": {
+     "low": 168,
+     "med": 168,
+     "high": 188,
+     "secs": {
+      "orch": 168
+     },
+     "best": {
+      "sec": "orch",
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=CENTER_ORCHESTRA-P107,CENTER_ORCHESTRA-P108"
+     },
+     "deal": false
+    },
+    "2027-01-02 8:00 PM": {
+     "low": 158,
+     "med": 168,
+     "high": 188,
+     "secs": {
+      "orch": 158
+     },
+     "best": {
+      "sec": "orch",
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O104,CENTER_ORCHESTRA-O103"
+     },
+     "deal": false
+    },
+    "2027-01-03 3:00 PM": {
+     "low": 158,
+     "med": 158,
+     "high": 188,
+     "secs": {
+      "orch": 158
+     },
+     "best": {
+      "sec": "orch",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
+     },
+     "deal": true
+    },
+    "2027-01-04 7:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C7"
+     },
+     "deal": true
+    },
+    "2027-01-06 7:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+     },
+     "deal": true
+    },
+    "2027-01-07 2:00 PM": {
+     "low": 86,
+     "med": 86,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "O",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
+     },
+     "deal": true
+    },
+    "2027-01-07 7:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103,CENTER_ORCHESTRA-M104"
+     },
+     "deal": true
+    },
+    "2027-01-08 7:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+     },
+     "deal": true
+    },
+    "2027-01-09 2:00 PM": {
+     "low": 158,
+     "med": 188,
+     "high": 188,
+     "secs": {
+      "orch": 158
+     },
+     "best": {
+      "sec": "orch",
+      "row": "A",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A7"
+     },
+     "deal": true
+    },
+    "2027-01-09 8:00 PM": {
+     "low": 138,
+     "med": 158,
+     "high": 168,
+     "secs": {
+      "orch": 138
+     },
+     "best": {
+      "sec": "orch",
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L109"
+     },
+     "deal": true
+    },
+    "2027-01-10 3:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N15"
+     },
+     "deal": true
+    },
+    "2027-01-11 7:00 PM": {
+     "low": 138,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 138
+     },
+     "best": {
+      "sec": "orch",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B104"
+     },
+     "deal": false
+    },
+    "2027-01-13 7:00 PM": {
+     "low": 86,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 86
+     },
+     "best": {
+      "sec": "orch",
+      "row": "N",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+     },
+     "deal": true
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 138,
+     "med": 138,
+     "high": 168,
+     "secs": {
+      "orch": 138
+     },
+     "best": {
+      "sec": "orch",
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-14&slot=19:00&showtime_id=2477232&product_type=show&seats=CENTER_ORCHESTRA-B106,CENTER_ORCHESTRA-B105"
+     },
+     "deal": false
+    }
+   },
+   "byQty": {
+    "1": {
+     "2027-01-01 7:00 PM": {
+      "low": 188,
+      "med": 188,
+      "high": 188,
+      "secs": {
+       "orch": 188
+      },
+      "best": {
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=CENTER_ORCHESTRA-H102"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 168,
+      "med": 168,
+      "high": 188,
+      "secs": {
+       "orch": 168
+      },
+      "best": {
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=CENTER_ORCHESTRA-M110"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 86,
+      "med": 168,
+      "high": 188,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=RIGHT_ORCHESTRA-P10"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 109,
+      "med": 158,
+      "high": 188,
+      "secs": {
+       "orch": 109
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=RIGHT_ORCHESTRA-C6"
+      },
+      "deal": true
+     },
+     "2027-01-04 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C5"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=CENTER_ORCHESTRA-N108"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 86,
+      "med": 86,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-N110"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 86,
+      "med": 158,
+      "high": 188,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=CENTER_ORCHESTRA-N108"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-N110"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-14&slot=19:00&showtime_id=2477232&product_type=show&seats=CENTER_ORCHESTRA-B106"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-01 7:00 PM": {
+      "low": 188,
+      "med": 188,
+      "high": 188,
+      "secs": {
+       "orch": 188
+      },
+      "best": {
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=CENTER_ORCHESTRA-H102,CENTER_ORCHESTRA-H101"
+      },
+      "deal": false
+     },
+     "2027-01-02 2:00 PM": {
+      "low": 168,
+      "med": 168,
+      "high": 188,
+      "secs": {
+       "orch": 168
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=CENTER_ORCHESTRA-P107,CENTER_ORCHESTRA-P108"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 158,
+      "med": 168,
+      "high": 188,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O104,CENTER_ORCHESTRA-O103"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 158,
+      "med": 158,
+      "high": 188,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
+      },
+      "deal": true
+     },
+     "2027-01-04 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C7"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 86,
+      "med": 86,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103,CENTER_ORCHESTRA-M104"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 158,
+      "med": 188,
+      "high": 188,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A7"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 138,
+      "med": 158,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L109"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N15"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B104"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-14&slot=19:00&showtime_id=2477232&product_type=show&seats=CENTER_ORCHESTRA-B106,CENTER_ORCHESTRA-B105"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-01 7:00 PM": {
+      "low": 188,
+      "med": 188,
+      "high": 188,
+      "secs": {
+       "orch": 188
+      },
+      "best": {
+       "sec": "orch",
+       "row": "H",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=CENTER_ORCHESTRA-H102,CENTER_ORCHESTRA-H101,CENTER_ORCHESTRA-H103,CENTER_ORCHESTRA-H104"
+      },
+      "deal": false
+     },
+     "2027-01-02 8:00 PM": {
+      "low": 158,
+      "med": 168,
+      "high": 168,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O104,CENTER_ORCHESTRA-O101,CENTER_ORCHESTRA-O102,CENTER_ORCHESTRA-O103"
+      },
+      "deal": false
+     },
+     "2027-01-03 3:00 PM": {
+      "low": 158,
+      "med": 158,
+      "high": 188,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L111,CENTER_ORCHESTRA-L112"
+      },
+      "deal": true
+     },
+     "2027-01-04 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-O9,LEFT_ORCHESTRA-O15,LEFT_ORCHESTRA-O13,LEFT_ORCHESTRA-O11"
+      },
+      "deal": true
+     },
+     "2027-01-06 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
+      },
+      "deal": true
+     },
+     "2027-01-07 2:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=LEFT_ORCHESTRA-A3,LEFT_ORCHESTRA-A7,LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A1"
+      },
+      "deal": true
+     },
+     "2027-01-07 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-O110,CENTER_ORCHESTRA-O109,CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
+      },
+      "deal": true
+     },
+     "2027-01-08 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
+      },
+      "deal": true
+     },
+     "2027-01-09 2:00 PM": {
+      "low": 158,
+      "med": 188,
+      "high": 188,
+      "secs": {
+       "orch": 158
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-P9,LEFT_ORCHESTRA-P13,LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P7"
+      },
+      "deal": true
+     },
+     "2027-01-09 8:00 PM": {
+      "low": 138,
+      "med": 158,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L108,CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L111"
+      },
+      "deal": true
+     },
+     "2027-01-10 3:00 PM": {
+      "low": 138,
+      "med": 168,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "A",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-A3,LEFT_ORCHESTRA-A7,LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A1"
+      },
+      "deal": true
+     },
+     "2027-01-11 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B102,CENTER_ORCHESTRA-B103,CENTER_ORCHESTRA-B104"
+      },
+      "deal": false
+     },
+     "2027-01-13 7:00 PM": {
+      "low": 86,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 86
+      },
+      "best": {
+       "sec": "orch",
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
+      },
+      "deal": true
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 138,
+      "med": 138,
+      "high": 168,
+      "secs": {
+       "orch": 138
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-14&slot=19:00&showtime_id=2477232&product_type=show&seats=CENTER_ORCHESTRA-B106,CENTER_ORCHESTRA-B103,CENTER_ORCHESTRA-B104,CENTER_ORCHESTRA-B105"
+      },
+      "deal": false
+     }
+    }
+   },
+   "windows": [
+    [
+     "2027-01-01",
+     "2027-01-14"
+    ]
+   ],
+   "farWindow": null
   },
   "masquerade": {
    "id": 44745,
@@ -68170,799 +70360,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null
-  },
-  "play-goes-wrong-beginning-february-11-2019": {
-   "id": 14790,
-   "url": "https://www.todaytix.com/nyc/shows/14790-the-play-that-goes-wrong",
-   "perfs": {
-    "2027-01-01 7:00 PM": {
-     "low": 158,
-     "med": 168,
-     "high": 168,
-     "secs": {
-      "orch": 158
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=LEFT_ORCHESTRA-N7,LEFT_ORCHESTRA-N9"
-     },
-     "deal": true
-    },
-    "2027-01-02 2:00 PM": {
-     "low": 168,
-     "med": 168,
-     "high": 188,
-     "secs": {
-      "orch": 168
-     },
-     "best": {
-      "sec": "orch",
-      "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=CENTER_ORCHESTRA-P107,CENTER_ORCHESTRA-P108"
-     },
-     "deal": true
-    },
-    "2027-01-02 8:00 PM": {
-     "low": 158,
-     "med": 168,
-     "high": 188,
-     "secs": {
-      "orch": 158
-     },
-     "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O103,CENTER_ORCHESTRA-O102"
-     },
-     "deal": true
-    },
-    "2027-01-03 3:00 PM": {
-     "low": 158,
-     "med": 158,
-     "high": 188,
-     "secs": {
-      "orch": 158
-     },
-     "best": {
-      "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
-     },
-     "deal": true
-    },
-    "2027-01-04 7:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C5"
-     },
-     "deal": true
-    },
-    "2027-01-06 7:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-     },
-     "deal": true
-    },
-    "2027-01-07 2:00 PM": {
-     "low": 86,
-     "med": 86,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
-     },
-     "deal": true
-    },
-    "2027-01-07 7:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103,CENTER_ORCHESTRA-M104"
-     },
-     "deal": true
-    },
-    "2027-01-08 7:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-     },
-     "deal": true
-    },
-    "2027-01-09 2:00 PM": {
-     "low": 158,
-     "med": 188,
-     "high": 188,
-     "secs": {
-      "orch": 158
-     },
-     "best": {
-      "sec": "orch",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A7"
-     },
-     "deal": true
-    },
-    "2027-01-09 8:00 PM": {
-     "low": 138,
-     "med": 158,
-     "high": 168,
-     "secs": {
-      "orch": 138
-     },
-     "best": {
-      "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L105,CENTER_ORCHESTRA-L104"
-     },
-     "deal": true
-    },
-    "2027-01-10 3:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N15"
-     },
-     "deal": true
-    },
-    "2027-01-11 7:00 PM": {
-     "low": 138,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 138
-     },
-     "best": {
-      "sec": "orch",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B104"
-     },
-     "deal": false
-    },
-    "2027-01-13 7:00 PM": {
-     "low": 86,
-     "med": 138,
-     "high": 168,
-     "secs": {
-      "orch": 86
-     },
-     "best": {
-      "sec": "orch",
-      "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-     },
-     "deal": true
-    }
-   },
-   "byQty": {
-    "1": {
-     "2027-01-01 7:00 PM": {
-      "low": 109,
-      "med": 168,
-      "high": 188,
-      "secs": {
-       "orch": 109
-      },
-      "best": {
-       "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=LEFT_ORCHESTRA-A7"
-      },
-      "deal": true
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 109,
-      "med": 168,
-      "high": 188,
-      "secs": {
-       "orch": 109
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=LEFT_ORCHESTRA-L11"
-      },
-      "deal": true
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 109,
-      "med": 158,
-      "high": 188,
-      "secs": {
-       "orch": 109
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-N101"
-      },
-      "deal": true
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 109,
-      "med": 158,
-      "high": 188,
-      "secs": {
-       "orch": 109
-      },
-      "best": {
-       "sec": "orch",
-       "row": "K",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-K108"
-      },
-      "deal": true
-     },
-     "2027-01-04 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=CENTER_ORCHESTRA-N108"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=CENTER_ORCHESTRA-N108"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 86,
-      "med": 86,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-N110"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 86,
-      "med": 158,
-      "high": 188,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=CENTER_ORCHESTRA-N108"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-N110"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 138,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=1&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11"
-      },
-      "deal": true
-     }
-    },
-    "2": {
-     "2027-01-01 7:00 PM": {
-      "low": 158,
-      "med": 168,
-      "high": 168,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=LEFT_ORCHESTRA-N7,LEFT_ORCHESTRA-N9"
-      },
-      "deal": true
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 168,
-      "med": 168,
-      "high": 188,
-      "secs": {
-       "orch": 168
-      },
-      "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=14:00&showtime_id=2477219&product_type=show&seats=CENTER_ORCHESTRA-P107,CENTER_ORCHESTRA-P108"
-      },
-      "deal": true
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 158,
-      "med": 168,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O103,CENTER_ORCHESTRA-O102"
-      },
-      "deal": true
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 158,
-      "med": 158,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L110"
-      },
-      "deal": true
-     },
-     "2027-01-04 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C5"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 86,
-      "med": 86,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-M103,CENTER_ORCHESTRA-M104"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 158,
-      "med": 188,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A7"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 138,
-      "med": 158,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L105,CENTER_ORCHESTRA-L104"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N15"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 138,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B104"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=2&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
-      },
-      "deal": true
-     }
-    },
-    "4": {
-     "2027-01-01 7:00 PM": {
-      "low": 158,
-      "med": 168,
-      "high": 168,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-01&slot=19:00&showtime_id=2477218&product_type=show&seats=RIGHT_ORCHESTRA-N10,RIGHT_ORCHESTRA-N6,RIGHT_ORCHESTRA-N8,RIGHT_ORCHESTRA-N12"
-      },
-      "deal": true
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 158,
-      "med": 168,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-02&slot=20:00&showtime_id=2477220&product_type=show&seats=CENTER_ORCHESTRA-O103,CENTER_ORCHESTRA-O101,CENTER_ORCHESTRA-O102,CENTER_ORCHESTRA-O104"
-      },
-      "deal": true
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 158,
-      "med": 158,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-03&slot=15:00&showtime_id=2477221&product_type=show&seats=CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L109,CENTER_ORCHESTRA-L111,CENTER_ORCHESTRA-L112"
-      },
-      "deal": true
-     },
-     "2027-01-04 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-04&slot=19:00&showtime_id=2477222&product_type=show&seats=LEFT_ORCHESTRA-C3,LEFT_ORCHESTRA-C7,LEFT_ORCHESTRA-C5,LEFT_ORCHESTRA-C1"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-06&slot=19:00&showtime_id=2477223&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-07&slot=14:00&showtime_id=2477224&product_type=show&seats=LEFT_ORCHESTRA-A3,LEFT_ORCHESTRA-A7,LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A1"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-07&slot=19:00&showtime_id=2477225&product_type=show&seats=CENTER_ORCHESTRA-O110,CENTER_ORCHESTRA-O109,CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-08&slot=19:00&showtime_id=2477226&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 158,
-      "med": 188,
-      "high": 188,
-      "secs": {
-       "orch": 158
-      },
-      "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-09&slot=14:00&showtime_id=2477227&product_type=show&seats=LEFT_ORCHESTRA-P9,LEFT_ORCHESTRA-P13,LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P7"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 138,
-      "med": 158,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-09&slot=20:00&showtime_id=2477228&product_type=show&seats=CENTER_ORCHESTRA-L105,CENTER_ORCHESTRA-L102,CENTER_ORCHESTRA-L103,CENTER_ORCHESTRA-L104"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 138,
-      "med": 168,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-10&slot=15:00&showtime_id=2477229&product_type=show&seats=LEFT_ORCHESTRA-A3,LEFT_ORCHESTRA-A7,LEFT_ORCHESTRA-A5,LEFT_ORCHESTRA-A1"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 138,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 138
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-11&slot=19:00&showtime_id=2477230&product_type=show&seats=CENTER_ORCHESTRA-B105,CENTER_ORCHESTRA-B102,CENTER_ORCHESTRA-B103,CENTER_ORCHESTRA-B104"
-      },
-      "deal": false
-     },
-     "2027-01-13 7:00 PM": {
-      "low": 86,
-      "med": 138,
-      "high": 168,
-      "secs": {
-       "orch": 86
-      },
-      "best": {
-       "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=14790&qt=4&date=2027-01-13&slot=19:00&showtime_id=2477231&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
-      },
-      "deal": true
-     }
-    }
-   },
-   "windows": [
-    [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -68980,10 +70379,10 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-A106,CENTER_ORCHESTRA-A107"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-B110,CENTER_ORCHESTRA-B111"
      },
-     "deal": true
+     "deal": false
     },
     "2027-01-03 2:00 PM": {
      "low": 201,
@@ -68994,8 +70393,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-03&slot=14:00&showtime_id=2198798&product_type=show&seats=CENTER_ORCHESTRA-F106,CENTER_ORCHESTRA-F107"
+      "row": "J",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-03&slot=14:00&showtime_id=2198798&product_type=show&seats=CENTER_ORCHESTRA-J111,CENTER_ORCHESTRA-J112"
      },
      "deal": false
     },
@@ -69028,16 +70427,16 @@ window.TM_TODAYTIX = {
      "deal": true
     },
     "2027-01-07 7:00 PM": {
-     "low": 55,
-     "med": 100,
+     "low": 100,
+     "med": 134,
      "high": 134,
      "secs": {
-      "orch": 55
+      "orch": 100
      },
      "best": {
       "sec": "orch",
-      "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-S109,CENTER_ORCHESTRA-S110"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-M109,CENTER_ORCHESTRA-M110"
      },
      "deal": true
     },
@@ -69050,8 +70449,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "L",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L111"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-M110,CENTER_ORCHESTRA-M111"
      },
      "deal": true
     },
@@ -69138,6 +70537,20 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-13&slot=19:00&showtime_id=2198808&product_type=show&seats=CENTER_ORCHESTRA-P106,CENTER_ORCHESTRA-P107"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 112,
+     "med": 122,
+     "high": 223,
+     "secs": {
+      "orch": 112
+     },
+     "best": {
+      "sec": "orch",
+      "row": "P",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-14&slot=19:00&showtime_id=2198809&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P105"
+     },
+     "deal": false
     }
    },
    "byQty": {
@@ -69157,18 +70570,18 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-01-02 8:00 PM": {
-      "low": 100,
+      "low": 201,
       "med": 201,
       "high": 201,
       "secs": {
-       "orch": 100
+       "orch": 201
       },
       "best": {
        "sec": "orch",
-       "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=LEFT_ORCHESTRA-M7"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-B109"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-03 2:00 PM": {
       "low": 144,
@@ -69199,44 +70612,44 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-06 7:00 PM": {
-      "low": 55,
-      "med": 100,
+      "low": 100,
+      "med": 134,
       "high": 134,
       "secs": {
-       "orch": 55
+       "orch": 100
       },
       "best": {
        "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-06&slot=19:00&showtime_id=2198800&product_type=show&seats=CENTER_ORCHESTRA-R110"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-06&slot=19:00&showtime_id=2198800&product_type=show&seats=CENTER_ORCHESTRA-K101"
       },
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 55,
-      "med": 100,
+      "low": 100,
+      "med": 134,
       "high": 134,
       "secs": {
-       "orch": 55
+       "orch": 100
       },
       "best": {
        "sec": "orch",
-       "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-R102"
+       "row": "K",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-K104"
       },
       "deal": true
      },
      "2027-01-08 7:00 PM": {
-      "low": 55,
+      "low": 100,
       "med": 134,
       "high": 189,
       "secs": {
-       "orch": 55
+       "orch": 100
       },
       "best": {
        "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-S105"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-M110"
       },
       "deal": true
      },
@@ -69323,6 +70736,20 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-13&slot=19:00&showtime_id=2198808&product_type=show&seats=CENTER_ORCHESTRA-P106"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 112,
+      "med": 122,
+      "high": 223,
+      "secs": {
+       "orch": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=1&date=2027-01-14&slot=19:00&showtime_id=2198809&product_type=show&seats=CENTER_ORCHESTRA-P106"
+      },
+      "deal": false
      }
     },
     "2": {
@@ -69335,10 +70762,10 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-A106,CENTER_ORCHESTRA-A107"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-B110,CENTER_ORCHESTRA-B111"
       },
-      "deal": true
+      "deal": false
      },
      "2027-01-03 2:00 PM": {
       "low": 201,
@@ -69349,8 +70776,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-03&slot=14:00&showtime_id=2198798&product_type=show&seats=CENTER_ORCHESTRA-F106,CENTER_ORCHESTRA-F107"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-03&slot=14:00&showtime_id=2198798&product_type=show&seats=CENTER_ORCHESTRA-J111,CENTER_ORCHESTRA-J112"
       },
       "deal": false
      },
@@ -69383,16 +70810,16 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-07 7:00 PM": {
-      "low": 55,
-      "med": 100,
+      "low": 100,
+      "med": 134,
       "high": 134,
       "secs": {
-       "orch": 55
+       "orch": 100
       },
       "best": {
        "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-S109,CENTER_ORCHESTRA-S110"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-07&slot=19:00&showtime_id=2198801&product_type=show&seats=CENTER_ORCHESTRA-M109,CENTER_ORCHESTRA-M110"
       },
       "deal": true
      },
@@ -69405,8 +70832,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "L",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-L110,CENTER_ORCHESTRA-L111"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-08&slot=19:00&showtime_id=2198802&product_type=show&seats=CENTER_ORCHESTRA-M110,CENTER_ORCHESTRA-M111"
       },
       "deal": true
      },
@@ -69493,6 +70920,20 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-13&slot=19:00&showtime_id=2198808&product_type=show&seats=CENTER_ORCHESTRA-P106,CENTER_ORCHESTRA-P107"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 112,
+      "med": 122,
+      "high": 223,
+      "secs": {
+       "orch": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=2&date=2027-01-14&slot=19:00&showtime_id=2198809&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P105"
+      },
+      "deal": false
      }
     },
     "4": {
@@ -69506,21 +70947,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-B104,CENTER_ORCHESTRA-B103,CENTER_ORCHESTRA-B102,CENTER_ORCHESTRA-B101"
-      },
-      "deal": true
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 201,
-      "med": 201,
-      "high": 201,
-      "secs": {
-       "orch": 201
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-03&slot=14:00&showtime_id=2198798&product_type=show&seats=CENTER_ORCHESTRA-F106,CENTER_ORCHESTRA-F108,CENTER_ORCHESTRA-F107,CENTER_ORCHESTRA-F105"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-02&slot=20:00&showtime_id=2198797&product_type=show&seats=CENTER_ORCHESTRA-B110,CENTER_ORCHESTRA-B112,CENTER_ORCHESTRA-B111,CENTER_ORCHESTRA-B109"
       },
       "deal": false
      },
@@ -69604,7 +71031,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-09&slot=20:00&showtime_id=2198804&product_type=show&seats=CENTER_ORCHESTRA-N106,CENTER_ORCHESTRA-N109,CENTER_ORCHESTRA-N108,CENTER_ORCHESTRA-N107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-09&slot=20:00&showtime_id=2198804&product_type=show&seats=CENTER_ORCHESTRA-N105,CENTER_ORCHESTRA-N104,CENTER_ORCHESTRA-N103,CENTER_ORCHESTRA-N102"
       },
       "deal": true
      },
@@ -69663,1014 +71090,35 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-13&slot=19:00&showtime_id=2198808&product_type=show&seats=CENTER_ORCHESTRA-P106,CENTER_ORCHESTRA-P109,CENTER_ORCHESTRA-P108,CENTER_ORCHESTRA-P107"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 112,
+      "med": 134,
+      "high": 223,
+      "secs": {
+       "orch": 112
+      },
+      "best": {
+       "sec": "orch",
+       "row": "P",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=24608&qt=4&date=2027-01-14&slot=19:00&showtime_id=2198809&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P106,CENTER_ORCHESTRA-P105,CENTER_ORCHESTRA-P103"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null
-  },
-  "jamie-allans-amaze": {
-   "id": 44453,
-   "url": "https://www.todaytix.com/nyc/shows/44453-amaze-magic",
-   "perfs": {
-    "2027-01-01 2:00 PM": {
-     "low": 200,
-     "med": 200,
-     "high": 200,
-     "secs": {
-      "mezz": 200,
-      "orch": 200
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=14:00&showtime_id=2618444&product_type=show&seats=CENTER_MEZZANINE-A1,CENTER_MEZZANINE-A2"
-     },
-     "deal": true
-    },
-    "2027-01-01 8:00 PM": {
-     "low": 200,
-     "med": 265,
-     "high": 265,
-     "secs": {
-      "mezz": 200,
-      "orch": 265
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_MEZZANINE-A7,CENTER_MEZZANINE-A6"
-     },
-     "deal": false
-    },
-    "2027-01-02 2:00 PM": {
-     "low": 96,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "mezz": 96,
-      "orch": 200
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_MEZZANINE-B2,CENTER_MEZZANINE-B1"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
-     "low": 200,
-     "med": 200,
-     "high": 200,
-     "secs": {
-      "mezz": 200,
-      "orch": 200
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A5,CENTER_MEZZANINE-A6"
-     },
-     "deal": false
-    },
-    "2027-01-03 12:00 PM": {
-     "low": 200,
-     "med": 265,
-     "high": 265,
-     "secs": {
-      "orch": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-B9,CENTER_ORCHESTRA-B8"
-     },
-     "deal": false
-    },
-    "2027-01-03 3:00 PM": {
-     "low": 96,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 96,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J6"
-     },
-     "deal": false
-    },
-    "2027-01-04 8:00 PM": {
-     "low": 58,
-     "med": 155,
-     "high": 200,
-     "secs": {
-      "orch": 58,
-      "mezz": 96
-     },
-     "best": {
-      "sec": "orch",
-      "row": "J",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J4,CENTER_ORCHESTRA-J5"
-     },
-     "deal": true
-    },
-    "2027-01-06 7:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16"
-     },
-     "deal": true
-    },
-    "2027-01-07 2:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
-     },
-     "deal": true
-    },
-    "2027-01-07 7:00 PM": {
-     "low": 96,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "mezz": 96,
-      "orch": 155
-     },
-     "best": {
-      "sec": "mezz",
-      "row": "A",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-A11,CENTER_MEZZANINE-A10"
-     },
-     "deal": true
-    },
-    "2027-01-08 7:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
-     },
-     "deal": true
-    },
-    "2027-01-09 2:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2"
-     },
-     "deal": true
-    },
-    "2027-01-09 8:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D17"
-     },
-     "deal": true
-    },
-    "2027-01-10 12:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 200,
-     "secs": {
-      "orch": 155,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-D4,CENTER_ORCHESTRA-D3"
-     },
-     "deal": true
-    },
-    "2027-01-10 3:00 PM": {
-     "low": 155,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 155
-     },
-     "best": {
-      "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G14,CENTER_ORCHESTRA-G15"
-     },
-     "deal": true
-    },
-    "2027-01-11 7:00 PM": {
-     "low": 77,
-     "med": 200,
-     "high": 265,
-     "secs": {
-      "orch": 77,
-      "mezz": 200
-     },
-     "best": {
-      "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-F18,CENTER_ORCHESTRA-F19"
-     },
-     "deal": true
-    }
-   },
-   "byQty": {
-    "1": {
-     "2027-01-01 2:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 96,
-       "orch": 96
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-01&slot=14:00&showtime_id=2618444&product_type=show&seats=CENTER_MEZZANINE-B7"
-      },
-      "deal": true
-     },
-     "2027-01-01 8:00 PM": {
-      "low": 200,
-      "med": 265,
-      "high": 265,
-      "secs": {
-       "mezz": 200,
-       "orch": 265
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_MEZZANINE-A8"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 96,
-       "orch": 96
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_MEZZANINE-A10"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 200,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "mezz": 200,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A5"
-      },
-      "deal": false
-     },
-     "2027-01-03 12:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 96,
-       "orch": 96
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_MEZZANINE-A3"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 96,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7"
-      },
-      "deal": false
-     },
-     "2027-01-04 8:00 PM": {
-      "low": 58,
-      "med": 96,
-      "high": 200,
-      "secs": {
-       "orch": 58,
-       "mezz": 96
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J4"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 58,
-      "med": 155,
-      "high": 265,
-      "secs": {
-       "orch": 58,
-       "mezz": 96
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-J6"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 77,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 77,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "H",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-H6"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 58,
-      "med": 155,
-      "high": 265,
-      "secs": {
-       "mezz": 58,
-       "orch": 77
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-B5"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 77,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 77,
-       "mezz": 96
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-F3"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 58,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 58,
-       "orch": 155
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_MEZZANINE-B11"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 58,
-      "med": 155,
-      "high": 265,
-      "secs": {
-       "mezz": 58,
-       "orch": 96
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_MEZZANINE-B9"
-      },
-      "deal": true
-     },
-     "2027-01-10 12:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-C19"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G14"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 58,
-      "med": 155,
-      "high": 265,
-      "secs": {
-       "mezz": 58,
-       "orch": 77
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=1&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_MEZZANINE-B9"
-      },
-      "deal": true
-     }
-    },
-    "2": {
-     "2027-01-01 2:00 PM": {
-      "low": 200,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "mezz": 200,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=14:00&showtime_id=2618444&product_type=show&seats=CENTER_MEZZANINE-A1,CENTER_MEZZANINE-A2"
-      },
-      "deal": true
-     },
-     "2027-01-01 8:00 PM": {
-      "low": 200,
-      "med": 265,
-      "high": 265,
-      "secs": {
-       "mezz": 200,
-       "orch": 265
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_MEZZANINE-A7,CENTER_MEZZANINE-A6"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 96,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=14:00&showtime_id=2584891&product_type=show&seats=CENTER_MEZZANINE-B2,CENTER_MEZZANINE-B1"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 200,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "mezz": 200,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A5,CENTER_MEZZANINE-A6"
-      },
-      "deal": false
-     },
-     "2027-01-03 12:00 PM": {
-      "low": 200,
-      "med": 265,
-      "high": 265,
-      "secs": {
-       "orch": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-B9,CENTER_ORCHESTRA-B8"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 96,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_ORCHESTRA-J7,CENTER_ORCHESTRA-J6"
-      },
-      "deal": false
-     },
-     "2027-01-04 8:00 PM": {
-      "low": 58,
-      "med": 155,
-      "high": 200,
-      "secs": {
-       "orch": 58,
-       "mezz": 96
-      },
-      "best": {
-       "sec": "orch",
-       "row": "J",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_ORCHESTRA-J4,CENTER_ORCHESTRA-J5"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 96,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "mezz": 96,
-       "orch": 155
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_MEZZANINE-A11,CENTER_MEZZANINE-A10"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C3"
-      },
-      "deal": true
-     },
-     "2027-01-09 2:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=14:00&showtime_id=2464114&product_type=show&seats=CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D17"
-      },
-      "deal": true
-     },
-     "2027-01-10 12:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-D4,CENTER_ORCHESTRA-D3"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G14,CENTER_ORCHESTRA-G15"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 77,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 77,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=2&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-F18,CENTER_ORCHESTRA-F19"
-      },
-      "deal": true
-     }
-    },
-    "4": {
-     "2027-01-01 8:00 PM": {
-      "low": 200,
-      "med": 265,
-      "high": 265,
-      "secs": {
-       "mezz": 200,
-       "orch": 265
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-01&slot=20:00&showtime_id=2464105&product_type=show&seats=CENTER_MEZZANINE-A7,CENTER_MEZZANINE-A5,CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A8"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 200,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "mezz": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-02&slot=20:00&showtime_id=2464106&product_type=show&seats=CENTER_MEZZANINE-A7,CENTER_MEZZANINE-A5,CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A8"
-      },
-      "deal": false
-     },
-     "2027-01-03 12:00 PM": {
-      "low": 200,
-      "med": 265,
-      "high": 265,
-      "secs": {
-       "orch": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-03&slot=12:00&showtime_id=2464107&product_type=show&seats=CENTER_ORCHESTRA-B9,CENTER_ORCHESTRA-B6,CENTER_ORCHESTRA-B7,CENTER_ORCHESTRA-B8"
-      },
-      "deal": false
-     },
-     "2027-01-03 3:00 PM": {
-      "low": 200,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "mezz": 200,
-       "orch": 200
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-03&slot=15:00&showtime_id=2464108&product_type=show&seats=CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A3,CENTER_MEZZANINE-A4,CENTER_MEZZANINE-A5"
-      },
-      "deal": false
-     },
-     "2027-01-04 8:00 PM": {
-      "low": 96,
-      "med": 155,
-      "high": 200,
-      "secs": {
-       "mezz": 96,
-       "orch": 155
-      },
-      "best": {
-       "sec": "mezz",
-       "row": "A",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-04&slot=20:00&showtime_id=2464109&product_type=show&seats=CENTER_MEZZANINE-A6,CENTER_MEZZANINE-A3,CENTER_MEZZANINE-A4,CENTER_MEZZANINE-A5"
-      },
-      "deal": true
-     },
-     "2027-01-06 7:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-06&slot=19:00&showtime_id=2464110&product_type=show&seats=CENTER_ORCHESTRA-C17,CENTER_ORCHESTRA-C16,CENTER_ORCHESTRA-C18,CENTER_ORCHESTRA-C19"
-      },
-      "deal": true
-     },
-     "2027-01-07 2:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-07&slot=14:00&showtime_id=2464111&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2,CENTER_ORCHESTRA-C3"
-      },
-      "deal": true
-     },
-     "2027-01-07 7:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-07&slot=19:00&showtime_id=2464112&product_type=show&seats=CENTER_ORCHESTRA-C4,CENTER_ORCHESTRA-C1,CENTER_ORCHESTRA-C2,CENTER_ORCHESTRA-C3"
-      },
-      "deal": true
-     },
-     "2027-01-08 7:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-08&slot=19:00&showtime_id=2464113&product_type=show&seats=CENTER_ORCHESTRA-D17,CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D18,CENTER_ORCHESTRA-D19"
-      },
-      "deal": true
-     },
-     "2027-01-09 8:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-09&slot=20:00&showtime_id=2464115&product_type=show&seats=CENTER_ORCHESTRA-D17,CENTER_ORCHESTRA-D16,CENTER_ORCHESTRA-D18,CENTER_ORCHESTRA-D19"
-      },
-      "deal": true
-     },
-     "2027-01-10 12:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "orch": 155,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-10&slot=12:00&showtime_id=2464116&product_type=show&seats=CENTER_ORCHESTRA-E4,CENTER_ORCHESTRA-E1,CENTER_ORCHESTRA-E2,CENTER_ORCHESTRA-E3"
-      },
-      "deal": true
-     },
-     "2027-01-10 3:00 PM": {
-      "low": 155,
-      "med": 200,
-      "high": 200,
-      "secs": {
-       "orch": 155
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-10&slot=15:00&showtime_id=2464117&product_type=show&seats=CENTER_ORCHESTRA-G14,CENTER_ORCHESTRA-G15,CENTER_ORCHESTRA-G16,CENTER_ORCHESTRA-G17"
-      },
-      "deal": true
-     },
-     "2027-01-11 7:00 PM": {
-      "low": 77,
-      "med": 200,
-      "high": 265,
-      "secs": {
-       "orch": 77,
-       "mezz": 200
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=44453&qt=4&date=2027-01-11&slot=19:00&showtime_id=2464118&product_type=show&seats=CENTER_ORCHESTRA-G5,CENTER_ORCHESTRA-G2,CENTER_ORCHESTRA-G3,CENTER_ORCHESTRA-G4"
-      },
-      "deal": true
-     }
-    }
-   },
-   "windows": [
-    [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null
-  },
-  "imitation-of-life": {
-   "id": 46309,
-   "url": "https://www.todaytix.com/nyc/shows/46309-imitation-of-life",
-   "perfs": {},
-   "byQty": {},
-   "windows": [
-    [
-     "2026-12-31",
-     "2027-01-13"
-    ]
-   ],
-   "farWindow": null,
-   "unchecked": {
-    "1": [
-     "2026-12-31",
      "2027-01-01",
-     "2027-01-02",
-     "2027-01-03",
-     "2027-01-04",
-     "2027-01-05",
-     "2027-01-06"
+     "2027-01-14"
     ]
-   }
+   ],
+   "farWindow": null
   },
   "midnight": {
    "id": 47251,
    "url": "https://www.todaytix.com/nyc/shows/47251-midnight",
    "perfs": {
-    "2027-01-01 7:30 PM": {
-     "low": 301,
-     "med": 301,
-     "high": 301,
-     "secs": {
-      "orch": 301
-     },
-     "best": {
-      "sec": "orch",
-      "row": "G",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-01&slot=19:30&showtime_id=2570501&product_type=show&seats=ORCH_ORCHESTRA-G112,ORCH_ORCHESTRA-G113"
-     },
-     "deal": false
-    },
-    "2027-01-02 2:00 PM": {
-     "low": 251,
-     "med": 251,
-     "high": 251,
-     "secs": {
-      "orch": 251
-     },
-     "best": {
-      "sec": "orch",
-      "row": "AA",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-02&slot=14:00&showtime_id=2570502&product_type=show&seats=ORCH_ORCHESTRA-AA100,ORCH_ORCHESTRA-AA101"
-     },
-     "deal": false
-    },
-    "2027-01-02 7:30 PM": {
-     "low": 301,
-     "med": 301,
-     "high": 301,
-     "secs": {
-      "orch": 301
-     },
-     "best": {
-      "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-02&slot=19:30&showtime_id=2570503&product_type=show&seats=ORCH_ORCHESTRA-F106,ORCH_ORCHESTRA-F107"
-     },
-     "deal": false
-    },
     "2027-01-03 2:00 PM": {
      "low": 251,
      "med": 301,
@@ -70680,53 +71128,39 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-C114,ORCH_ORCHESTRA-C115"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-B105,ORCH_ORCHESTRA-B104"
      },
      "deal": false
     },
     "2027-01-03 7:30 PM": {
-     "low": 301,
+     "low": 351,
      "med": 351,
      "high": 351,
      "secs": {
-      "orch": 301
+      "orch": 351
      },
      "best": {
       "sec": "orch",
-      "row": "B",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-B114,ORCH_ORCHESTRA-B115"
+      "row": "F",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-F117,ORCH_ORCHESTRA-F118"
      },
      "deal": false
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 7:30 PM": {
+     "2027-01-02 2:00 PM": {
       "low": 251,
-      "med": 301,
-      "high": 301,
+      "med": 251,
+      "high": 251,
       "secs": {
        "orch": 251
       },
       "best": {
        "sec": "orch",
        "row": "AA",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-01&slot=19:30&showtime_id=2570501&product_type=show&seats=ORCH_ORCHESTRA-AA116"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 121,
-      "med": 251,
-      "high": 251,
-      "secs": {
-       "orch": 121
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-02&slot=14:00&showtime_id=2570502&product_type=show&seats=ORCH_ORCHESTRA-D112"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-02&slot=14:00&showtime_id=2570502&product_type=show&seats=ORCH_ORCHESTRA-AA116"
       },
       "deal": false
      },
@@ -70740,137 +71174,21 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-02&slot=19:30&showtime_id=2570503&product_type=show&seats=ORCH_ORCHESTRA-B107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-02&slot=19:30&showtime_id=2570503&product_type=show&seats=ORCH_ORCHESTRA-B112"
       },
       "deal": false
      },
      "2027-01-03 2:00 PM": {
-      "low": 251,
-      "med": 301,
-      "high": 301,
-      "secs": {
-       "orch": 251
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-C107"
-      },
-      "deal": false
-     },
-     "2027-01-03 7:30 PM": {
-      "low": 301,
-      "med": 351,
-      "high": 351,
-      "secs": {
-       "orch": 301
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-B114"
-      },
-      "deal": false
-     }
-    },
-    "2": {
-     "2027-01-01 7:30 PM": {
-      "low": 301,
-      "med": 301,
-      "high": 301,
-      "secs": {
-       "orch": 301
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-01&slot=19:30&showtime_id=2570501&product_type=show&seats=ORCH_ORCHESTRA-G112,ORCH_ORCHESTRA-G113"
-      },
-      "deal": false
-     },
-     "2027-01-02 2:00 PM": {
-      "low": 251,
+      "low": 201,
       "med": 251,
-      "high": 251,
-      "secs": {
-       "orch": 251
-      },
-      "best": {
-       "sec": "orch",
-       "row": "AA",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-02&slot=14:00&showtime_id=2570502&product_type=show&seats=ORCH_ORCHESTRA-AA100,ORCH_ORCHESTRA-AA101"
-      },
-      "deal": false
-     },
-     "2027-01-02 7:30 PM": {
-      "low": 301,
-      "med": 301,
       "high": 301,
       "secs": {
-       "orch": 301
+       "orch": 201
       },
       "best": {
        "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-02&slot=19:30&showtime_id=2570503&product_type=show&seats=ORCH_ORCHESTRA-F106,ORCH_ORCHESTRA-F107"
-      },
-      "deal": false
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 251,
-      "med": 301,
-      "high": 301,
-      "secs": {
-       "orch": 251
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-C114,ORCH_ORCHESTRA-C115"
-      },
-      "deal": false
-     },
-     "2027-01-03 7:30 PM": {
-      "low": 301,
-      "med": 351,
-      "high": 351,
-      "secs": {
-       "orch": 301
-      },
-      "best": {
-       "sec": "orch",
-       "row": "B",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-B114,ORCH_ORCHESTRA-B115"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-01 7:30 PM": {
-      "low": 301,
-      "med": 301,
-      "high": 301,
-      "secs": {
-       "orch": 301
-      },
-      "best": {
-       "sec": "orch",
-       "row": "G",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=4&date=2027-01-01&slot=19:30&showtime_id=2570501&product_type=show&seats=ORCH_ORCHESTRA-G112,ORCH_ORCHESTRA-G114,ORCH_ORCHESTRA-G113,ORCH_ORCHESTRA-G111"
-      },
-      "deal": false
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 251,
-      "med": 251,
-      "high": 251,
-      "secs": {
-       "orch": 251
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=4&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-C115,ORCH_ORCHESTRA-C117,ORCH_ORCHESTRA-C116,ORCH_ORCHESTRA-C114"
+       "row": "J",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-J104"
       },
       "deal": false
      },
@@ -70884,7 +71202,53 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=4&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-F116,ORCH_ORCHESTRA-F118,ORCH_ORCHESTRA-F117,ORCH_ORCHESTRA-F115"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=1&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-F117"
+      },
+      "deal": false
+     }
+    },
+    "2": {
+     "2027-01-03 2:00 PM": {
+      "low": 251,
+      "med": 301,
+      "high": 301,
+      "secs": {
+       "orch": 251
+      },
+      "best": {
+       "sec": "orch",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-B105,ORCH_ORCHESTRA-B104"
+      },
+      "deal": false
+     },
+     "2027-01-03 7:30 PM": {
+      "low": 351,
+      "med": 351,
+      "high": 351,
+      "secs": {
+       "orch": 351
+      },
+      "best": {
+       "sec": "orch",
+       "row": "F",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=2&date=2027-01-03&slot=19:30&showtime_id=2570505&product_type=show&seats=ORCH_ORCHESTRA-F117,ORCH_ORCHESTRA-F118"
+      },
+      "deal": false
+     }
+    },
+    "4": {
+     "2027-01-03 2:00 PM": {
+      "low": 251,
+      "med": 251,
+      "high": 251,
+      "secs": {
+       "orch": 251
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47251&qt=4&date=2027-01-03&slot=14:00&showtime_id=2570504&product_type=show&seats=ORCH_ORCHESTRA-C114,ORCH_ORCHESTRA-C117,ORCH_ORCHESTRA-C116,ORCH_ORCHESTRA-C115"
       },
       "deal": false
      }
@@ -70892,8 +71256,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -70902,21 +71266,6 @@ window.TM_TODAYTIX = {
    "id": 47340,
    "url": "https://www.todaytix.com/nyc/shows/47340-slam-frank",
    "perfs": {
-    "2026-12-31 7:00 PM": {
-     "low": 72,
-     "med": 92,
-     "high": 107,
-     "secs": {
-      "orch": 72,
-      "balc": 77
-     },
-     "best": {
-      "sec": "orch",
-      "row": "T",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2026-12-31&slot=19:00&showtime_id=2579424&product_type=show&seats=ORCHESTRA-T9,ORCHESTRA-T11"
-     },
-     "deal": false
-    },
     "2027-01-02 5:00 PM": {
      "low": 72,
      "med": 92,
@@ -70951,8 +71300,7 @@ window.TM_TODAYTIX = {
      "med": 92,
      "high": 107,
      "secs": {
-      "orch": 72,
-      "balc": 77
+      "orch": 72
      },
      "best": {
       "sec": "orch",
@@ -71014,7 +71362,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "U",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U5,ORCHESTRA-U7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U7,ORCHESTRA-U9"
      },
      "deal": false
     },
@@ -71115,25 +71463,24 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-13&slot=19:00&showtime_id=2596220&product_type=show&seats=ORCHESTRA-D10,ORCHESTRA-D8"
      },
      "deal": false
+    },
+    "2027-01-14 7:00 PM": {
+     "low": 72,
+     "med": 92,
+     "high": 107,
+     "secs": {
+      "orch": 72
+     },
+     "best": {
+      "sec": "orch",
+      "row": "D",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-14&slot=19:00&showtime_id=2596221&product_type=show&seats=ORCHESTRA-D8,ORCHESTRA-D6"
+     },
+     "deal": false
     }
    },
    "byQty": {
     "1": {
-     "2026-12-31 7:00 PM": {
-      "low": 72,
-      "med": 92,
-      "high": 107,
-      "secs": {
-       "orch": 72,
-       "balc": 77
-      },
-      "best": {
-       "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=1&date=2026-12-31&slot=19:00&showtime_id=2579424&product_type=show&seats=ORCHESTRA-T9"
-      },
-      "deal": false
-     },
      "2027-01-02 5:00 PM": {
       "low": 72,
       "med": 92,
@@ -71168,8 +71515,7 @@ window.TM_TODAYTIX = {
       "med": 92,
       "high": 107,
       "secs": {
-       "orch": 72,
-       "balc": 77
+       "orch": 72
       },
       "best": {
        "sec": "orch",
@@ -71333,24 +71679,23 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=1&date=2027-01-13&slot=19:00&showtime_id=2596220&product_type=show&seats=ORCHESTRA-D10"
       },
       "deal": false
-     }
-    },
-    "2": {
-     "2026-12-31 7:00 PM": {
+     },
+     "2027-01-14 7:00 PM": {
       "low": 72,
       "med": 92,
       "high": 107,
       "secs": {
-       "orch": 72,
-       "balc": 77
+       "orch": 72
       },
       "best": {
        "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2026-12-31&slot=19:00&showtime_id=2579424&product_type=show&seats=ORCHESTRA-T9,ORCHESTRA-T11"
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=1&date=2027-01-14&slot=19:00&showtime_id=2596221&product_type=show&seats=ORCHESTRA-D8"
       },
       "deal": false
-     },
+     }
+    },
+    "2": {
      "2027-01-02 5:00 PM": {
       "low": 72,
       "med": 92,
@@ -71385,8 +71730,7 @@ window.TM_TODAYTIX = {
       "med": 92,
       "high": 107,
       "secs": {
-       "orch": 72,
-       "balc": 77
+       "orch": 72
       },
       "best": {
        "sec": "orch",
@@ -71448,7 +71792,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U5,ORCHESTRA-U7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U7,ORCHESTRA-U9"
       },
       "deal": false
      },
@@ -71549,34 +71893,32 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-13&slot=19:00&showtime_id=2596220&product_type=show&seats=ORCHESTRA-D10,ORCHESTRA-D8"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 72,
+      "med": 92,
+      "high": 107,
+      "secs": {
+       "orch": 72
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=2&date=2027-01-14&slot=19:00&showtime_id=2596221&product_type=show&seats=ORCHESTRA-D8,ORCHESTRA-D6"
+      },
+      "deal": false
      }
     },
     "4": {
-     "2026-12-31 7:00 PM": {
-      "low": 72,
-      "med": 92,
-      "high": 107,
-      "secs": {
-       "orch": 72
-      },
-      "best": {
-       "sec": "orch",
-       "row": "T",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2026-12-31&slot=19:00&showtime_id=2579424&product_type=show&seats=ORCHESTRA-T9,ORCHESTRA-T11,ORCHESTRA-T7,ORCHESTRA-T5"
-      },
-      "deal": false
-     },
      "2027-01-02 5:00 PM": {
-      "low": 72,
-      "med": 92,
+      "low": 107,
+      "med": 107,
       "high": 107,
-      "secs": {
-       "orch": 72
-      },
+      "secs": {},
       "best": {
-       "sec": "orch",
-       "row": "V",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-02&slot=17:00&showtime_id=2579476&product_type=show&seats=ORCHESTRA-V5,ORCHESTRA-V11,ORCHESTRA-V9,ORCHESTRA-V7"
+       "sec": null,
+       "row": "Y",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-02&slot=17:00&showtime_id=2579476&product_type=show&seats=STGRGT-Y4,STGRGT-Y8,STGRGT-Y6,STGRGT-Y2"
       },
       "deal": false
      },
@@ -71662,7 +72004,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "U",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U5,ORCHESTRA-U11,ORCHESTRA-U9,ORCHESTRA-U7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-07&slot=19:00&showtime_id=2596218&product_type=show&seats=ORCHESTRA-U7,ORCHESTRA-U11,ORCHESTRA-U9,ORCHESTRA-U5"
       },
       "deal": false
      },
@@ -71763,13 +72105,27 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-13&slot=19:00&showtime_id=2596220&product_type=show&seats=ORCHESTRA-T7,ORCHESTRA-T11,ORCHESTRA-T9,ORCHESTRA-T5"
       },
       "deal": false
+     },
+     "2027-01-14 7:00 PM": {
+      "low": 72,
+      "med": 92,
+      "high": 107,
+      "secs": {
+       "orch": 72
+      },
+      "best": {
+       "sec": "orch",
+       "row": "D",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=47340&qt=4&date=2027-01-14&slot=19:00&showtime_id=2596221&product_type=show&seats=ORCHESTRA-D8,ORCHESTRA-D6,ORCHESTRA-D10,ORCHESTRA-D12"
+      },
+      "deal": false
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -71777,123 +72133,10 @@ window.TM_TODAYTIX = {
   "seven-guitars": {
    "id": 575,
    "url": "https://www.todaytix.com/nyc/shows/575-seven-guitars",
-   "perfs": {
-    "2027-01-02 2:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-02&slot=14:00&showtime_id=2587564&product_type=show&seats=CTR%2FLT_ORCHESTRA-E5,CTR%2FLT_ORCHESTRA-E7"
-     },
-     "deal": false
-    },
-    "2027-01-02 8:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "E",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-02&slot=20:00&showtime_id=2587565&product_type=show&seats=CENTER_ORCHESTRA-E110,CENTER_ORCHESTRA-E109"
-     },
-     "deal": false
-    },
-    "2027-01-03 2:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-03&slot=14:00&showtime_id=2587566&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C102"
-     },
-     "deal": false
-    },
-    "2027-01-05 7:00 PM": {
-     "low": 159,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 159
-     },
-     "best": {
-      "sec": "orch",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-05&slot=19:00&showtime_id=2587567&product_type=show&seats=CTR%2FRT_ORCHESTRA-D4,CTR%2FRT_ORCHESTRA-D6"
-     },
-     "deal": false
-    },
-    "2027-01-06 2:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "C",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-06&slot=14:00&showtime_id=2587568&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C102"
-     },
-     "deal": false
-    },
-    "2027-01-12 7:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-12&slot=19:00&showtime_id=2595019&product_type=show&seats=CTR%2FRT_ORCHESTRA-F10,CTR%2FRT_ORCHESTRA-F12"
-     },
-     "deal": false
-    },
-    "2027-01-13 2:00 PM": {
-     "low": 214,
-     "med": 214,
-     "high": 214,
-     "secs": {
-      "orch": 214
-     },
-     "best": {
-      "sec": "orch",
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-13&slot=14:00&showtime_id=2595020&product_type=show&seats=CTR%2FRT_ORCHESTRA-F8,CTR%2FRT_ORCHESTRA-F10"
-     },
-     "deal": false
-    }
-   },
+   "perfs": {},
    "byQty": {
     "1": {
-     "2027-01-02 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-02&slot=14:00&showtime_id=2587564&product_type=show&seats=CENTER_ORCHESTRA-D103"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
+     "2027-01-06 8:00 PM": {
       "low": 214,
       "med": 214,
       "high": 214,
@@ -71903,163 +72146,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-02&slot=20:00&showtime_id=2587565&product_type=show&seats=CENTER_ORCHESTRA-E110"
-      },
-      "deal": false
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-03&slot=14:00&showtime_id=2587566&product_type=show&seats=CENTER_ORCHESTRA-C103"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 159,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 159
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-05&slot=19:00&showtime_id=2587567&product_type=show&seats=CTR%2FRT_ORCHESTRA-D4"
-      },
-      "deal": false
-     },
-     "2027-01-06 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-06&slot=14:00&showtime_id=2587568&product_type=show&seats=CENTER_ORCHESTRA-C103"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-12&slot=19:00&showtime_id=2595019&product_type=show&seats=CTR%2FRT_ORCHESTRA-E8"
-      },
-      "deal": false
-     },
-     "2027-01-13 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-13&slot=14:00&showtime_id=2595020&product_type=show&seats=CTR%2FRT_ORCHESTRA-E10"
-      },
-      "deal": false
-     }
-    },
-    "2": {
-     "2027-01-02 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-02&slot=14:00&showtime_id=2587564&product_type=show&seats=CTR%2FLT_ORCHESTRA-E5,CTR%2FLT_ORCHESTRA-E7"
-      },
-      "deal": false
-     },
-     "2027-01-02 8:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-02&slot=20:00&showtime_id=2587565&product_type=show&seats=CENTER_ORCHESTRA-E110,CENTER_ORCHESTRA-E109"
-      },
-      "deal": false
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-03&slot=14:00&showtime_id=2587566&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C102"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 159,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 159
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-05&slot=19:00&showtime_id=2587567&product_type=show&seats=CTR%2FRT_ORCHESTRA-D4,CTR%2FRT_ORCHESTRA-D6"
-      },
-      "deal": false
-     },
-     "2027-01-06 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-06&slot=14:00&showtime_id=2587568&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C102"
-      },
-      "deal": false
-     },
-     "2027-01-12 7:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-12&slot=19:00&showtime_id=2595019&product_type=show&seats=CTR%2FRT_ORCHESTRA-F10,CTR%2FRT_ORCHESTRA-F12"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-06&slot=20:00&showtime_id=2587569&product_type=show&seats=CTR%2FLT_ORCHESTRA-E5"
       },
       "deal": false
      },
@@ -72073,79 +72160,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=2&date=2027-01-13&slot=14:00&showtime_id=2595020&product_type=show&seats=CTR%2FRT_ORCHESTRA-F8,CTR%2FRT_ORCHESTRA-F10"
-      },
-      "deal": false
-     }
-    },
-    "4": {
-     "2027-01-02 8:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "E",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=4&date=2027-01-02&slot=20:00&showtime_id=2587565&product_type=show&seats=CENTER_ORCHESTRA-E110,CENTER_ORCHESTRA-E109,CENTER_ORCHESTRA-E111,CENTER_ORCHESTRA-E112"
-      },
-      "deal": false
-     },
-     "2027-01-03 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=4&date=2027-01-03&slot=14:00&showtime_id=2587566&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C101,CENTER_ORCHESTRA-C102,CENTER_ORCHESTRA-C104"
-      },
-      "deal": false
-     },
-     "2027-01-05 7:00 PM": {
-      "low": 159,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 159
-      },
-      "best": {
-       "sec": "orch",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=4&date=2027-01-05&slot=19:00&showtime_id=2587567&product_type=show&seats=CTR%2FRT_ORCHESTRA-D4,CTR%2FRT_ORCHESTRA-D8,CTR%2FRT_ORCHESTRA-D6,CTR%2FRT_ORCHESTRA-D2"
-      },
-      "deal": false
-     },
-     "2027-01-06 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=4&date=2027-01-06&slot=14:00&showtime_id=2587568&product_type=show&seats=CENTER_ORCHESTRA-C103,CENTER_ORCHESTRA-C101,CENTER_ORCHESTRA-C102,CENTER_ORCHESTRA-C104"
-      },
-      "deal": false
-     },
-     "2027-01-13 2:00 PM": {
-      "low": 214,
-      "med": 214,
-      "high": 214,
-      "secs": {
-       "orch": 214
-      },
-      "best": {
-       "sec": "orch",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=4&date=2027-01-13&slot=14:00&showtime_id=2595020&product_type=show&seats=CTR%2FRT_ORCHESTRA-F8,CTR%2FRT_ORCHESTRA-F12,CTR%2FRT_ORCHESTRA-F10,CTR%2FRT_ORCHESTRA-F6"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=575&qt=1&date=2027-01-13&slot=14:00&showtime_id=2595020&product_type=show&seats=CTR%2FRT_ORCHESTRA-F10"
       },
       "deal": false
      }
@@ -72153,8 +72168,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -72163,34 +72178,6 @@ window.TM_TODAYTIX = {
    "id": 13514,
    "url": "https://www.todaytix.com/nyc/shows/13514-gazillion-bubble-show",
    "perfs": {
-    "2027-01-01 12:00 PM": {
-     "low": 65,
-     "med": 85,
-     "high": 112,
-     "secs": {
-      "orch": 65
-     },
-     "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-01&slot=12:00&showtime_id=2522933&product_type=show&seats=CENTER_ORCHESTRA-O108,CENTER_ORCHESTRA-O107"
-     },
-     "deal": true
-    },
-    "2027-01-01 3:00 PM": {
-     "low": 65,
-     "med": 85,
-     "high": 154,
-     "secs": {
-      "orch": 65
-     },
-     "best": {
-      "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-01&slot=15:00&showtime_id=2522934&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
-     },
-     "deal": true
-    },
     "2027-01-02 11:00 AM": {
      "low": 65,
      "med": 85,
@@ -72236,7 +72223,7 @@ window.TM_TODAYTIX = {
     "2027-01-03 12:00 PM": {
      "low": 65,
      "med": 85,
-     "high": 112,
+     "high": 154,
      "secs": {
       "orch": 65
      },
@@ -72250,7 +72237,7 @@ window.TM_TODAYTIX = {
     "2027-01-03 3:00 PM": {
      "low": 65,
      "med": 85,
-     "high": 112,
+     "high": 154,
      "secs": {
       "orch": 65
      },
@@ -72285,7 +72272,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "N",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=LEFT_ORCHESTRA-N9,LEFT_ORCHESTRA-N11"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
      },
      "deal": true
     },
@@ -72334,34 +72321,6 @@ window.TM_TODAYTIX = {
    },
    "byQty": {
     "1": {
-     "2027-01-01 12:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 112,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=1&date=2027-01-01&slot=12:00&showtime_id=2522933&product_type=show&seats=CENTER_ORCHESTRA-O108"
-      },
-      "deal": true
-     },
-     "2027-01-01 3:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 154,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=1&date=2027-01-01&slot=15:00&showtime_id=2522934&product_type=show&seats=CENTER_ORCHESTRA-O111"
-      },
-      "deal": true
-     },
      "2027-01-02 11:00 AM": {
       "low": 65,
       "med": 85,
@@ -72407,7 +72366,7 @@ window.TM_TODAYTIX = {
      "2027-01-03 12:00 PM": {
       "low": 65,
       "med": 85,
-      "high": 112,
+      "high": 154,
       "secs": {
        "orch": 65
       },
@@ -72421,7 +72380,7 @@ window.TM_TODAYTIX = {
      "2027-01-03 3:00 PM": {
       "low": 65,
       "med": 85,
-      "high": 112,
+      "high": 154,
       "secs": {
        "orch": 65
       },
@@ -72504,34 +72463,6 @@ window.TM_TODAYTIX = {
      }
     },
     "2": {
-     "2027-01-01 12:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 112,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-01&slot=12:00&showtime_id=2522933&product_type=show&seats=CENTER_ORCHESTRA-O108,CENTER_ORCHESTRA-O107"
-      },
-      "deal": true
-     },
-     "2027-01-01 3:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 154,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-01&slot=15:00&showtime_id=2522934&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
-      },
-      "deal": true
-     },
      "2027-01-02 11:00 AM": {
       "low": 65,
       "med": 85,
@@ -72577,7 +72508,7 @@ window.TM_TODAYTIX = {
      "2027-01-03 12:00 PM": {
       "low": 65,
       "med": 85,
-      "high": 112,
+      "high": 154,
       "secs": {
        "orch": 65
       },
@@ -72591,7 +72522,7 @@ window.TM_TODAYTIX = {
      "2027-01-03 3:00 PM": {
       "low": 65,
       "med": 85,
-      "high": 112,
+      "high": 154,
       "secs": {
        "orch": 65
       },
@@ -72626,7 +72557,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=LEFT_ORCHESTRA-N9,LEFT_ORCHESTRA-N11"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=2&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N13"
       },
       "deal": true
      },
@@ -72674,34 +72605,6 @@ window.TM_TODAYTIX = {
      }
     },
     "4": {
-     "2027-01-01 12:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 112,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-01&slot=12:00&showtime_id=2522933&product_type=show&seats=CENTER_ORCHESTRA-O106,CENTER_ORCHESTRA-O105,CENTER_ORCHESTRA-O107,CENTER_ORCHESTRA-O108"
-      },
-      "deal": true
-     },
-     "2027-01-01 3:00 PM": {
-      "low": 65,
-      "med": 85,
-      "high": 112,
-      "secs": {
-       "orch": 65
-      },
-      "best": {
-       "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-01&slot=15:00&showtime_id=2522934&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P102,CENTER_ORCHESTRA-P103,CENTER_ORCHESTRA-P105"
-      },
-      "deal": true
-     },
      "2027-01-02 11:00 AM": {
       "low": 65,
       "med": 85,
@@ -72726,7 +72629,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-02&slot=14:00&showtime_id=2522936&product_type=show&seats=CENTER_ORCHESTRA-O104,CENTER_ORCHESTRA-O101,CENTER_ORCHESTRA-O102,CENTER_ORCHESTRA-O103"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-02&slot=14:00&showtime_id=2522936&product_type=show&seats=CENTER_ORCHESTRA-O106,CENTER_ORCHESTRA-O103,CENTER_ORCHESTRA-O104,CENTER_ORCHESTRA-O105"
       },
       "deal": true
      },
@@ -72740,14 +72643,14 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-02&slot=16:30&showtime_id=2522937&product_type=show&seats=CENTER_ORCHESTRA-N109,CENTER_ORCHESTRA-N106,CENTER_ORCHESTRA-N107,CENTER_ORCHESTRA-N108"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-02&slot=16:30&showtime_id=2522937&product_type=show&seats=CENTER_ORCHESTRA-N110,CENTER_ORCHESTRA-N109,CENTER_ORCHESTRA-N111,CENTER_ORCHESTRA-N112"
       },
       "deal": true
      },
      "2027-01-03 12:00 PM": {
       "low": 65,
       "med": 85,
-      "high": 112,
+      "high": 154,
       "secs": {
        "orch": 65
       },
@@ -72781,8 +72684,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-09&slot=11:00&showtime_id=2522940&product_type=show&seats=LEFT_ORCHESTRA-N9,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N7"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-09&slot=11:00&showtime_id=2522940&product_type=show&seats=RIGHT_ORCHESTRA-M10,RIGHT_ORCHESTRA-M8,RIGHT_ORCHESTRA-M12,RIGHT_ORCHESTRA-M14"
       },
       "deal": true
      },
@@ -72796,7 +72699,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=LEFT_ORCHESTRA-N9,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-09&slot=14:00&showtime_id=2522941&product_type=show&seats=RIGHT_ORCHESTRA-N8,RIGHT_ORCHESTRA-N2,RIGHT_ORCHESTRA-N4,RIGHT_ORCHESTRA-N6"
       },
       "deal": true
      },
@@ -72815,16 +72718,16 @@ window.TM_TODAYTIX = {
       "deal": true
      },
      "2027-01-10 12:00 PM": {
-      "low": 58,
-      "med": 65,
+      "low": 65,
+      "med": 95,
       "high": 124,
       "secs": {
-       "orch": 58
+       "orch": 65
       },
       "best": {
        "sec": "orch",
-       "row": "N",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-10&slot=12:00&showtime_id=2522943&product_type=show&seats=CENTER_ORCHESTRA-N108,CENTER_ORCHESTRA-N105,CENTER_ORCHESTRA-N106,CENTER_ORCHESTRA-N107"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=13514&qt=4&date=2027-01-10&slot=12:00&showtime_id=2522943&product_type=show&seats=LEFT_ORCHESTRA-B7,LEFT_ORCHESTRA-B11,LEFT_ORCHESTRA-B9,LEFT_ORCHESTRA-B5"
       },
       "deal": true
      },
@@ -72846,8 +72749,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -72907,8 +72810,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -73408,8 +73311,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -73597,6 +73500,18 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=2&date=2027-01-12&slot=20:00&showtime_id=2584116&product_type=show"
      },
      "deal": true
+    },
+    "2027-01-14 8:00 PM": {
+     "low": 43,
+     "med": 56,
+     "high": 56,
+     "secs": {},
+     "best": {
+      "sec": null,
+      "row": "None",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=2&date=2027-01-14&slot=20:00&showtime_id=2584117&product_type=show"
+     },
+     "deal": true
     }
    },
    "byQty": {
@@ -73778,6 +73693,18 @@ window.TM_TODAYTIX = {
        "sec": null,
        "row": "None",
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=1&date=2027-01-12&slot=20:00&showtime_id=2584116&product_type=show"
+      },
+      "deal": true
+     },
+     "2027-01-14 8:00 PM": {
+      "low": 43,
+      "med": 56,
+      "high": 56,
+      "secs": {},
+      "best": {
+       "sec": null,
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=1&date=2027-01-14&slot=20:00&showtime_id=2584117&product_type=show"
       },
       "deal": true
      }
@@ -73962,6 +73889,18 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=2&date=2027-01-12&slot=20:00&showtime_id=2584116&product_type=show"
       },
       "deal": true
+     },
+     "2027-01-14 8:00 PM": {
+      "low": 43,
+      "med": 56,
+      "high": 56,
+      "secs": {},
+      "best": {
+       "sec": null,
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=2&date=2027-01-14&slot=20:00&showtime_id=2584117&product_type=show"
+      },
+      "deal": true
      }
     },
     "4": {
@@ -74144,13 +74083,25 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=4&date=2027-01-12&slot=20:00&showtime_id=2584116&product_type=show"
       },
       "deal": true
+     },
+     "2027-01-14 8:00 PM": {
+      "low": 43,
+      "med": 56,
+      "high": 56,
+      "secs": {},
+      "best": {
+       "sec": null,
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=1299&qt=4&date=2027-01-14&slot=20:00&showtime_id=2584117&product_type=show"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -74458,8 +74409,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -75711,8 +75662,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-23",
@@ -75726,7 +75677,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-03-09",
     "to": "2027-05-17",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "magic-mike": {
@@ -75892,7 +75843,7 @@ window.TM_TODAYTIX = {
     "2027-02-06 5:00 PM": {
      "low": 99,
      "med": 154,
-     "high": 214,
+     "high": 229,
      "secs": {},
      "best": {
       "sec": null,
@@ -75944,8 +75895,8 @@ window.TM_TODAYTIX = {
      "secs": {},
      "best": {
       "sec": null,
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_200-F6,SECTION_200-F8"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_220-B1,SECTION_220-B3"
      },
      "deal": false
     },
@@ -75992,8 +75943,8 @@ window.TM_TODAYTIX = {
      "secs": {},
      "best": {
       "sec": null,
-      "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-12&slot=22:00&showtime_id=2405470&product_type=show&seats=SECTION_200-F6,SECTION_200-F4"
+      "row": "B",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-12&slot=22:00&showtime_id=2405470&product_type=show&seats=SECTION_220-B1,SECTION_220-B3"
      },
      "deal": false
     },
@@ -76972,7 +76923,7 @@ window.TM_TODAYTIX = {
     "2027-04-10 7:30 PM": {
      "low": 89,
      "med": 154,
-     "high": 214,
+     "high": 229,
      "secs": {},
      "best": {
       "sec": null,
@@ -77025,7 +76976,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": null,
       "row": "F",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-04-12&slot=19:30&showtime_id=2405559&product_type=show&seats=SECTION_200-F4,SECTION_200-F2"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-04-12&slot=19:30&showtime_id=2405559&product_type=show&seats=SECTION_200-F5,SECTION_200-F7"
      },
      "deal": false
     },
@@ -77239,7 +77190,7 @@ window.TM_TODAYTIX = {
      "2027-01-31 5:00 PM": {
       "low": 89,
       "med": 144,
-      "high": 319,
+      "high": 329,
       "secs": {},
       "best": {
        "sec": null,
@@ -77375,8 +77326,8 @@ window.TM_TODAYTIX = {
       "secs": {},
       "best": {
        "sec": null,
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=1&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_200-F6"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=1&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_220-B1"
       },
       "deal": false
      },
@@ -77565,7 +77516,7 @@ window.TM_TODAYTIX = {
      "2027-02-06 5:00 PM": {
       "low": 99,
       "med": 154,
-      "high": 214,
+      "high": 229,
       "secs": {},
       "best": {
        "sec": null,
@@ -77617,8 +77568,8 @@ window.TM_TODAYTIX = {
       "secs": {},
       "best": {
        "sec": null,
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_200-F6,SECTION_200-F8"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-07&slot=19:30&showtime_id=2405465&product_type=show&seats=SECTION_220-B1,SECTION_220-B3"
       },
       "deal": false
      },
@@ -77665,8 +77616,8 @@ window.TM_TODAYTIX = {
       "secs": {},
       "best": {
        "sec": null,
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-12&slot=22:00&showtime_id=2405470&product_type=show&seats=SECTION_200-F6,SECTION_200-F4"
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-02-12&slot=22:00&showtime_id=2405470&product_type=show&seats=SECTION_220-B1,SECTION_220-B3"
       },
       "deal": false
      },
@@ -78645,7 +78596,7 @@ window.TM_TODAYTIX = {
      "2027-04-10 7:30 PM": {
       "low": 89,
       "med": 154,
-      "high": 214,
+      "high": 229,
       "secs": {},
       "best": {
        "sec": null,
@@ -78698,7 +78649,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": null,
        "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-04-12&slot=19:30&showtime_id=2405559&product_type=show&seats=SECTION_200-F4,SECTION_200-F2"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=2&date=2027-04-12&slot=19:30&showtime_id=2405559&product_type=show&seats=SECTION_200-F5,SECTION_200-F7"
       },
       "deal": false
      },
@@ -78836,18 +78787,6 @@ window.TM_TODAYTIX = {
      }
     },
     "4": {
-     "2027-01-28 7:30 PM": {
-      "low": 109,
-      "med": 109,
-      "high": 109,
-      "secs": {},
-      "best": {
-       "sec": null,
-       "row": "C",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=46133&qt=4&date=2027-01-28&slot=19:30&showtime_id=2405448&product_type=show&seats=SECTION_230-C7,SECTION_230-C1,SECTION_230-C3,SECTION_230-C5"
-      },
-      "deal": false
-     },
      "2027-01-29 7:30 PM": {
       "low": 178,
       "med": 214,
@@ -78983,7 +78922,7 @@ window.TM_TODAYTIX = {
      "2027-02-06 5:00 PM": {
       "low": 99,
       "med": 174,
-      "high": 214,
+      "high": 229,
       "secs": {},
       "best": {
        "sec": null,
@@ -79068,8 +79007,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-01-28",
@@ -79083,7 +79022,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-11",
     "to": "2027-04-21",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "nutty-nattys-magic-puppet-show": {
@@ -79197,8 +79136,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -79207,34 +79146,6 @@ window.TM_TODAYTIX = {
    "id": 48544,
    "url": "https://www.todaytix.com/nyc/shows/48544-big-apple-circus",
    "perfs": {
-    "2027-01-01 4:00 PM": {
-     "low": 83,
-     "med": 96,
-     "high": 96,
-     "secs": {
-      "balc": 83
-     },
-     "best": {
-      "sec": "balc",
-      "row": "None",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-01&slot=16:00&showtime_id=2617629&product_type=show"
-     },
-     "deal": true
-    },
-    "2027-01-02 11:00 AM": {
-     "low": 83,
-     "med": 96,
-     "high": 96,
-     "secs": {
-      "balc": 83
-     },
-     "best": {
-      "sec": "balc",
-      "row": "None",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-02&slot=11:00&showtime_id=2587726&product_type=show"
-     },
-     "deal": true
-    },
     "2027-01-02 2:30 PM": {
      "low": 83,
      "med": 96,
@@ -79402,38 +79313,24 @@ window.TM_TODAYTIX = {
       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-10&slot=14:30&showtime_id=2587631&product_type=show"
      },
      "deal": true
+    },
+    "2027-01-14 6:00 PM": {
+     "low": 67,
+     "med": 88,
+     "high": 88,
+     "secs": {
+      "balc": 67
+     },
+     "best": {
+      "sec": "balc",
+      "row": "None",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-14&slot=18:00&showtime_id=2587632&product_type=show"
+     },
+     "deal": true
     }
    },
    "byQty": {
     "1": {
-     "2027-01-01 4:00 PM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=1&date=2027-01-01&slot=16:00&showtime_id=2617629&product_type=show"
-      },
-      "deal": true
-     },
-     "2027-01-02 11:00 AM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=1&date=2027-01-02&slot=11:00&showtime_id=2587726&product_type=show"
-      },
-      "deal": true
-     },
      "2027-01-02 2:30 PM": {
       "low": 83,
       "med": 96,
@@ -79601,37 +79498,23 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=1&date=2027-01-10&slot=14:30&showtime_id=2587631&product_type=show"
       },
       "deal": true
+     },
+     "2027-01-14 6:00 PM": {
+      "low": 67,
+      "med": 88,
+      "high": 88,
+      "secs": {
+       "balc": 67
+      },
+      "best": {
+       "sec": "balc",
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=1&date=2027-01-14&slot=18:00&showtime_id=2587632&product_type=show"
+      },
+      "deal": true
      }
     },
     "2": {
-     "2027-01-01 4:00 PM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-01&slot=16:00&showtime_id=2617629&product_type=show"
-      },
-      "deal": true
-     },
-     "2027-01-02 11:00 AM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-02&slot=11:00&showtime_id=2587726&product_type=show"
-      },
-      "deal": true
-     },
      "2027-01-02 2:30 PM": {
       "low": 83,
       "med": 96,
@@ -79799,37 +79682,23 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-10&slot=14:30&showtime_id=2587631&product_type=show"
       },
       "deal": true
+     },
+     "2027-01-14 6:00 PM": {
+      "low": 67,
+      "med": 88,
+      "high": 88,
+      "secs": {
+       "balc": 67
+      },
+      "best": {
+       "sec": "balc",
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=2&date=2027-01-14&slot=18:00&showtime_id=2587632&product_type=show"
+      },
+      "deal": true
      }
     },
     "4": {
-     "2027-01-01 4:00 PM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=4&date=2027-01-01&slot=16:00&showtime_id=2617629&product_type=show"
-      },
-      "deal": true
-     },
-     "2027-01-02 11:00 AM": {
-      "low": 83,
-      "med": 96,
-      "high": 96,
-      "secs": {
-       "balc": 83
-      },
-      "best": {
-       "sec": "balc",
-       "row": "None",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=4&date=2027-01-02&slot=11:00&showtime_id=2587726&product_type=show"
-      },
-      "deal": true
-     },
      "2027-01-02 2:30 PM": {
       "low": 83,
       "med": 96,
@@ -79997,13 +79866,27 @@ window.TM_TODAYTIX = {
        "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=4&date=2027-01-10&slot=14:30&showtime_id=2587631&product_type=show"
       },
       "deal": true
+     },
+     "2027-01-14 6:00 PM": {
+      "low": 67,
+      "med": 88,
+      "high": 88,
+      "secs": {
+       "balc": 67
+      },
+      "best": {
+       "sec": "balc",
+       "row": "None",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48544&qt=4&date=2027-01-14&slot=18:00&showtime_id=2587632&product_type=show"
+      },
+      "deal": true
      }
     }
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -80148,7 +80031,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "M",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=14:00&showtime_id=2595536&product_type=show&seats=LEFT_ORCHESTRA-M5,LEFT_ORCHESTRA-M7"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=14:00&showtime_id=2595536&product_type=show&seats=RIGHT_ORCHESTRA-M6,RIGHT_ORCHESTRA-M4"
      },
      "deal": true
     },
@@ -80161,8 +80044,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "O",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
+      "row": "M",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=LEFT_ORCHESTRA-M11,LEFT_ORCHESTRA-M13"
      },
      "deal": true
     },
@@ -80904,7 +80787,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-05-19&slot=19:00&showtime_id=2595590&product_type=show&seats=LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P13"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-05-19&slot=19:00&showtime_id=2595590&product_type=show&seats=LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P9"
      },
      "deal": true
     },
@@ -81480,8 +81363,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=1&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=CENTER_ORCHESTRA-O111"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=1&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=LEFT_ORCHESTRA-M11"
       },
       "deal": true
      },
@@ -81665,7 +81548,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "M",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=14:00&showtime_id=2595536&product_type=show&seats=LEFT_ORCHESTRA-M5,LEFT_ORCHESTRA-M7"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=14:00&showtime_id=2595536&product_type=show&seats=RIGHT_ORCHESTRA-M6,RIGHT_ORCHESTRA-M4"
       },
       "deal": true
      },
@@ -81678,8 +81561,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "O",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=CENTER_ORCHESTRA-O111,CENTER_ORCHESTRA-O112"
+       "row": "M",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-04-01&slot=19:00&showtime_id=2595537&product_type=show&seats=LEFT_ORCHESTRA-M11,LEFT_ORCHESTRA-M13"
       },
       "deal": true
      },
@@ -82421,7 +82304,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-05-19&slot=19:00&showtime_id=2595590&product_type=show&seats=LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P13"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48693&qt=2&date=2027-05-19&slot=19:00&showtime_id=2595590&product_type=show&seats=LEFT_ORCHESTRA-P11,LEFT_ORCHESTRA-P9"
       },
       "deal": true
      },
@@ -83047,8 +82930,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-03-22",
@@ -83062,7 +82945,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-04-05",
     "to": "2027-06-13",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "a-history-of-paper": {
@@ -83079,7 +82962,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q105,CENTER_ORCHESTRA-Q106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q104,CENTER_ORCHESTRA-Q105"
      },
      "deal": false
     },
@@ -83154,16 +83037,16 @@ window.TM_TODAYTIX = {
      "deal": false
     },
     "2027-02-20 2:00 PM": {
-     "low": 87,
+     "low": 179,
      "med": 224,
      "high": 280,
      "secs": {
-      "orch": 87
+      "orch": 179
      },
      "best": {
       "sec": "orch",
-      "row": "Q",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=14:00&showtime_id=2592394&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q13"
+      "row": "L",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=14:00&showtime_id=2592394&product_type=show&seats=CENTER_ORCHESTRA-L104,CENTER_ORCHESTRA-L105"
      },
      "deal": false
     },
@@ -83177,7 +83060,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "P",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P105,CENTER_ORCHESTRA-P106"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P105"
      },
      "deal": false
     },
@@ -83443,7 +83326,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-03-11&slot=14:00&showtime_id=2592414&product_type=show&seats=LEFT_ORCHESTRA-R9,LEFT_ORCHESTRA-R11"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-03-11&slot=14:00&showtime_id=2592414&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R13"
      },
      "deal": false
     },
@@ -84045,7 +83928,7 @@ window.TM_TODAYTIX = {
      "best": {
       "sec": "orch",
       "row": "R",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-04-17&slot=14:00&showtime_id=2592457&product_type=show&seats=CENTER_ORCHESTRA-R115,CENTER_ORCHESTRA-R116"
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-04-17&slot=14:00&showtime_id=2592457&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R13"
      },
      "deal": false
     },
@@ -84370,7 +84253,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q107"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q105"
       },
       "deal": false
      },
@@ -84404,7 +84287,7 @@ window.TM_TODAYTIX = {
      },
      "2027-02-17 8:00 PM": {
       "low": 57,
-      "med": 124,
+      "med": 179,
       "high": 280,
       "secs": {
        "orch": 57
@@ -84426,7 +84309,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-18&slot=20:00&showtime_id=2592392&product_type=show&seats=CENTER_ORCHESTRA-S112"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-18&slot=20:00&showtime_id=2592392&product_type=show&seats=LEFT_ORCHESTRA-S13"
       },
       "deal": false
      },
@@ -84468,7 +84351,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P105"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P104"
       },
       "deal": false
      },
@@ -84482,7 +84365,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-23&slot=19:00&showtime_id=2592396&product_type=show&seats=CENTER_ORCHESTRA-R109"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=1&date=2027-02-23&slot=19:00&showtime_id=2592396&product_type=show&seats=CENTER_ORCHESTRA-R106"
       },
       "deal": false
      },
@@ -84540,7 +84423,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q105,CENTER_ORCHESTRA-Q106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q104,CENTER_ORCHESTRA-Q105"
       },
       "deal": false
      },
@@ -84615,16 +84498,16 @@ window.TM_TODAYTIX = {
       "deal": false
      },
      "2027-02-20 2:00 PM": {
-      "low": 87,
+      "low": 179,
       "med": 224,
       "high": 280,
       "secs": {
-       "orch": 87
+       "orch": 179
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=14:00&showtime_id=2592394&product_type=show&seats=LEFT_ORCHESTRA-Q11,LEFT_ORCHESTRA-Q13"
+       "row": "L",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=14:00&showtime_id=2592394&product_type=show&seats=CENTER_ORCHESTRA-L104,CENTER_ORCHESTRA-L105"
       },
       "deal": false
      },
@@ -84638,7 +84521,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P105,CENTER_ORCHESTRA-P106"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P104,CENTER_ORCHESTRA-P105"
       },
       "deal": false
      },
@@ -84904,7 +84787,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-03-11&slot=14:00&showtime_id=2592414&product_type=show&seats=LEFT_ORCHESTRA-R9,LEFT_ORCHESTRA-R11"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-03-11&slot=14:00&showtime_id=2592414&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R13"
       },
       "deal": false
      },
@@ -85506,7 +85389,7 @@ window.TM_TODAYTIX = {
       "best": {
        "sec": "orch",
        "row": "R",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-04-17&slot=14:00&showtime_id=2592457&product_type=show&seats=CENTER_ORCHESTRA-R115,CENTER_ORCHESTRA-R116"
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=2&date=2027-04-17&slot=14:00&showtime_id=2592457&product_type=show&seats=LEFT_ORCHESTRA-R11,LEFT_ORCHESTRA-R13"
       },
       "deal": false
      },
@@ -85822,15 +85705,15 @@ window.TM_TODAYTIX = {
     "4": {
      "2027-02-12 8:00 PM": {
       "low": 87,
-      "med": 179,
+      "med": 224,
       "high": 280,
       "secs": {
        "orch": 87
       },
       "best": {
        "sec": "orch",
-       "row": "Q",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=4&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=CENTER_ORCHESTRA-Q105,CENTER_ORCHESTRA-Q107,CENTER_ORCHESTRA-Q106,CENTER_ORCHESTRA-Q104"
+       "row": "O",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=4&date=2027-02-12&slot=20:00&showtime_id=2592388&product_type=show&seats=LEFT_ORCHESTRA-O11,LEFT_ORCHESTRA-O15,LEFT_ORCHESTRA-O13,LEFT_ORCHESTRA-O9"
       },
       "deal": false
      },
@@ -85927,8 +85810,8 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "P",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=4&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=CENTER_ORCHESTRA-P105,CENTER_ORCHESTRA-P107,CENTER_ORCHESTRA-P106,CENTER_ORCHESTRA-P104"
+       "row": "N",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=48549&qt=4&date=2027-02-20&slot=19:00&showtime_id=2592395&product_type=show&seats=LEFT_ORCHESTRA-N11,LEFT_ORCHESTRA-N15,LEFT_ORCHESTRA-N13,LEFT_ORCHESTRA-N9"
       },
       "deal": false
      },
@@ -85992,8 +85875,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ],
     [
      "2027-02-12",
@@ -86007,7 +85890,7 @@ window.TM_TODAYTIX = {
    "farWindow": {
     "from": "2027-02-26",
     "to": "2027-05-06",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    }
   },
   "met-tosca": {
@@ -86217,8 +86100,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -86228,6 +86111,20 @@ window.TM_TODAYTIX = {
    "url": "https://www.todaytix.com/nyc/shows/31926-mozarts-the-magic-flute-holiday-presentation",
    "perfs": {
     "2027-01-02 12:00 PM": {
+     "low": 220,
+     "med": 220,
+     "high": 220,
+     "secs": {
+      "orch": 220
+     },
+     "best": {
+      "sec": "orch",
+      "row": "C",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-C14,ORCHESTRA-C16"
+     },
+     "deal": true
+    },
+    "2027-01-02 6:00 PM": {
      "low": 145,
      "med": 170,
      "high": 220,
@@ -86237,24 +86134,8 @@ window.TM_TODAYTIX = {
      },
      "best": {
       "sec": "orch",
-      "row": "S",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-S28,ORCHESTRA-S30"
-     },
-     "deal": true
-    },
-    "2027-01-02 6:00 PM": {
-     "low": 90,
-     "med": 170,
-     "high": 220,
-     "secs": {
-      "balc": 90,
-      "orch": 145,
-      "mezz": 145
-     },
-     "best": {
-      "sec": "balc",
-      "row": "D",
-      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=BALCONY-D26,BALCONY-D28"
+      "row": "V",
+      "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=ORCHESTRA-V35,ORCHESTRA-V33"
      },
      "deal": true
     }
@@ -86262,18 +86143,18 @@ window.TM_TODAYTIX = {
    "byQty": {
     "1": {
      "2027-01-02 12:00 PM": {
-      "low": 70,
-      "med": 145,
+      "low": 90,
+      "med": 160,
       "high": 220,
       "secs": {
-       "orch": 70,
        "balc": 90,
-       "mezz": 120
+       "orch": 145,
+       "mezz": 145
       },
       "best": {
-       "sec": "orch",
-       "row": "DD",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=1&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-DD10"
+       "sec": "balc",
+       "row": "E",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=1&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=BALCONY-E19"
       },
       "deal": true
      },
@@ -86296,6 +86177,20 @@ window.TM_TODAYTIX = {
     },
     "2": {
      "2027-01-02 12:00 PM": {
+      "low": 220,
+      "med": 220,
+      "high": 220,
+      "secs": {
+       "orch": 220
+      },
+      "best": {
+       "sec": "orch",
+       "row": "C",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-C14,ORCHESTRA-C16"
+      },
+      "deal": true
+     },
+     "2027-01-02 6:00 PM": {
       "low": 145,
       "med": 170,
       "high": 220,
@@ -86305,55 +86200,24 @@ window.TM_TODAYTIX = {
       },
       "best": {
        "sec": "orch",
-       "row": "S",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-S28,ORCHESTRA-S30"
-      },
-      "deal": true
-     },
-     "2027-01-02 6:00 PM": {
-      "low": 90,
-      "med": 170,
-      "high": 220,
-      "secs": {
-       "balc": 90,
-       "orch": 145,
-       "mezz": 145
-      },
-      "best": {
-       "sec": "balc",
-       "row": "D",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=BALCONY-D26,BALCONY-D28"
+       "row": "V",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=2&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=ORCHESTRA-V35,ORCHESTRA-V33"
       },
       "deal": true
      }
     },
     "4": {
-     "2027-01-02 12:00 PM": {
-      "low": 145,
-      "med": 170,
-      "high": 170,
-      "secs": {
-       "orch": 145
-      },
-      "best": {
-       "sec": "orch",
-       "row": "X",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=4&date=2027-01-02&slot=12:00&showtime_id=2506958&product_type=show&seats=ORCHESTRA-X34,ORCHESTRA-X30,ORCHESTRA-X32,ORCHESTRA-X36"
-      },
-      "deal": true
-     },
      "2027-01-02 6:00 PM": {
-      "low": 90,
-      "med": 145,
+      "low": 210,
+      "med": 210,
       "high": 210,
       "secs": {
-       "balc": 90,
-       "mezz": 145
+       "mezz": 210
       },
       "best": {
-       "sec": "balc",
-       "row": "F",
-       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=4&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=BALCONY-F19,BALCONY-F25,BALCONY-F23,BALCONY-F21"
+       "sec": "mezz",
+       "row": "B",
+       "url": "https://www.todaytix.com/booking/seating-plan?product_id=31926&qt=4&date=2027-01-02&slot=18:00&showtime_id=2506959&product_type=show&seats=GRAND_TIER-B27,GRAND_TIER-B31,GRAND_TIER-B29,GRAND_TIER-B25"
       },
       "deal": true
      }
@@ -86361,8 +86225,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
@@ -86389,12 +86253,12 @@ window.TM_TODAYTIX = {
     },
     "2027-01-08 7:30 PM": {
      "low": 55,
-     "med": 123,
+     "med": 126,
      "high": 245,
      "secs": {
       "mezz": 55,
       "balc": 96,
-      "orch": 102
+      "orch": 126
      },
      "best": {
       "sec": "mezz",
@@ -86440,12 +86304,12 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:30 PM": {
       "low": 55,
-      "med": 123,
+      "med": 126,
       "high": 245,
       "secs": {
        "mezz": 55,
        "balc": 96,
-       "orch": 102
+       "orch": 126
       },
       "best": {
        "sec": "mezz",
@@ -86490,12 +86354,12 @@ window.TM_TODAYTIX = {
      },
      "2027-01-08 7:30 PM": {
       "low": 55,
-      "med": 123,
+      "med": 126,
       "high": 245,
       "secs": {
        "mezz": 55,
        "balc": 96,
-       "orch": 102
+       "orch": 126
       },
       "best": {
        "sec": "mezz",
@@ -86574,8 +86438,8 @@ window.TM_TODAYTIX = {
    },
    "windows": [
     [
-     "2026-12-31",
-     "2027-01-13"
+     "2027-01-01",
+     "2027-01-14"
     ]
    ],
    "farWindow": null
