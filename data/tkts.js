@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-01T22:31:40.647Z",
+ "checkedAt": "2027-01-01T22:46:47.381Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:14 PM",
+   "updated": "Friday, 01 January 2027 05:30 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -27,15 +27,6 @@ window.TM_TKTS = {
      "lo": 191,
      "hi": 191,
      "time": "7:00 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 30,
-     "lo": 129,
-     "hi": 136,
-     "time": "8:00 PM"
     },
     {
      "title": "Galileo",
@@ -62,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:14 PM",
+   "updated": "Friday, 01 January 2027 05:30 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -98,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:14 PM",
+   "updated": "Friday, 01 January 2027 05:30 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -269,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:14 PM",
+   "updated": "Friday, 01 January 2027 05:30 PM",
    "shows": [
     {
      "title": "Gazillion Bubble Show",
