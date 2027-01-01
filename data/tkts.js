@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-01T23:16:59.043Z",
+ "checkedAt": "2027-01-01T23:47:10.799Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:54 PM",
+   "updated": "Friday, 01 January 2027 06:38 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -36,6 +36,15 @@ window.TM_TKTS = {
      "lo": 64,
      "hi": 171,
      "time": "7:00 PM"
+    },
+    {
+     "title": "The Outsiders",
+     "url": "https://www.tdf.org/shows/19937/the-outsiders",
+     "tdfId": "19937",
+     "pct": 50,
+     "lo": 186,
+     "hi": 186,
+     "time": "7:00 PM"
     }
    ],
    "day": "2027-01-01"
@@ -44,7 +53,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:54 PM",
+   "updated": "Friday, 01 January 2027 06:38 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -80,7 +89,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:54 PM",
+   "updated": "Friday, 01 January 2027 06:38 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -251,7 +260,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 05:54 PM",
+   "updated": "Friday, 01 January 2027 06:38 PM",
    "shows": [
     {
      "title": "Gazillion Bubble Show",
