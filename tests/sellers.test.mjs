@@ -98,7 +98,15 @@ test("all-in coverage counts distinct performances in the window across sellers"
   const { allInCount, MIN_ALLIN_PERFS } = createRequire(import.meta.url)("../shared.js");
   const tt = ["2027-01-02 3:00 PM", "2027-01-02 8:00 PM", "2027-01-03 2:00 PM"];
   const bd = ["2027-01-02 3:00 PM", "2027-01-20 8:00 PM"]; // one repeat, one outside the window
-  assert.equal(allInCount([tt, [], bd], "2027-01-02", "2027-01-16"), 3);
+  assert.equal(allInCount([tt, [], bd], "2027-01-02", "2027-01-16"), 2); // distinct days: Jan 2 and 3
   assert.ok(allInCount([tt, [], bd], "2027-01-02", "2027-01-16") < MIN_ALLIN_PERFS); // SIX-like: too few → Broadway.com
   assert.equal(allInCount([undefined, null], "2027-01-02", "2027-01-16"), 0);
+});
+
+test("price graph days start at the first priced day and stop where prices stop", async () => {
+  const { graphDays } = createRequire(import.meta.url)("../shared.js");
+  const d = (v) => ({ v });
+  assert.deepEqual(graphDays([d(null), d(null), d(5), d(null), d(7), d(null)], 28).map((x) => x.v), [5, null, 7]);
+  assert.equal(graphDays([d(null), d(null)]).length, 0);
+  assert.equal(graphDays(Array.from({ length: 40 }, (_, i) => d(i)), 28).length, 28);
 });

@@ -71,13 +71,16 @@
     const q = ttQty(), k = show.slug + "|" + q;
     if (k in ALLIN_MEMO) return ALLIN_MEMO[k];
     const iso = (d) => d.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
-    const from = iso(new Date()), to = iso(new Date(Date.now() + 14 * 864e5));
+    const today = iso(new Date());
     const t = TT.shows && TT.shows[show.slug], h = HT.shows && HT.shows[show.slug], b = BD.shows && BD.shows[show.slug];
     const ttSrc = t ? (t.byQty ? t.byQty[q] : q === 2 ? t.perfs : null) || {} : {};
     const ttKeys = Object.keys(ttSrc).filter((pk) => ttSrc[pk] && Number.isFinite(ttSrc[pk].low));
     const htKeys = h && h.perfs ? Object.keys(h.perfs).filter((pk) => q && h.perfs[pk].byQty && h.perfs[pk].byQty[q]) : [];
     const bdKeys = b && b.perfs ? Object.keys(b.perfs).filter((pk) => Number.isFinite(b.perfs[pk].low)) : [];
-    return (ALLIN_MEMO[k] = window.TM_LIB.allInCount([ttKeys, htKeys, bdKeys], from, to) >= window.TM_LIB.MIN_ALLIN_PERFS);
+    // Window = the first two weeks of performances we have prices for (today on, or a later show's start).
+    const first = [...ttKeys, ...htKeys, ...bdKeys].map((x) => x.slice(0, 10)).filter((d) => d >= today).sort()[0];
+    const to = first ? iso(new Date(Date.parse(first + "T12:00:00Z") + 14 * 864e5)) : today;
+    return (ALLIN_MEMO[k] = !!first && window.TM_LIB.allInCount([ttKeys, htKeys, bdKeys], first, to) >= window.TM_LIB.MIN_ALLIN_PERFS);
   };
   // Cheapest all-in price per section right now: { orch: { price, seller }, ... }.
   const liveBySection = (show, perf) => {
@@ -1632,21 +1635,15 @@
               const lv = window.TM_LIB.priceLevel(mine[sec.id].price, others.map((o) => o[sec.id] && o[sec.id].price).filter((x) => x != null));
               return lv && { sec, now: mine[sec.id], lv };
             }).filter(Boolean);
-            // No live per-performance prices (e.g. only Broadway.com's listed price): same collapsible
-            // box, with the price history and buy-now-or-wait advice, and a note on what's missing.
-            if (!rows.length) return `<details class="insight pi typical" id="price-insight"${state.insightOpen ? " open" : ""}>
-              <summary class="pi-head">Price history &amp; buy now or wait<span class="pi-more">${window.TM_HISTORY && window.TM_HISTORY.since && window.TM_HISTORY.since[show.slug] ? "Tracked daily" : "Not tracked yet"}</span></summary>
-              <p class="pi-sub muted">No seller gives us live prices for each performance of this show yet, so there's no price graph by date or low/typical/high rating. The history below tracks the best price we do have.</p>
-              ${hist}</details>`;
             // Like Google Flights: one headline, then a low-to-high bar per section with a marker
             // at this performance's price (green = lowest quarter, red = highest quarter).
             const word = { low: "low", typical: "typical", high: "high" };
-            const best = rows.slice().sort((x, y) => x.now.price - y.now.price)[0];
+            const best = rows.slice().sort((x, y) => x.now.price - y.now.price)[0] || null;
             const lows = rows.filter((r) => r.lv.level === "low").length, highs = rows.filter((r) => r.lv.level === "high").length;
             const overall = lows > rows.length / 2 ? "low" : highs > rows.length / 2 ? "high" : lows && !highs ? "low" : highs && !lows ? "high" : "typical";
             const mid = (r) => Math.round((r.lv.p25 + r.lv.p75) / 2);
-            const diff = mid(best) - best.now.price;
-            const sub = overall === "low" ? `${best.sec.name} from ${money0(best.now.price)}${diff > 0 ? `, ${money0(diff)} below its usual price` : ""}.`
+            const diff = best ? mid(best) - best.now.price : 0;
+            const sub = !best ? "" : overall === "low" ? `${best.sec.name} from ${money0(best.now.price)}${diff > 0 ? `, ${money0(diff)} below its usual price` : ""}.`
               : overall === "high" ? `Other dates are usually cheaper: ${best.sec.name} seats go as low as ${money0(best.lv.min)} in the next two weeks.`
               : `About what this show usually costs in the next two weeks.`;
             const bar = (r) => {
@@ -1664,7 +1661,7 @@
             // section (or any section), colored low / typical / high, the picked date outlined.
             const secPick = state.section !== "all" ? sectionsFor(show).find((x) => x.id === state.section) : null;
             const dayVal = (dt) => { const v = upcoming(dt).map((p) => secPick ? (liveBySection(show, p)[secPick.id] || {}).price : liveBest(show, p)).filter((x) => x != null).map(Number); return v.length ? Math.min(...v) : null; };
-            const days = window.TM_LIB.trimDays(DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) })).slice(0, 28)); // stop where prices stop
+            const days = window.TM_LIB.graphDays(DATES.map((dt, i) => ({ dt, i, v: dayVal(dt) }))); // 4 weeks from the first priced day
             const vals = days.map((d) => d.v).filter((x) => x != null);
             const graph = (() => {
               if (vals.length < 5) return "";
@@ -1691,6 +1688,19 @@
                 <rect x="0" y="${yT(lv.p75)}" width="${W}" height="${Math.max(1, yT(lv.p25) - yT(lv.p75))}" fill="#efe9dc"/>${bars}</svg>
                 <div class="pg-key"><span class="k low"></span>Low <span class="k typical"></span>Typical <span class="k high"></span>High</div></div>`;
             })();
+            // No section prices for this performance: still show the price graph if other dates have
+            // prices; with neither, the price history and buy-now-or-wait advice on their own.
+            if (!rows.length && graph) return `<details class="insight pi typical" id="price-insight"${state.insightOpen ? " open" : ""}>
+              <summary class="pi-head">Price graph by date<span class="pi-more">Price graph, history &amp; buy now or wait</span></summary>
+              ${graph}
+              <p class="pi-sub muted">We don't have a comparable price for this performance${hasAllIn(show) ? "" : " yet"}, so it isn't rated low, typical, or high. Tap a bar to see a date that has one.</p>
+              ${hist}</details>`;
+            // No live per-performance prices (e.g. only Broadway.com's listed price): same collapsible
+            // box, with the price history and buy-now-or-wait advice, and a note on what's missing.
+            if (!rows.length) return `<details class="insight pi typical" id="price-insight"${state.insightOpen ? " open" : ""}>
+              <summary class="pi-head">Price history &amp; buy now or wait<span class="pi-more">${window.TM_HISTORY && window.TM_HISTORY.since && window.TM_HISTORY.since[show.slug] ? "Tracked daily" : "Not tracked yet"}</span></summary>
+              <p class="pi-sub muted">No seller gives us live prices for each performance of this show yet, so there's no price graph by date or low/typical/high rating. The history below tracks the best price we do have.</p>
+              ${hist}</details>`;
             // Collapsed by default so the price listings come first; remembers if you open it.
             return `<details class="insight pi ${overall}" id="price-insight"${state.insightOpen ? " open" : ""}>
               <summary class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b><span class="pi-more">Price graph, history &amp; buy now or wait</span></summary>

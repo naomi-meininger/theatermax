@@ -139,6 +139,9 @@
 
   // Price graph days: drop the trailing days we have no prices for yet.
   const trimDays = (days) => { const d = days.slice(); while (d.length && d[d.length - 1].v == null) d.pop(); return d; };
+  // The price graph's days: start at the first day with a price (a later show's first weeks, not an
+  // empty stretch from today), take up to n days, and drop empty days at the end.
+  const graphDays = (days, n = 28) => { const i = days.findIndex((d) => d.v != null); return i < 0 ? [] : trimDays(days.slice(i, i + n)); };
 
   // What the "buy now or wait" line says. daysUntil = days from today to the performance.
   const adviceText = (ad, daysUntil, today) => {
@@ -258,17 +261,17 @@
     return low == null ? null : { low, secs };
   }
 
-  // How many distinct performances ("YYYY-MM-DD h:mm PM" keys) in [from, to] have an all-in price,
-  // across sellers. Fewer than MIN_ALLIN_PERFS → too few for a price graph, so Broadway.com's
-  // listed prices are used for the whole show instead (see bdcFallback).
+  // How many distinct days in [from, to] have an all-in price for some performance, across sellers
+  // (keys are "YYYY-MM-DD h:mm PM"). The price graph needs 5 days, so fewer → Broadway.com's listed
+  // prices are used for the whole show instead (see bdcFallback).
   const MIN_ALLIN_PERFS = 5;
   function allInCount(keyLists, from, to) {
     const seen = new Set();
-    for (const keys of keyLists) for (const k of keys || []) { const d = String(k).slice(0, 10); if (d >= from && d <= to) seen.add(k); }
+    for (const keys of keyLists) for (const k of keys || []) { const d = String(k).slice(0, 10); if (d >= from && d <= to) seen.add(d); }
     return seen.size;
   }
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback, levelOf, allInCount, MIN_ALLIN_PERFS };
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, graphDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback, levelOf, allInCount, MIN_ALLIN_PERFS };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
