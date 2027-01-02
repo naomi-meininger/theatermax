@@ -1614,7 +1614,12 @@
               const lv = window.TM_LIB.priceLevel(mine[sec.id].price, others.map((o) => o[sec.id] && o[sec.id].price).filter((x) => x != null));
               return lv && { sec, now: mine[sec.id], lv };
             }).filter(Boolean);
-            if (!rows.length) return `<div class="insight">${hist}</div>`;
+            // No live per-performance prices (e.g. only Broadway.com's listed price): same collapsible
+            // box, with the price history and buy-now-or-wait advice, and a note on what's missing.
+            if (!rows.length) return `<details class="insight pi typical" id="price-insight"${state.insightOpen ? " open" : ""}>
+              <summary class="pi-head">Price history &amp; buy now or wait<span class="pi-more">${window.TM_HISTORY && window.TM_HISTORY.since && window.TM_HISTORY.since[show.slug] ? "Tracked daily" : "Not tracked yet"}</span></summary>
+              <p class="pi-sub muted">No seller gives us live prices for each performance of this show yet, so there's no price graph by date or low/typical/high rating. The history below tracks the best price we do have.</p>
+              ${hist}</details>`;
             // Like Google Flights: one headline, then a low-to-high bar per section with a marker
             // at this performance's price (green = lowest quarter, red = highest quarter).
             const word = { low: "low", typical: "typical", high: "high" };
