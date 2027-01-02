@@ -1830,6 +1830,49 @@
       </div>`;
   }
 
+  // ---- openings & closings calendar ----
+  const isoOf = (p) => p && p.date ? `${p.date.getFullYear()}-${String(p.date.getMonth() + 1).padStart(2, "0")}-${String(p.date.getDate()).padStart(2, "0")}` : null;
+  const CAL_LABEL = { previews: "First preview", opening: "Opening night", closing: "Final show" };
+  function viewCalendar() {
+    const c = state.cal || (state.cal = { scene: "all", kinds: { previews: true, opening: true, closing: true } });
+    const from = isoOf({ date: new Date(TODAY.getFullYear(), TODAY.getMonth(), 1) });
+    const to = isoOf({ date: new Date(TODAY.getFullYear() + 1, TODAY.getMonth() + 1, 0) });
+    const dated = (p) => (p ? { iso: isoOf(p), precision: p.precision, assumed: !!p.assumed } : null);
+    const shows = SHOWS.filter((s) => c.scene === "all" || (s.scene || "broadway") === c.scene)
+      .map((s) => ({ slug: s.slug, title: s.title, scene: s.scene, previews: dated(s.previews), opening: dated(s.opening), closing: dated(s.closing) }));
+    const events = window.TM_LIB.calendarEvents(shows, from, to).filter((e) => c.kinds[e.kind]);
+    const months = [...new Set(events.map((e) => e.month))];
+    const todayIso = isoOf({ date: TODAY });
+    const chip = (e) => `<a class="cal-ev ${e.kind}" href="#show-${esc(e.slug)}" title="${CAL_LABEL[e.kind]}: ${esc(e.title)}"><span class="k">${CAL_LABEL[e.kind]}</span> ${esc(e.title)}</a>`;
+    const monthName = (m) => new Date(Number(m.slice(0, 4)), Number(m.slice(5, 7)) - 1, 1).toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    const monthHtml = (m) => {
+      const evs = events.filter((e) => e.month === m), loose = evs.filter((e) => !e.date);
+      const weeks = window.TM_LIB.monthGrid(m, evs);
+      return `<section class="cal-month" id="cal-${m}">
+        <h2>${monthName(m)} <span class="muted">· ${evs.length} ${evs.length === 1 ? "date" : "dates"}</span></h2>
+        <div class="cal-grid" role="table" aria-label="${monthName(m)}">
+          <div class="cal-dow" role="row">${["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => `<span role="columnheader">${d}</span>`).join("")}</div>
+          ${weeks.map((w) => `<div class="cal-week" role="row">${w.map((d) => `<div role="cell" class="cal-day${d.inMonth ? "" : " out"}${d.events.length ? " has" : ""}${d.iso === todayIso ? " today" : ""}">
+            ${d.inMonth ? `<span class="n">${new Date(d.iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }).replace(/^(\w+), (\w+) (\d+)$/, '<b class="wd">$1, $2 </b>$3')}</span>${d.events.map(chip).join("")}` : ""}</div>`).join("")}</div>`).join("")}
+        </div>
+        ${loose.length ? `<p class="cal-loose"><strong>Date not set yet:</strong> ${loose.map((e) => `<a href="#show-${esc(e.slug)}">${esc(e.title)}</a> (${CAL_LABEL[e.kind].toLowerCase()})`).join(", ")}</p>` : ""}
+      </section>`;
+    };
+    const sceneBtn = (v, l) => `<button class="pill${c.scene === v ? " active" : ""}" data-cal-scene="${v}" aria-pressed="${c.scene === v}">${l}</button>`;
+    const kindBtn = (k) => `<button class="pill cal-k ${k}${c.kinds[k] ? " active" : ""}" data-cal-kind="${k}" aria-pressed="${c.kinds[k]}">${CAL_LABEL[k]}s</button>`;
+    return `
+      <section class="hero">
+        <p class="eyebrow">Openings &amp; closings</p>
+        <h1>What's <em>opening</em> and what's closing</h1>
+        <p class="lede">First previews, opening nights, and final performances for every show we list, from Broadway.com, TDF, and show announcements. Tap a show to compare tickets.</p>
+      </section>
+      <div class="cal-controls">
+        <div class="chip-row" role="group" aria-label="Shows">${sceneBtn("all", "All shows")}${sceneBtn("broadway", "Broadway")}${sceneBtn("off", "Off-Broadway")}${sceneBtn("arts", "Opera &amp; Ballet")}</div>
+        <div class="chip-row" role="group" aria-label="Kinds of dates">${kindBtn("previews")}${kindBtn("opening")}${kindBtn("closing")}</div>
+        ${months.length ? `<div class="chip-row cal-jump" aria-label="Jump to month">${months.map((m) => `<a class="pill" href="#calendar" data-cal-jump="${m}">${monthName(m).replace(/ \d{4}$/, (y) => (m.slice(0, 4) === String(TODAY.getFullYear()) ? "" : y))}</a>`).join("")}</div>` : ""}
+      </div>
+      ${months.length ? months.map(monthHtml).join("") : `<p class="empty">No dates in the next 12 months for these filters. Try turning on more kinds or shows.</p>`}`;
+  }
   function viewGuide() {
     const check = (b) => (b ? "✓" : "—");
     return `
@@ -1915,13 +1958,15 @@
       document.title = (h === "broadway" ? "Broadway" : h === "opera-ballet" ? "Opera & Ballet" : "Off-Broadway") + " — TheaterMax";
     } else if (h === "lottery") {
       nav = "lottery"; app.innerHTML = viewLottery(); document.title = "Lottery & Rush — TheaterMax";
+    } else if (h === "calendar") {
+      nav = "calendar"; app.innerHTML = viewCalendar(); document.title = "Openings & closings calendar — TheaterMax";
     } else if (h === "guide") {
       nav = "guide"; app.innerHTML = viewGuide(); document.title = "Discount Guide — TheaterMax";
     } else {
       app.innerHTML = viewHome(); renderGrid(); document.title = "TheaterMax — Compare theater ticket prices";
     }
     // Match on href, so the highlight works even if a cached older index.html is on screen.
-    const NAV_HREF = { home: "#home", broadway: "#broadway", off: "#off-broadway", arts: "#opera-ballet", lottery: "#lottery", guide: "#guide" };
+    const NAV_HREF = { home: "#home", broadway: "#broadway", off: "#off-broadway", arts: "#opera-ballet", lottery: "#lottery", calendar: "#calendar", guide: "#guide" };
     document.querySelectorAll(".nav a").forEach((a) => {
       const on = a.getAttribute("href") === NAV_HREF[nav];
       a.classList.toggle("active", on);
@@ -1934,6 +1979,13 @@
   }
 
   document.addEventListener("click", (e) => {
+    const cs = e.target.closest("[data-cal-scene]"), ck = e.target.closest("[data-cal-kind]"), cj = e.target.closest("[data-cal-jump]");
+    if (cs || ck) {
+      e.preventDefault();
+      if (cs) state.cal.scene = cs.dataset.calScene; else state.cal.kinds[ck.dataset.calKind] = !state.cal.kinds[ck.dataset.calKind];
+      const y = window.scrollY; $("#app").innerHTML = viewCalendar(); window.scrollTo(0, y); return;
+    }
+    if (cj) { e.preventDefault(); document.getElementById("cal-" + cj.dataset.calJump)?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     const fl = e.target.closest("[data-filter]");
     if (fl) {
       e.preventDefault();

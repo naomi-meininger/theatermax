@@ -186,7 +186,47 @@
   // TKTS only sells today's (and next-day matinee) seats, so it's another production with the same name.
   const tktsDateOk = (firstPerf, seen) => !firstPerf || !seen || seen >= firstPerf;
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk };
+  // Openings-and-closings calendar. Each show gives up to three dated events: first preview, opening
+  // night, and final performance. Only exact days are placed on the grid; a month-only date ("March
+  // 2027") goes in that month's "date not set" list. Estimated previews (28 days before opening) are
+  // skipped. `shows` = [{ slug, title, scene, previews, opening, closing }] with each date as
+  // { iso: "YYYY-MM-DD", precision: "day"|"month"|"year", assumed? }. `from`/`to` = "YYYY-MM-DD".
+  const CAL_KINDS = ["previews", "opening", "closing"];
+  function calendarEvents(shows, from, to) {
+    const out = [];
+    for (const s of shows) for (const kind of CAL_KINDS) {
+      const d = s[kind];
+      if (!d || !d.iso || d.assumed || d.precision === "year") continue;
+      const month = d.iso.slice(0, 7);
+      if (month < from.slice(0, 7) || month > to.slice(0, 7)) continue;
+      if (d.precision === "day" && (d.iso < from || d.iso > to)) continue;
+      // previews that start on opening night (common for opera, ballet and one-night events) → opening only
+      if (kind === "previews" && s.opening && s.opening.iso === d.iso) continue;
+      out.push({ date: d.precision === "day" ? d.iso : null, month, kind, slug: s.slug, title: s.title, scene: s.scene });
+    }
+    const order = { opening: 0, previews: 1, closing: 2 };
+    return out.sort((a, b) => (a.date || a.month + "-99").localeCompare(b.date || b.month + "-99") || order[a.kind] - order[b.kind] || a.title.localeCompare(b.title));
+  }
+  // Month grid: weeks (Sun–Sat) of { iso, inMonth, events } for "YYYY-MM".
+  function monthGrid(month, events) {
+    const [y, m] = month.split("-").map(Number);
+    const first = new Date(Date.UTC(y, m - 1, 1)), start = new Date(first.getTime() - first.getUTCDay() * 864e5);
+    const byDay = {};
+    for (const e of events) if (e.date) (byDay[e.date] ??= []).push(e);
+    const weeks = [];
+    for (let d = start; ; ) {
+      const week = [];
+      for (let i = 0; i < 7; i++, d = new Date(d.getTime() + 864e5)) {
+        const iso = d.toISOString().slice(0, 10);
+        week.push({ iso, inMonth: iso.slice(0, 7) === month, events: byDay[iso] || [] });
+      }
+      weeks.push(week);
+      if (d.toISOString().slice(0, 7) !== month) break;
+    }
+    return weeks;
+  }
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
