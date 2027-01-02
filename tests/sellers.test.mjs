@@ -71,3 +71,13 @@ test("show page groups: official first, each with live prices then link-only sel
   assert.deepEqual(secs[1].na.map((o) => o.seller), ["TodayTix", "SeatGeek"]);
   assert.deepEqual(sellerSections([], []), []);
 });
+
+test("Broadway.com listed prices fill the price graph only when no all-in seller exists", async () => {
+  const { bdcFallback } = createRequire(import.meta.url)("../shared.js");
+  const perf = { calSecs: { orch: { lo: 146, hi: 199 }, mezz: { lo: 81, hi: 120 } }, calFrom: 81 };
+  assert.deepEqual(bdcFallback(false, perf), { low: 81, secs: { orch: 146, mezz: 81 } });
+  assert.equal(bdcFallback(true, perf), null);                           // TodayTix etc. exist: all-in only
+  assert.deepEqual(bdcFallback(false, { calFrom: 91 }), { low: 91, secs: {} }); // no sections, cheapest seat
+  assert.equal(bdcFallback(false, {}), null);
+  assert.equal(bdcFallback(false, null), null);
+});

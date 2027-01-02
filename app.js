@@ -58,11 +58,14 @@
   // prices (TodayTix, Hellotickets, Broadway Direct), for the chosen party size where they vary.
   const liveBest = (show, perf) => {
     const t = ttFor(show, perf), h = htFor(show, perf), b = bdFor(show, perf), q = ttQty();
-    const v = [[t && t.low, "TodayTix"], [h && q && h.byQty && h.byQty[q], "Hellotickets"], [b && b.low, "Broadway Direct"]].filter(([x]) => Number.isFinite(x) && x > 0);
+    const c = window.TM_LIB.bdcFallback(hasAllIn(show), perf);
+    const v = [[t && t.low, "TodayTix"], [h && q && h.byQty && h.byQty[q], "Hellotickets"], [b && b.low, "Broadway Direct"], [c && c.low, "Broadway.com"]].filter(([x]) => Number.isFinite(x) && x > 0);
     if (!v.length) return null;
     const [price, seller] = v.sort((a, c) => a[0] - c[0])[0];
     return Object.assign(Number(price), { seller });
   };
+  // Does any seller give this show all-in prices? If not, Broadway.com's listed prices stand in.
+  const hasAllIn = (show) => !!((TT.shows && TT.shows[show.slug]) || (HT.shows && HT.shows[show.slug]) || (BD.shows && BD.shows[show.slug]));
   // Cheapest all-in price per section right now: { orch: { price, seller }, ... }.
   const liveBySection = (show, perf) => {
     const out = {}, q = ttQty();
@@ -71,6 +74,8 @@
     if (t) add(t.secs, "TodayTix");
     if (h && q && h.secsByQty) add(h.secsByQty[q], "Hellotickets");
     if (b) add(b.secs, "Broadway Direct");
+    const c = window.TM_LIB.bdcFallback(hasAllIn(show), perf);
+    if (c) add(c.secs, "Broadway.com");
     return out;
   };
   const bdFor = (show, perf) => { const b = BD.shows && BD.shows[show.slug]; return b && b.perfs && b.perfs[perf.key] ? { ...b.perfs[perf.key], showUrl: b.url } : null; };
@@ -1677,7 +1682,7 @@
             return `<details class="insight pi ${overall}" id="price-insight"${state.insightOpen ? " open" : ""}>
               <summary class="pi-head">Prices for this performance are <b class="lvl-word ${overall}">${word[overall]}</b><span class="pi-more">Price graph, history &amp; buy now or wait</span></summary>
               ${graph}
-              <p class="pi-sub">${sub} <span class="muted">Cheapest seat per section${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included. Bars run from the lowest to the highest price in the next two weeks.</span></p>
+              <p class="pi-sub">${sub} <span class="muted">Cheapest seat per section${hasAllIn(show) ? `${ttQty() ? `, ${ttQty() === 1 ? "1 ticket" : ttQty() + " together"}` : ""}, fees included` : ", from Broadway.com's listed prices (the only per-date prices we have for this show)"}. Bars run from the lowest to the highest price in the next two weeks.</span></p>
               ${rows.map(bar).join("")}${hist}</details>`;
           })()}
           <div class="offers-head">

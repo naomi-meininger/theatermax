@@ -237,7 +237,20 @@
     ].filter((s) => s.live.length || s.na.length);
   }
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections };
+  // Broadway.com's per-performance prices are "as listed", not all-in, so the price graph and the
+  // low/typical/high rating only use them for a show with no all-in seller at all (TodayTix,
+  // Hellotickets, Broadway Direct); mixing the two would make fee-free listings look like bargains.
+  // perf.calSecs = { orch: { lo, hi }, … }, perf.calFrom = the performance's lowest listed price.
+  function bdcFallback(showHasAllIn, perf) {
+    if (showHasAllIn || !perf) return null;
+    const secs = {};
+    for (const [id, v] of Object.entries(perf.calSecs || {})) if (v && Number.isFinite(v.lo) && v.lo > 0) secs[id] = v.lo;
+    const vals = Object.values(secs);
+    const low = vals.length ? Math.min(...vals) : Number.isFinite(perf.calFrom) && perf.calFrom > 0 ? perf.calFrom : null;
+    return low == null ? null : { low, secs };
+  }
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
