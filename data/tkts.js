@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-02T19:35:27.187Z",
+ "checkedAt": "2027-01-02T20:51:00.166Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:30 PM",
+   "updated": "Saturday, 02 January 2027 03:37 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -105,15 +105,6 @@ window.TM_TKTS = {
      "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
      "tdfId": "23523",
      "pct": 30,
-     "lo": 105,
-     "hi": 150,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
      "lo": 98,
      "hi": 192,
      "time": "7:30 PM"
@@ -122,28 +113,10 @@ window.TM_TKTS = {
      "title": "Operation Mincemeat",
      "url": "https://www.tdf.org/shows/22082/operation-mincemeat",
      "tdfId": "22082",
-     "pct": 30,
-     "lo": 163,
-     "hi": 163,
-     "time": "7:30 PM"
-    },
-    {
-     "title": "Schmigadoon!",
-     "url": "https://www.tdf.org/shows/22904/schmigadoon",
-     "tdfId": "22904",
      "pct": 40,
-     "lo": 89,
-     "hi": 148,
+     "lo": 141,
+     "hi": 141,
      "time": "7:30 PM"
-    },
-    {
-     "title": "Six",
-     "url": "https://www.tdf.org/shows/17685/six",
-     "tdfId": "17685",
-     "pct": 40,
-     "lo": 143,
-     "hi": 161,
-     "time": "3:00 PM"
     },
     {
      "title": "The Book of Mormon",
@@ -198,24 +171,6 @@ window.TM_TKTS = {
      "lo": 61,
      "hi": 101,
      "time": "8:00 PM"
-    },
-    {
-     "title": "The Rocky Horror Show",
-     "url": "https://www.tdf.org/shows/22915/the-rocky-horror-show",
-     "tdfId": "22915",
-     "pct": 50,
-     "lo": 86,
-     "hi": 101,
-     "time": "3:00 PM"
-    },
-    {
-     "title": "Wanted",
-     "url": "https://www.tdf.org/shows/23169/wanted",
-     "tdfId": "23169",
-     "pct": 50,
-     "lo": 68,
-     "hi": 102,
-     "time": "8:00 PM"
     }
    ],
    "day": "2027-01-02"
@@ -224,7 +179,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:30 PM",
+   "updated": "Saturday, 02 January 2027 03:37 PM",
    "shows": [
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -290,15 +245,6 @@ window.TM_TKTS = {
      "time": "8:00 PM"
     },
     {
-     "title": "Singfeld! A Musical About Nothing!",
-     "url": "https://www.tdf.org/shows/19478/singfeld-a-musical-about-nothing",
-     "tdfId": "19478",
-     "pct": 30,
-     "lo": 49,
-     "hi": 57,
-     "time": "3:00 PM"
-    },
-    {
      "title": "The Play That Goes Wrong",
      "url": "https://www.tdf.org/shows/17222/the-play-that-goes-wrong",
      "tdfId": "17222",
@@ -332,7 +278,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:30 PM",
+   "updated": "Saturday, 02 January 2027 03:37 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -512,7 +458,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:30 PM",
+   "updated": "Saturday, 02 January 2027 03:37 PM",
    "shows": [
     {
      "title": "Amaze Magic",
