@@ -1685,7 +1685,7 @@
           </div>
           ${hasLive(show)
             ? `<p class="live-note">● Live prices from ${LIVE_SOURCES.map((k) => ({ seatgeek: "SeatGeek", ticketmaster: "Ticketmaster" }[k])).join(" & ")} · updated ${fmtNY(PRICES.updatedAt)}. Sellers we don't have live prices for are listed last, with a link to check.</p>`
-            : `<p class="sample-note">${hasTT(show) ? "TodayTix prices are live (from TodayTix, updated daily) where it has this date. " : ""}Sellers we don't have live prices for are listed last as "price not available right now", with a link to check on their site.</p>`}
+            : `<p class="sample-note">${hasTT(show) ? "TodayTix prices are live (from TodayTix, updated daily) where it has this date. " : ""}In each group, sellers we don't have live prices for come after the live prices, with a link to check on their site.</p>`}
           <div class="group-tabs" role="tablist" aria-label="Seller type">
             ${GROUPS.filter(([g]) => g === "all" || groupCounts[g]).map(([g, label]) => `<button class="pill ${state.group === g ? "active" : ""}" role="tab" aria-selected="${state.group === g}" data-group="${g}">${label} <span class="n">${groupCounts[g] || 0}</span></button>`).join("")}
           </div>
