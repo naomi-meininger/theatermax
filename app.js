@@ -65,7 +65,20 @@
     return Object.assign(Number(price), { seller });
   };
   // Does any seller give this show all-in prices? If not, Broadway.com's listed prices stand in.
-  const hasAllIn = (show) => !!((TT.shows && TT.shows[show.slug]) || (HT.shows && HT.shows[show.slug]) || (BD.shows && BD.shows[show.slug]));
+  // "Enough" = all-in prices for at least 5 performances in the next two weeks, for the chosen party size.
+  const ALLIN_MEMO = {};
+  const hasAllIn = (show) => {
+    const q = ttQty(), k = show.slug + "|" + q;
+    if (k in ALLIN_MEMO) return ALLIN_MEMO[k];
+    const iso = (d) => d.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+    const from = iso(new Date()), to = iso(new Date(Date.now() + 14 * 864e5));
+    const t = TT.shows && TT.shows[show.slug], h = HT.shows && HT.shows[show.slug], b = BD.shows && BD.shows[show.slug];
+    const ttSrc = t ? (t.byQty ? t.byQty[q] : q === 2 ? t.perfs : null) || {} : {};
+    const ttKeys = Object.keys(ttSrc).filter((pk) => ttSrc[pk] && Number.isFinite(ttSrc[pk].low));
+    const htKeys = h && h.perfs ? Object.keys(h.perfs).filter((pk) => q && h.perfs[pk].byQty && h.perfs[pk].byQty[q]) : [];
+    const bdKeys = b && b.perfs ? Object.keys(b.perfs).filter((pk) => Number.isFinite(b.perfs[pk].low)) : [];
+    return (ALLIN_MEMO[k] = window.TM_LIB.allInCount([ttKeys, htKeys, bdKeys], from, to) >= window.TM_LIB.MIN_ALLIN_PERFS);
+  };
   // Cheapest all-in price per section right now: { orch: { price, seller }, ... }.
   const liveBySection = (show, perf) => {
     const out = {}, q = ttQty();

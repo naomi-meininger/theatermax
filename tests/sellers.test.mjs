@@ -93,3 +93,12 @@ test("nearly flat prices read typical, not all high (Awake and Sing!: $91 most d
   const days = [81, 91, 91.35, 91, 91, 91, 81, 91, 91, 91, 102];
   assert.equal(priceLevel(91.35, days).level, "typical");
 });
+
+test("all-in coverage counts distinct performances in the window across sellers", async () => {
+  const { allInCount, MIN_ALLIN_PERFS } = createRequire(import.meta.url)("../shared.js");
+  const tt = ["2027-01-02 3:00 PM", "2027-01-02 8:00 PM", "2027-01-03 2:00 PM"];
+  const bd = ["2027-01-02 3:00 PM", "2027-01-20 8:00 PM"]; // one repeat, one outside the window
+  assert.equal(allInCount([tt, [], bd], "2027-01-02", "2027-01-16"), 3);
+  assert.ok(allInCount([tt, [], bd], "2027-01-02", "2027-01-16") < MIN_ALLIN_PERFS); // SIX-like: too few → Broadway.com
+  assert.equal(allInCount([undefined, null], "2027-01-02", "2027-01-16"), 0);
+});

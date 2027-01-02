@@ -258,7 +258,17 @@
     return low == null ? null : { low, secs };
   }
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback, levelOf };
+  // How many distinct performances ("YYYY-MM-DD h:mm PM" keys) in [from, to] have an all-in price,
+  // across sellers. Fewer than MIN_ALLIN_PERFS → too few for a price graph, so Broadway.com's
+  // listed prices are used for the whole show instead (see bdcFallback).
+  const MIN_ALLIN_PERFS = 5;
+  function allInCount(keyLists, from, to) {
+    const seen = new Set();
+    for (const keys of keyLists) for (const k of keys || []) { const d = String(k).slice(0, 10); if (d >= from && d <= to) seen.add(k); }
+    return seen.size;
+  }
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback, levelOf, allInCount, MIN_ALLIN_PERFS };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);
