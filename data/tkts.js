@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-02T19:20:20.626Z",
+ "checkedAt": "2027-01-02T19:35:27.187Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:13 PM",
+   "updated": "Saturday, 02 January 2027 02:30 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -36,15 +36,6 @@ window.TM_TKTS = {
      "lo": 89,
      "hi": 119,
      "time": "8:00 PM"
-    },
-    {
-     "title": "Chicago",
-     "url": "https://www.tdf.org/shows/1581/chicago",
-     "tdfId": "1581",
-     "pct": 40,
-     "lo": 89,
-     "hi": 119,
-     "time": "2:30 PM"
     },
     {
      "title": "DOLLY: A True Original Musical",
@@ -233,7 +224,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:13 PM",
+   "updated": "Saturday, 02 January 2027 02:30 PM",
    "shows": [
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -341,7 +332,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:13 PM",
+   "updated": "Saturday, 02 January 2027 02:30 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -521,7 +512,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 02:13 PM",
+   "updated": "Saturday, 02 January 2027 02:30 PM",
    "shows": [
     {
      "title": "Amaze Magic",
