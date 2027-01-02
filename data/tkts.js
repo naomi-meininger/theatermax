@@ -2,68 +2,14 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-01T23:47:10.799Z",
+ "checkedAt": "2027-01-02T00:02:17.084Z",
  "boards": [
-  {
-   "booth": "times-square",
-   "kind": "broadway",
-   "status": "open",
-   "updated": "Friday, 01 January 2027 06:38 PM",
-   "shows": [
-    {
-     "title": "Awake and Sing!",
-     "url": "https://www.tdf.org/shows/23442/awake-and-sing",
-     "tdfId": "23442",
-     "pct": 50,
-     "lo": 96,
-     "hi": 116,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Galileo",
-     "url": "https://www.tdf.org/shows/23112/galileo",
-     "tdfId": "23112",
-     "pct": 40,
-     "lo": 95,
-     "hi": 107,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "Now You See Me Live",
-     "url": "https://www.tdf.org/shows/23523/now-you-see-me-live",
-     "tdfId": "23523",
-     "pct": 30,
-     "lo": 64,
-     "hi": 171,
-     "time": "7:00 PM"
-    },
-    {
-     "title": "The Outsiders",
-     "url": "https://www.tdf.org/shows/19937/the-outsiders",
-     "tdfId": "19937",
-     "pct": 50,
-     "lo": 186,
-     "hi": 186,
-     "time": "7:00 PM"
-    }
-   ],
-   "day": "2027-01-01"
-  },
   {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 06:38 PM",
+   "updated": "Friday, 01 January 2027 06:57 PM",
    "shows": [
-    {
-     "title": "Amaze Magic",
-     "url": "https://www.tdf.org/shows/22653/amaze-magic",
-     "tdfId": "22653",
-     "pct": 50,
-     "lo": 134,
-     "hi": 134,
-     "time": "8:00 PM"
-    },
     {
      "title": "Friends! The Musical Parody",
      "url": "https://www.tdf.org/shows/18504/friends-the-musical-parody",
@@ -89,7 +35,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Friday, 01 January 2027 06:38 PM",
+   "updated": "Friday, 01 January 2027 06:57 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -260,7 +206,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Friday, 01 January 2027 06:38 PM",
+   "updated": "Friday, 01 January 2027 06:57 PM",
    "shows": [
     {
      "title": "Gazillion Bubble Show",
