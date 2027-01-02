@@ -81,3 +81,15 @@ test("Broadway.com listed prices fill the price graph only when no all-in seller
   assert.equal(bdcFallback(false, {}), null);
   assert.equal(bdcFallback(false, null), null);
 });
+
+test("nearly flat prices read typical, not all high (Awake and Sing!: $91 most days, $81 two days)", async () => {
+  const { levelOf, priceLevel } = createRequire(import.meta.url)("../shared.js");
+  assert.equal(levelOf(91.35, 91, 91), "typical");
+  assert.equal(levelOf(81, 91, 91), "low");
+  assert.equal(levelOf(120, 91, 91), "high");
+  assert.equal(levelOf(95, 100, 140), "low");   // a real range still works as before
+  assert.equal(levelOf(120, 100, 140), "typical");
+  assert.equal(levelOf(150, 100, 140), "high");
+  const days = [81, 91, 91.35, 91, 91, 91, 81, 91, 91, 91, 102];
+  assert.equal(priceLevel(91.35, days).level, "typical");
+});

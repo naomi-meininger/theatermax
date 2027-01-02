@@ -53,8 +53,16 @@
     if (!Number.isFinite(price) || v.length < 5) return null;
     const q = (f) => { const i = (v.length - 1) * f, lo = Math.floor(i), hi = Math.ceil(i); return v[lo] + (v[hi] - v[lo]) * (i - lo); };
     const p25 = Math.round(q(0.25)), p75 = Math.round(q(0.75));
-    return { level: price <= p25 ? "low" : price >= p75 ? "high" : "typical", p25, p75, n: v.length, min: v[0], max: v[v.length - 1] };
+    return { level: levelOf(price, p25, p75), p25, p75, n: v.length, min: v[0], max: v[v.length - 1] };
   };
+  // Where a price sits against the usual range (p25–p75, whole dollars). Prices within 2% (at least
+  // $1) of the range count as inside it, so when nearly every date costs the same ($91 vs $91.35),
+  // those dates read "typical" instead of all "high", and only real outliers get low or high.
+  function levelOf(price, p25, p75) {
+    const eps = Math.max(1, 0.02 * p75);
+    if (p75 - p25 <= eps) return price < p25 - eps ? "low" : price > p75 + eps ? "high" : "typical";
+    return price <= p25 + 0.5 ? "low" : price >= p75 - 0.5 ? "high" : "typical";
+  }
 
   // A small chart of one performance's cheapest price by day. rows = [[day, tt, ht, bd, bdc], ...].
   // Uses the all-in sellers when they have at least two days; otherwise Broadway.com's listed price.
@@ -250,7 +258,7 @@
     return low == null ? null : { low, secs };
   }
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback };
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections, bdcFallback, levelOf };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

@@ -1657,7 +1657,7 @@
               if (vals.length < 5) return "";
               const lv = window.TM_LIB.priceLevel(vals[0], vals) || {};
               const W = 640, H = 170, top = 22, base = 128, bw = W / days.length, max = Math.max(...vals);
-              const lvl = (v) => (v <= lv.p25 ? "low" : v >= lv.p75 ? "high" : "typical");
+              const lvl = (v) => window.TM_LIB.levelOf(v, lv.p25, lv.p75);
               const minV = Math.min(...vals);
               const bars = days.map((d, k) => {
                 const x = k * bw + 2, w = bw - 4, label = d.dt.date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
