@@ -226,7 +226,18 @@
     return weeks;
   }
 
-  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid };
+  // The two headed groups on a show page. Each holds its sellers with live prices first, then its
+  // sellers without (shown as "price not available"), so a show whose official seller has no live
+  // price still gets an "Official sellers" group. Empty groups are dropped.
+  function sellerSections(liveGroups, naOffers, pick = (x) => x) {
+    const live = splitOfficial(liveGroups, pick), na = splitOfficial(naOffers);
+    return [
+      { key: "official", live: live.official, na: na.official },
+      { key: "third", live: live.other, na: na.other },
+    ].filter((s) => s.live.length || s.na.length);
+  }
+
+  const lib = { bdFee, ttNoPriceText, mergeRunDates, sgSameShow, priceLevel, historyChart, buyAdvice, cardFrom, sellsOn, trimDays, adviceText, OFFICIAL_BY_THEATER, officialFor, isOfficialOffer, splitOfficial, tktsDateOk, calendarEvents, monthGrid, sellerSections };
   if (typeof module !== "undefined" && module.exports) module.exports = lib;
   else root.TM_LIB = lib;
 })(typeof window !== "undefined" ? window : this);

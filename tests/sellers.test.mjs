@@ -56,3 +56,18 @@ test("a TKTS listing from before a show's first performance isn't that show", as
   assert.equal(tktsDateOk("2027-03-02", "2027-03-02"), true);  // first preview day counts
   assert.equal(tktsDateOk(null, "2026-11-25"), true);          // no dates known: keep the match
 });
+
+test("show page groups: official first, each with live prices then link-only sellers", async () => {
+  const { sellerSections } = createRequire(import.meta.url)("../shared.js");
+  // Awake and Sing!: no official live price, but the official sellers still get their own group.
+  const secs = sellerSections(
+    [[{ seller: "TKTS" }], [{ seller: "Broadway.com" }]],
+    [{ seller: "Box office", boxOffice: true }, { seller: "Manhattan Theatre Club", officialRow: true, tag: "official" }, { seller: "TodayTix" }, { seller: "SeatGeek" }],
+    (g) => g[0]);
+  assert.deepEqual(secs.map((s) => s.key), ["official", "third"]);
+  assert.equal(secs[0].live.length, 0);
+  assert.deepEqual(secs[0].na.map((o) => o.seller), ["Box office", "Manhattan Theatre Club"]);
+  assert.deepEqual(secs[1].live.map((g) => g[0].seller), ["TKTS", "Broadway.com"]);
+  assert.deepEqual(secs[1].na.map((o) => o.seller), ["TodayTix", "SeatGeek"]);
+  assert.deepEqual(sellerSections([], []), []);
+});

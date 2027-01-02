@@ -1505,16 +1505,18 @@
       groups.get(k).push(o);
     });
     const lead = (g) => g.slice().sort((a, b) => a[key] - b[key])[0];
-    // Official sellers first, then third-party and resale, each under its own heading.
-    const split = window.TM_LIB.splitOfficial([...groups.values()], lead);
+    // Official sellers first, then third-party and resale, each under its own heading; inside each,
+    // live prices first, then sellers we can only link to.
     const splitHead = (cls, title, note) => `<div class="seller-split ${cls}"><h3>${title}</h3><p class="muted">${note}</p></div>`;
-    const offerHtml = (split.official.length ? splitHead("official", "Official sellers", `${show.official === "Box office" ? "The theater's own ticketing" : esc(show.official)}, online or at the box office`) + split.official.map((g) => renderOffer(lead(g), g)).join("") : "")
-      + (split.other.length ? splitHead("third", "Third party &amp; resale", "Discount apps, ticket sites, resale, TKTS, and lotteries") + split.other.map((g) => renderOffer(lead(g), g)).join("") : "")
-      + (naOffers.length ? `
-      <div class="na-section">
-        <h3>No live prices right now</h3>
-        <p class="muted">We can't get prices from these sellers yet. Tap through to check this performance on their site.</p>
-      </div>${(({ official, other }) => [...official, ...other])(window.TM_LIB.splitOfficial(naOffers)).map((o) => renderOffer(o)).join("")}` : "");
+    const SEC_HEAD = {
+      official: ["official", "Official sellers", `${show.official === "Box office" ? "The theater's own ticketing" : esc(show.official)}, online or at the box office`],
+      third: ["third", "Third party &amp; resale", "Discount apps, ticket sites, resale, TKTS, and lotteries"],
+    };
+    const offerHtml = window.TM_LIB.sellerSections([...groups.values()], naOffers, lead).map((sec) =>
+      splitHead(...SEC_HEAD[sec.key])
+      + sec.live.map((g) => renderOffer(lead(g), g)).join("")
+      + (sec.na.length ? `<p class="na-sub muted">${sec.live.length ? "Also sold here, no live price right now:" : "No live prices right now. Tap through to check this performance on their site."}</p>` + sec.na.map((o) => renderOffer(o)).join("") : "")
+    ).join("");
 
     const matches = target ? lows.filter((o) => o && o.total <= target).length : 0;
 
