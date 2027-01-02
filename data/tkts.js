@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-02T20:51:00.166Z",
+ "checkedAt": "2027-01-02T21:06:06.926Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 03:37 PM",
+   "updated": "Saturday, 02 January 2027 03:49 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -80,6 +80,15 @@ window.TM_TKTS = {
      "pct": 50,
      "lo": 115,
      "hi": 130,
+     "time": "8:00 PM"
+    },
+    {
+     "title": "MJ The Musical",
+     "url": "https://www.tdf.org/shows/18033/mj-the-musical",
+     "tdfId": "18033",
+     "pct": 30,
+     "lo": 139,
+     "hi": 178,
      "time": "8:00 PM"
     },
     {
@@ -179,7 +188,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 03:37 PM",
+   "updated": "Saturday, 02 January 2027 03:49 PM",
    "shows": [
     {
      "title": "Divine: Beyond The Flamingos!",
@@ -278,7 +287,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-broadway",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 03:37 PM",
+   "updated": "Saturday, 02 January 2027 03:49 PM",
    "shows": [
     {
      "title": "Aladdin",
@@ -458,7 +467,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "tomorrow-off",
    "status": "open",
-   "updated": "Saturday, 02 January 2027 03:37 PM",
+   "updated": "Saturday, 02 January 2027 03:49 PM",
    "shows": [
     {
      "title": "Amaze Magic",
@@ -1217,7 +1226,7 @@ window.TM_TKTS = {
   "18033": {
    "title": "MJ The Musical",
    "tdfId": "18033",
-   "last": "2026-12-27"
+   "last": "2027-01-02"
   },
   "18504": {
    "title": "Friends! The Musical Parody",
