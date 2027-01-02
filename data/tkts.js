@@ -2,13 +2,13 @@
 window.TM_TKTS = {
  "status": "ok",
  "source": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/tkts-live/",
- "checkedAt": "2027-01-02T01:15:44.387Z",
+ "checkedAt": "2027-01-02T01:30:53.361Z",
  "boards": [
   {
    "booth": "times-square",
    "kind": "broadway",
    "status": "closed",
-   "updated": "Friday, 01 January 2027 07:59 PM",
+   "updated": "Friday, 01 January 2027 08:20 PM",
    "shows": [
     {
      "title": "Awake and Sing!",
@@ -131,7 +131,7 @@ window.TM_TKTS = {
    "booth": "times-square",
    "kind": "off",
    "status": "closed",
-   "updated": "Friday, 01 January 2027 07:59 PM",
+   "updated": "Friday, 01 January 2027 08:20 PM",
    "shows": [
     {
      "title": "Amaze Magic",
